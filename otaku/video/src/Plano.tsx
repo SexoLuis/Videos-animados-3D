@@ -2,7 +2,7 @@
 import React from 'react';
 import { interpolate, Easing, staticFile } from 'remotion';
 import { Palito, Cabeza, TINTA, hash, Expr, Accesorio, RADIO, valorEn } from './Palito';
-import { ESCENARIOS, Escenario, Rect } from './Escenarios';
+import { ESCENARIOS, Escenario, Rect, HoraCtx, Hora } from './Escenarios';
 import { TextoAjustado, FUENTE_TITULO } from './Utileria';
 
 export type Personaje = { x?: number; pose?: any; expr?: any; mira?: number; accesorio?: Accesorio | Accesorio[]; caminar?: number; s?: number; saltar?: boolean; temblor?: boolean };
@@ -11,7 +11,7 @@ export type Imagenes = Record<string, { src: string; w: number; h: number; nombr
 export type PlanoDatos = Personaje & {
   texto: string; escenario?: string; toma?: 'general' | 'medio' | 'cara' | 'pantalla' | 'hombro' | 'imagen';
   imagen?: string | string[]; titulo?: string; estilo?: 'panel' | 'collage' | 'tarjeta';
-  pantalla?: PantallaDatos; otros?: Personaje[]; efecto?: string | string[]; transicion?: string; oscuridad?: number;
+  pantalla?: PantallaDatos; otros?: Personaje[]; efecto?: string | string[]; transicion?: string; oscuridad?: number; hora?: Hora;
 };
 
 const ALTO = 428; // de los pies al centro de la cabeza (escala 1)
@@ -63,8 +63,9 @@ const limitar = (c: Foco): Foco => {
   return { z, x: Math.min(1080 - 540 / z, Math.max(540 / z, c.x)), y: Math.min(1920 - 960 / z, Math.max(960 / z, c.y)) };
 };
 
-export const Plano: React.FC<{ p: PlanoDatos; f: number; dur: number; acento: string; fps: number; idx: number; prota: Accesorio[]; pantallaBase?: PantallaDatos; sem: number; imgs?: Imagenes; tono?: number; reparto?: Accesorio[][] }> =
-  ({ p, f, dur, acento, fps, idx, prota, pantallaBase, sem, imgs, tono = 0, reparto }) => {
+export const Plano: React.FC<{ p: PlanoDatos; f: number; dur: number; acento: string; fps: number; idx: number; prota: Accesorio[]; pantallaBase?: PantallaDatos; sem: number; imgs?: Imagenes; tono?: number; reparto?: Accesorio[][]; horaVideo?: Hora }> =
+  ({ p, f, dur, acento, fps, idx, prota, pantallaBase, sem, imgs, tono = 0, reparto, horaVideo }) => {
+    const hora: Hora = p.hora ?? horaVideo ?? 'dia';
     if (p.toma === 'imagen') return <Viñeta p={p} f={f} dur={dur} acento={acento} fps={fps} idx={idx} prota={prota} imgs={imgs ?? {}} />;
     const E: Escenario = ESCENARIOS[p.escenario ?? 'cuarto'] ?? ESCENARIOS.cuarto;
     const toma = p.toma ?? 'general';
@@ -98,7 +99,8 @@ export const Plano: React.FC<{ p: PlanoDatos; f: number; dur: number; acento: st
     const b = parpadeo(f, sem);
     const luces = [...E.luces.map((l) => ({ ...l, fuerza: (l.fuerza ?? 0.8) * (l.parpadeo ? b : 1) })),
       ...pos.map((c) => ({ x: c.X, y: c.Y - 260 * c.S, r: 420 * c.S, color: '#ffe8c0', fuerza: 0.6 }))];
-    const osc = p.oscuridad ?? E.oscuridad;
+    const osc = (p.oscuridad ?? E.oscuridad) * ({ dia: 0.3, tarde: 0.55, noche: 1 } as const)[hora];
+    const brillo = ({ dia: 1.16, tarde: 1.06, noche: 1 } as const)[hora];
     const seed = Math.floor(f / 4) + idx * 13;
     const id = `pl${idx}`;
     const pant = p.pantalla ?? pantallaBase;
@@ -110,7 +112,7 @@ export const Plano: React.FC<{ p: PlanoDatos; f: number; dur: number; acento: st
             <feTurbulence type="fractalNoise" baseFrequency="0.032" numOctaves={2} seed={seed} result="n" />
             <feDisplacementMap in="SourceGraphic" in2="n" scale={3.5} xChannelSelector="R" yChannelSelector="G" />
           </filter>
-          <filter id={`${id}-tono`}><feColorMatrix type="hueRotate" values={String(tono)} /></filter>
+          <filter id={`${id}-tono`}><feColorMatrix type="hueRotate" values={String(tono)} /><feComponentTransfer><feFuncR type="linear" slope={brillo} intercept={0.02} /><feFuncG type="linear" slope={brillo} intercept={0.02} /><feFuncB type="linear" slope={brillo} intercept={0.02} /></feComponentTransfer></filter>
           {luces.map((l, i) => <radialGradient key={i} id={`${id}-m${i}`}><stop offset="0" stopColor="#000" stopOpacity={Math.min(1, l.fuerza ?? 0.8)} /><stop offset="1" stopColor="#000" stopOpacity={0} /></radialGradient>)}
           {luces.map((l, i) => <radialGradient key={'g' + i} id={`${id}-l${i}`}><stop offset="0" stopColor={l.color ?? '#ffd690'} stopOpacity={0.32 * (l.fuerza ?? 0.8)} /><stop offset="1" stopColor={l.color ?? '#ffd690'} stopOpacity={0} /></radialGradient>)}
           <mask id={`${id}-osc`} maskUnits="userSpaceOnUse" x={0} y={0} width={1080} height={1920}>
@@ -120,13 +122,13 @@ export const Plano: React.FC<{ p: PlanoDatos; f: number; dur: number; acento: st
         </defs>
         <g transform={cam}>
           <g filter={`url(#${id}-tinta)`}>
-            <g filter={tono ? `url(#${id}-tono)` : undefined}><E.Fondo f={f} acento={acento} /></g>
+            <HoraCtx.Provider value={hora}><g filter={`url(#${id}-tono)`}><E.Fondo f={f} acento={acento} /></g></HoraCtx.Provider>
             <Pantalla r={pr} d={pant} f={f} acento={acento} id={`${id}-pt`} imgs={imgs} />
             {pos.filter((c, i) => !(toma === 'hombro' && i === 0)).sort((u, v) => u.S - v.S).map((c, i) => (
               <Palito key={c.id} id={c.id} x={c.X} y={c.Y} s={c.S} f={f + i * 11} pose={c.pose ?? 'neutral'} expr={c.expr ?? 'neutral'} mira={c.M}
                 luz={Math.sign(pcx - c.X) || 1} accesorio={c.acc} semilla={i * 5 + idx} caminar={!!c.caminar} saltar={c.saltar} temblor={c.temblor} />
             ))}
-            {E.Frente && <g filter={tono ? `url(#${id}-tono)` : undefined}><E.Frente f={f} acento={acento} /></g>}
+            {E.Frente && <HoraCtx.Provider value={hora}><g filter={`url(#${id}-tono)`}><E.Frente f={f} acento={acento} /></g></HoraCtx.Provider>}
           </g>
           <rect width={1080} height={1920} fill="#02040b" opacity={osc} mask={`url(#${id}-osc)`} />
           <g style={{ mixBlendMode: 'screen' }}>
@@ -188,10 +190,10 @@ const Viñeta: React.FC<{ p: PlanoDatos; f: number; dur: number; acento: string;
   } else {
     cuadros = ids.slice(0, 1).map((k, n) => cuadro(k, 540, 930, vertical ? 760 : 980, vertical ? 1060 : 980 * (a0!.h / a0!.w), -2.5, n));
   }
-  const rayos = Array.from({ length: 40 }, (_, i) => { const a = (i / 40) * Math.PI * 2 + f / 200; return <path key={i} d={`M540,960 L${540 + Math.cos(a) * 1600},${960 + Math.sin(a) * 1600} L${540 + Math.cos(a + 0.07) * 1600},${960 + Math.sin(a + 0.07) * 1600}Z`} fill={i % 2 ? acento : '#1b2238'} opacity={i % 2 ? 0.16 : 0.5} />; });
+  const rayos = Array.from({ length: 40 }, (_, i) => { const a = (i / 40) * Math.PI * 2 + f / 200; return <path key={i} d={`M540,960 L${540 + Math.cos(a) * 1600},${960 + Math.sin(a) * 1600} L${540 + Math.cos(a + 0.07) * 1600},${960 + Math.sin(a + 0.07) * 1600}Z`} fill={i % 2 ? acento : '#3a4670'} opacity={i % 2 ? 0.28 : 0.5} />; });
   const yEt = estilo === 'collage' ? 1530 : 1560;
   return <svg width={1080} height={1920} style={{ position: 'absolute' }}>
-    <rect width={1080} height={1920} fill="#121626" />
+    <rect width={1080} height={1920} fill="#2a3352" />
     {rayos}
     {cuadros}
     {p.titulo && <g transform={`translate(540,${yEt}) rotate(-2) scale(${ent(2)})`}>

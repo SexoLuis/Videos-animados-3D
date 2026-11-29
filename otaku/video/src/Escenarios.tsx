@@ -6,6 +6,10 @@
 import React from 'react';
 import { TINTA, hash } from './Palito';
 
+/** Hora del día del plano: cambia los cielos (día por defecto). */
+export type Hora = 'dia' | 'tarde' | 'noche';
+export const HoraCtx = React.createContext<Hora>('dia');
+
 export type Luz = { x: number; y: number; r: number; color?: string; fuerza?: number; parpadeo?: boolean };
 export type Rect = { x: number; y: number; w: number; h: number };
 export type Escenario = {
@@ -38,18 +42,25 @@ const Tablones: React.FC<{ y0: number; vx: number; vy: number; color?: string; c
     <path d={`M0,${y0 - 14} H1080 M0,${y0 + 2} H1080`} {...T} strokeWidth={4} />
   </g>
 );
+const CIELOS: Record<Hora, [string, string]> = { dia: ['#5aa8e6', '#bfe3fb'], tarde: ['#6a5a9a', '#f4b27a'], noche: ['#0d1a3a', '#2a4a7a'] };
 const CieloNoche: React.FC<{ x: number; y: number; w: number; h: number; f: number; sem: number; luna?: boolean }> = ({ x, y, w, h, f, sem, luna = true }) => {
+  const hora = React.useContext(HoraCtx);
   const id = `cielo${sem}`;
+  const [c0, c1] = CIELOS[hora];
+  const noche = hora === 'noche';
   return <g>
-    <defs><linearGradient id={id} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#0d1a3a" /><stop offset="1" stopColor="#2a4a7a" /></linearGradient>
+    <defs><linearGradient id={id} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={c0} /><stop offset="1" stopColor={c1} /></linearGradient>
       <clipPath id={id + 'c'}><rect x={x} y={y} width={w} height={h} /></clipPath></defs>
     <g clipPath={`url(#${id}c)`}>
       <rect x={x} y={y} width={w} height={h} fill={`url(#${id})`} />
-      {Array.from({ length: 18 }, (_, i) => <circle key={i} cx={x + hash(sem + i) * w} cy={y + hash(sem + i * 2) * h * 0.5} r={1.5 + hash(i) * 1.5} fill="#dfe8ff" opacity={0.4 + 0.4 * Math.sin(f / 9 + i)} />)}
-      {luna && <g><circle cx={x + w * 0.75} cy={y + h * 0.22} r={34} fill="#f3efd8" /><circle cx={x + w * 0.75} cy={y + h * 0.22} r={60} fill="#f3efd8" opacity={0.12} /></g>}
+      {noche && Array.from({ length: 18 }, (_, i) => <circle key={i} cx={x + hash(sem + i) * w} cy={y + hash(sem + i * 2) * h * 0.5} r={1.5 + hash(i) * 1.5} fill="#dfe8ff" opacity={0.4 + 0.4 * Math.sin(f / 9 + i)} />)}
+      {noche && luna && <g><circle cx={x + w * 0.75} cy={y + h * 0.22} r={34} fill="#f3efd8" /><circle cx={x + w * 0.75} cy={y + h * 0.22} r={60} fill="#f3efd8" opacity={0.12} /></g>}
+      {!noche && <g><circle cx={x + w * 0.78} cy={y + h * 0.2} r={hora === 'dia' ? 40 : 52} fill={hora === 'dia' ? '#fff6d8' : '#ffd08a'} /><circle cx={x + w * 0.78} cy={y + h * 0.2} r={90} fill="#fff6d8" opacity={0.25} /></g>}
+      {!noche && Array.from({ length: 4 }, (_, i) => { const cx = x + ((hash(sem + i) * w + f * (0.4 + i * 0.15)) % (w + 200)) - 100, cy = y + h * (0.1 + hash(sem + i * 3) * 0.35);
+        return <g key={'n' + i} opacity={0.95}><ellipse cx={cx} cy={cy} rx={70} ry={24} fill="#ffffff" stroke={TINTA} strokeWidth={2.5} /><ellipse cx={cx - 30} cy={cy - 14} rx={36} ry={24} fill="#ffffff" /><ellipse cx={cx + 24} cy={cy - 18} rx={30} ry={22} fill="#ffffff" /></g>; })}
       {Array.from({ length: 9 }, (_, i) => { const bw = w / 7; const bh = h * (0.25 + hash(sem + i * 4) * 0.45); const bx = x + (i - 1) * bw * 0.85; return <g key={'b' + i}>
-        <rect x={bx} y={y + h - bh} width={bw * 0.9} height={bh} fill="#141c30" stroke={TINTA} strokeWidth={2} />
-        {Array.from({ length: 10 }, (_, k) => hash(sem + i * 31 + k) > 0.55 ? <rect key={k} x={bx + 8 + (k % 3) * bw * 0.27} y={y + h - bh + 12 + Math.floor(k / 3) * 26} width={bw * 0.14} height={12} fill="#ffd690" opacity={0.75} /> : null)}
+        <rect x={bx} y={y + h - bh} width={bw * 0.9} height={bh} fill={noche ? '#141c30' : (i % 2 ? '#8a97ad' : '#a3aec2')} stroke={TINTA} strokeWidth={2} />
+        {Array.from({ length: 10 }, (_, k) => hash(sem + i * 31 + k) > 0.55 ? <rect key={k} x={bx + 8 + (k % 3) * bw * 0.27} y={y + h - bh + 12 + Math.floor(k / 3) * 26} width={bw * 0.14} height={12} fill={noche ? '#ffd690' : '#dcecff'} opacity={0.75} /> : null)}
       </g>; })}
     </g>
   </g>;
@@ -179,6 +190,7 @@ const calle: Escenario = {
   pantalla: { x: 300, y: 420, w: 480, h: 300 },
   luces: [{ x: 540, y: 570, r: 560, color: '#bfe0ff', fuerza: 0.8, parpadeo: true }, { x: 940, y: 1250, r: 420, color: '#d8f0ff', fuerza: 0.8 }, { x: 160, y: 900, r: 380, color: '#ff8fb0', fuerza: 0.6 }, { x: 540, y: 1500, r: 600, color: '#ffd690', fuerza: 0.5 }],
   Fondo: ({ f, acento }) => {
+    const noche = React.useContext(HoraCtx) === 'noche';
     const vx = 540, vy = 980;
     const fach = (lado: number) => Array.from({ length: 4 }, (_, i) => {
       const x0 = lado < 0 ? 0 : 1080; const d = i / 4, d2 = (i + 1) / 4;
@@ -187,7 +199,7 @@ const calle: Escenario = {
       const bot = (t: number) => 1500 + (vy - 1500) * (0.12 + t * 0.62);
       const xa = X(d), xb = X(d2);
       return <g key={lado + '-' + i}>
-        <polygon points={`${xa},${top(d)} ${xb},${top(d2)} ${xb},${bot(d2)} ${xa},${bot(d)}`} fill={i % 2 ? '#2e3648' : '#363f54'} {...T} strokeWidth={4} />
+        <polygon points={`${xa},${top(d)} ${xb},${top(d2)} ${xb},${bot(d2)} ${xa},${bot(d)}`} fill={noche ? (i % 2 ? '#2e3648' : '#363f54') : (i % 2 ? '#6a7690' : '#7a86a0')} {...T} strokeWidth={4} />
         {Array.from({ length: 5 }, (_, k) => { const yy = top(d) + 60 + k * ((bot(d) - top(d)) / 6); return hash(i * 17 + k + lado) > 0.4 ? <path key={k} d={`M${xa + (xb - xa) * 0.2},${yy} L${xa + (xb - xa) * 0.8},${yy + (top(d2) - top(d)) * 0.6}`} stroke="#ffd690" strokeWidth={16 * (1 - d * 0.6)} opacity={0.5} /> : null; })}
         <g transform={`translate(${xa + (xb - xa) * 0.5},${top(d) + 120})`}>
           <rect x={-26 * (1 - d * 0.5)} y={0} width={52 * (1 - d * 0.5)} height={330 * (1 - d * 0.5)} fill="#141822" stroke={NEON[(i + (lado > 0 ? 2 : 0)) % 5]} strokeWidth={6} opacity={0.4 + 0.6 * (Math.sin(f / (5 + i) + i) > -0.7 ? 1 : 0.3)} />
@@ -196,18 +208,18 @@ const calle: Escenario = {
       </g>;
     });
     return <g>
-      <rect width={1080} height={1920} fill="#0e1424" />
+      <rect width={1080} height={1920} fill={noche ? '#0e1424' : '#7d8aa3'} />
       <CieloNoche x={0} y={0} w={1080} h={1000} f={f} sem={44} luna={false} />
       {fach(-1)}{fach(1)}
       {/* edificio del fondo con pantalla gigante */}
-      <rect x={250} y={330} width={580} height={720} fill="#2a3144" {...T} />
+      <rect x={250} y={330} width={580} height={720} fill={noche ? "#2a3144" : "#5a6680"} {...T} />
       {Array.from({ length: 4 }, (_, i) => <rect key={i} x={280 + i * 140} y={790} width={100} height={60} fill="#ffd690" opacity={hash(i + 9) > 0.4 ? 0.55 : 0.15} {...T} strokeWidth={3} />)}
       <rect x={calle.pantalla.x - 16} y={calle.pantalla.y - 16} width={calle.pantalla.w + 32} height={calle.pantalla.h + 32} fill="#11141c" {...T} />
       {/* cables */}
       {[0, 1, 2].map((i) => <path key={i} d={`M-20,${260 + i * 40} Q540,${420 + i * 50} 1100,${240 + i * 45}`} stroke={TINTA} strokeWidth={4} fill="none" />)}
       {/* calle mojada */}
-      <polygon points={`0,1500 1080,1500 1080,1920 0,1920`} fill="#1c2230" />
-      <polygon points={`${vx - 140},1040 ${vx + 140},1040 1080,1700 1080,1920 0,1920 0,1700`} fill="#252c3c" />
+      <polygon points={`0,1500 1080,1500 1080,1920 0,1920`} fill={noche ? "#1c2230" : "#6a7080"} />
+      <polygon points={`${vx - 140},1040 ${vx + 140},1040 1080,1700 1080,1920 0,1920 0,1700`} fill={noche ? "#252c3c" : "#7a8090"} />
       {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${120 + i * 110},1560 v${120 + hash(i) * 200}`} stroke={NEON[i % 5]} strokeWidth={10 + hash(i * 3) * 18} opacity={0.18} strokeLinecap="round" />)}
       {Array.from({ length: 6 }, (_, i) => <path key={'c' + i} d={`M${130 + i * 150},1820 l60,0 l-20,90 l-60,0z`} fill="#c9ccd4" opacity={0.6} />)}
       <path d={`M0,1500 L${vx - 140},1040 M1080,1500 L${vx + 140},1040`} {...T} strokeWidth={6} />
@@ -497,6 +509,7 @@ const tren: Escenario = {
   pantalla: { x: 380, y: 330, w: 320, h: 180 },
   luces: [{ x: 540, y: 300, r: 700, color: '#e6f2ff', fuerza: 0.9 }, { x: 540, y: 420, r: 300, color: '#cfe2ff', fuerza: 0.8, parpadeo: true }],
   Fondo: ({ f, acento }) => {
+    const noche = React.useContext(HoraCtx) === 'noche';
     const vx = 540, vy = 900;
     return <g>
       <rect width={1080} height={1920} fill="#9aa3b2" />
@@ -505,13 +518,14 @@ const tren: Escenario = {
       {/* puerta del fondo con pantalla encima */}
       <rect x={320} y={560} width={440} height={560} fill="#7a8394" {...T} />
       <rect x={400} y={620} width={130} height={440} fill="#5a6374" {...T} strokeWidth={4} /><rect x={550} y={620} width={130} height={440} fill="#5a6374" {...T} strokeWidth={4} />
-      <rect x={420} y={660} width={90} height={180} fill="#1b2238" {...T} strokeWidth={3} /><rect x={570} y={660} width={90} height={180} fill="#1b2238" {...T} strokeWidth={3} />
+      <rect x={420} y={660} width={90} height={180} fill={noche ? "#1b2238" : "#8cc4ec"} {...T} strokeWidth={3} /><rect x={570} y={660} width={90} height={180} fill={noche ? "#1b2238" : "#8cc4ec"} {...T} strokeWidth={3} />
       <rect x={tren.pantalla.x - 14} y={tren.pantalla.y - 14} width={tren.pantalla.w + 28} height={tren.pantalla.h + 28} fill="#11141c" {...T} />
       {/* ventanas laterales con luces que pasan */}
       {[-1, 1].map((l) => { const x0 = l < 0 ? 0 : 1080, xi = l < 0 ? 320 : 760; return <g key={l}>
         <polygon points={`${x0},120 ${xi},560 ${xi},1120 ${x0},1500`} fill="#b4bcca" {...T} />
-        <polygon points={`${x0 + l * -20},330 ${xi + l * 30},640 ${xi + l * 30},860 ${x0 + l * -20},900`} fill="#0e1424" {...T} strokeWidth={4} />
-        {Array.from({ length: 6 }, (_, k) => { const t = ((f * 0.03 + k / 6) % 1); const x = x0 + (xi - x0) * t; return <circle key={k} cx={x} cy={600 + (1 - t) * 60} r={10 * (1 - t * 0.7)} fill={['#ffd690', '#ff8fb0', '#7fd0ff'][k % 3]} opacity={0.8} />; })}
+        <polygon points={`${x0 + l * -20},330 ${xi + l * 30},640 ${xi + l * 30},860 ${x0 + l * -20},900`} fill={noche ? '#0e1424' : '#8cc4ec'} {...T} strokeWidth={4} />
+        {!noche && Array.from({ length: 3 }, (_, k) => { const t = ((f * 0.02 + k / 3) % 1); const x = x0 + (xi - x0) * t; return <rect key={'e' + k} x={x - 30} y={720 - 120 * (1 - t)} width={50 * (1 - t * 0.6)} height={200 * (1 - t * 0.6)} fill="#6a7a96" stroke={TINTA} strokeWidth={2} />; })}
+        {noche && Array.from({ length: 6 }, (_, k) => { const t = ((f * 0.03 + k / 6) % 1); const x = x0 + (xi - x0) * t; return <circle key={k} cx={x} cy={600 + (1 - t) * 60} r={10 * (1 - t * 0.7)} fill={['#ffd690', '#ff8fb0', '#7fd0ff'][k % 3]} opacity={0.8} />; })}
         {/* asiento */}
         <polygon points={`${x0},1180 ${xi + l * 10},1000 ${xi + l * 10},1120 ${x0},1420`} fill="#3a5a8a" {...T} />
       </g>; })}

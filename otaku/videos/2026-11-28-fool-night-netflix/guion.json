@@ -58,7 +58,8 @@
    "pantalla": {
     "titulo": "Sin sol",
     "sub": "Desde hace un siglo"
-   }
+   },
+   "hora": "noche"
   },
   {
    "texto": "Sin luz, las plantas murieron y el oxígeno empezó a escasear.",

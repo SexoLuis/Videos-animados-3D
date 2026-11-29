@@ -11,7 +11,7 @@ export type Palabra = { w: string; start: number; end: number };
 export type Datos = {
   slug: string; titulo: string; acento?: string; marca?: string; etiqueta?: string; protagonista?: Accesorio[]; pantalla?: PantallaDatos;
   planos: PlanoDatos[]; claves?: string[]; palabras: Palabra[]; duracion: number; audio?: string;
-  imagenes?: Imagenes; tono?: number; reparto?: Accesorio[][];
+  imagenes?: Imagenes; tono?: number; reparto?: Accesorio[][]; hora?: 'dia' | 'tarde' | 'noche';
 };
 
 /** Espera a que todas las imágenes de referencia estén decodificadas antes de pintar (evita fotogramas vacíos). */
@@ -72,11 +72,11 @@ const Subtitulos: React.FC<{ palabras: Palabra[]; claves: string[]; f: number }>
 /** Acabado de cómic: papel/mugre (multiply), trama de puntos, gradación azul, grano animado y viñeta. */
 const Acabado: React.FC<{ f: number }> = ({ f }) => (
   <AbsoluteFill style={{ pointerEvents: 'none' }}>
-    <AbsoluteFill style={{ backgroundImage: `url(${staticFile('texturas/papel.png')})`, backgroundSize: '1080px 1920px', mixBlendMode: 'multiply', opacity: 0.55 }} />
+    <AbsoluteFill style={{ backgroundImage: `url(${staticFile('texturas/papel.png')})`, backgroundSize: '1080px 1920px', mixBlendMode: 'multiply', opacity: 0.28 }} />
     <AbsoluteFill style={{ backgroundImage: 'radial-gradient(circle, #000 1.3px, transparent 1.7px)', backgroundSize: '9px 9px', opacity: 0.07 }} />
-    <AbsoluteFill style={{ background: '#2a3a6a', mixBlendMode: 'soft-light', opacity: 0.45 }} />
-    <AbsoluteFill style={{ backgroundImage: `url(${staticFile('texturas/grano.png')})`, backgroundPosition: `${Math.floor(hash(f) * 512)}px ${Math.floor(hash(f * 3) * 512)}px`, mixBlendMode: 'overlay', opacity: 0.32 }} />
-    <AbsoluteFill style={{ background: 'radial-gradient(ellipse 75% 62% at 50% 52%, transparent 55%, rgba(0,0,0,.72) 100%)' }} />
+    <AbsoluteFill style={{ background: '#ffe2b0', mixBlendMode: 'soft-light', opacity: 0.18 }} />
+    <AbsoluteFill style={{ backgroundImage: `url(${staticFile('texturas/grano.png')})`, backgroundPosition: `${Math.floor(hash(f) * 512)}px ${Math.floor(hash(f * 3) * 512)}px`, mixBlendMode: 'overlay', opacity: 0.2 }} />
+    <AbsoluteFill style={{ background: 'radial-gradient(ellipse 80% 66% at 50% 52%, transparent 62%, rgba(0,0,0,.38) 100%)' }} />
   </AbsoluteFill>
 );
 
@@ -100,7 +100,7 @@ export const Video: React.FC<{ datos: Datos | null; conAudio?: boolean }> = ({ d
         return (
           <Sequence key={i} from={desde} durationInFrames={dur}>
             <Corte tr={p.transicion}>
-              {(lf) => <Plano p={p} f={lf} dur={dur} acento={acento} fps={fps} idx={i} prota={prota} pantallaBase={datos.pantalla} sem={i * 7 + 3} imgs={datos.imagenes} tono={datos.tono ?? 0} reparto={datos.reparto} />}
+              {(lf) => <Plano p={p} f={lf} dur={dur} acento={acento} fps={fps} idx={i} prota={prota} pantallaBase={datos.pantalla} sem={i * 7 + 3} imgs={datos.imagenes} tono={datos.tono ?? 0} reparto={datos.reparto} horaVideo={datos.hora} />}
             </Corte>
           </Sequence>
         );

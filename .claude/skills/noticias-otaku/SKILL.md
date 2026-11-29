@@ -59,7 +59,8 @@ plantilla: tú solo eliges escenario, toma, gestos y lo que aparece en la pantal
 | `otros` | personajes extra: `[{ "pose": "...", "expr": "...", "accesorio": [...] }]` (si no llevan accesorio usan `reparto`) |
 | `accesorio` | peinados: puntas, melena, chongo, flequillo, coleta; cabeza: gorra, gorro, banda, moño, audifonos, lentes; cuerpo: mochila, bufanda |
 | `efecto` | alerta (marcas "!"), impacto (líneas radiales), ondas, sudor, brillos, confeti, corazones |
-| otros | `caminar` (px que avanza), `x`, `mira` (-1 a 1), `oscuridad` (0-1), `transicion` (corte por defecto, destello, barrido, fundido) |
+| `hora` | `dia` (por defecto: luminoso, cielo azul), `tarde`, `noche`. El usuario NO quiere que todo parezca de noche: usa `noche` solo si la noticia lo pide (terror, "sin sol", un estreno nocturno), máximo 1-2 planos por video |
+| otros | `caminar` (px que avanza), `x`, `mira` (-1 a 1), `oscuridad` (0-1, solo para oscurecer a propósito), `transicion` (corte por defecto, destello, barrido, fundido) |
 
 Campos del video (arriba de `planos`):
 - `protagonista`: accesorios del protagonista de ese video (p. ej. `["puntas", "mochila"]`), `reparto`: lista de looks
