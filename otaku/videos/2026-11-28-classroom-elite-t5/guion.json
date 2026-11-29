@@ -13,29 +13,28 @@
  "planos": [
   {
    "texto": "Ayanokoji vuelve a mover sus piezas: Classroom of the Elite confirma su quinta temporada.",
-   "escenario": "cuarto",
-   "toma": "hombro",
-   "expr": "serio",
-   "pantalla": {
-    "titulo": "Classroom of the Elite",
-    "sub": "Temporada 5"
-   }
+   "toma": "imagen",
+   "imagen": "ayanokoji",
+   "estilo": "tarjeta",
+   "titulo": "Ayanokoji regresa",
+   "pose": "senalar_arriba",
+   "expr": "serio"
   },
   {
    "texto": "El sitio oficial anunció que se estrenará en 2027, y ya presentó tráiler y póster.",
-   "escenario": "cuarto",
+   "escenario": "salon",
    "toma": "general",
    "pose": "celebrar",
    "expr": "emocion",
    "efecto": "alerta",
    "pantalla": {
-    "titulo": "Temporada 5",
-    "sub": "Estreno en 2027"
+    "imagen": "portada",
+    "titulo": "Temporada 5 · 2027"
    }
   },
   {
    "texto": "Su título completo es: Segundo año, segundo semestre, primera mitad.",
-   "escenario": "tienda",
+   "escenario": "salon",
    "toma": "pantalla",
    "pantalla": {
     "titulo": "Segundo año, segundo semestre",
@@ -44,7 +43,7 @@
   },
   {
    "texto": "Sí, primera mitad: la temporada vendrá en dos partes, y la segunda todavía no tiene fecha.",
-   "escenario": "tienda",
+   "escenario": "tren",
    "toma": "cara",
    "pose": "jalar_pelo",
    "expr": "shock",
@@ -67,22 +66,15 @@
   },
   {
    "texto": "Por si no la conoces: en esta escuela las calificaciones valen dinero, y cada clase compite para no quedarse atrás.",
-   "escenario": "calle",
-   "toma": "general",
-   "pose": "encoger",
-   "expr": "sorpresa",
-   "otros": [
-    {
-     "pose": "sostener",
-     "expr": "orgullo",
-     "accesorio": [
-      "lentes"
-     ]
-    }
+   "toma": "imagen",
+   "imagen": [
+    "horikita",
+    "kushida",
+    "ayanokoji"
    ],
-   "pantalla": {
-    "titulo": "Notas = dinero"
-   }
+   "estilo": "collage",
+   "titulo": "Notas = dinero",
+   "expr": "sorpresa"
   },
   {
    "texto": "Y Ayanokoji, el chico que finge ser del montón, mueve los hilos desde las sombras.",
@@ -92,13 +84,12 @@
    "expr": "serio",
    "oscuridad": 0.75,
    "pantalla": {
-    "titulo": "Ayanokoji",
-    "sub": "Desde las sombras"
+    "imagen": "banner"
    }
   },
   {
    "texto": "Lo que falta saber es el mes exacto, cuántos episodios tendrá y cuándo llega la segunda mitad.",
-   "escenario": "sala",
+   "escenario": "azotea",
    "toma": "hombro",
    "expr": "pensativo",
    "pantalla": {
@@ -108,7 +99,7 @@
   },
   {
    "texto": "¿Cuál ha sido tu temporada favorita hasta ahora? Te leo en los comentarios.",
-   "escenario": "sala",
+   "escenario": "ramen",
    "toma": "general",
    "pose": "saludar",
    "expr": "feliz",
@@ -119,8 +110,50 @@
     }
    ],
    "pantalla": {
+    "imagen": "portada",
     "titulo": "¿Tu temporada favorita?"
    }
   }
- ]
+ ],
+ "imagenes": [
+  {
+   "id": "portada",
+   "anilist": "Classroom of the Elite",
+   "tipo": "ANIME"
+  },
+  {
+   "id": "banner",
+   "anilist": "Classroom of the Elite",
+   "tipo": "ANIME",
+   "campo": "banner"
+  },
+  {
+   "id": "ayanokoji",
+   "anilist": "Classroom of the Elite",
+   "tipo": "ANIME",
+   "personaje": 0
+  },
+  {
+   "id": "horikita",
+   "anilist": "Classroom of the Elite",
+   "tipo": "ANIME",
+   "personaje": 1
+  },
+  {
+   "id": "kushida",
+   "anilist": "Classroom of the Elite",
+   "tipo": "ANIME",
+   "personaje": 2
+  }
+ ],
+ "protagonista": [
+  "flequillo",
+  "lentes"
+ ],
+ "reparto": [
+  [
+   "melena"
+  ]
+ ],
+ "tono": -25
 }

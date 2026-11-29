@@ -1,9 +1,9 @@
 import React from 'react';
-import { AbsoluteFill, Audio, Sequence, interpolate, Easing, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Audio, Sequence, interpolate, Easing, staticFile, useCurrentFrame, useVideoConfig, delayRender, continueRender } from 'remotion';
 import '@fontsource/poppins/700.css';
 import '@fontsource/poppins/800.css';
 import '@fontsource/bangers/400.css';
-import { Plano, PlanoDatos, PantallaDatos } from './Plano';
+import { Plano, PlanoDatos, PantallaDatos, Imagenes } from './Plano';
 import { TINTA, hash, Accesorio } from './Palito';
 import { FUENTE, FUENTE_TITULO } from './Utileria';
 
@@ -11,6 +11,16 @@ export type Palabra = { w: string; start: number; end: number };
 export type Datos = {
   slug: string; titulo: string; acento?: string; marca?: string; etiqueta?: string; protagonista?: Accesorio[]; pantalla?: PantallaDatos;
   planos: PlanoDatos[]; claves?: string[]; palabras: Palabra[]; duracion: number; audio?: string;
+  imagenes?: Imagenes; tono?: number; reparto?: Accesorio[][];
+};
+
+/** Espera a que todas las imágenes de referencia estén decodificadas antes de pintar (evita fotogramas vacíos). */
+const usePrecarga = (imgs?: Imagenes) => {
+  const [h] = React.useState(() => (imgs && Object.keys(imgs).length ? delayRender('imagenes') : null));
+  React.useEffect(() => {
+    if (h === null || !imgs) return;
+    Promise.all(Object.values(imgs).map((i) => { const im = new Image(); im.src = staticFile(i.src); return im.decode().catch(() => undefined); })).then(() => continueRender(h));
+  }, [h, imgs]);
 };
 export const FPS = 30;
 export const totalFrames = (d: Datos) => Math.ceil((d.duracion + 2.0) * FPS);
@@ -73,6 +83,7 @@ const Acabado: React.FC<{ f: number }> = ({ f }) => (
 export const Video: React.FC<{ datos: Datos | null; conAudio?: boolean }> = ({ datos, conAudio = true }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
+  usePrecarga(datos?.imagenes);
   if (!datos) return <AbsoluteFill style={{ background: '#000' }} />;
   const acento = datos.acento ?? '#ff5e8a';
   const total = totalFrames(datos);
@@ -89,7 +100,7 @@ export const Video: React.FC<{ datos: Datos | null; conAudio?: boolean }> = ({ d
         return (
           <Sequence key={i} from={desde} durationInFrames={dur}>
             <Corte tr={p.transicion}>
-              {(lf) => <Plano p={p} f={lf} dur={dur} acento={acento} fps={fps} idx={i} prota={prota} pantallaBase={datos.pantalla} sem={i * 7 + 3} />}
+              {(lf) => <Plano p={p} f={lf} dur={dur} acento={acento} fps={fps} idx={i} prota={prota} pantallaBase={datos.pantalla} sem={i * 7 + 3} imgs={datos.imagenes} tono={datos.tono ?? 0} reparto={datos.reparto} />}
             </Corte>
           </Sequence>
         );

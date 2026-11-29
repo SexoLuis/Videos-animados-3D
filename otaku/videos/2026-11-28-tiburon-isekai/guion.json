@@ -13,38 +13,35 @@
  "planos": [
   {
    "texto": "¿Un isekai donde el héroe es un tiburón asesino? Pues ya es real, y va a tener anime.",
-   "escenario": "cuarto",
-   "toma": "hombro",
-   "expr": "shock",
-   "efecto": "alerta",
-   "pantalla": {
-    "titulo": "Tiburón asesino",
-    "sub": "¡Tendrá anime!"
-   }
+   "toma": "imagen",
+   "imagen": "anime",
+   "estilo": "panel",
+   "titulo": "¡Tiburón con anime!",
+   "expr": "shock"
   },
   {
    "texto": "Se trata de Killer Shark in Another World, el manga de kuboken, que acaba de confirmar su adaptación a serie de televisión.",
-   "escenario": "cuarto",
-   "toma": "pantalla",
-   "pantalla": {
-    "titulo": "Killer Shark in Another World",
-    "sub": "Manga de kuboken"
-   }
-  },
-  {
-   "texto": "La historia sigue a Shiromi, una estudiante de magia que sueña con derrotar al Rey Demonio.",
-   "escenario": "tienda",
+   "escenario": "tren",
    "toma": "general",
    "pose": "leer",
    "expr": "feliz",
    "pantalla": {
-    "titulo": "Shiromi",
-    "sub": "Estudiante de magia"
+    "imagen": "manga",
+    "titulo": "Killer Shark"
    }
   },
   {
+   "texto": "La historia sigue a Shiromi, una estudiante de magia que sueña con derrotar al Rey Demonio.",
+   "toma": "imagen",
+   "imagen": "shiromi",
+   "estilo": "tarjeta",
+   "titulo": "Shiromi",
+   "pose": "senalar_arriba",
+   "expr": "feliz"
+  },
+  {
    "texto": "Pero, practicando un hechizo de invocación, se equivoca y, en lugar de un héroe, llama a un tiburón asesino.",
-   "escenario": "tienda",
+   "escenario": "salon",
    "toma": "cara",
    "expr": [
     [
@@ -64,25 +61,14 @@
   },
   {
    "texto": "Y ese tiburón no distingue bandos: compañeros de clase y soldados del Rey Demonio terminan siendo su cena.",
-   "escenario": "calle",
-   "toma": "general",
-   "pose": "correr",
-   "expr": "miedo",
-   "caminar": 260,
-   "x": 260,
-   "otros": [
-    {
-     "x": 900,
-     "pose": "correr",
-     "expr": "shock",
-     "caminar": -120,
-     "mira": -1
-    }
+   "toma": "imagen",
+   "imagen": [
+    "same",
+    "anime"
    ],
-   "pantalla": {
-    "titulo": "¡Cuidado!",
-    "sub": "Tiburón suelto"
-   }
+   "estilo": "collage",
+   "titulo": "Nadie está a salvo",
+   "expr": "miedo"
   },
   {
    "texto": "La animación estará a cargo de Studio Lings, con Shige Fukase en la dirección.",
@@ -112,12 +98,12 @@
    ],
    "efecto": "brillos",
    "pantalla": {
-    "titulo": "Diseño de tiburón"
+    "imagen": "same"
    }
   },
   {
    "texto": "Por ahora ya hay tráiler y póster, pero todavía no hay fecha de estreno ni elenco de voces.",
-   "escenario": "sala",
+   "escenario": "azotea",
    "toma": "hombro",
    "expr": "pensativo",
    "pantalla": {
@@ -127,7 +113,7 @@
   },
   {
    "texto": "¿Tú verías un isekai protagonizado por un tiburón? Te leo en los comentarios.",
-   "escenario": "sala",
+   "escenario": "azotea",
    "toma": "general",
    "pose": "saludar",
    "expr": "feliz",
@@ -138,8 +124,43 @@
     }
    ],
    "pantalla": {
+    "imagen": "anime",
     "titulo": "¿Lo verías?"
    }
   }
- ]
+ ],
+ "imagenes": [
+  {
+   "id": "anime",
+   "anilist": "Isekai Kuimetsu no Same",
+   "tipo": "ANIME"
+  },
+  {
+   "id": "manga",
+   "anilist": "Killer Shark in Another World",
+   "tipo": "MANGA"
+  },
+  {
+   "id": "shiromi",
+   "anilist": "Killer Shark in Another World",
+   "tipo": "MANGA",
+   "personaje": 0
+  },
+  {
+   "id": "same",
+   "anilist": "Killer Shark in Another World",
+   "tipo": "MANGA",
+   "personaje": 1
+  }
+ ],
+ "protagonista": [
+  "puntas",
+  "mochila"
+ ],
+ "reparto": [
+  [
+   "melena"
+  ]
+ ],
+ "tono": 0
 }

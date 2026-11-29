@@ -19,8 +19,8 @@
    "expr": "emocion",
    "efecto": "alerta",
    "pantalla": {
-    "titulo": "Spy x Family",
-    "sub": "Tomo 18"
+    "imagen": "spy",
+    "titulo": "Tomo 18"
    }
   },
   {
@@ -34,23 +34,14 @@
   },
   {
    "texto": "Y lo más loco: Dandadan sacó su tomo veintiséis el mismo día, y se quedó en segundo lugar.",
-   "escenario": "calle",
-   "toma": "general",
-   "pose": "victoria",
-   "expr": "orgullo",
-   "otros": [
-    {
-     "pose": "cruzado",
-     "expr": "enojo",
-     "accesorio": [
-      "coleta"
-     ]
-    }
+   "toma": "imagen",
+   "imagen": [
+    "spy",
+    "dandadan"
    ],
-   "pantalla": {
-    "titulo": "Spy x Family vs Dandadan",
-    "sub": "Mismo día"
-   }
+   "estilo": "collage",
+   "titulo": "Mismo día de estreno",
+   "expr": "sorpresa"
   },
   {
    "texto": "Dandadan vendió unas sesenta y tres mil copias, casi cuatro veces menos.",
@@ -63,7 +54,7 @@
   },
   {
    "texto": "De hecho, Spy x Family se llevó casi la mitad de todas las ventas del top diez de esa semana.",
-   "escenario": "cuarto",
+   "escenario": "tren",
    "toma": "hombro",
    "expr": "shock",
    "efecto": "alerta",
@@ -75,7 +66,7 @@
   },
   {
    "texto": "El conteo abarca del dos al ocho de noviembre, y el tomo debutó directo en el número uno.",
-   "escenario": "estudio",
+   "escenario": "azotea",
    "toma": "general",
    "pose": "senalar_arriba",
    "expr": "feliz",
@@ -86,22 +77,16 @@
   },
   {
    "texto": "Ni Loid, con todas sus misiones, habría planeado un debut tan perfecto.",
-   "escenario": "cuarto",
-   "toma": "medio",
+   "toma": "imagen",
+   "imagen": "loid",
+   "estilo": "tarjeta",
+   "titulo": "Misión cumplida",
    "pose": "victoria",
-   "expr": "orgullo",
-   "efecto": "brillos",
-   "accesorio": [
-    "lentes",
-    "mochila"
-   ],
-   "pantalla": {
-    "titulo": "Misión cumplida"
-   }
+   "expr": "orgullo"
   },
   {
    "texto": "¿Eres más de Spy x Family o de Dandadan? Te leo en los comentarios.",
-   "escenario": "sala",
+   "escenario": "ramen",
    "toma": "general",
    "pose": "saludar",
    "expr": "feliz",
@@ -115,5 +100,52 @@
     "titulo": "¿Spy x Family o Dandadan?"
    }
   }
- ]
+ ],
+ "imagenes": [
+  {
+   "id": "spy",
+   "anilist": "Spy x Family",
+   "tipo": "MANGA"
+  },
+  {
+   "id": "dandadan",
+   "anilist": "Dandadan",
+   "tipo": "MANGA"
+  },
+  {
+   "id": "anya",
+   "anilist": "Spy x Family",
+   "tipo": "ANIME",
+   "personaje": 0
+  },
+  {
+   "id": "loid",
+   "anilist": "Spy x Family",
+   "tipo": "ANIME",
+   "personaje": 1
+  },
+  {
+   "id": "yor",
+   "anilist": "Spy x Family",
+   "tipo": "ANIME",
+   "personaje": 2
+  },
+  {
+   "id": "banner",
+   "anilist": "Spy x Family",
+   "tipo": "ANIME",
+   "campo": "banner"
+  }
+ ],
+ "protagonista": [
+  "gorro",
+  "bufanda"
+ ],
+ "reparto": [
+  [
+   "coleta",
+   "moño"
+  ]
+ ],
+ "tono": 15
 }

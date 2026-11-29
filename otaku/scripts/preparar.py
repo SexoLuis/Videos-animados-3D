@@ -19,7 +19,9 @@ if modo == 'texto':
 t = json.load(open(os.path.join(D, 'tiempos.json'), encoding='utf-8'))
 n_guion = sum(len(p['texto'].split()) for p in g['planos'])
 assert n_guion == len(t['palabras']), f'el guion tiene {n_guion} palabras y tiempos.json {len(t["palabras"])}'
-datos = {**g, 'slug': slug, 'palabras': t['palabras'], 'duracion': t['duracion'], 'audio': f'audio/{slug}.wav',
+img_path = os.path.join(D, 'imagenes.json')
+imgs = json.load(open(img_path)) if os.path.exists(img_path) else {}
+datos = {**g, 'imagenes': imgs, 'slug': slug, 'palabras': t['palabras'], 'duracion': t['duracion'], 'audio': f'audio/{slug}.wav',
          'marca': g.get('marca', CONF.get('marca')), 'etiqueta': g.get('etiqueta', CONF.get('etiqueta', 'NOTICIAS OTAKU'))}
 destino = os.path.join(AQUI, '..', 'video', 'public', 'datos', f'{slug}.json')
 os.makedirs(os.path.dirname(destino), exist_ok=True)

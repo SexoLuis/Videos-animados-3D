@@ -1,0 +1,44 @@
+{
+ "spy": {
+  "src": "imagenes/2026-11-28-spy-family-ventas/spy.jpg",
+  "w": 460,
+  "h": 724,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx108556-NHjkz0BNJhLx.jpg",
+  "nombre": null
+ },
+ "dandadan": {
+  "src": "imagenes/2026-11-28-spy-family-ventas/dandadan.jpg",
+  "w": 460,
+  "h": 724,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx132029-prGF4gePdSKv.jpg",
+  "nombre": null
+ },
+ "anya": {
+  "src": "imagenes/2026-11-28-spy-family-ventas/anya.jpg",
+  "w": 230,
+  "h": 346,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/character/large/b138101-7NCB0Md8zA6G.png",
+  "nombre": "Loid Forger"
+ },
+ "loid": {
+  "src": "imagenes/2026-11-28-spy-family-ventas/loid.jpg",
+  "w": 230,
+  "h": 346,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/character/large/b138102-ZOAu9jI2d5ke.png",
+  "nombre": "Yor Forger"
+ },
+ "yor": {
+  "src": "imagenes/2026-11-28-spy-family-ventas/yor.jpg",
+  "w": 230,
+  "h": 346,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/character/large/b138100-4Li0tWRCa5bQ.png",
+  "nombre": "Anya Forger"
+ },
+ "banner": {
+  "src": "imagenes/2026-11-28-spy-family-ventas/banner.jpg",
+  "w": 1400,
+  "h": 294,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/140960-Z7xSvkRxHKfj.jpg",
+  "nombre": null
+ }
+}

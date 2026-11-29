@@ -1,0 +1,30 @@
+{
+ "poster": {
+  "src": "imagenes/2026-11-28-fool-night-netflix/poster.jpg",
+  "w": 460,
+  "h": 688,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg",
+  "nombre": null
+ },
+ "manga": {
+  "src": "imagenes/2026-11-28-fool-night-netflix/manga.jpg",
+  "w": 460,
+  "h": 652,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx126559-MiEb13mkdPBL.jpg",
+  "nombre": null
+ },
+ "toshiro": {
+  "src": "imagenes/2026-11-28-fool-night-netflix/toshiro.jpg",
+  "w": 230,
+  "h": 346,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/character/large/b305110-5RzUuMq295FD.png",
+  "nombre": "Toshirou Kamiya"
+ },
+ "banner": {
+  "src": "imagenes/2026-11-28-fool-night-netflix/banner.jpg",
+  "w": 1400,
+  "h": 366,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213457-xUUdWSFdK8At.jpg",
+  "nombre": null
+ }
+}

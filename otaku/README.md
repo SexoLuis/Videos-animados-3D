@@ -10,7 +10,8 @@ polvo, grano y tinta. Voz de ElevenLabs y montaje en Remotion. El procedimiento 
 | `config.json` | marca de agua, etiqueta, voz y modelo de ElevenLabs, videos por día |
 | `videos/<slug>/guion.json` | el video entero: planos (texto + escenario + toma + gestos + pantalla) |
 | `videos/<slug>/` | `guion.txt`, `fuentes.md`, `narracion.mp3`, `tiempos.json`, `hoja.png` y el MP4 final |
-| `video/src/` | plantilla Remotion: `Palito.tsx` (personaje), `Escenarios.tsx` (7 escenarios), `Plano.tsx` (cámara, luces, efectos), `Video.tsx` (subtítulos, acabado) |
+| `video/src/` | plantilla Remotion: `Palito.tsx` (personaje y peinados), `Escenarios.tsx` (11 escenarios), `Plano.tsx` (cámara, luces, efectos, viñetas con imagen), `Video.tsx` (subtítulos, acabado) |
+| `scripts/imagenes.py` | descarga las imágenes reales de cada noticia (AniList y Wikipedia) |
 | `scripts/producir.sh <slug> [--prueba]` | alinea voz y texto, mezcla música + efectos y renderiza (o solo hoja de contacto) |
 | `scripts/producir_varios.sh <slugs…>` | renderiza varios a la vez |
 | `scripts/voz.sh` | voz por API (si no hay conector de ElevenLabs) |

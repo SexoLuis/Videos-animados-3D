@@ -12,6 +12,6 @@ export const Root: React.FC = () => (
         const datos: Datos = await (await fetch(staticFile(`datos/${props.slug}.json`))).json();
         return { durationInFrames: totalFrames(datos), props: { ...props, datos } };
       }} />
-    <Composition id="Muestrario" component={Muestrario} fps={FPS} width={1080} height={1920} durationInFrames={80} />
+    <Composition id="Muestrario" component={Muestrario} fps={FPS} width={1080} height={1920} durationInFrames={120} />
   </>
 );

@@ -420,4 +420,144 @@ const sala: Escenario = {
 const salaFondo = sala.Fondo;
 sala.Fondo = (p) => <g><Tablones y0={1300} vx={540} vy={900} color="#4a3a30" color2="#3a2d25" /><ellipse cx={560} cy={1700} rx={520} ry={150} fill="#5a3a48" stroke={TINTA} strokeWidth={5} /><ellipse cx={560} cy={1700} rx={460} ry={120} fill="none" stroke="#7a5468" strokeWidth={8} />{salaFondo(p)}</g>;
 
-export const ESCENARIOS: Record<string, Escenario> = { cuarto, calle, cine, tienda, estudio, evento, sala };
+
+// ===================================================================== AZOTEA AL ATARDECER
+const azotea: Escenario = {
+  suelo: 1660, oscuridad: 0.28, posiciones: [380, 760],
+  pantalla: { x: 560, y: 330, w: 440, h: 260 },
+  luces: [{ x: 300, y: 700, r: 800, color: '#ffb27a', fuerza: 0.9 }, { x: 780, y: 460, r: 420, color: '#cfe2ff', fuerza: 0.7, parpadeo: true }],
+  Fondo: ({ f, acento }) => (
+    <g>
+      <defs><linearGradient id="az-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#3a2e5a" /><stop offset="0.45" stopColor="#b8607a" /><stop offset="0.75" stopColor="#f0a070" /><stop offset="1" stopColor="#ffd690" /></linearGradient></defs>
+      <rect width={1080} height={1300} fill="url(#az-cielo)" />
+      <circle cx={300} cy={820} r={120} fill="#ffe8b0" opacity={0.95} /><circle cx={300} cy={820} r={200} fill="#ffe8b0" opacity={0.15} />
+      {Array.from({ length: 5 }, (_, i) => <path key={i} d={`M${-100 + ((f * (0.3 + i * 0.1) + i * 260) % 1300)},${200 + i * 90} q60,-14 140,0 q50,-30 110,0`} fill="#f4c7c0" opacity={0.35} />)}
+      {Array.from({ length: 12 }, (_, i) => { const w = 70 + hash(i * 5) * 90, h = 220 + hash(i * 3) * 380, x = i * 95 - 30; return <g key={i}>
+        <rect x={x} y={1150 - h} width={w} height={h + 160} fill={i % 2 ? '#2e2a44' : '#3a3352'} stroke={TINTA} strokeWidth={3} />
+        {Array.from({ length: 12 }, (_, k) => hash(i * 50 + k) > 0.55 ? <rect key={k} x={x + 10 + (k % 3) * (w / 3.4)} y={1170 - h + Math.floor(k / 3) * 46} width={w / 6} height={18} fill="#ffd690" opacity={0.8} /> : null)}
+      </g>; })}
+      {/* edificio vecino con anuncio */}
+      <rect x={520} y={250} width={600} height={1100} fill="#2a2840" stroke={TINTA} strokeWidth={5} />
+      <rect x={azotea.pantalla.x - 18} y={azotea.pantalla.y - 18} width={azotea.pantalla.w + 36} height={azotea.pantalla.h + 36} fill="#11141c" stroke={TINTA} strokeWidth={6} />
+      <path d={`M${azotea.pantalla.x + 60},${azotea.pantalla.y + azotea.pantalla.h + 18} v120 M${azotea.pantalla.x + azotea.pantalla.w - 60},${azotea.pantalla.y + azotea.pantalla.h + 18} v120`} stroke={TINTA} strokeWidth={10} />
+      {/* tinaco */}
+      <g transform="translate(150,1030)"><rect x={-80} y={-170} width={160} height={170} rx={20} fill="#6a6f7e" stroke={TINTA} strokeWidth={5} /><path d="M-80,-120 h160 M-80,-60 h160" stroke={TINTA} strokeWidth={3} /><path d="M-60,0 v80 M60,0 v80" stroke={TINTA} strokeWidth={10} /></g>
+      {/* piso de concreto */}
+      <rect x={0} y={1300} width={1080} height={620} fill="#6e6a72" />
+      {Array.from({ length: 8 }, (_, i) => <path key={i} d={`M${540 + (i - 3.5) * 60},1300 L${540 + (i - 3.5) * 330},1920`} stroke="#57535b" strokeWidth={3} />)}
+      {Array.from({ length: 5 }, (_, i) => <path key={'h' + i} d={`M0,${1300 + Math.pow((i + 1) / 5, 1.6) * 620} H1080`} stroke="#57535b" strokeWidth={3} />)}
+      {/* barandal */}
+      <path d="M0,1180 H1080 M0,1300 H1080" stroke={TINTA} strokeWidth={8} />
+      {Array.from({ length: 19 }, (_, i) => <path key={'b' + i} d={`M${i * 60},1180 V1300`} stroke={TINTA} strokeWidth={5} />)}
+      {[0, 1, 2].map((i) => <path key={'p' + i} d={`M${700 + i * 90 + Math.sin(f / 10 + i) * 6},${500 + i * 30} q10,-8 20,0 q10,-8 20,0`} stroke={TINTA} strokeWidth={4} fill="none" />)}
+    </g>
+  ),
+  Frente: () => <g><rect x={860} y={1500} width={200} height={150} fill="#9aa0ac" stroke={TINTA} strokeWidth={5} />{[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M875,${1520 + i * 25} h170`} stroke={TINTA} strokeWidth={3} />)}</g>,
+};
+
+// ===================================================================== SALÓN DE CLASES
+const salon: Escenario = {
+  suelo: 1660, oscuridad: 0.36, posiciones: [380, 760],
+  pantalla: { x: 230, y: 360, w: 620, h: 340 },
+  luces: [{ x: 540, y: 520, r: 620, color: '#e6f2ff', fuerza: 0.8, parpadeo: true }, { x: 60, y: 900, r: 520, color: '#ffd9a0', fuerza: 0.8 }],
+  Fondo: ({ f, acento }) => (
+    <g>
+      <rect width={1080} height={1320} fill="#d2c9a8" />
+      <rect y={0} width={1080} height={140} fill="#bfb594" /><path d="M0,140 H1080" {...T} strokeWidth={6} />
+      <Desconchones x={0} y={160} w={1080} h={700} n={7} sem={81} color="#e0d8bb" />
+      <rect y={1080} width={1080} height={240} fill="#8a7a5a" /><path d="M0,1080 H1080" {...T} strokeWidth={6} />
+      {/* pizarrón verde con pantalla de proyector */}
+      <rect x={150} y={300} width={780} height={470} fill="#2f5a46" {...T} strokeWidth={7} />
+      {[0, 1, 2].map((i) => <path key={i} d={`M${190 + i * 230},${720 - i * 10} q40,-30 90,-6 q40,20 80,-12`} stroke="#e9ecf1" strokeWidth={4} fill="none" opacity={0.5} />)}
+      <rect x={150} y={770} width={780} height={20} fill="#6b5a40" {...T} strokeWidth={4} />
+      <rect x={salon.pantalla.x - 10} y={salon.pantalla.y - 30} width={salon.pantalla.w + 20} height={20} fill="#3a3a44" {...T} strokeWidth={3} />
+      {/* ventana lateral */}
+      <rect x={-20} y={260} width={120} height={560} fill="#9fc6e8" {...T} />
+      <path d="M-20,540 H100" {...T} strokeWidth={6} />
+      {/* reloj */}
+      <circle cx={980} cy={210} r={52} fill="#f4f1e8" {...T} /><path d={`M980,210 l0,-34 M980,210 l${Math.cos(f / 50) * 24},${Math.sin(f / 50) * 24}`} stroke={TINTA} strokeWidth={5} strokeLinecap="round" />
+      <Poster x={950} y={420} w={110} h={150} tipo={2} color={acento} rot={3} />
+      {/* piso */}
+      <rect y={1320} width={1080} height={600} fill="#a08a64" />
+      {Array.from({ length: 10 }, (_, i) => <path key={'f' + i} d={`M${540 + (i - 4.5) * 70},1320 L${540 + (i - 4.5) * 320},1920`} stroke="#86704e" strokeWidth={3} />)}
+    </g>
+  ),
+  Frente: () => (
+    <g>{[[90, 1700, 1.0], [990, 1700, 1.0], [150, 1460, 0.75], [930, 1460, 0.75]].map(([x, y, k], i) => <g key={i} transform={`translate(${x},${y}) scale(${k})`}>
+      <rect x={-130} y={-30} width={260} height={28} fill="#c49a6c" stroke={TINTA} strokeWidth={5} />
+      <path d="M-110,-2 V170 M110,-2 V170" stroke={TINTA} strokeWidth={10} />
+      <rect x={-110} y={10} width={220} height={50} fill="#8a6a4a" stroke={TINTA} strokeWidth={4} />
+    </g>)}</g>
+  ),
+};
+
+// ===================================================================== TREN
+const tren: Escenario = {
+  suelo: 1660, oscuridad: 0.4, posiciones: [420, 700],
+  pantalla: { x: 380, y: 330, w: 320, h: 180 },
+  luces: [{ x: 540, y: 300, r: 700, color: '#e6f2ff', fuerza: 0.9 }, { x: 540, y: 420, r: 300, color: '#cfe2ff', fuerza: 0.8, parpadeo: true }],
+  Fondo: ({ f, acento }) => {
+    const vx = 540, vy = 900;
+    return <g>
+      <rect width={1080} height={1920} fill="#9aa3b2" />
+      <polygon points="0,0 1080,0 760,560 320,560" fill="#c9ced8" />
+      {Array.from({ length: 5 }, (_, i) => { const t = i / 5; return <rect key={i} x={540 - 300 * (1 - t * 0.8)} y={40 + t * 470} width={600 * (1 - t * 0.8)} height={18 * (1 - t * 0.7)} rx={8} fill="#f4f8ff" {...T} strokeWidth={3} />; })}
+      {/* puerta del fondo con pantalla encima */}
+      <rect x={320} y={560} width={440} height={560} fill="#7a8394" {...T} />
+      <rect x={400} y={620} width={130} height={440} fill="#5a6374" {...T} strokeWidth={4} /><rect x={550} y={620} width={130} height={440} fill="#5a6374" {...T} strokeWidth={4} />
+      <rect x={420} y={660} width={90} height={180} fill="#1b2238" {...T} strokeWidth={3} /><rect x={570} y={660} width={90} height={180} fill="#1b2238" {...T} strokeWidth={3} />
+      <rect x={tren.pantalla.x - 14} y={tren.pantalla.y - 14} width={tren.pantalla.w + 28} height={tren.pantalla.h + 28} fill="#11141c" {...T} />
+      {/* ventanas laterales con luces que pasan */}
+      {[-1, 1].map((l) => { const x0 = l < 0 ? 0 : 1080, xi = l < 0 ? 320 : 760; return <g key={l}>
+        <polygon points={`${x0},120 ${xi},560 ${xi},1120 ${x0},1500`} fill="#b4bcca" {...T} />
+        <polygon points={`${x0 + l * -20},330 ${xi + l * 30},640 ${xi + l * 30},860 ${x0 + l * -20},900`} fill="#0e1424" {...T} strokeWidth={4} />
+        {Array.from({ length: 6 }, (_, k) => { const t = ((f * 0.03 + k / 6) % 1); const x = x0 + (xi - x0) * t; return <circle key={k} cx={x} cy={600 + (1 - t) * 60} r={10 * (1 - t * 0.7)} fill={['#ffd690', '#ff8fb0', '#7fd0ff'][k % 3]} opacity={0.8} />; })}
+        {/* asiento */}
+        <polygon points={`${x0},1180 ${xi + l * 10},1000 ${xi + l * 10},1120 ${x0},1420`} fill="#3a5a8a" {...T} />
+      </g>; })}
+      {/* agarraderas */}
+      {Array.from({ length: 5 }, (_, i) => { const x = 220 + i * 160, a = Math.sin(f / 12 + i) * 6; return <g key={'a' + i} transform={`rotate(${a} ${x} 150)`}><path d={`M${x},150 V300`} stroke={TINTA} strokeWidth={5} /><ellipse cx={x} cy={325} rx={26} ry={30} fill="none" stroke="#e9ecf1" strokeWidth={9} /><ellipse cx={x} cy={325} rx={26} ry={30} fill="none" stroke={TINTA} strokeWidth={3} /></g>; })}
+      <path d="M0,150 H1080" stroke="#c9ced8" strokeWidth={12} /><path d="M0,150 H1080" {...T} strokeWidth={3} />
+      {/* piso */}
+      <polygon points={`320,1120 760,1120 1080,1500 1080,1920 0,1920 0,1500`} fill="#5a6070" />
+      {Array.from({ length: 6 }, (_, i) => <path key={'s' + i} d={`M${370 + i * 70},1120 L${-200 + i * 300},1920`} stroke="#4a5060" strokeWidth={3} />)}
+      <path d="M150,1500 V170 M930,1500 V170" stroke="#d8dce4" strokeWidth={16} /><path d="M150,1500 V170 M930,1500 V170" stroke={TINTA} strokeWidth={3} opacity={0.6} />
+    </g>;
+  },
+};
+
+// ===================================================================== LOCAL DE RAMEN
+const ramen: Escenario = {
+  suelo: 1640, oscuridad: 0.46, posiciones: [360, 760],
+  pantalla: { x: 640, y: 300, w: 360, h: 220 },
+  luces: [{ x: 300, y: 560, r: 520, color: '#ffb070', fuerza: 0.9 }, { x: 820, y: 410, r: 380, color: '#cfe2ff', fuerza: 0.7, parpadeo: true }, { x: 540, y: 1150, r: 600, color: '#ffd690', fuerza: 0.6 }],
+  Fondo: ({ f, acento }) => (
+    <g>
+      <rect width={1080} height={1250} fill="#6a4a3a" />
+      {Array.from({ length: 14 }, (_, i) => <path key={i} d={`M${i * 80},0 V1250`} stroke="#5a3d30" strokeWidth={6} />)}
+      {/* tablillas del menú */}
+      {Array.from({ length: 8 }, (_, i) => <g key={i} transform={`translate(${70 + i * 66},640)`}><rect x={0} y={0} width={56} height={260} fill="#e8dcc0" stroke={TINTA} strokeWidth={4} />
+        {['ラ', 'ー', 'メ', 'ン', '餃', '子', '茶', '飯'][i] && <text x={28} y={70} textAnchor="middle" fontSize={44} fontFamily="sans-serif" fontWeight={700} fill={TINTA}>{['ラ', 'ー', 'メ', 'ン', '餃', '子', '茶', '飯'][i]}</text>}
+        <text x={28} y={210} textAnchor="middle" fontSize={26} fontFamily="sans-serif" fill="#b83236">{600 + i * 50}</text></g>)}
+      {/* farol rojo */}
+      <g transform={`translate(300,${420 + Math.sin(f / 20) * 4})`}><path d="M0,-200 V-110" stroke={TINTA} strokeWidth={5} /><ellipse cx={0} cy={0} rx={90} ry={115} fill="#c8402e" stroke={TINTA} strokeWidth={6} />{[-60, -20, 20, 60].map((y) => <path key={y} d={`M${-Math.sqrt(1 - (y / 115) ** 2) * 90},${y} H${Math.sqrt(1 - (y / 115) ** 2) * 90}`} stroke={TINTA} strokeWidth={3} />)}<text x={0} y={18} textAnchor="middle" fontSize={64} fontWeight={700} fill="#ffe8b0" fontFamily="sans-serif">麺</text></g>
+      {/* TV en la esquina */}
+      <rect x={ramen.pantalla.x - 20} y={ramen.pantalla.y - 20} width={ramen.pantalla.w + 40} height={ramen.pantalla.h + 40} rx={10} fill="#16191f" {...T} />
+      <path d={`M${ramen.pantalla.x + ramen.pantalla.w / 2},${ramen.pantalla.y - 20} V180`} stroke={TINTA} strokeWidth={10} />
+      {/* noren */}
+      <rect x={0} y={0} width={1080} height={120} fill="#2a3a5a" {...T} />
+      {Array.from({ length: 5 }, (_, i) => <path key={'n' + i} d={`M${i * 216 + 8},120 v${90 + Math.sin(f / 15 + i) * 6} h200 v${-90 - Math.sin(f / 15 + i) * 6}`} fill="#2a3a5a" {...T} strokeWidth={4} />)}
+      {/* ollas con vapor */}
+      {[720, 880].map((x, i) => <g key={x}><rect x={x - 60} y={930} width={120} height={110} rx={10} fill="#9aa0ac" {...T} />{[0, 1, 2].map((k) => <path key={k} d={`M${x - 30 + k * 30},920 q-14,-40 0,-80 q14,-40 0,-80`} stroke="#e9ecf1" strokeWidth={6} fill="none" opacity={0.2 + 0.2 * Math.sin(f / 8 + k + i)} />)}</g>)}
+      {/* barra */}
+      <rect x={0} y={1040} width={1080} height={60} fill="#c49a6c" {...T} />
+      <rect x={0} y={1100} width={1080} height={220} fill="#8a5a3a" {...T} />
+      {[160, 430, 700].map((x) => <g key={x}><path d={`M${x - 60},1040 h120 q0,-50 -60,-50 q-60,0 -60,50z`} transform="scale(1,-1) translate(0,-2080)" fill="#e8dcc0" stroke={TINTA} strokeWidth={4} /><path d={`M${x + 20},1036 l50,-80 M${x + 36},1036 l44,-76`} stroke={TINTA} strokeWidth={4} /></g>)}
+      <rect y={1320} width={1080} height={600} fill="#4a3a30" />
+      {Array.from({ length: 8 }, (_, i) => <path key={'t' + i} d={`M${i * 150},1320 L${i * 150 - 100},1920`} stroke="#3a2d25" strokeWidth={3} />)}
+    </g>
+  ),
+  Frente: () => <g>{[120, 960].map((x) => <g key={x}><ellipse cx={x} cy={1560} rx={80} ry={22} fill="#b83236" stroke={TINTA} strokeWidth={5} /><path d={`M${x},1580 V1820 M${x - 50},1820 h100`} stroke={TINTA} strokeWidth={12} /></g>)}</g>,
+};
+
+export const ESCENARIOS: Record<string, Escenario> = { cuarto, calle, cine, tienda, estudio, evento, sala, azotea, salon, tren, ramen };

@@ -7,6 +7,8 @@ cd "$(dirname "$0")/.."
 SLUG=$1; D=videos/$SLUG
 [ -f "$D/guion.json" ] && [ -f "$D/narracion.mp3" ] || { echo "Falta guion.json o narracion.mp3 en $D"; exit 1; }
 python3 scripts/preparar.py texto "$D" >/dev/null
+# imágenes de referencia (AniList / Wikipedia); solo se descargan si faltan
+if grep -q '"imagenes"' "$D/guion.json" && [ ! -s "$D/imagenes.json" -o ! -d "video/public/imagenes/$SLUG" ]; then python3 scripts/imagenes.py "$D"; fi
 python3 scripts/alinear.py "$D" > "$D/alineacion.txt"; grep AVISO "$D/alineacion.txt" || true
 TOTAL=$(python3 scripts/preparar.py datos "$D")
 python3 scripts/audio.py "$D" "$TOTAL" >/dev/null

@@ -14,14 +14,11 @@
  "planos": [
   {
    "texto": "Netflix acaba de estrenar un anime donde las personas se convierten en plantas para que el mundo pueda respirar.",
-   "escenario": "sala",
-   "toma": "hombro",
-   "expr": "shock",
-   "efecto": "alerta",
-   "pantalla": {
-    "titulo": "Fool Night",
-    "sub": "Ya en Netflix"
-   }
+   "toma": "imagen",
+   "imagen": "poster",
+   "estilo": "panel",
+   "titulo": "Personas que se vuelven plantas",
+   "expr": "shock"
   },
   {
    "texto": "Se llama Fool Night, y llegó completo: sus doce episodios están disponibles desde el veintiséis de noviembre.",
@@ -30,8 +27,8 @@
    "pose": "senalar_arriba",
    "expr": "emocion",
    "pantalla": {
-    "titulo": "12 episodios",
-    "sub": "Desde el 26 de noviembre"
+    "imagen": "banner",
+    "titulo": "12 episodios · Netflix"
    }
   },
   {
@@ -43,10 +40,7 @@
    "otros": [
     {
      "pose": "saludar",
-     "expr": "feliz",
-     "accesorio": [
-      "gorra"
-     ]
+     "expr": "feliz"
     }
    ],
    "pantalla": {
@@ -68,7 +62,7 @@
   },
   {
    "texto": "Sin luz, las plantas murieron y el oxígeno empezó a escasear.",
-   "escenario": "calle",
+   "escenario": "tren",
    "toma": "cara",
    "pose": "manos_cabeza",
    "expr": "miedo",
@@ -85,20 +79,18 @@
    "efecto": "impacto",
    "transicion": "destello",
    "pantalla": {
-    "titulo": "Transfloración",
-    "sub": "Personas convertidas en plantas"
+    "imagen": "poster",
+    "titulo": "Transfloración"
    }
   },
   {
    "texto": "El protagonista, Toshiro Kamiya, es un joven pobre que termina pasando por ese proceso.",
-   "escenario": "cuarto",
-   "toma": "general",
+   "toma": "imagen",
+   "imagen": "toshiro",
+   "estilo": "tarjeta",
+   "titulo": "Toshiro Kamiya",
    "pose": "encoger",
-   "expr": "triste",
-   "pantalla": {
-    "titulo": "Toshiro Kamiya",
-    "sub": "El protagonista"
-   }
+   "expr": "triste"
   },
   {
    "texto": "Y, por si fuera poco, en medio de todo hay un asesino en serie suelto.",
@@ -115,7 +107,7 @@
   },
   {
    "texto": "¿Ya la viste o la agregas a tu lista? Cuéntame en los comentarios.",
-   "escenario": "sala",
+   "escenario": "cuarto",
    "toma": "general",
    "pose": "saludar",
    "expr": "feliz",
@@ -126,8 +118,48 @@
     }
    ],
    "pantalla": {
+    "imagen": "manga",
     "titulo": "¿Ya la viste?"
    }
   }
- ]
+ ],
+ "imagenes": [
+  {
+   "id": "poster",
+   "anilist": "Fool Night",
+   "tipo": "ANIME"
+  },
+  {
+   "id": "manga",
+   "anilist": "Fool Night",
+   "tipo": "MANGA"
+  },
+  {
+   "id": "wiki",
+   "wiki": "Fool_Night",
+   "idioma": "en"
+  },
+  {
+   "id": "toshiro",
+   "anilist": "Fool Night",
+   "tipo": "MANGA",
+   "personaje": 0
+  },
+  {
+   "id": "banner",
+   "anilist": "Fool Night",
+   "tipo": "ANIME",
+   "campo": "banner"
+  }
+ ],
+ "protagonista": [
+  "melena",
+  "audifonos"
+ ],
+ "reparto": [
+  [
+   "puntas"
+  ]
+ ],
+ "tono": -50
 }

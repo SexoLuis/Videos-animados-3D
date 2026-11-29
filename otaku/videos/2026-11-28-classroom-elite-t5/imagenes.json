@@ -1,0 +1,37 @@
+{
+ "portada": {
+  "src": "imagenes/2026-11-28-classroom-elite-t5/portada.jpg",
+  "w": 460,
+  "h": 716,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx98659-WNyPLIZDpGGY.jpg",
+  "nombre": null
+ },
+ "banner": {
+  "src": "imagenes/2026-11-28-classroom-elite-t5/banner.jpg",
+  "w": 1400,
+  "h": 294,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/98659-u46B5RCNl9il.jpg",
+  "nombre": null
+ },
+ "ayanokoji": {
+  "src": "imagenes/2026-11-28-classroom-elite-t5/ayanokoji.jpg",
+  "w": 230,
+  "h": 346,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/character/large/b123212-ewZgUQr9vvEM.png",
+  "nombre": "Kiyotaka Ayanokouji"
+ },
+ "horikita": {
+  "src": "imagenes/2026-11-28-classroom-elite-t5/horikita.jpg",
+  "w": 230,
+  "h": 346,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/character/large/b123213-jUfrGBXfW7BL.png",
+  "nombre": "Suzune Horikita"
+ },
+ "kushida": {
+  "src": "imagenes/2026-11-28-classroom-elite-t5/kushida.jpg",
+  "w": 230,
+  "h": 346,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/character/large/b123214-Ym9cldopi3yR.png",
+  "nombre": "Kikyou Kushida"
+ }
+}

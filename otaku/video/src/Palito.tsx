@@ -40,7 +40,7 @@ export const POSES: Record<string, Pose> = {
 };
 
 export type Expr = 'neutral' | 'feliz' | 'sorpresa' | 'shock' | 'emocion' | 'llora' | 'enojo' | 'pensativo' | 'nervioso' | 'enamorado' | 'serio' | 'triste' | 'orgullo' | 'alerta' | 'miedo';
-export type Accesorio = 'ninguno' | 'mochila' | 'gorra' | 'lentes' | 'audifonos' | 'coleta' | 'banda' | 'moño';
+export type Accesorio = 'ninguno' | 'mochila' | 'gorra' | 'lentes' | 'audifonos' | 'coleta' | 'banda' | 'moño' | 'puntas' | 'melena' | 'chongo' | 'gorro' | 'flequillo' | 'bufanda';
 
 type Clave<T> = [number, T];
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
@@ -128,6 +128,7 @@ export const Palito: React.FC<PalitoProps> = ({ x, y, s = 1, f, fps = 30, id = '
       <path d={`M${mIx},${mIy} L${eIx},${eIy} L${sx},${sy} L${eDx},${eDy} L${mDx},${mDy}`} {...linea} />
       <circle cx={mIx} cy={mIy} r={8} fill={TINTA} /><circle cx={mDx} cy={mDy} r={8} fill={TINTA} />
       {mano ? <g transform={`translate(${mDx},${mDy})`}>{mano}</g> : null}
+      {acc.includes('bufanda') && <g><path d={`M${sx - 34},${sy - 6} Q${sx},${sy + 18} ${sx + 34},${sy - 6}`} stroke="#b8453e" strokeWidth={20} fill="none" strokeLinecap="round" /><path d={`M${sx + 18},${sy + 2} l12,70`} stroke="#b8453e" strokeWidth={16} strokeLinecap="round" /></g>}
       <Cabeza id={id} cx={cab[0]} cy={cab[1]} r={RADIO} e={e} mira={mira} luz={luz} f={f} parpadeo={parpadeo} acc={acc} />
     </g>
   );
@@ -206,6 +207,8 @@ export const Cabeza: React.FC<{ id: string; cx: number; cy: number; r: number; e
           </linearGradient>
         </defs>
         {acc.includes('coleta') && <path d={`M${cx - (mira || 1) * r * 0.55},${cy - r * 0.55} q${-(mira || 1) * 70},0 ${-(mira || 1) * 60},${r * 1.1}`} stroke={TINTA} strokeWidth={20} strokeLinecap="round" fill="none" />}
+        {acc.includes('melena') && <path d={`M${cx - r * 1.02},${cy - r * 0.2} Q${cx - r * 1.25},${cy + r * 1.2} ${cx - r * 0.7},${cy + r * 1.35} L${cx + r * 0.7},${cy + r * 1.35} Q${cx + r * 1.25},${cy + r * 1.2} ${cx + r * 1.02},${cy - r * 0.2} Z`} fill="#1a1c22" stroke={TINTA} strokeWidth={6} />}
+        {acc.includes('chongo') && <circle cx={cx - (mira || 0) * r * 0.2} cy={cy - r * 1.08} r={r * 0.36} fill="#1a1c22" stroke={TINTA} strokeWidth={6} />}
         <circle cx={cx} cy={cy} r={r} fill={`url(#${gid}-r)`} />
         <circle cx={cx} cy={cy} r={r} fill={`url(#${gid}-s)`} />
         {[0, 1, 2, 3, 4].map((i) => {
@@ -213,6 +216,10 @@ export const Cabeza: React.FC<{ id: string; cx: number; cy: number; r: number; e
           return <path key={i} d={`M${cx + Math.sin(a) * r1},${cy - Math.cos(a) * r1 * 0.2 + (i - 2) * r * 0.2} L${cx + Math.sin(a) * r2},${cy - Math.cos(a) * r2 * 0.2 + (i - 2) * r * 0.2 + 2}`} stroke="#5d6780" strokeWidth={2.2} strokeLinecap="round" opacity={0.7} />;
         })}
         <circle cx={cx} cy={cy} r={r} fill="none" stroke={TINTA} strokeWidth={8.5 * Math.min(k, 1.5)} />
+        {acc.includes('puntas') && <path d={`M${cx - r * 0.98},${cy - r * 0.12} L${cx - r * 1.05},${cy - r * 0.75} L${cx - r * 0.62},${cy - r * 0.78} L${cx - r * 0.55},${cy - r * 1.25} L${cx - r * 0.15},${cy - r * 0.95} L${cx + r * 0.1},${cy - r * 1.35} L${cx + r * 0.35},${cy - r * 0.95} L${cx + r * 0.8},${cy - r * 1.15} L${cx + r * 0.75},${cy - r * 0.7} L${cx + r * 1.1},${cy - r * 0.6} L${cx + r * 0.98},${cy - r * 0.12} Q${cx + r * 0.3},${cy - r * 0.55} ${cx - r * 0.2},${cy - r * 0.42} Q${cx - r * 0.6},${cy - r * 0.35} ${cx - r * 0.98},${cy - r * 0.12} Z`} fill="#1a1c22" stroke={TINTA} strokeWidth={6} strokeLinejoin="round" />}
+        {acc.includes('flequillo') && <path d={`M${cx - r * 0.99},${cy - r * 0.05} A${r},${r} 0 0 1 ${cx + r * 0.99},${cy - r * 0.05} L${cx + r * 0.75},${cy - r * 0.4} L${cx + r * 0.45},${cy - r * 0.22} L${cx + r * 0.2},${cy - r * 0.42} L${cx - r * 0.1},${cy - r * 0.22} L${cx - r * 0.4},${cy - r * 0.42} L${cx - r * 0.7},${cy - r * 0.2} Z`} fill="#1a1c22" stroke={TINTA} strokeWidth={6} strokeLinejoin="round" />}
+        {acc.includes('melena') && <path d={`M${cx - r * 0.99},${cy} A${r},${r} 0 0 1 ${cx + r * 0.99},${cy} Q${cx + r * 0.3},${cy - r * 0.62} ${cx - r * 0.1},${cy - r * 0.45} Q${cx - r * 0.6},${cy - r * 0.3} ${cx - r * 0.99},${cy} Z`} fill="#1a1c22" stroke={TINTA} strokeWidth={6} />}
+        {acc.includes('gorro') && <g><path d={`M${cx - r * 1.0},${cy - r * 0.2} Q${cx - r * 0.9},${cy - r * 1.3} ${cx},${cy - r * 1.18} Q${cx + r * 0.9},${cy - r * 1.3} ${cx + r * 1.0},${cy - r * 0.2} Z`} fill="#7a3a46" stroke={TINTA} strokeWidth={6} /><rect x={cx - r * 1.04} y={cy - r * 0.34} width={r * 2.08} height={r * 0.24} rx={8} fill="#8f4a56" stroke={TINTA} strokeWidth={5} /><circle cx={cx} cy={cy - r * 1.22} r={r * 0.16} fill="#e9ecf1" stroke={TINTA} strokeWidth={4} /></g>}
         {acc.includes('gorra') && <g><path d={`M${cx - r * 0.98},${cy - r * 0.15} A${r},${r} 0 0 1 ${cx + r * 0.98},${cy - r * 0.15} Z`} fill="#2d3a5c" stroke={TINTA} strokeWidth={7} /><path d={`M${cx + (mira || 1) * r * 0.2},${cy - r * 0.2} l${(mira || 1) * r * 0.95},6 l${-(mira || 1) * 10},18 Z`} fill="#2d3a5c" stroke={TINTA} strokeWidth={6} strokeLinejoin="round" /></g>}
         {acc.includes('banda') && <g><path d={`M${cx - r * 0.97},${cy - r * 0.32} Q${cx},${cy - r * 0.48} ${cx + r * 0.97},${cy - r * 0.32}`} stroke="#b83236" strokeWidth={16} fill="none" /><path d={`M${cx - r * 0.95},${cy - r * 0.32} l-30,-10 l6,26 z`} fill="#b83236" stroke={TINTA} strokeWidth={3} /></g>}
         {acc.includes('moño') && <path d={`M${cx + r * 0.35},${cy - r * 0.92} l-28,-26 l-6,40 z M${cx + r * 0.35},${cy - r * 0.92} l30,-22 l2,40 z`} fill="#d9467a" stroke={TINTA} strokeWidth={5} strokeLinejoin="round" />}

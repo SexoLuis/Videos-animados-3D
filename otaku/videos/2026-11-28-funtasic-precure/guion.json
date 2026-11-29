@@ -18,13 +18,12 @@
    "expr": "emocion",
    "efecto": "brillos",
    "pantalla": {
-    "titulo": "FUNtasic Precure!",
-    "sub": "Serie número 24"
+    "imagen": "banner"
    }
   },
   {
    "texto": "Toei Animation anunció FUNtasic Precure, la serie número veinticuatro de la franquicia de chicas mágicas.",
-   "escenario": "cuarto",
+   "escenario": "calle",
    "toma": "general",
    "pose": "celebrar",
    "expr": "emocion",
@@ -36,16 +35,15 @@
   },
   {
    "texto": "Sí, leíste bien: veinticuatro series distintas, una tras otra, desde que Precure nació en 2004.",
-   "escenario": "cuarto",
-   "toma": "pantalla",
-   "pantalla": {
-    "valor": "24",
-    "etiqueta": "series de Precure"
-   }
+   "toma": "imagen",
+   "imagen": "futari",
+   "estilo": "panel",
+   "titulo": "24 series desde 2004",
+   "expr": "sorpresa"
   },
   {
    "texto": "La nueva entrega se estrenará en Japón en 2027.",
-   "escenario": "sala",
+   "escenario": "ramen",
    "toma": "general",
    "pose": "senalar_arriba",
    "expr": "feliz",
@@ -64,11 +62,7 @@
    "otros": [
     {
      "pose": "brazos_arriba",
-     "expr": "feliz",
-     "accesorio": [
-      "moño",
-      "coleta"
-     ]
+     "expr": "feliz"
     }
    ],
    "pantalla": {
@@ -87,17 +81,18 @@
   },
   {
    "texto": "Lo que todavía es un misterio son las nuevas guerreras, su historia y quién les dará voz.",
-   "escenario": "cuarto",
-   "toma": "cara",
-   "pose": "pensar",
-   "expr": "pensativo",
-   "pantalla": {
-    "titulo": "???"
-   }
+   "toma": "imagen",
+   "imagen": [
+    "cure1",
+    "cure2"
+   ],
+   "estilo": "collage",
+   "titulo": "¿Quiénes serán las nuevas?",
+   "expr": "pensativo"
   },
   {
    "texto": "Si se repite lo de otros años, esos detalles podrían llegar a inicios de enero.",
-   "escenario": "estudio",
+   "escenario": "salon",
    "toma": "general",
    "pose": "pensar",
    "expr": "nervioso",
@@ -109,23 +104,60 @@
   },
   {
    "texto": "¿Sigues viendo Precure o te quedaste en las primeras? Cuéntame en los comentarios.",
-   "escenario": "sala",
+   "escenario": "cuarto",
    "toma": "general",
    "pose": "saludar",
    "expr": "feliz",
    "otros": [
     {
      "pose": "pensar",
-     "expr": "pensativo",
-     "accesorio": [
-      "moño",
-      "coleta"
-     ]
+     "expr": "pensativo"
     }
    ],
    "pantalla": {
+    "imagen": "futari",
     "titulo": "¿Sigues viendo Precure?"
    }
   }
- ]
+ ],
+ "imagenes": [
+  {
+   "id": "futari",
+   "anilist": "Futari wa Precure",
+   "tipo": "ANIME"
+  },
+  {
+   "id": "banner",
+   "anilist": "Futari wa Precure",
+   "tipo": "ANIME",
+   "campo": "banner"
+  },
+  {
+   "id": "cure1",
+   "anilist": "Futari wa Precure",
+   "tipo": "ANIME",
+   "personaje": 0
+  },
+  {
+   "id": "cure2",
+   "anilist": "Futari wa Precure",
+   "tipo": "ANIME",
+   "personaje": 1
+  },
+  {
+   "id": "wiki",
+   "wiki": "Pretty_Cure",
+   "idioma": "en"
+  }
+ ],
+ "protagonista": [
+  "chongo"
+ ],
+ "reparto": [
+  [
+   "melena",
+   "moño"
+  ]
+ ],
+ "tono": 35
 }

@@ -1,0 +1,30 @@
+{
+ "anime": {
+  "src": "imagenes/2026-11-28-tiburon-isekai/anime.jpg",
+  "w": 460,
+  "h": 650,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220311-2YLDUrXWjKYi.jpg",
+  "nombre": null
+ },
+ "manga": {
+  "src": "imagenes/2026-11-28-tiburon-isekai/manga.jpg",
+  "w": 460,
+  "h": 654,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx128906-FSFrNx7k4vxQ.jpg",
+  "nombre": null
+ },
+ "shiromi": {
+  "src": "imagenes/2026-11-28-tiburon-isekai/shiromi.jpg",
+  "w": 230,
+  "h": 346,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/character/large/b206214-0TzrK85Z2NB7.jpg",
+  "nombre": "Shiromi"
+ },
+ "same": {
+  "src": "imagenes/2026-11-28-tiburon-isekai/same.jpg",
+  "w": 230,
+  "h": 346,
+  "fuente": "https://s4.anilist.co/file/anilistcdn/character/large/b206215-orhvtyFJ0gfG.jpg",
+  "nombre": "Same"
+ }
+}
