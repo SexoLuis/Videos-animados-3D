@@ -15,6 +15,8 @@ export const DURACION_PALITOS = Math.ceil(T.duracion * FPS);
 const POP = 'Poppins, sans-serif';
 const BEBAS = '"Bebas Neue", Poppins, sans-serif';
 const TINTA = '#0b0c0e';
+// Marca de agua de la página de anime (NO usar @CortoYCurioso en los videos de anime)
+export const MARCA_ANIME = '@Podrias olvidar a tu ex pero jamás esta escena';
 const AMARILLO = '#ffd400';
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 const frac = (n: number) => { const x = Math.sin(n * 12.9898 + 78.233) * 43758.5453; return x - Math.floor(x); };
@@ -406,7 +408,7 @@ export const SakamotoPalitos: React.FC = () => {
         <div style={{ background: '#e0202e', color: '#fff', font: `900 32px ${POP}`, padding: '6px 18px', border: `4px solid ${TINTA}`, transform: 'rotate(-2deg)' }}>NOTICIAS ANIME</div>
       </div>
       <Subtitulos />
-      <div style={{ position: 'absolute', bottom: 150, width: '100%', textAlign: 'center', font: `800 44px ${POP}`, color: 'rgba(255,255,255,.85)', textShadow: '0 2px 8px rgba(0,0,0,.9), 0 0 2px #000' }}>@CortoYCurioso</div>
+      <div style={{ position: 'absolute', bottom: 150, width: '100%', textAlign: 'center', font: `800 36px/1.15 ${POP}`, color: 'rgba(255,255,255,.88)', textShadow: '0 2px 8px rgba(0,0,0,.9), 0 0 2px #000' }}>{MARCA_ANIME}</div>
       <div style={{ position: 'absolute', bottom: 108, width: '100%', textAlign: 'center', font: `700 20px ${POP}`, color: 'rgba(255,255,255,.45)' }}>Imágenes: arte oficial de SAKAMOTO DAYS (vía AniList)</div>
       <AbsoluteFill style={{ background: '#000', opacity: negro }} />
 
