@@ -21,4 +21,7 @@ if [ "${2:-}" = "--prueba" ]; then
 fi
 npx remotion render src/index.ts Video "../$D/$SLUG.mp4" --props="{\"slug\":\"$SLUG\"}" \
   --browser-executable=/usr/bin/google-chrome --concurrency=${CONC:-2} --crf=20 --gl=swangle --log=error 2>&1 | grep -iv memory || true
-cd .. && python3 scripts/verificar.py "$D/$SLUG.mp4"
+cd ..
+# recomprime (el grano hace pesado el archivo): ~5 MB por cada 10 s, sin pérdida visible en el celular
+ffmpeg -v error -y -i "$D/$SLUG.mp4" -c:v libx264 -crf 27 -preset slow -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart "$D/$SLUG.tmp.mp4" && mv "$D/$SLUG.tmp.mp4" "$D/$SLUG.mp4"
+python3 scripts/verificar.py "$D/$SLUG.mp4"

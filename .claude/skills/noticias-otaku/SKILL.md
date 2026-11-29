@@ -10,7 +10,7 @@ no hace falta escribir código de Remotion. La plantilla (`otaku/video/src/`) di
 las luces, el acabado de cómic, los subtítulos, la cabecera y la marca.
 
 Por defecto: **5 videos**, **≥ 45 s** cada uno (120-150 palabras), español latino neutral, voz de `otaku/config.json`.
-Es una página distinta a @CortoYCurioso: **no** uses esa marca de agua; la marca sale de `otaku/config.json`.
+Es una página DISTINTA a @CortoYCurioso: no mezcles nada (ni marca, ni voz, ni estilo, ni temas). La marca de agua sale de `otaku/config.json` ("Podrás Superar a tu ex pero jamás esta escena"). No uses la skill `marca-de-agua-cortoycurioso`.
 
 ## 0 · Preparación
 - `cd otaku/video && npm install` si falta `node_modules`.
@@ -84,6 +84,6 @@ plantilla: tú solo eliges escenario, toma, gestos y lo que aparece en la pantal
 
 ## 5 · Entrega
 - Añade cada video a `otaku/registro.md` (fecha, slug, titular, fuente principal).
-- Commit y push a la rama de la sesión (los MP4 de `otaku/videos/*/` sí se suben; `mezcla.wav`, `public/` y `stills/` no).
+- Commit y push a la rama de la sesión (los MP4 no se suben al repositorio: se entregan con SendUserFile).
 - Envía cada MP4 con `SendUserFile` (status `proactive`, display `render`) con un pie de una línea con el titular.
 - Resumen final corto: los 5 titulares, rutas de los MP4, créditos de ElevenLabs gastados y restantes, y lo que no salió.
