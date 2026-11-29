@@ -1,0 +1,89 @@
+---
+name: noticias-otaku
+description: Produce los 5 videos diarios de noticias de anime y del mundo otaku (estilo palitos blancos, Remotion, voz de ElevenLabs, mínimo 45 s) de principio a fin — busca las noticias del día, escribe los guiones, genera las voces, renderiza y entrega los MP4. Usar cuando una tarea programada o el usuario pida "las noticias otaku de hoy" o "/noticias-otaku".
+---
+
+# Noticias otaku diarias (estilo palitos blancos)
+
+Todo el sistema vive en `otaku/` (ver `otaku/README.md`). Cada video es **un JSON** (`otaku/videos/<slug>/guion.json`):
+no hace falta escribir código de Remotion. La plantilla (`otaku/video/src/`) dibuja los personajes, los escenarios,
+las luces, el acabado de cómic, los subtítulos, la cabecera y la marca.
+
+Por defecto: **5 videos**, **≥ 45 s** cada uno (120-150 palabras), español latino neutral, voz de `otaku/config.json`.
+Es una página distinta a @CortoYCurioso: **no** uses esa marca de agua; la marca sale de `otaku/config.json`.
+
+## 0 · Preparación
+- `cd otaku/video && npm install` si falta `node_modules`.
+- Créditos de ElevenLabs con `account_get_usage`: cada video gasta ≈ 700-900 créditos. Si no alcanzan para 5,
+  haz los que alcancen y dilo en el resumen.
+- Lee `otaku/registro.md` para **no repetir noticias** de los días anteriores.
+
+## 1 · Noticias del día (nuevas y curiosas)
+La red del entorno no deja abrir páginas, pero **WebSearch sí funciona**: verifica todo con búsquedas.
+Lanza varias búsquedas en paralelo (modo `extended` para lo del día), por ejemplo:
+- "anime announced <fecha de ayer y hoy en inglés>" con `allowed_domains`: animenewsnetwork.com, crunchyroll.com,
+  animecorner.me, anitrendz.net, us.oricon-group.com, animetv-jp.net, savepointmag.com.
+- "anime noticias <fecha>" con somoskudasai.com, ramenparados.com, vandal.elespanol.com, espinof.com.
+- Ventas (Oricon), estrenos de Netflix/Crunchyroll, películas, videojuegos de anime, eventos (Jump Festa, AnimeJapan,
+  Comiket), récords, polémicas de la industria, curiosidades de doblaje.
+
+Escribe 8-10 candidatas en `otaku/ideas/AAAA-MM-DD.md` (titular, por qué es curiosa, URLs) y elige 5 que:
+- sean de los **últimos 3 días** (o un dato nuevo de algo en curso), variadas entre sí (no 5 anuncios de temporada);
+- tengan un ángulo curioso ("un isekai protagonizado por un tiburón", "vendió 4 veces más que…");
+- estén **confirmadas por al menos 2 fuentes**. Si las fuentes se contradicen en un dato, no lo uses
+  (ni fechas de wikis de fans). Nunca inventes datos ni fechas.
+
+## 2 · Guion (`otaku/videos/AAAA-MM-DD-tema/guion.json`)
+- 8-10 planos; cada plano = **una frase** (`texto`) que dirá la voz, y lo que se ve mientras la dice.
+- Estructura: gancho con pregunta o dato loco → qué es → 3-5 datos (uno por plano) → detalle curioso → pregunta final
+  a los comentarios (`cierre`).
+- Total 120-150 palabras. Cifras grandes escritas **con palabras** en `texto` ("doscientas cincuenta mil");
+  años en número ("2027"). Nada de siglas raras sin explicar.
+- `acento`: un color por video (que no se repita en el mismo día). `claves`: 5-8 palabras **tal como aparecen en el
+  texto** (con su signo de puntuación pegado si lo tienen) para resaltar en los subtítulos y dar golpe de zoom.
+- Escribe `fuentes.md` con las URLs que salieron en tus búsquedas (nunca de memoria).
+
+### Cómo se describe cada plano (estilo "caricatura tipo palitos")
+El estilo es el de la skill `caricatura-tipo-palitos` (cómic oscuro: cabeza blanca enorme con sombreado, cuerpo de
+líneas negras, escenarios muy detallados, luces cálidas, polvo, grano y tinta que hierve). Ya está hecho en la
+plantilla: tú solo eliges escenario, toma, gestos y lo que aparece en la pantalla del escenario.
+
+| campo | valores |
+|---|---|
+| `escenario` | `cuarto` (cuarto otaku, monitor), `calle` (Akihabara de noche, pantalla gigante), `cine`, `tienda` (tienda de manga, cartel), `estudio` (estudio de animación, pizarrón), `evento` (convención/concierto, pantalla LED), `sala` (sala con TV) |
+| `toma` | `general` (todo el lugar), `medio` (personaje de cerca), `cara` (primer plano de la reacción), `pantalla` (solo la pantalla: títulos y cifras), `hombro` (cabeza gigante en primer plano mirando la pantalla, como en el video de referencia) |
+| `pantalla` | `{ "titulo": "...", "sub": "..." }` o `{ "valor": "253.866", "etiqueta": "copias" }` (contador animado). Textos cortos (≤ 5 palabras); sin "º" ni símbolos raros |
+| `pose` | neutral, brazos_arriba, celebrar, manos_cabeza, senalar, senalar_izq, senalar_arriba, saludar, pensar, leer, sostener, encoger, victoria, correr, sentado, llorar, jalar_pelo, cruzado, agacharse, defensa, mirar_lejos |
+| `expr` | neutral, feliz, sorpresa, shock, miedo, alerta, emocion, llora, enojo, pensativo, nervioso, enamorado, serio, triste, orgullo |
+| `otros` | personajes extra: `[{ "pose": "...", "expr": "...", "accesorio": ["moño", "coleta"] }]` |
+| `accesorio` | mochila (del protagonista, por defecto), gorra, lentes, audifonos, coleta, banda, moño |
+| `efecto` | alerta (marcas "!"), impacto (líneas radiales), ondas, sudor, brillos, confeti, corazones |
+| otros | `caminar` (px que avanza), `x`, `mira` (-1 a 1), `oscuridad` (0-1), `transicion` (corte por defecto, destello, barrido, fundido) |
+
+- `pose`/`expr` aceptan cambios dentro del plano: `[[0, "feliz"], [1.6, "shock"]]` (segundos desde el inicio del plano).
+- Reglas de montaje: el 1.er plano casi siempre `hombro` o `general` con la noticia en pantalla; alterna tomas
+  (no repitas la misma toma 2 veces seguidas); usa 3-4 escenarios distintos por video; las cifras van en
+  `toma: "pantalla"` con `valor`; el último plano es `sala` o `cuarto` en `general` con `saludar` y la pregunta en pantalla.
+- Copia la estructura de `otaku/videos/2026-11-28-tiburon-isekai/guion.json`.
+
+## 3 · Voz (ElevenLabs)
+- `python3 otaku/scripts/preparar.py texto otaku/videos/<slug>` crea `guion.txt` (y avisa si quedan < 115 palabras).
+- **Vía A, conector** (`mcp__ElevenLabs__*`, cárgalo con ToolSearch "elevenlabs speech"): `creative_generate_speech`
+  con `voice_id` y `model_id` de `otaku/config.json`, `generations_count: 1` y como `prompt` el texto EXACTO de
+  `guion.txt`. Lanza los 5 a la vez. Espera con `creative_get_flow_run_status`; **nunca** repitas la generación
+  para reintentar (cobra otra vez). Descarga cada `content_url` con `curl -sSf -o narracion.mp3 "<url>"`.
+- **Vía B, clave de API** (secreto de red para api.elevenlabs.io): `otaku/scripts/voz.sh otaku/videos/<slug>`.
+- Si ninguna funciona, NO inventes audio ni uses otra voz: deja guiones listos y dilo en el resumen.
+
+## 4 · Revisión y render
+- `otaku/scripts/producir.sh <slug> --prueba` (alinea, mezcla y hace `videos/<slug>/hoja.png`). Mira la hoja con Read:
+  texto cortado, objetos tapando caras, subtítulos encima de algo importante, planos vacíos. Si `alineacion.txt`
+  tiene "AVISO", revisa que `guion.txt` coincida con lo que dice el audio.
+- Cuando las 5 hojas estén bien: `otaku/scripts/producir_varios.sh <slug1> … <slug5>` en segundo plano
+  (≈ 15-25 min). Cada línea final debe decir `sospechosos: ninguno` y una duración ≥ 45 s.
+
+## 5 · Entrega
+- Añade cada video a `otaku/registro.md` (fecha, slug, titular, fuente principal).
+- Commit y push a la rama de la sesión (los MP4 de `otaku/videos/*/` sí se suben; `mezcla.wav`, `public/` y `stills/` no).
+- Envía cada MP4 con `SendUserFile` (status `proactive`, display `render`) con un pie de una línea con el titular.
+- Resumen final corto: los 5 titulares, rutas de los MP4, créditos de ElevenLabs gastados y restantes, y lo que no salió.

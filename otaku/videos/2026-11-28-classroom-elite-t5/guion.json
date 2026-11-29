@@ -1,0 +1,126 @@
+{
+ "titulo": "Classroom of the Elite: temporada 5 en 2027",
+ "acento": "#ffb020",
+ "claves": [
+  "quinta",
+  "2027,",
+  "mitad.",
+  "Lerche",
+  "dinero",
+  "sombras.",
+  "favorita"
+ ],
+ "planos": [
+  {
+   "texto": "Ayanokoji vuelve a mover sus piezas: Classroom of the Elite confirma su quinta temporada.",
+   "escenario": "cuarto",
+   "toma": "hombro",
+   "expr": "serio",
+   "pantalla": {
+    "titulo": "Classroom of the Elite",
+    "sub": "Temporada 5"
+   }
+  },
+  {
+   "texto": "El sitio oficial anunció que se estrenará en 2027, y ya presentó tráiler y póster.",
+   "escenario": "cuarto",
+   "toma": "general",
+   "pose": "celebrar",
+   "expr": "emocion",
+   "efecto": "alerta",
+   "pantalla": {
+    "titulo": "Temporada 5",
+    "sub": "Estreno en 2027"
+   }
+  },
+  {
+   "texto": "Su título completo es: Segundo año, segundo semestre, primera mitad.",
+   "escenario": "tienda",
+   "toma": "pantalla",
+   "pantalla": {
+    "titulo": "Segundo año, segundo semestre",
+    "sub": "Primera mitad"
+   }
+  },
+  {
+   "texto": "Sí, primera mitad: la temporada vendrá en dos partes, y la segunda todavía no tiene fecha.",
+   "escenario": "tienda",
+   "toma": "cara",
+   "pose": "jalar_pelo",
+   "expr": "shock",
+   "efecto": "impacto",
+   "transicion": "destello",
+   "pantalla": {
+    "titulo": "¿Solo la mitad?"
+   }
+  },
+  {
+   "texto": "Vuelve el estudio Lerche, y repite Noriyuki Nomata como director, el mismo de la cuarta temporada.",
+   "escenario": "estudio",
+   "toma": "general",
+   "pose": "senalar_arriba",
+   "expr": "feliz",
+   "pantalla": {
+    "titulo": "Lerche",
+    "sub": "Dirige Noriyuki Nomata"
+   }
+  },
+  {
+   "texto": "Por si no la conoces: en esta escuela las calificaciones valen dinero, y cada clase compite para no quedarse atrás.",
+   "escenario": "calle",
+   "toma": "general",
+   "pose": "encoger",
+   "expr": "sorpresa",
+   "otros": [
+    {
+     "pose": "sostener",
+     "expr": "orgullo",
+     "accesorio": [
+      "lentes"
+     ]
+    }
+   ],
+   "pantalla": {
+    "titulo": "Notas = dinero"
+   }
+  },
+  {
+   "texto": "Y Ayanokoji, el chico que finge ser del montón, mueve los hilos desde las sombras.",
+   "escenario": "cine",
+   "toma": "medio",
+   "pose": "cruzado",
+   "expr": "serio",
+   "oscuridad": 0.75,
+   "pantalla": {
+    "titulo": "Ayanokoji",
+    "sub": "Desde las sombras"
+   }
+  },
+  {
+   "texto": "Lo que falta saber es el mes exacto, cuántos episodios tendrá y cuándo llega la segunda mitad.",
+   "escenario": "sala",
+   "toma": "hombro",
+   "expr": "pensativo",
+   "pantalla": {
+    "titulo": "¿Mes? ¿Episodios?",
+    "sub": "2027"
+   }
+  },
+  {
+   "texto": "¿Cuál ha sido tu temporada favorita hasta ahora? Te leo en los comentarios.",
+   "escenario": "sala",
+   "toma": "general",
+   "pose": "saludar",
+   "expr": "feliz",
+   "otros": [
+    {
+     "pose": "pensar",
+     "expr": "pensativo"
+    }
+   ],
+   "pantalla": {
+    "titulo": "¿Tu temporada favorita?"
+   }
+  }
+ ]
+}

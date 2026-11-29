@@ -1,0 +1,119 @@
+{
+ "titulo": "Spy x Family arrasa en ventas con su tomo 18",
+ "acento": "#ff6b6b",
+ "claves": [
+  "arrasaron",
+  "Oricon.",
+  "segundo",
+  "cuatro",
+  "mitad",
+  "uno.",
+  "perfecto."
+ ],
+ "planos": [
+  {
+   "texto": "Anya y compañía arrasaron en Japón: el tomo dieciocho de Spy x Family aplastó a la competencia.",
+   "escenario": "tienda",
+   "toma": "general",
+   "pose": "celebrar",
+   "expr": "emocion",
+   "efecto": "alerta",
+   "pantalla": {
+    "titulo": "Spy x Family",
+    "sub": "Tomo 18"
+   }
+  },
+  {
+   "texto": "En su primera semana vendió unas doscientas cincuenta y cuatro mil copias, según el ranking de Oricon.",
+   "escenario": "tienda",
+   "toma": "pantalla",
+   "pantalla": {
+    "valor": "253.866",
+    "etiqueta": "copias en una semana"
+   }
+  },
+  {
+   "texto": "Y lo más loco: Dandadan sacó su tomo veintiséis el mismo día, y se quedó en segundo lugar.",
+   "escenario": "calle",
+   "toma": "general",
+   "pose": "victoria",
+   "expr": "orgullo",
+   "otros": [
+    {
+     "pose": "cruzado",
+     "expr": "enojo",
+     "accesorio": [
+      "coleta"
+     ]
+    }
+   ],
+   "pantalla": {
+    "titulo": "Spy x Family vs Dandadan",
+    "sub": "Mismo día"
+   }
+  },
+  {
+   "texto": "Dandadan vendió unas sesenta y tres mil copias, casi cuatro veces menos.",
+   "escenario": "calle",
+   "toma": "pantalla",
+   "pantalla": {
+    "valor": "63.028",
+    "etiqueta": "copias de Dandadan"
+   }
+  },
+  {
+   "texto": "De hecho, Spy x Family se llevó casi la mitad de todas las ventas del top diez de esa semana.",
+   "escenario": "cuarto",
+   "toma": "hombro",
+   "expr": "shock",
+   "efecto": "alerta",
+   "transicion": "destello",
+   "pantalla": {
+    "valor": "45.9%",
+    "etiqueta": "de todo el top 10"
+   }
+  },
+  {
+   "texto": "El conteo abarca del dos al ocho de noviembre, y el tomo debutó directo en el número uno.",
+   "escenario": "estudio",
+   "toma": "general",
+   "pose": "senalar_arriba",
+   "expr": "feliz",
+   "pantalla": {
+    "titulo": "No. 1",
+    "sub": "Del 2 al 8 de noviembre"
+   }
+  },
+  {
+   "texto": "Ni Loid, con todas sus misiones, habría planeado un debut tan perfecto.",
+   "escenario": "cuarto",
+   "toma": "medio",
+   "pose": "victoria",
+   "expr": "orgullo",
+   "efecto": "brillos",
+   "accesorio": [
+    "lentes",
+    "mochila"
+   ],
+   "pantalla": {
+    "titulo": "Misión cumplida"
+   }
+  },
+  {
+   "texto": "¿Eres más de Spy x Family o de Dandadan? Te leo en los comentarios.",
+   "escenario": "sala",
+   "toma": "general",
+   "pose": "saludar",
+   "expr": "feliz",
+   "otros": [
+    {
+     "pose": "pensar",
+     "expr": "pensativo"
+    }
+   ],
+   "pantalla": {
+    "titulo": "¿Spy x Family o Dandadan?"
+   }
+  }
+ ]
+}

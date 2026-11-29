@@ -1,0 +1,4 @@
+- https://gizmodo.com/fool-night-anime-trailer-netflix-shaft-sunrise-2000835733
+- https://screenrant.com/netflix-greatest-scifi-2026-fool-night/
+- https://ggwptech.com/anime-news/fool-night-the-first-sunrise-and-shaft-collaboration-drops-all-episodes-on-netflix-november-26
+- https://en.wikipedia.org/wiki/Fool_Night

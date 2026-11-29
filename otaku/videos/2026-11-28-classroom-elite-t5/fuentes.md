@@ -1,0 +1,3 @@
+- https://www.animenewsnetwork.com/news/2026-11-21/classroom-of-the-elite-anime-5th-season-reveals-full-title-visual-2027-debut/.244051
+- https://www.crunchyroll.com/news/latest/2026/11/22/classroom-of-the-elite-season-5-part-1-anime-2027-premiere-teaser-trailer-visual
+- https://finalweapon.net/2026/11/22/classroom-of-the-elite-5th-season-premieres-in-2027/

@@ -1,0 +1,4 @@
+- https://www.animenewsnetwork.com/news/2026-11-26/kuboken-killer-shark-in-another-world-manga-gets-tv-anime/.244231
+- https://animecorner.me/killer-shark-in-another-world-anime-adaptation-announced/
+- https://savepointmag.com/2026/11/27/killer-shark-in-another-world-tv-anime-studio-lings/
+- https://en.wikipedia.org/wiki/Killer_Shark_in_Another_World

@@ -1,0 +1,5 @@
+- https://www.animenewsnetwork.com/news/2026-11-25/precure-franchise-announces-funtasic-precure-anime/.244204
+- https://www.crunchyroll.com/news/latest/2026/11/26/precure-24th-anime-series-funtasic-precure-toei-animation
+- https://www.toy-people.com/en/?p=117041
+- https://us.oricon-group.com/news/9543/
+- https://animetv-jp.net/precure-reveals-title-of-its-24th-anime-series-funtasic-precure/

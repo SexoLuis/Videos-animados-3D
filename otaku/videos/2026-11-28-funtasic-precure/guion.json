@@ -1,0 +1,131 @@
+{
+ "titulo": "FUNtasic Precure!, la serie 24 de Precure",
+ "acento": "#ff5fb8",
+ "claves": [
+  "Precure",
+  "fiesta.",
+  "veinticuatro",
+  "2027",
+  "confeti",
+  "misterio",
+  "enero."
+ ],
+ "planos": [
+  {
+   "texto": "¡Precure ya tiene nueva serie! Y su nombre suena a pura fiesta.",
+   "escenario": "evento",
+   "toma": "hombro",
+   "expr": "emocion",
+   "efecto": "brillos",
+   "pantalla": {
+    "titulo": "FUNtasic Precure!",
+    "sub": "Serie número 24"
+   }
+  },
+  {
+   "texto": "Toei Animation anunció FUNtasic Precure, la serie número veinticuatro de la franquicia de chicas mágicas.",
+   "escenario": "cuarto",
+   "toma": "general",
+   "pose": "celebrar",
+   "expr": "emocion",
+   "efecto": "alerta",
+   "pantalla": {
+    "titulo": "Toei Animation",
+    "sub": "Nueva serie de Precure"
+   }
+  },
+  {
+   "texto": "Sí, leíste bien: veinticuatro series distintas, una tras otra, desde que Precure nació en 2004.",
+   "escenario": "cuarto",
+   "toma": "pantalla",
+   "pantalla": {
+    "valor": "24",
+    "etiqueta": "series de Precure"
+   }
+  },
+  {
+   "texto": "La nueva entrega se estrenará en Japón en 2027.",
+   "escenario": "sala",
+   "toma": "general",
+   "pose": "senalar_arriba",
+   "expr": "feliz",
+   "pantalla": {
+    "titulo": "2027",
+    "sub": "Estreno en Japón"
+   }
+  },
+  {
+   "texto": "Su lema invita a brillar con las sonrisas de todos y te da la bienvenida a una fiesta FUNtasic.",
+   "escenario": "evento",
+   "toma": "general",
+   "pose": "celebrar",
+   "expr": "emocion",
+   "efecto": "confeti",
+   "otros": [
+    {
+     "pose": "brazos_arriba",
+     "expr": "feliz",
+     "accesorio": [
+      "moño",
+      "coleta"
+     ]
+    }
+   ],
+   "pantalla": {
+    "titulo": "¡Bienvenidos a la fiesta!"
+   }
+  },
+  {
+   "texto": "Hasta el logo lo deja claro: tiene lanzadores de confeti y guirnaldas, como una fiesta de cumpleaños.",
+   "escenario": "evento",
+   "toma": "pantalla",
+   "efecto": "confeti",
+   "pantalla": {
+    "titulo": "Confeti y guirnaldas",
+    "sub": "Así es el logo"
+   }
+  },
+  {
+   "texto": "Lo que todavía es un misterio son las nuevas guerreras, su historia y quién les dará voz.",
+   "escenario": "cuarto",
+   "toma": "cara",
+   "pose": "pensar",
+   "expr": "pensativo",
+   "pantalla": {
+    "titulo": "???"
+   }
+  },
+  {
+   "texto": "Si se repite lo de otros años, esos detalles podrían llegar a inicios de enero.",
+   "escenario": "estudio",
+   "toma": "general",
+   "pose": "pensar",
+   "expr": "nervioso",
+   "efecto": "sudor",
+   "pantalla": {
+    "titulo": "¿Enero?",
+    "sub": "Personajes y voces"
+   }
+  },
+  {
+   "texto": "¿Sigues viendo Precure o te quedaste en las primeras? Cuéntame en los comentarios.",
+   "escenario": "sala",
+   "toma": "general",
+   "pose": "saludar",
+   "expr": "feliz",
+   "otros": [
+    {
+     "pose": "pensar",
+     "expr": "pensativo",
+     "accesorio": [
+      "moño",
+      "coleta"
+     ]
+    }
+   ],
+   "pantalla": {
+    "titulo": "¿Sigues viendo Precure?"
+   }
+  }
+ ]
+}

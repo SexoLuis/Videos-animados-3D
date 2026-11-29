@@ -1,0 +1,133 @@
+{
+ "titulo": "Fool Night: el anime de Netflix donde la gente se vuelve planta",
+ "acento": "#8fe05a",
+ "claves": [
+  "plantas",
+  "doce",
+  "Sunrise,",
+  "Shaft,",
+  "sol",
+  "oxígeno",
+  "Transfloración:",
+  "asesino"
+ ],
+ "planos": [
+  {
+   "texto": "Netflix acaba de estrenar un anime donde las personas se convierten en plantas para que el mundo pueda respirar.",
+   "escenario": "sala",
+   "toma": "hombro",
+   "expr": "shock",
+   "efecto": "alerta",
+   "pantalla": {
+    "titulo": "Fool Night",
+    "sub": "Ya en Netflix"
+   }
+  },
+  {
+   "texto": "Se llama Fool Night, y llegó completo: sus doce episodios están disponibles desde el veintiséis de noviembre.",
+   "escenario": "sala",
+   "toma": "general",
+   "pose": "senalar_arriba",
+   "expr": "emocion",
+   "pantalla": {
+    "titulo": "12 episodios",
+    "sub": "Desde el 26 de noviembre"
+   }
+  },
+  {
+   "texto": "Es la primera colaboración entre dos estudios enormes: Sunrise, el de Gundam, y Shaft, el de Monogatari y Madoka.",
+   "escenario": "estudio",
+   "toma": "general",
+   "pose": "saludar",
+   "expr": "feliz",
+   "otros": [
+    {
+     "pose": "saludar",
+     "expr": "feliz",
+     "accesorio": [
+      "gorra"
+     ]
+    }
+   ],
+   "pantalla": {
+    "titulo": "Sunrise × Shaft",
+    "sub": "Primera colaboración"
+   }
+  },
+  {
+   "texto": "La historia ocurre en un futuro donde unas nubes gruesas tapan el sol desde hace un siglo.",
+   "escenario": "calle",
+   "toma": "general",
+   "pose": "mirar_lejos",
+   "expr": "triste",
+   "oscuridad": 0.7,
+   "pantalla": {
+    "titulo": "Sin sol",
+    "sub": "Desde hace un siglo"
+   }
+  },
+  {
+   "texto": "Sin luz, las plantas murieron y el oxígeno empezó a escasear.",
+   "escenario": "calle",
+   "toma": "cara",
+   "pose": "manos_cabeza",
+   "expr": "miedo",
+   "efecto": "sudor",
+   "pantalla": {
+    "titulo": "Oxígeno: bajo"
+   }
+  },
+  {
+   "texto": "La solución es una tecnología llamada Transfloración: a personas a punto de morir les implantan semillas y se vuelven plantas.",
+   "escenario": "cine",
+   "toma": "hombro",
+   "expr": "shock",
+   "efecto": "impacto",
+   "transicion": "destello",
+   "pantalla": {
+    "titulo": "Transfloración",
+    "sub": "Personas convertidas en plantas"
+   }
+  },
+  {
+   "texto": "El protagonista, Toshiro Kamiya, es un joven pobre que termina pasando por ese proceso.",
+   "escenario": "cuarto",
+   "toma": "general",
+   "pose": "encoger",
+   "expr": "triste",
+   "pantalla": {
+    "titulo": "Toshiro Kamiya",
+    "sub": "El protagonista"
+   }
+  },
+  {
+   "texto": "Y, por si fuera poco, en medio de todo hay un asesino en serie suelto.",
+   "escenario": "cine",
+   "toma": "medio",
+   "pose": "defensa",
+   "expr": "miedo",
+   "oscuridad": 0.75,
+   "efecto": "alerta",
+   "pantalla": {
+    "titulo": "Asesino en serie",
+    "sub": "Suelto"
+   }
+  },
+  {
+   "texto": "¿Ya la viste o la agregas a tu lista? Cuéntame en los comentarios.",
+   "escenario": "sala",
+   "toma": "general",
+   "pose": "saludar",
+   "expr": "feliz",
+   "otros": [
+    {
+     "pose": "pensar",
+     "expr": "pensativo"
+    }
+   ],
+   "pantalla": {
+    "titulo": "¿Ya la viste?"
+   }
+  }
+ ]
+}

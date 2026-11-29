@@ -1,0 +1,3 @@
+- https://us.oricon-group.com/news/9495/
+- https://otakukart.com/spy-x-family-volume-18-sells-253866-copies-in-debut-week-outselling-dandadan-volume-26-by-nearly-4-times/
+- https://fandomwire.com/spy-x-family-overtakes-dandadan-japan-no-1-manga/
