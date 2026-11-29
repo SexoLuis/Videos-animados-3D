@@ -8,3 +8,5 @@ proyectos/*/.work/
 proyectos/*/stills/
 proyectos/*/*.sheet.jpg
 respaldo/
+proyectos/*/stills_*/
+proyectos/*/h[0-9].jpg
