@@ -23,6 +23,6 @@ export const partir = (t: string, max: number) => {
   const out: string[] = []; let cur = '';
   for (const w of (t || '').split(/\s+/)) { if ((cur + ' ' + w).trim().length > max && cur) { out.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); }
   if (cur) out.push(cur);
-  return out.slice(0, 3);
+  return out.slice(0, 4);
 };
 
