@@ -21,8 +21,9 @@ if [ "${2:-}" = "--prueba" ]; then
   ffmpeg -v error -y -pattern_type glob -i "$OUT/f*.png" -vf "scale=270:-1,tile=8x2:padding=4" -frames:v 1 "../$D/hoja.png"
   echo "Hoja de contacto: $D/hoja.png ($TOTAL s)"; exit 0
 fi
+# una sola pestaña por proceso: con varias, Chromium pierde capas del SVG en algunos fotogramas
 npx remotion render src/index.ts Video "../$D/$SLUG.mp4" --props="{\"slug\":\"$SLUG\"}" \
-  --browser-executable=/usr/bin/google-chrome --concurrency=${CONC:-2} --crf=20 --gl=swangle --log=error 2>&1 | grep -iv memory || true
+  --browser-executable=/usr/bin/google-chrome --concurrency=${CONC:-1} --crf=20 --gl=swangle --log=error 2>&1 | grep -iv memory || true
 cd ..
 # recomprime (el grano hace pesado el archivo): ~5 MB por cada 10 s, sin pérdida visible en el celular
 ffmpeg -v error -y -i "$D/$SLUG.mp4" -c:v libx264 -crf 27 -preset slow -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart "$D/$SLUG.tmp.mp4" && mv "$D/$SLUG.tmp.mp4" "$D/$SLUG.mp4"
