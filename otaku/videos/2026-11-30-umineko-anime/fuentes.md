@@ -1,0 +1,4 @@
+- https://www.animenewsnetwork.com/news/2026-11-29/umineko-when-they-cry-visual-novel-gets-new-anime/.244297
+- https://finalweapon.net/2026/11/29/umineko-when-they-cry-visual-novel-to-get-new-anime-adaptation/
+- https://animenagi.com/new-umineko-when-they-cry-anime-announced-07th-expansion/
+- https://en.wikipedia.org/wiki/Umineko_When_They_Cry

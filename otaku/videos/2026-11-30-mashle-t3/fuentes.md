@@ -1,0 +1,4 @@
+- https://www.crunchyroll.com/news/latest/2026/11/30/mashle-magic-and-muscles-season-3-anime-levis-rosequartz-character-trailer-visual
+- https://www.crunchyroll.com/news/latest/2026/11/11/mashle-magic-and-muscles-season-3-anime-release-date-trailer-key-visual-cast
+- https://animecorner.me/mashle-season-3-reveals-first-main-trailer-and-new-key-visual-january-9-premiere/
+- https://en.wikipedia.org/wiki/Mashle

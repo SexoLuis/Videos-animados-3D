@@ -73,14 +73,15 @@ Si la noticia habla de One Piece, se tiene que ver One Piece. Declara en `guion.
 "imagenes": [
   {"id": "portada", "anilist": "One Piece", "tipo": "ANIME"},                      // portada oficial
   {"id": "banner",  "anilist": "One Piece", "tipo": "ANIME", "campo": "banner"},   // banner horizontal
-  {"id": "luffy",   "anilist": "One Piece", "tipo": "ANIME", "personaje": 0},      // personaje n.º 0, 1, 2…
+  {"id": "luffy",   "anilist": "One Piece", "tipo": "ANIME", "personaje": "Luffy"},  // personaje POR NOMBRE
   {"id": "manga",   "anilist": "One Piece", "tipo": "MANGA"},                      // portada del manga
   {"id": "poster",  "wiki": "One_Piece_Film:_Red", "idioma": "en"}                 // imagen principal de Wikipedia
 ]
 ```
 - `producir.sh` las descarga solo (`otaku/scripts/imagenes.py`) a `video/public/imagenes/<slug>/`. Revisa la salida:
   si una dice AVISO, quítala o busca con otro nombre (el título en romaji suele funcionar mejor: "Isekai Kuimetsu no Same").
-- Mira las imágenes descargadas con Read antes de usarlas: que sean de la serie correcta.
+- Mira las imágenes descargadas con Read antes de usarlas: que sean de la serie y del personaje correctos
+  (la salida de imagenes.py dice el nombre de cada personaje descargado). Pide los personajes siempre por nombre.
 - Cada video lleva **al menos 3 planos con imagen real** (toma `imagen` o `pantalla` con `imagen`) y nunca dos
   planos seguidos con la misma imagen.
 

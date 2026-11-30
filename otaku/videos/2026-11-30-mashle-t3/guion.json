@@ -1,0 +1,174 @@
+{
+ "titulo": "Mashle tendrá temporada 3 en enero",
+ "acento": "#f0b400",
+ "protagonista": [
+  "puntas",
+  "gorra"
+ ],
+ "reparto": [
+  [
+   "coleta"
+  ]
+ ],
+ "tono": -20,
+ "claves": [
+  "músculo,",
+  "enero.",
+  "2027",
+  "Rosequartz.",
+  "Suzuki.",
+  "examen",
+  "crema.",
+  "Furuzumi.",
+  "episodios",
+  "comentarios."
+ ],
+ "imagenes": [
+  {
+   "id": "portada",
+   "anilist": "Mashle",
+   "tipo": "ANIME"
+  },
+  {
+   "id": "banner",
+   "anilist": "Mashle",
+   "tipo": "ANIME",
+   "campo": "banner"
+  },
+  {
+   "id": "mash",
+   "anilist": "Mashle",
+   "tipo": "ANIME",
+   "personaje": "Mash"
+  },
+  {
+   "id": "finn",
+   "anilist": "Mashle",
+   "tipo": "ANIME",
+   "personaje": "Finn"
+  },
+  {
+   "id": "lance",
+   "anilist": "Mashle",
+   "tipo": "ANIME",
+   "personaje": "Lance"
+  },
+  {
+   "id": "manga",
+   "anilist": "Mashle",
+   "tipo": "MANGA"
+  }
+ ],
+ "planos": [
+  {
+   "texto": "Mash, el chico que resuelve todo a puro músculo, regresa: Mashle tendrá temporada tres en enero.",
+   "escenario": "salon",
+   "toma": "cara",
+   "expr": [
+    [
+     0,
+     "sorpresa"
+    ],
+    [
+     1.0,
+     "shock"
+    ]
+   ],
+   "efecto": "impacto",
+   "transicion": "destello",
+   "pantalla": {
+    "imagen": "portada"
+   }
+  },
+  {
+   "texto": "La nueva temporada se estrena el nueve de enero de 2027 en Japón, y llegará por Crunchyroll.",
+   "escenario": "calle",
+   "toma": "general",
+   "pose": "celebrar",
+   "expr": "emocion",
+   "efecto": "alerta",
+   "pantalla": {
+    "titulo": "9 de enero de 2027",
+    "sub": "Temporada 3"
+   }
+  },
+  {
+   "texto": "Y hoy mismo presentaron el tráiler de un nuevo personaje: Lévis Rosequartz.",
+   "escenario": "ramen",
+   "toma": "pantalla",
+   "pantalla": {
+    "titulo": "Lévis Rosequartz",
+    "sub": "Nuevo personaje"
+   }
+  },
+  {
+   "texto": "Le dará voz Ryota Suzuki.",
+   "escenario": "ramen",
+   "toma": "medio",
+   "pose": "senalar_arriba",
+   "expr": "sorpresa",
+   "pantalla": {
+    "titulo": "Voz: Ryota Suzuki"
+   }
+  },
+  {
+   "texto": "Esta temporada adapta el arco del examen final de los Visionarios Divinos, donde Mash pelea por ese título contra los magos más fuertes de la escuela.",
+   "toma": "imagen",
+   "imagen": [
+    "mash",
+    "finn",
+    "lance"
+   ],
+   "estilo": "collage",
+   "titulo": "El examen final",
+   "expr": "emocion"
+  },
+  {
+   "texto": "Por si no lo conoces: en un mundo donde todos usan magia, Mash no tiene ni una gota, así que lo resuelve todo con fuerza bruta... y con sus amados pastelitos de crema.",
+   "toma": "imagen",
+   "imagen": "mash",
+   "estilo": "tarjeta",
+   "titulo": "Cero magia, puro músculo",
+   "pose": "victoria",
+   "expr": "orgullo"
+  },
+  {
+   "texto": "Ojo, hay un cambio: el diseño de personajes ahora lo hace Chiaki Furuzumi.",
+   "escenario": "estudio",
+   "toma": "general",
+   "pose": "senalar_arriba",
+   "expr": "feliz",
+   "pantalla": {
+    "titulo": "Chiaki Furuzumi",
+    "sub": "Nuevo diseño de personajes"
+   }
+  },
+  {
+   "texto": "¿Cuántos episodios tendrá? Todavía no se sabe.",
+   "escenario": "tren",
+   "toma": "hombro",
+   "expr": "pensativo",
+   "pantalla": {
+    "titulo": "¿Episodios?",
+    "sub": "Sin confirmar"
+   }
+  },
+  {
+   "texto": "¿Y tú, con qué escena de Mash te ríes más? Cuéntame en los comentarios.",
+   "escenario": "azotea",
+   "toma": "general",
+   "pose": "saludar",
+   "expr": "feliz",
+   "otros": [
+    {
+     "pose": "celebrar",
+     "expr": "emocion"
+    }
+   ],
+   "pantalla": {
+    "imagen": "banner",
+    "titulo": "¿Tu escena favorita?"
+   }
+  }
+ ]
+}

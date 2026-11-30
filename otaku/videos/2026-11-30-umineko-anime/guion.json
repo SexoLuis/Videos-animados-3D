@@ -1,0 +1,160 @@
+{
+ "titulo": "Umineko tendrá un nuevo anime 17 años después",
+ "acento": "#d8324a",
+ "protagonista": [
+  "flequillo",
+  "bufanda"
+ ],
+ "reparto": [
+  [
+   "melena",
+   "moño"
+  ]
+ ],
+ "tono": 25,
+ "claves": [
+  "¡Umineko",
+  "Diecisiete",
+  "Higurashi,",
+  "adelanto",
+  "veintiséis",
+  "respuestas",
+  "bruja.",
+  "magia,",
+  "principio."
+ ],
+ "imagenes": [
+  {
+   "id": "portada",
+   "anilist": "Umineko no Naku Koro ni",
+   "tipo": "ANIME"
+  },
+  {
+   "id": "banner",
+   "anilist": "Umineko no Naku Koro ni",
+   "tipo": "ANIME",
+   "campo": "banner"
+  },
+  {
+   "id": "battler",
+   "anilist": "Umineko no Naku Koro ni",
+   "tipo": "ANIME",
+   "personaje": "Battler"
+  },
+  {
+   "id": "beatrice",
+   "anilist": "Umineko no Naku Koro ni",
+   "tipo": "ANIME",
+   "personaje": "Beatrice"
+  }
+ ],
+ "planos": [
+  {
+   "texto": "¡Umineko vuelve! Diecisiete años después de su primer anime, la novela visual de misterio tendrá una nueva adaptación.",
+   "toma": "imagen",
+   "imagen": "portada",
+   "estilo": "panel",
+   "titulo": "¡Umineko vuelve!",
+   "expr": "emocion"
+  },
+  {
+   "texto": "Lo anunciaron sus creadores, los mismos de Higurashi, durante el evento El cumpleaños de la Bruja Dorada.",
+   "escenario": "evento",
+   "toma": "general",
+   "pose": "celebrar",
+   "expr": "emocion",
+   "efecto": "confeti",
+   "otros": [
+    {
+     "pose": "brazos_arriba",
+     "expr": "feliz"
+    }
+   ],
+   "pantalla": {
+    "titulo": "La Bruja Dorada",
+    "sub": "Evento de cumpleaños"
+   }
+  },
+  {
+   "texto": "Por ahora solo mostraron un adelanto muy corto, sin escenas del anime todavía.",
+   "escenario": "evento",
+   "toma": "pantalla",
+   "efecto": "ondas",
+   "pantalla": {
+    "titulo": "Nuevo anime",
+    "sub": "Solo un adelanto"
+   }
+  },
+  {
+   "texto": "¿Y por qué emociona tanto? Porque el anime de 2009 hizo veintiséis episodios y solo adaptó los primeros cuatro arcos, los de las preguntas.",
+   "escenario": "cine",
+   "toma": "hombro",
+   "expr": "pensativo",
+   "pantalla": {
+    "imagen": "banner",
+    "titulo": "2009 · 26 episodios"
+   }
+  },
+  {
+   "texto": "Las respuestas al misterio se quedaron sin animar, y los fans llevan años esperándolas.",
+   "toma": "imagen",
+   "imagen": [
+    "battler",
+    "beatrice"
+   ],
+   "estilo": "collage",
+   "titulo": "Sin respuestas animadas",
+   "expr": "triste"
+  },
+  {
+   "texto": "La historia sigue a una familia rica reunida en una isla, donde empiezan asesinatos imposibles que parecen obra de una bruja.",
+   "escenario": "azotea",
+   "toma": "general",
+   "hora": "tarde",
+   "pose": "mirar_lejos",
+   "expr": "nervioso",
+   "efecto": "sudor",
+   "pantalla": {
+    "imagen": "portada",
+    "titulo": "Una isla, una bruja"
+   }
+  },
+  {
+   "texto": "Battler, el protagonista, se niega a creer en la magia, e intenta demostrar que todo lo hizo un humano.",
+   "toma": "imagen",
+   "imagen": "battler",
+   "estilo": "tarjeta",
+   "titulo": "Battler no cree en brujas",
+   "pose": "senalar_arriba",
+   "expr": "serio"
+  },
+  {
+   "texto": "Lo que todavía no se sabe es el estudio, el reparto, la fecha y si contará la historia desde el principio.",
+   "escenario": "tienda",
+   "toma": "general",
+   "pose": "pensar",
+   "expr": "pensativo",
+   "pantalla": {
+    "titulo": "¿Estudio? ¿Fecha?",
+    "sub": "Sin confirmar"
+   }
+  },
+  {
+   "texto": "¿Tú la verías desde cero o directo a las respuestas? Te leo en los comentarios.",
+   "escenario": "sala",
+   "toma": "general",
+   "pose": "saludar",
+   "expr": "feliz",
+   "otros": [
+    {
+     "pose": "pensar",
+     "expr": "pensativo"
+    }
+   ],
+   "pantalla": {
+    "imagen": "beatrice",
+    "titulo": "¿Desde cero o respuestas?"
+   }
+  }
+ ]
+}
