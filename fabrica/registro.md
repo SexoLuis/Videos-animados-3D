@@ -7,3 +7,6 @@
 | 2026-11-30 | 2026-11-30-inmunidad-a-saltos | ¿Tu sistema inmune envejece poco a poco? | no: da dos saltos, a los 40 y después de los 60 | Don Chema |
 | 2026-11-30 | 2026-11-30-discos-en-tension | ¿Tus discos de la columna están tensos aunque no hagas nada? | fibras de colágeno como resortes ya apretados | El Godín |
 | 2026-11-30 | 2026-11-30-fuera-del-cuerpo | ¿Sentiste que flotabas fuera de tu cuerpo al dormirte? | ocurre en la zona gris entre despierto y dormido | Vale |
+| 2026-11-30 | 2026-11-30-cerebro-se-lava | ¿Tu cerebro se lava mientras duermes? | olas de limpieza del cerebro | Don Chema |
+| 2026-11-30 | 2026-11-30-huesos-brincar | ¿Caminar fortalece tus huesos? | saltar y girar vs caminar | Vale |
+| 2026-11-30 | 2026-11-30-energeticas-corazon | ¿Qué le hacen las bebidas energéticas a tu corazón? | reportes a la FDA | El Godín |
