@@ -137,8 +137,8 @@ export const Subtitulos: React.FC<{ palabras: Palabra[]; claves: string[]; estil
     if (clave) n++;
     const base: React.CSSProperties = { display: 'inline-block', margin: '0 8px', fontFamily: 'Poppins, sans-serif', fontWeight: 800, letterSpacing: 0.5, position: 'relative' };
     if (estilo === 'contorno') {
-      return <span key={i} style={{ ...base, fontSize: 68, color: clave && dicha ? '#ffe08a' : '#fff', opacity: dicha ? 1 : 0.55, textShadow: contorno, margin: '0 14px',
-        transform: `scale(${esActiva ? 1.1 : 1})` }}>{p.w.toUpperCase()}</span>;
+      return <span key={i} style={{ ...base, fontSize: 68, color: clave && dicha ? '#ffe08a' : '#fff', opacity: dicha ? 1 : 0.55, textShadow: contorno, margin: `0 ${esActiva ? 22 : 13}px`,
+        transform: `scale(${esActiva ? 1.07 : 1})` }}>{p.w.toUpperCase()}</span>;
     }
     if (estilo === 'capsula') {
       return (

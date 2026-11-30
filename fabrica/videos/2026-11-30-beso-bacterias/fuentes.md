@@ -1,0 +1,2 @@
+- Kort et al. 2014, Microbiome: ~80 millones de bacterias por beso íntimo de 10 s (estimación); 21 parejas; bebida probiótica como marcador; parejas que se besan 9+ veces al día comparten microbiota de saliva: https://pubmed.ncbi.nlm.nih.gov/25408893/ · https://link.springer.com/article/10.1186/2049-2618-2-41
+- Nota de prensa y cobertura (ScienceDaily, NPR): https://www.sciencedaily.com/releases/2014/11/141116211033.htm · https://www.npr.org/sections/health-shots/2014/11/17/364054843/whats-in-his-kiss-80-million-bacteria

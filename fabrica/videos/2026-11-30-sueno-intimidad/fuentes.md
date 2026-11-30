@@ -1,0 +1,3 @@
+- La prolactina sube mucho y se mantiene más de 1 h tras el orgasmo, en hombres y mujeres; se propone como control del deseo (PubMed, 2002): https://pubmed.ncbi.nlm.nih.gov/11835982/
+- Aumento de prolactina tras la relación sexual como marcador de saciedad (PubMed, 2006): https://pubmed.ncbi.nlm.nih.gov/16095799/
+- Nadie ha confirmado la causa exacta del sueño posterior; prolactina, oxitocina y vasopresina como candidatas (Live Science): https://www.livescience.com/32445-why-do-guys-get-sleepy-after-sex.html

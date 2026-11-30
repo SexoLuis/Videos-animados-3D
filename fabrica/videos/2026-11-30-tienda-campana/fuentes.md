@@ -1,0 +1,4 @@
+- Erecciones durante el sueño REM, fenómeno fisiológico en todos los hombres sanos a cualquier edad; mecanismos neurales (PubMed): https://pubmed.ncbi.nlm.nih.gov/14984691/
+- De 3 a 5 episodios por noche, normalmente en REM (Wikipedia, con referencias): https://en.wikipedia.org/wiki/Nocturnal_penile_tumescence
+- Flujo sanguíneo durante las erecciones del sueño (PubMed, 1987): https://pubmed.ncbi.nlm.nih.gov/3599208/
+- Explicación médica de la "erección matutina" (Cleveland Clinic): https://health.clevelandclinic.org/morning-wood

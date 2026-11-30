@@ -1,0 +1,3 @@
+- Deseo ligado al estradiol (positivo) y a la progesterona (negativo) a lo largo del ciclo (Roney 2015 / PubMed 23601091): https://pubmed.ncbi.nlm.nih.gov/23601091/ · https://labs.psych.ucsb.edu/roney/james/Roney-2015.pdf
+- Estudio de diario con ~1.000 mujeres: más deseo antes de la ovulación; sin cambios en usuarias de anticonceptivos hormonales (Max Planck): https://www.mpib-berlin.mpg.de/192801/pm-2018-august-2
+- Revisión: la evidencia de un pico exacto en la ovulación es mixta (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC4720522

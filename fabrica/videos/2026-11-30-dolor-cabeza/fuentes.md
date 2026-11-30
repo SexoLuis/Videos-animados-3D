@@ -1,0 +1,2 @@
+- Hambach et al. 2013, Cephalalgia: de los pacientes con migraña con experiencia durante un ataque, 60 % mejoró y 33 % empeoró; algunos hombres lo usaban como herramienta terapéutica: https://sage.cnpereading.com/doi/10.1177/0333102413476374 · https://cris-portal.uni-muenster.de/portal/en/publication/21137502
+- Cobertura y la hipótesis de las endorfinas (Live Science): https://www.livescience.com/27642-sex-relieves-migraine-pain.html

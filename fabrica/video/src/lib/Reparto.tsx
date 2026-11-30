@@ -20,7 +20,7 @@ export interface Rasgos {
   cara?: [number, number]; // radios de la cara
 }
 
-export const REPARTO: Record<'doctora' | 'abuelo' | 'deportista' | 'nino' | 'abuela' | 'oficinista', Rasgos> = {
+export const REPARTO: Record<'doctora' | 'abuelo' | 'deportista' | 'nino' | 'abuela' | 'oficinista' | 'pareja', Rasgos> = {
   doctora: { nombre: 'Dra. Lupe', piel: '#a8673f', pielS: '#8a5030', cachete: '#d0606a', peinado: 'afro', pelo: '#2a1a14', peloBrillo: '#4a3226',
     lentes: true, pestañas: true, labios: '#b8404a', ropa: 'bata', color: '#f4f6f8', colorS: '#d4dae2', color2: '#3fb8a8', manga: 'larga' },
   abuelo: { nombre: 'Don Chema', piel: '#f0c8a0', pielS: '#d8a47c', cachete: '#f08a80', peinado: 'calvo', pelo: '#eeeeee', peloBrillo: '#ffffff',
@@ -31,6 +31,8 @@ export const REPARTO: Record<'doctora' | 'abuelo' | 'deportista' | 'nino' | 'abu
     pecas: true, ropa: 'playera', color: '#ffc83d', colorS: '#e0a820', manga: 'corta', accesorio: '#3f7fe0', cara: [158, 160] },
   abuela: { nombre: 'Doña Rosa', piel: '#c8885a', pielS: '#aa6c42', cachete: '#e0707a', peinado: 'chongo', pelo: '#b8b8c0', peloBrillo: '#dcdce4',
     arrugas: true, labios: '#e05a8a', pestañas: true, ropa: 'mandil', color: '#9a5ab8', colorS: '#7a4098', color2: '#f4ecd8', manga: 'larga' },
+  pareja: { nombre: 'Sofi', piel: '#c8885a', pielS: '#aa6c42', cachete: '#e0707a', peinado: 'coleta', pelo: '#1d1416', peloBrillo: '#3e2c30',
+    pestañas: true, labios: '#c0506a', ropa: 'playera', color: '#8a7ae0', colorS: '#6a5ac0', manga: 'corta', accesorio: '#f59ac0' },
   oficinista: { nombre: 'El Godín', piel: '#f1b38a', pielS: '#dc9670', cachete: '#f0857f', peinado: 'raya', pelo: '#3a2a1e', peloBrillo: '#5a4434',
     ropa: 'camisa', color: '#cfe4f8', colorS: '#a8c4e0', color2: '#d0404a', manga: 'larga' },
 };

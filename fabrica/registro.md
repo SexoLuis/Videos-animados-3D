@@ -12,3 +12,8 @@
 | 2026-11-30 | 2026-11-30-huesos-brincar | ¿Caminar fortalece tus huesos? | saltar y girar vs caminar | Vale |
 | 2026-11-30 | 2026-11-30-energeticas-corazon | ¿Qué le hacen las bebidas energéticas a tu corazón? | reportes a la FDA | El Godín |
 | 2026-11-30 | 2026-11-30-aliento-manana | ¿Por qué nos huele la boca en la mañana si nos lavamos los dientes? (pedido del usuario) | «Ese aliento mañanero lo fabrican bacterias en tu lengua.» | el barbudo (con Sofi y la Dra. Lupe) |
+| 2026-11-30 | 2026-11-30-sueno-intimidad | ¿Por qué da sueño después de la intimidad? (pedido, 35 s) | «Después de la intimidad, tu cerebro suelta su propio somnífero.» | el barbudo y Sofi |
+| 2026-11-30 | 2026-11-30-tienda-campana | La «tienda de campaña» de la mañana (pedido, 35 s) | «La "tienda de campaña" de la mañana no viene de un sueño picante.» | El Godín y Vale |
+| 2026-11-30 | 2026-11-30-deseo-calendario | Tu deseo tiene calendario (pedido, 35 s) | «Tu deseo tiene calendario, y lo marcan tus hormonas.» | Vale |
+| 2026-11-30 | 2026-11-30-dolor-cabeza | «Hoy no, me duele la cabeza»… (pedido, 35 s) | «"Hoy no, me duele la cabeza"... podría ser justo al revés.» | Doña Rosa y Don Chema |
+| 2026-11-30 | 2026-11-30-beso-bacterias | Un beso de 10 s pasa 80 millones de bacterias (pedido, 35 s) | «Un beso de diez segundos pasa ochenta millones de bacterias.» | El Godín y Vale |

@@ -20,7 +20,7 @@ v = np.frombuffer(raw, dtype=np.float32).astype(np.float64)
 V = np.zeros(N); V[:min(N, len(v))] = v[:N]
 
 def env(n, a, r):
-    e = np.ones(n); A = int(a * SR); R = int(r * SR)
+    e = np.ones(n); A = min(n, int(a * SR)); R = min(n - A, int(r * SR))  # nunca más largo que el sonido
     if A: e[:A] = np.linspace(0, 1, A)
     if R: e[-R:] *= np.linspace(1, 0, R)
     return e

@@ -11,8 +11,13 @@ más la skill `marca-de-agua-cortoycurioso`). Lee las dos skills antes de empeza
 
 El video de referencia (plantilla a imitar) es `fabrica/video/src/videos/2026-11-28-sueno-despues-de-comer/Video.tsx`.
 La biblioteca está en `fabrica/video/src/lib/`: `base.tsx` (cámara, fondos, subtítulos, marca, plantilla `Video`),
-`Barbudo.tsx` (el barbudo y sus expresiones), `Cuerpo.tsx` (cerebro operador, estómago, corazón, pulmones,
-intestino, mensajeros, rayos, ojitos) y `Escenarios.tsx` (comedor, recámara, sala de control, ventana, reloj, platos).
+`Barbudo.tsx` (el barbudo y sus expresiones), `Reparto.tsx` (el resto del reparto), `Cuerpo.tsx` (cerebro operador,
+estómago, corazón, pulmones, intestino, mensajeros, rayos, ojitos), `Escenarios.tsx` (comedor, recámara, sala de
+control, ventana, reloj, platos) y `Utileria.tsx` (Bacteria, Gas, Hormona con accesorios —gorro, corona, capa, casco,
+lentes, moño—, Corazon/Corazones, Cifra para números grandes, BurbujaSueno, Cobija y CamaPareja).
+Para temas íntimos, mira como ejemplos los videos `2026-11-30-sueno-intimidad`, `-tienda-campana`, `-deseo-calendario`,
+`-dolor-cabeza` y `-beso-bacterias`: todo se cuenta con metáforas (hormonas con accesorios, plomería, montaña rusa,
+fuegos artificiales, lámpara que se apaga) y nunca con nada explícito.
 
 ## 0 · Preparación
 - `cd fabrica/video && npm install` si falta `node_modules`.
@@ -109,6 +114,8 @@ Hay dos vías; usa la que esté disponible en la sesión:
   | Tito | crecimiento, dientes, huesos, infancia, golosinas | `REPARTO.nino` (usar `s={0.85}`) |
   | Doña Rosa | cocina, digestión, remedios caseros y mitos | `REPARTO.abuela` |
   | El Godín | estar sentado, estrés, vista cansada, café, oficina | `REPARTO.oficinista` |
+  | Sofi | pareja del barbudo (temas de pareja) | `REPARTO.pareja` |
+  Parejas fijas: el barbudo + Sofi, El Godín + Vale, Don Chema + Doña Rosa.
   `<Persona>` tiene la misma API que `<Barbudo>` (hombros en x,y; `cabeza={{ boca, cejas, mira, parpado, sudor, dormido… }}`;
   `brazoI`/`brazoD`). Si un tema pide un personaje nuevo, créalo como un `Rasgos` más en `REPARTO` (mismo estilo).
 - Planea **12-16 planos de 2-5 s**. Cada plano muestra **literalmente** lo que dice la voz en ese momento.
