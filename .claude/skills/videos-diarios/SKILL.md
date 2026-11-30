@@ -23,7 +23,7 @@ intestino, mensajeros, rayos, ojitos) y `Escenarios.tsx` (comedor, recámara, sa
 ## 1 · Elegir los temas: cosas NUEVAS, no lo típico
 
 ### Prioridad: salud sexual e íntima (pedido del usuario, 30-nov-2026)
-El reel que mejor ha funcionado es «¿Por qué a veces huele a pescado?» (Doña/una chica en toalla en el baño):
+El reel que mejor ha funcionado es «¿Por qué a veces huele a pescado?» (una chica en toalla en el baño):
 196 mil visualizaciones, 1,9 mil likes, 509 compartidos, 486 guardados y 528 seguidores nuevos. El público guarda y
 comparte lo que **le da pena preguntar**. Por eso:
 - **Al menos 2 de los 3 videos diarios** son de salud sexual, íntima o "vergonzosa": olores, flujo, sudor y vello
