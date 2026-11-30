@@ -4,3 +4,6 @@
 |---|---|---|---|---|
 | 2026-11-27 | (proyectos/fiebre) | ¿Por qué sentimos frío con fiebre? | el termostato del cerebro sube de 37 a 39 | silueta azul (estilo anterior) |
 | 2026-11-28 | 2026-11-28-sueno-despues-de-comer | ¿Por qué te da sueño después de comer mucho? | el pavo es inocente, culpa al tercer plato | el barbudo |
+| 2026-11-30 | 2026-11-30-inmunidad-a-saltos | ¿Tu sistema inmune envejece poco a poco? | no: da dos saltos, a los 40 y después de los 60 | Don Chema |
+| 2026-11-30 | 2026-11-30-discos-en-tension | ¿Tus discos de la columna están tensos aunque no hagas nada? | fibras de colágeno como resortes ya apretados | El Godín |
+| 2026-11-30 | 2026-11-30-fuera-del-cuerpo | ¿Sentiste que flotabas fuera de tu cuerpo al dormirte? | ocurre en la zona gris entre despierto y dormido | Vale |
