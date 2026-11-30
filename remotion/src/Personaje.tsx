@@ -48,27 +48,6 @@ const capsula = (p0: P, p1: P, r0: number, r1: number) => {
   return `M${A} L${B} A${r1},${r1} 0 0 0 ${Cc} L${D} A${r0},${r0} 0 0 0 ${A} Z`;
 };
 
-// extremidad con sombra propia: base en tono sombra + parte iluminada desplazada hacia arriba
-const Extremidad: React.FC<{ p0: P; p1: P; r0: number; r1: number }> = ({ p0, p1, r0, r1 }) => {
-  const dx = p1[0] - p0[0];
-  const dy = p1[1] - p0[1];
-  const L = Math.hypot(dx, dy);
-  let nx = -dy / L;
-  let ny = dx / L;
-  if (ny > 0) { nx = -nx; ny = -ny; }
-  const o = 7;
-  const q0: P = [p0[0] + nx * o, p0[1] + ny * o];
-  const q1: P = [p1[0] + nx * o, p1[1] + ny * o];
-  return (
-    <>
-      <path d={capsula(p0, p1, r0, r1)} fill={C.pielSombra} stroke={C.linea} strokeWidth={LW} />
-      <path d={capsula(q0, q1, r0 - 8, r1 - 8)} fill={C.piel} />
-      <path d={`M${p0[0] - nx * (r0 - 9)},${p0[1] - ny * (r0 - 9)} L${p1[0] - nx * (r1 - 9)},${p1[1] - ny * (r1 - 9)}`}
-        stroke={C.pielRosa} strokeWidth={3} strokeLinecap="round" opacity={0.5} />
-    </>
-  );
-};
-
 // ---------------- POSES DE REPOSO (medidas en la referencia) ----------------
 const IZQ = { hombro: [234, 528] as P, codo: [166, 662] as P, muneca: [302, 792] as P };
 const DER = { hombro: [612, 522] as P, codo: [688, 646] as P, muneca: [612, 772] as P };
@@ -81,54 +60,62 @@ const DER_A2 = ang(DER.codo, DER.muneca);
 const PIVOTE: Record<'izq' | 'der', P> = { izq: [282, 470], der: [580, 462] };
 
 // ---------------- MANOS ----------------
-// puño en la cadera (dibujado en coordenadas de la referencia)
-const PunoIzq: React.FC = () => (
-  <g strokeLinejoin="round" strokeLinecap="round">
-    <path
-      d="M294,802 Q298,770 320,752 Q340,736 360,734 Q380,736 388,750 Q392,762 384,768 Q394,778 390,792 Q396,806 386,816 Q382,832 362,834 Q344,834 328,824 Q310,818 294,808 Z"
-      fill={C.piel} stroke={C.linea} strokeWidth={LW}
-    />
-    {/* sombra del dorso */}
-    <path d="M298,800 Q318,812 336,820 Q352,828 366,830 Q346,834 326,824 Q308,816 296,806 Z" fill={C.pielSombra} />
-    <path d="M354,770 Q370,790 368,826 L380,824 Q388,800 382,770 Z" fill={C.pielSombra} opacity={0.6} />
-    {/* pulgar sobre el índice */}
-    <path d="M338,752 Q358,744 380,758 L372,764 Q356,756 342,760 Z" fill={C.linea} />
-    {/* dedos doblados */}
-    <path d="M388,772 Q370,774 354,784" fill="none" stroke={C.linea} strokeWidth={4.5} />
-    <path d="M391,794 Q372,798 356,806" fill="none" stroke={C.linea} strokeWidth={4.5} />
-    <path d="M386,815 Q370,818 354,822" fill="none" stroke={C.linea} strokeWidth={4} />
-    <path d="M384,758 Q388,764 386,770 M390,782 Q394,788 391,794 M390,804 Q392,810 388,816" fill="none" stroke={C.pielRosa} strokeWidth={3} />
-  </g>
-);
+// Cada pieza del brazo se dibuja en tres capas: primero el contorno de TODAS las piezas,
+// después el relleno de todas, y al final los detalles. Así brazo, antebrazo y mano
+// quedan como una sola silueta continua, sin líneas en el codo ni en la muñeca.
+type Capa = 'borde' | 'relleno' | 'detalle';
+const estiloCapa = (capa: Capa) =>
+  capa === 'borde'
+    ? { fill: C.linea, stroke: C.linea, strokeWidth: LW * 2, strokeLinejoin: 'round' as const }
+    : { fill: C.piel };
+
+// puño en la cadera (coordenadas de la referencia)
+const PUNO = 'M294,802 Q298,770 320,752 Q340,736 360,734 Q380,736 388,750 Q392,762 384,768 Q394,778 390,792 Q396,806 386,816 Q382,832 362,834 Q344,834 328,824 Q310,818 294,808 Z';
+const PunoIzq: React.FC<{ capa: Capa }> = ({ capa }) =>
+  capa !== 'detalle' ? (
+    <path d={PUNO} {...estiloCapa(capa)} />
+  ) : (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <path d="M300,804 Q318,814 336,822 Q352,830 366,832 Q346,834 326,824 Q308,816 296,808 Z" fill={C.pielSombra} />
+      <path d="M356,772 Q370,792 368,828 L380,826 Q388,800 382,772 Z" fill={C.pielSombra} opacity={0.55} />
+      {/* pulgar sobre el índice */}
+      <path d="M338,752 Q358,744 380,758 L372,764 Q356,756 342,760 Z" fill={C.linea} />
+      {/* dedos doblados */}
+      <path d="M388,772 Q370,774 354,784" fill="none" stroke={C.linea} strokeWidth={4.5} />
+      <path d="M391,794 Q372,798 356,806" fill="none" stroke={C.linea} strokeWidth={4.5} />
+      <path d="M386,815 Q370,818 354,822" fill="none" stroke={C.linea} strokeWidth={4} />
+    </g>
+  );
 // el puño derecho es el izquierdo en espejo
-const PunoDer: React.FC = () => (
+const PunoDer: React.FC<{ capa: Capa }> = ({ capa }) => (
   <g transform="translate(907 -4) scale(-1 1)">
-    <PunoIzq />
+    <PunoIzq capa={capa} />
   </g>
 );
 // mano abierta (eje +x = dirección del antebrazo, origen en la muñeca)
-const ManoAbierta: React.FC<{ lado: 1 | -1 }> = ({ lado }) => {
+const ManoAbierta: React.FC<{ lado: 1 | -1; capa: Capa }> = ({ lado, capa }) => {
   const dedos: Array<[number, number, number]> = [
     [-20, 62, 9], [-6, 70, 9.5], [8, 68, 9.5], [21, 58, 8.5],
   ];
   const pulgar: [P, P] = [[14, -22 * lado], [34, -48 * lado]];
-  const contorno = (w: number, color: string) => (
-    <>
-      {dedos.map(([y, x, r], i) => (
-        <path key={i} d={capsula([28, y * 0.9], [x, y * 1.15], r + w, r - 1 + w)} fill={color} />
-      ))}
-      <path d={capsula(pulgar[0], pulgar[1], 10 + w, 8 + w)} fill={color} />
-      <ellipse cx={22} cy={0} rx={28 + w} ry={30 + w} fill={color} />
-    </>
-  );
+  if (capa === 'detalle') {
+    return (
+      <g strokeLinecap="round">
+        {dedos.slice(0, 3).map(([y, x], i) => (
+          <path key={i} d={`M${44},${y + 7} L${x - 12},${(y + 7) * 1.12}`} stroke={C.pielSombra} strokeWidth={3} />
+        ))}
+        <path d="M14,-10 Q24,0 14,12" fill="none" stroke={C.pielSombra} strokeWidth={4} />
+      </g>
+    );
+  }
+  const e = estiloCapa(capa);
   return (
     <g>
-      {contorno(LW, C.linea)}
-      {contorno(0, C.piel)}
-      {dedos.slice(0, 3).map(([y, x], i) => (
-        <path key={i} d={`M${40},${(y + 7) * 1.0} L${x - 12},${(y + 7) * 1.12}`} stroke={C.pielSombra} strokeWidth={3} strokeLinecap="round" />
+      {dedos.map(([y, x, r], i) => (
+        <path key={i} d={capsula([28, y * 0.9], [x, y * 1.15], r, r - 1)} {...e} />
       ))}
-      <path d="M10,-12 Q22,0 10,14" fill="none" stroke={C.pielSombra} strokeWidth={4} strokeLinecap="round" />
+      <path d={capsula(pulgar[0], pulgar[1], 10, 8)} {...e} />
+      <ellipse cx={22} cy={0} rx={28} ry={30} {...e} />
     </g>
   );
 };
@@ -142,21 +129,39 @@ const Brazo: React.FC<BrazoProps> = ({ lado, a1, a2, abierta }) => {
   const d1 = a1 - r1;
   const d2 = a2 - r2 - d1;
   const s: 1 | -1 = lado === 'izq' ? 1 : -1;
-  return (
-    // el brazo entero gira desde la costura del hombro, para que la manga no se despegue del torso
+  // el brazo empieza un poco por dentro de la manga para que su contorno no asome por el hombro
+  const hombro: P = [lerp(R.hombro[0], R.codo[0], 0.2), lerp(R.hombro[1], R.codo[1], 0.2)];
+  // sombra suave a lo largo del lado inferior de cada segmento (solo relleno, sin líneas)
+  const sombra = (p0: P, p1: P, r0: number, r1: number) => {
+    const dx = p1[0] - p0[0];
+    const dy = p1[1] - p0[1];
+    const L = Math.hypot(dx, dy);
+    let nx = -dy / L;
+    let ny = dx / L;
+    if (ny < 0) { nx = -nx; ny = -ny; }
+    const o = r0 * 0.55;
+    return <path d={capsula([p0[0] + nx * o, p0[1] + ny * o], [p1[0] + nx * o, p1[1] + ny * o], r0 * 0.45, r1 * 0.45)} fill={C.pielSombra} opacity={0.55} />;
+  };
+  const brazo = (capa: Capa) => (
     <g transform={`rotate(${d1} ${PIVOTE[lado][0]} ${PIVOTE[lado][1]})`}>
-      {/* antebrazo + mano */}
       <g transform={`rotate(${d2} ${R.codo[0]} ${R.codo[1]})`}>
-        <Extremidad p0={R.codo} p1={R.muneca} r0={25} r1={21} />
+        {capa === 'detalle' ? sombra(R.codo, R.muneca, 25, 21) : <path d={capsula(R.codo, R.muneca, 25, 21)} {...estiloCapa(capa)} />}
         {abierta > 0.5 ? (
           <g transform={`translate(${R.muneca[0]} ${R.muneca[1]}) rotate(${r2})`}>
-            <ManoAbierta lado={s} />
+            <ManoAbierta lado={s} capa={capa} />
           </g>
-        ) : lado === 'izq' ? <PunoIzq /> : <PunoDer />}
+        ) : lado === 'izq' ? <PunoIzq capa={capa} /> : <PunoDer capa={capa} />}
       </g>
-      {/* brazo */}
-      <Extremidad p0={R.hombro} p1={R.codo} r0={27} r1={25} />
-      {/* manga raglán */}
+      {capa === 'detalle' ? sombra(hombro, R.codo, 27, 25) : <path d={capsula(hombro, R.codo, 27, 25)} {...estiloCapa(capa)} />}
+    </g>
+  );
+  return (
+    <g>
+      {brazo('borde')}
+      {brazo('relleno')}
+      {brazo('detalle')}
+      {/* manga raglán (el brazo entero gira desde la costura del hombro) */}
+      <g transform={`rotate(${d1} ${PIVOTE[lado][0]} ${PIVOTE[lado][1]})`}>
       {lado === 'izq' ? (
         <g strokeLinejoin="round">
           <path d="M318,430 Q282,446 256,458 Q214,520 162,592 Q210,622 262,650 L298,598 Q318,560 326,520 Z"
@@ -178,6 +183,7 @@ const Brazo: React.FC<BrazoProps> = ({ lado, a1, a2, abierta }) => {
           <path d="M560,430 Q580,436 596,444" fill="none" stroke="#ff5a5f" strokeWidth={5} strokeLinecap="round" opacity={0.6} />
         </g>
       )}
+      </g>
     </g>
   );
 };
