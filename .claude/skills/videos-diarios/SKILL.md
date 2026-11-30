@@ -68,8 +68,17 @@ Proceso:
 
 ## 2 · Guion (por video)
 - Carpeta de datos: `fabrica/videos/AAAA-MM-DD-tema-corto/` (slug en minúsculas con guiones).
-- `guion.txt`: **105-130 palabras** (≈45-55 s), español latino neutral, frases cortas.
-  Estructura: gancho con pregunta (1-2 frases) → explicación en 3-4 pasos visualizables → remate gracioso.
+- `guion.txt`: **105-130 palabras** (≈45-55 s; el usuario quiere mantener esta duración), español latino neutral, frases cortas.
+  Estructura (prueba desde el 30-nov-2026 para subir la retención, que era de ~19 s):
+  1. **0-3 s: la respuesta más impactante primero**, dicha como un golpe, en una sola frase de ≤ 10 palabras
+     (p. ej. "Ese olor a pescado lo causan bacterias que se adueñan de tu flora."). Nada de "¿Sabías que…?"
+     ni introducciones; el dato que sorprende va en la primera frase.
+  2. Un "abre-curiosidad" que obligue a quedarse: "Pero lo raro es por qué pasa justo después de…".
+  3. Explicación en 3-4 pasos visualizables (con la pregunta del tema si hace falta, ya no al inicio).
+  4. Remate gracioso.
+  En la animación, el primer plano (0-3 s) muestra literalmente ese dato impactante con un golpe de zoom; la
+  palabra clave de esa frase va en `CLAVES`. Anota en `fabrica/registro.md` (columna Gancho) la frase inicial
+  exacta, para comparar luego qué ganchos retienen más.
 - `fuentes.md`: las URLs que respaldan los datos. **Solo URLs que aparecieron en tus resultados de búsqueda o que abriste**; nunca escritas de memoria.
 
 ## 3 · Voz (ElevenLabs)
