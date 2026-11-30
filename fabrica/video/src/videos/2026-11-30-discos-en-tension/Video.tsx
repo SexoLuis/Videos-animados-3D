@@ -472,12 +472,12 @@ const P7: React.FC = () => { // Y descubrieron que esas fibras están estiradas.
 
 const P8: React.FC = () => { // Eso le da firmeza al disco para aguantar tu peso.
   const f = useCurrentFrame();
-  const cae = ip(f, [0, 16], [-320, 0], (x) => x * x);
+  const cae = ip(f, [0, 16], [-60, 0], (x) => x * x);
   const golpe = f > 16 ? Math.exp(-(f - 16) / 6) * Math.sin((f - 16) * 1.5) : 0;
   const feliz = f > 28;
   return (
     <Stage fondo="noche">
-      <Cam cx={540} cy={ip(f, [0, 92], [1180, 1140])} s={ip(f, [0, 92], [1.05, 1.15])}>
+      <Cam cx={540} cy={ip(f, [0, 92], [1120, 1080])} s={ip(f, [0, 92], [1.05, 1.15])}>
         <Piso y={1700} color="#2c2834" />
         <g transform="translate(540,1620)"><Vertebra s={1.9} ojos={feliz ? 'feliz' : 'normal'} /></g>
         <g transform={`translate(540,1460) scale(${1 + golpe * 0.06},${1 - golpe * 0.1})`}>
@@ -503,7 +503,7 @@ const P9: React.FC = () => { // Pero tiene un costo: las fibras más curvas,
   return (
     <Stage fondo="calor">
       <Defs />
-      <Cam cx={540 + z * 130} cy={1060} s={1 + z * 1.2}>
+      <Cam cx={540 + z * 130} cy={1060 - z * 160} s={1 + z * 1.2}>
         <g transform="translate(540,1060)">
           <Disco ojos="susto" boca="triste" calor={lin(f, [20, 60], [0, 1])} tenso={1} />
         </g>
@@ -560,7 +560,7 @@ const P12: React.FC = () => { // y ahí podría empezar el daño.
   return (
     <Stage fondo="calor">
       <Defs />
-      <Cam cx={760 + sx} cy={1020 + sy} s={ip(f, [0, 65], [1.5, 1.8])}>
+      <Cam cx={760 + sx} cy={950 + sy} s={ip(f, [0, 65], [1.5, 1.8])}>
         <g transform="translate(540,1060)">
           <Disco ojos="susto" boca="o" calor={1} grieta={gr} tenso={1} mira={[1, -0.3]} />
         </g>
