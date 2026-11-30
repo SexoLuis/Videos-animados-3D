@@ -11,7 +11,7 @@ import { Cerebro } from '../../lib/Cuerpo';
 import { Hormona, Cifra, BurbujaSueno, CamaPareja, Zzz } from '../../lib/Utileria';
 import tiempos from './tiempos.json';
 
-export const TOTAL = 1050;
+export const TOTAL = 1080;
 const P = { stroke: INK, strokeWidth: SW, strokeLinejoin: 'round' as const };
 const GODIN = REPARTO.oficinista, VALE = REPARTO.deportista, CHEMA = REPARTO.abuelo;
 
@@ -156,7 +156,7 @@ const P1: React.FC = () => { // La "tienda de campaña" de la mañana no viene d
 const P2: React.FC = () => { // Pasa durante el sueño REM, la fase de los sueños, de tres a cinco veces cada noche.
   const f = useCurrentFrame();
   const mov = Math.sin(f * 1.3) * 18;
-  const n = f < 105 ? 0 : f < 125 ? 3 : f < 145 ? 4 : 5;
+  const n = f < 146 ? 0 : f < 162 ? 3 : f < 178 ? 4 : 5;
   return (
     <Stage fondo="noche">
       <Cam cx={540} cy={ip(f, [0, 100], [1000, 1100])} s={ip(f, [0, 100], [1.4, 1.0])}>
@@ -166,10 +166,10 @@ const P2: React.FC = () => { // Pasa durante el sueño REM, la fase de los sueñ
           {[-54, 54].map((ex) => <ellipse key={ex} cx={ex + mov} cy={-36} rx={16} ry={10} fill={GODIN.pielS} opacity={0.7} />)}
         </g>
         {/* luna que cruza el cielo */}
-        <g transform={`translate(${ip(f, [0, 175], [160, 920])},${650 - Math.sin(lin(f, [0, 175], [0, Math.PI])) * 120})`}>
+        <g transform={`translate(${ip(f, [0, 175], [160, 920])},${860 - Math.sin(lin(f, [0, 175], [0, Math.PI])) * 90})`}>
           <circle r={60} fill="#fff2c0" {...P} /><circle cx={24} cy={-14} r={52} fill="#2a3a66" />
         </g>
-        {n > 0 && <Cifra x={540} y={1600} texto={String(n)} s={0.9 * pop(f, n === 3 ? 105 : n === 4 ? 125 : 145)} />}
+        {n > 0 && <Cifra x={540} y={1600} texto={String(n)} s={0.9 * pop(f, n === 3 ? 146 : n === 4 ? 162 : 178)} />}
       </Cam>
     </Stage>
   );
@@ -233,7 +233,7 @@ const P5: React.FC = () => { // Por eso pasa a los veinte años y a los ochenta.
           const x = k ? 790 : 290;
           const r = k ? CHEMA : GODIN;
           return (
-            <g key={k} opacity={pop(f, k ? 36 : 0)}>
+            <g key={k} opacity={pop(f, k ? 55 : 0)}>
               <rect x={x - 230} y={1180} width={460} height={420} rx={30} fill="#3f6fae" {...P} />
               <rect x={x - 230} y={1180} width={460} height={60} rx={20} fill="#f4f1ea" {...P} strokeWidth={5} />
               <Persona r={r} x={x} y={1080} s={0.62} cabeza={{ boca: 'sonrisa', dormido: true }} inclina={k ? 8 : -8} />
@@ -249,7 +249,7 @@ const P5: React.FC = () => { // Por eso pasa a los veinte años y a los ochenta.
 
 const P6: React.FC = () => { // Y al despertar, la alarma te agarra justo en plena revisión.
   const f = useCurrentFrame();
-  const suena = f > 20;
+  const suena = f > 30;
   return (
     <Stage fondo="noche" bokeh={false}>
       <Cam cx={ip(f, [0, 60, 125], [800, 540, 600])} cy={ip(f, [0, 60, 125], [1000, 920, 1050])} s={ip(f, [0, 60, 125], [1.4, 1.2, 1.1])}>
@@ -288,8 +288,8 @@ const P7: React.FC = () => { // Así que no es lo que tu pareja piensa: es tu pl
 };
 
 const PLANOS: PlanoDef[] = [
-  [0, P1], [125, P2, 'zoom'], [300, P3, 'empuje'], [505, P4, 'barrido'], [650, P5, 'iris'], [745, P6, 'destello'], [870, P7, 'barrido'],
+  [0, P1], [130, P2, 'zoom'], [350, P3, 'empuje'], [560, P4, 'barrido'], [695, P5, 'iris'], [790, P6, 'destello'], [905, P7, 'barrido'],
 ];
-const CLAVES = ['picante', 'REM', 'cinco', 'freno', 'noradrenalina', 'abajo', 'mantenimiento', 'ochenta', 'alarma', 'plomería'];
+const CLAVES = ['erección', 'picante', 'REM', 'cinco', 'freno', 'noradrenalina', 'abajo', 'mantenimiento', 'ochenta', 'alarma', 'plomería'];
 
 export const Componente: React.FC = () => <Video planos={PLANOS} total={TOTAL} palabras={tiempos.palabras} claves={CLAVES} />;

@@ -1,2 +1,2 @@
-[{"desde": 0, "hasta": 4.2, "tipo": "noche"}, {"desde": 4.2, "hasta": 10.0, "tipo": "noche", "g": 0.7}, {"desde": 10.0, "hasta": 21.7, "tipo": "control"},
- {"desde": 21.7, "hasta": 24.8, "tipo": "noche"}, {"desde": 24.8, "hasta": 35.0, "tipo": "naturaleza", "g": 0.7}]
+[{"desde": 0, "hasta": 4.3, "tipo": "noche"}, {"desde": 4.3, "hasta": 11.7, "tipo": "noche", "g": 0.7}, {"desde": 11.7, "hasta": 23.2, "tipo": "control"},
+ {"desde": 23.2, "hasta": 26.3, "tipo": "noche"}, {"desde": 26.3, "hasta": 36.0, "tipo": "naturaleza", "g": 0.7}]
