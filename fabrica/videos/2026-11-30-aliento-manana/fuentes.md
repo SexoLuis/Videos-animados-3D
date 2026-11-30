@@ -1,0 +1,7 @@
+- La saliva baja al dormir y las bacterias se multiplican (Cleveland Clinic): https://health.clevelandclinic.org/morning-breath
+- Compuestos volátiles de azufre en el aliento matutino (estudio en voluntarios, PubMed): https://pubmed.ncbi.nlm.nih.gov/20869697/
+- Composición volátil del aliento matutino (PubMed): https://pubmed.ncbi.nlm.nih.gov/36055216/
+- Sulfuro de hidrógeno y metilmercaptano; la lengua como origen principal del mal aliento (Britannica): https://www.britannica.com/video/186999/breath
+- Mal aliento al despertar como proceso fisiológico normal por la caída de saliva (Maldita Ciencia): https://maldita.es/malditaciencia/20230920/causa-mal-aliento-mananero/
+- Halitosis: bacterias anaerobias, compuestos de azufre y lengua (Manual MSD): https://www.msdmanuals.com/es/professional/trastornos-odontológicos/síntomas-de-los-trastornos-bucales-y-dentales/halitosis
+- Recubrimiento lingual como causa principal y limpieza de la lengua (Consumer / SEPA): https://www.consumer.es/salud/problemas-de-salud/combatir-la-halitosis.html

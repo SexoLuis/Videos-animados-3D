@@ -11,3 +11,4 @@
 | 2026-11-30 | 2026-11-30-cerebro-se-lava | ¿Tu cerebro se lava mientras duermes? | olas de limpieza del cerebro | Don Chema |
 | 2026-11-30 | 2026-11-30-huesos-brincar | ¿Caminar fortalece tus huesos? | saltar y girar vs caminar | Vale |
 | 2026-11-30 | 2026-11-30-energeticas-corazon | ¿Qué le hacen las bebidas energéticas a tu corazón? | reportes a la FDA | El Godín |
+| 2026-11-30 | 2026-11-30-aliento-manana | ¿Por qué nos huele la boca en la mañana si nos lavamos los dientes? (pedido del usuario) | «Ese aliento mañanero lo fabrican bacterias en tu lengua.» | el barbudo (con Sofi y la Dra. Lupe) |

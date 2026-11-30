@@ -1,0 +1,17 @@
+[
+ {"t": 0.2, "sfx": "bostezo_musical"}, {"t": 0.9, "sfx": "viento", "d": 0.8, "g": 0.6},
+ {"t": 1.7, "sfx": "whoosh"}, {"t": 1.9, "sfx": "pop"}, {"t": 2.1, "sfx": "pop", "g": 0.7}, {"t": 2.3, "sfx": "pop", "g": 0.7},
+ {"t": 3.4, "sfx": "whoosh"}, {"t": 3.8, "sfx": "burbujas", "d": 2.4},
+ {"t": 6.7, "sfx": "whoosh"}, {"t": 7.0, "sfx": "viento", "d": 3.5, "g": 0.7}, {"t": 9.2, "sfx": "boing", "g": 0.6},
+ {"t": 12.2, "sfx": "glup", "g": 0.6}, {"t": 13.0, "sfx": "glup", "g": 0.5}, {"t": 13.6, "sfx": "ronquido", "g": 0.6}, {"t": 14.0, "sfx": "viento", "d": 1.0, "g": 0.5},
+ {"t": 15.2, "sfx": "ding"}, {"t": 15.4, "sfx": "risa_tuba", "g": 0.8},
+ {"t": 19.3, "sfx": "estomago", "g": 0.7}, {"t": 21.0, "sfx": "burbujas"}, {"t": 21.4, "sfx": "risa_tuba", "g": 0.6}, {"t": 22.9, "sfx": "boing"},
+ {"t": 24.4, "sfx": "whoosh"}, {"t": 25.0, "sfx": "boing", "g": 0.7}, {"t": 25.8, "sfx": "boing", "g": 0.6},
+ {"t": 26.6, "sfx": "whoosh"}, {"t": 28.3, "sfx": "campanita"},
+ {"t": 29.6, "sfx": "ronquido"}, {"t": 31.2, "sfx": "ronquido"},
+ {"t": 33.2, "sfx": "whoosh"}, {"t": 33.8, "sfx": "burbujas", "d": 2.0}, {"t": 34.6, "sfx": "pop"}, {"t": 35.2, "sfx": "pop"},
+ {"t": 36.1, "sfx": "glup"}, {"t": 36.5, "sfx": "glup"}, {"t": 37.0, "sfx": "campanita", "g": 0.7},
+ {"t": 37.7, "sfx": "click"}, {"t": 38.4, "sfx": "zumbido", "d": 1.6},
+ {"t": 40.5, "sfx": "whoosh"}, {"t": 42.3, "sfx": "viento", "d": 1.2, "g": 0.6}, {"t": 43.4, "sfx": "boing"},
+ {"t": 45.3, "sfx": "pop"}, {"t": 46.0, "sfx": "boing", "g": 0.8}, {"t": 47.2, "sfx": "risa_tuba"}, {"t": 48.6, "sfx": "ding"}
+]
