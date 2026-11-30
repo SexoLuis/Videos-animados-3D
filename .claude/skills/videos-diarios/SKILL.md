@@ -21,6 +21,28 @@ intestino, mensajeros, rayos, ojitos) y `Escenarios.tsx` (comedor, recámara, sa
 - Lee `fabrica/registro.md` para **no repetir temas**.
 
 ## 1 · Elegir los temas: cosas NUEVAS, no lo típico
+
+### Prioridad: salud sexual e íntima (pedido del usuario, 30-nov-2026)
+El reel que mejor ha funcionado es «¿Por qué a veces huele a pescado?» (Doña/una chica en toalla en el baño):
+196 mil visualizaciones, 1,9 mil likes, 509 compartidos, 486 guardados y 528 seguidores nuevos. El público guarda y
+comparte lo que **le da pena preguntar**. Por eso:
+- **Al menos 2 de los 3 videos diarios** son de salud sexual, íntima o "vergonzosa": olores, flujo, sudor y vello
+  íntimo, libido y hormonas, ciclo menstrual, erecciones y testosterona, orgasmo y cerebro, fertilidad, ITS y
+  mitos, anticonceptivos, menopausia y andropausia, pene/vulva/próstata/suelo pélvico explicados con ciencia,
+  gases, ano, sudor de axila, etc. El tercero puede ser de cualquier tema del cuerpo (o también de este).
+- Equilibra hombres y mujeres a lo largo de la semana; no repitas el mismo órgano dos días seguidos.
+- Búsquedas extra: "sexual health study <mes año>", "vaginal microbiome study", "sperm study <mes año>",
+  "libido study", "menstrual cycle study", "pelvic floor", "salud sexual estudio <mes año>" en eurekalert,
+  medicalxpress, sciencedaily, theconversation y agenciasinc; y "la gente también pregunta" de temas íntimos.
+- **Tono educativo y apto para Instagram/TikTok** (si no, el algoritmo lo oculta): lenguaje médico correcto y
+  sin morbo, nada explícito ni sexual en las imágenes; **nunca dibujar genitales ni desnudos**: usa metáforas
+  (bacterias y hormonas con ojitos, el personaje en toalla o en bata, órganos internos simplificados, siluetas),
+  y cuida las palabras clave que el algoritmo castiga en los subtítulos (p. ej. preferir "relaciones" o "intimidad").
+- Fuentes médicas sólidas (ACOG, NHS, Mayo Clinic, Cleveland Clinic, OMS, MedlinePlus) además del estudio.
+  Cuando algo pueda ser síntoma de infección o enfermedad, el remate puede ser gracioso pero el guion debe decir
+  "si viene con dolor, picazón o fiebre, ve al médico". Nada de remedios caseros dudosos.
+- Contenido solo sobre adultos.
+
 El usuario no quiere las curiosidades de siempre. Busca en este orden (WebSearch modo standard, varias búsquedas
 en paralelo; usa `allowed_domains` para cada grupo de fuentes):
 1. **Estudios de esta semana sobre el cuerpo humano**: eurekalert.org, sciencedaily.com, medicalxpress.com,

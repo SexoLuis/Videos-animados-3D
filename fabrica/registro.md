@@ -2,6 +2,7 @@
 
 | Fecha | Slug | Título | Gancho | Protagonista |
 |---|---|---|---|---|
+| (antes de 2026-11-30) | (fuera de la fábrica) | ¿Por qué a veces huele a pescado? | olor íntimo y bacterias — 196 mil vistas, el mejor hasta ahora | chica en toalla |
 | 2026-11-27 | (proyectos/fiebre) | ¿Por qué sentimos frío con fiebre? | el termostato del cerebro sube de 37 a 39 | silueta azul (estilo anterior) |
 | 2026-11-28 | 2026-11-28-sueno-despues-de-comer | ¿Por qué te da sueño después de comer mucho? | el pavo es inocente, culpa al tercer plato | el barbudo |
 | 2026-11-30 | 2026-11-30-inmunidad-a-saltos | ¿Tu sistema inmune envejece poco a poco? | no: da dos saltos, a los 40 y después de los 60 | Don Chema |
