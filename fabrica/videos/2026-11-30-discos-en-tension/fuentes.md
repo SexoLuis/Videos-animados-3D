@@ -1,0 +1,4 @@
+- Nota de prensa (Queen Mary, 2026): las fibrillas de colágeno del disco ya están pre-tensadas antes de la carga: https://www.qmul.ac.uk/news/latest-news/2026/science-and-engineering/se/scientists-uncover-how-the-spines-smallest-structures-help-discs-withstand-everyday-loads.html
+- Nota de prensa (Universidad de Manchester): fibras más curvas con más esfuerzo en la frontera núcleo-anillo; no es un tratamiento: https://www.manchester.ac.uk/about/news/tiny-structures-in-your-spine-could-hold-clues-to-why-our-backs-wear-out/
+- Nota de prensa (UCL, nov 2026): https://www.ucl.ac.uk/news/2026/nov/how-spines-smallest-structures-may-help-protect-against-damage
+- Preprint del artículo "Multimodal X-ray imaging reveals hierarchical fibre mechanics" (núcleo pulposo y anillo fibroso): https://www.biorxiv.org/content/10.1101/2025.09.19.677294.full.pdf

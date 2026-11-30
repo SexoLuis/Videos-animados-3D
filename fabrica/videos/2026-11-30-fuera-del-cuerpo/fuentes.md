@@ -1,0 +1,2 @@
+- Campillo-Ferrer et al., Consciousness and Cognition (2026), vía ScienceAlert: 35 participantes con experiencia en meditación o sueños lúcidos, EEG, señal ocular izquierda-derecha; 20 personas reportaron 36 experiencias corporales inusuales en meditación, despertares, REM y no-REM; parecen surgir entre el sueño y la vigilia: https://www.sciencealert.com/scientists-find-out-of-body-experiences-may-occur-between-sleep-and-waking
+- Preprint del estudio (OSF): https://sciety.org/articles/activity/10.31234/osf.io/pz7x4_v2

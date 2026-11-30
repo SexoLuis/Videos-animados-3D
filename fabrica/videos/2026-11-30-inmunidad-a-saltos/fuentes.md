@@ -1,0 +1,3 @@
+- Estudio de Duke-NUS en Nature Communications: ~3,8 millones de células inmunes de 1 828 personas sanas (19-97 años); dos olas de cambio, ~40 años (sobre todo linfocitos T CD4) y después de los 60 (T CD8); trayectorias distintas en hombres y mujeres: https://nautil.us/your-immune-system-ages-in-two-big-bursts-1285487
+- Mismo estudio, cautela (estudio transversal; no significa que la inmunidad caiga en esos cumpleaños): https://studyfinds.com/reason-women-outlive-men-may-be-hiding-in-their-immune-cells/
+- Nota en español: https://diario.elmundo.sv/salud/el-envejecimiento-del-sistema-inmunitario-se-acelera-en-dos-etapas-clave-a-los-40-anos-y-despues-de-los-60

@@ -1,0 +1,620 @@
+{
+ "duracion": 48.587755,
+ "palabras": [
+  {
+   "w": "¿Alguna",
+   "start": 0.04,
+   "end": 0.567
+  },
+  {
+   "w": "vez,",
+   "start": 0.567,
+   "end": 0.78
+  },
+  {
+   "w": "justo",
+   "start": 0.97,
+   "end": 1.302
+  },
+  {
+   "w": "al",
+   "start": 1.302,
+   "end": 1.493
+  },
+  {
+   "w": "quedarte",
+   "start": 1.493,
+   "end": 1.966
+  },
+  {
+   "w": "dormido,",
+   "start": 1.966,
+   "end": 2.44
+  },
+  {
+   "w": "sentiste",
+   "start": 2.64,
+   "end": 3.137
+  },
+  {
+   "w": "que",
+   "start": 3.137,
+   "end": 3.337
+  },
+  {
+   "w": "flotabas",
+   "start": 3.337,
+   "end": 3.833
+  },
+  {
+   "w": "fuera",
+   "start": 3.833,
+   "end": 4.181
+  },
+  {
+   "w": "de",
+   "start": 4.181,
+   "end": 4.382
+  },
+  {
+   "w": "tu",
+   "start": 4.382,
+   "end": 4.582
+  },
+  {
+   "w": "cuerpo?",
+   "start": 4.582,
+   "end": 4.93
+  },
+  {
+   "w": "Un",
+   "start": 5.61,
+   "end": 5.771
+  },
+  {
+   "w": "estudio",
+   "start": 5.771,
+   "end": 6.171
+  },
+  {
+   "w": "reciente",
+   "start": 6.171,
+   "end": 6.57
+  },
+  {
+   "w": "intentó",
+   "start": 6.57,
+   "end": 6.97
+  },
+  {
+   "w": "atrapar",
+   "start": 6.97,
+   "end": 7.37
+  },
+  {
+   "w": "ese",
+   "start": 7.37,
+   "end": 7.65
+  },
+  {
+   "w": "momento.",
+   "start": 7.65,
+   "end": 8.05
+  },
+  {
+   "w": "Reunió",
+   "start": 8.85,
+   "end": 9.174
+  },
+  {
+   "w": "a",
+   "start": 9.174,
+   "end": 9.359
+  },
+  {
+   "w": "treinta",
+   "start": 9.359,
+   "end": 9.683
+  },
+  {
+   "w": "y",
+   "start": 9.683,
+   "end": 9.869
+  },
+  {
+   "w": "cinco",
+   "start": 9.869,
+   "end": 10.192
+  },
+  {
+   "w": "personas",
+   "start": 10.192,
+   "end": 10.654
+  },
+  {
+   "w": "con",
+   "start": 10.654,
+   "end": 10.84
+  },
+  {
+   "w": "experiencia",
+   "start": 10.84,
+   "end": 11.439
+  },
+  {
+   "w": "en",
+   "start": 11.439,
+   "end": 11.624
+  },
+  {
+   "w": "meditación",
+   "start": 11.624,
+   "end": 12.223
+  },
+  {
+   "w": "o",
+   "start": 12.223,
+   "end": 12.409
+  },
+  {
+   "w": "en",
+   "start": 12.409,
+   "end": 12.595
+  },
+  {
+   "w": "sueños",
+   "start": 12.595,
+   "end": 12.919
+  },
+  {
+   "w": "lúcidos,",
+   "start": 12.919,
+   "end": 13.38
+  },
+  {
+   "w": "y",
+   "start": 13.69,
+   "end": 13.846
+  },
+  {
+   "w": "les",
+   "start": 13.846,
+   "end": 14.003
+  },
+  {
+   "w": "midió",
+   "start": 14.003,
+   "end": 14.275
+  },
+  {
+   "w": "la",
+   "start": 14.275,
+   "end": 14.432
+  },
+  {
+   "w": "actividad",
+   "start": 14.432,
+   "end": 14.936
+  },
+  {
+   "w": "cerebral",
+   "start": 14.936,
+   "end": 15.324
+  },
+  {
+   "w": "con",
+   "start": 15.324,
+   "end": 15.481
+  },
+  {
+   "w": "sensores",
+   "start": 15.481,
+   "end": 15.869
+  },
+  {
+   "w": "en",
+   "start": 15.869,
+   "end": 16.025
+  },
+  {
+   "w": "la",
+   "start": 16.025,
+   "end": 16.182
+  },
+  {
+   "w": "cabeza.",
+   "start": 16.182,
+   "end": 16.57
+  },
+  {
+   "w": "Cuando",
+   "start": 17.29,
+   "end": 17.628
+  },
+  {
+   "w": "sentían",
+   "start": 17.628,
+   "end": 17.966
+  },
+  {
+   "w": "que",
+   "start": 17.966,
+   "end": 18.16
+  },
+  {
+   "w": "salían",
+   "start": 18.16,
+   "end": 18.498
+  },
+  {
+   "w": "del",
+   "start": 18.498,
+   "end": 18.692
+  },
+  {
+   "w": "cuerpo,",
+   "start": 18.692,
+   "end": 19.03
+  },
+  {
+   "w": "avisaban",
+   "start": 19.25,
+   "end": 19.773
+  },
+  {
+   "w": "moviendo",
+   "start": 19.773,
+   "end": 20.175
+  },
+  {
+   "w": "los",
+   "start": 20.175,
+   "end": 20.338
+  },
+  {
+   "w": "ojos:",
+   "start": 20.338,
+   "end": 20.62
+  },
+  {
+   "w": "izquierda,",
+   "start": 21.1,
+   "end": 21.74
+  },
+  {
+   "w": "derecha,",
+   "start": 21.94,
+   "end": 22.47
+  },
+  {
+   "w": "izquierda,",
+   "start": 22.73,
+   "end": 23.33
+  },
+  {
+   "w": "derecha,",
+   "start": 23.49,
+   "end": 23.95
+  },
+  {
+   "w": "una",
+   "start": 24.4,
+   "end": 24.695
+  },
+  {
+   "w": "señal",
+   "start": 24.695,
+   "end": 24.99
+  },
+  {
+   "w": "que",
+   "start": 24.99,
+   "end": 25.159
+  },
+  {
+   "w": "se",
+   "start": 25.159,
+   "end": 25.329
+  },
+  {
+   "w": "detecta",
+   "start": 25.329,
+   "end": 25.749
+  },
+  {
+   "w": "incluso",
+   "start": 25.749,
+   "end": 26.17
+  },
+  {
+   "w": "dormido.",
+   "start": 26.17,
+   "end": 26.59
+  },
+  {
+   "w": "Veinte",
+   "start": 27.47,
+   "end": 27.783
+  },
+  {
+   "w": "personas",
+   "start": 27.783,
+   "end": 28.23
+  },
+  {
+   "w": "reportaron",
+   "start": 28.23,
+   "end": 28.81
+  },
+  {
+   "w": "treinta",
+   "start": 28.81,
+   "end": 29.123
+  },
+  {
+   "w": "y",
+   "start": 29.123,
+   "end": 29.303
+  },
+  {
+   "w": "seis",
+   "start": 29.303,
+   "end": 29.483
+  },
+  {
+   "w": "experiencias",
+   "start": 29.483,
+   "end": 30.063
+  },
+  {
+   "w": "de",
+   "start": 30.063,
+   "end": 30.243
+  },
+  {
+   "w": "este",
+   "start": 30.243,
+   "end": 30.557
+  },
+  {
+   "w": "tipo,",
+   "start": 30.557,
+   "end": 30.87
+  },
+  {
+   "w": "sobre",
+   "start": 31.4,
+   "end": 31.696
+  },
+  {
+   "w": "todo",
+   "start": 31.696,
+   "end": 31.992
+  },
+  {
+   "w": "meditando,",
+   "start": 31.992,
+   "end": 32.54
+  },
+  {
+   "w": "pero",
+   "start": 32.8,
+   "end": 33.107
+  },
+  {
+   "w": "también",
+   "start": 33.107,
+   "end": 33.414
+  },
+  {
+   "w": "en",
+   "start": 33.414,
+   "end": 33.591
+  },
+  {
+   "w": "distintas",
+   "start": 33.591,
+   "end": 34.029
+  },
+  {
+   "w": "fases",
+   "start": 34.029,
+   "end": 34.336
+  },
+  {
+   "w": "del",
+   "start": 34.336,
+   "end": 34.513
+  },
+  {
+   "w": "sueño.",
+   "start": 34.513,
+   "end": 34.82
+  },
+  {
+   "w": "La",
+   "start": 35.54,
+   "end": 35.724
+  },
+  {
+   "w": "conclusión:",
+   "start": 35.724,
+   "end": 36.18
+  },
+  {
+   "w": "no",
+   "start": 36.67,
+   "end": 36.828
+  },
+  {
+   "w": "pertenecen",
+   "start": 36.828,
+   "end": 37.337
+  },
+  {
+   "w": "a",
+   "start": 37.337,
+   "end": 37.495
+  },
+  {
+   "w": "una",
+   "start": 37.495,
+   "end": 37.77
+  },
+  {
+   "w": "sola",
+   "start": 37.77,
+   "end": 38.045
+  },
+  {
+   "w": "fase;",
+   "start": 38.045,
+   "end": 38.32
+  },
+  {
+   "w": "parecen",
+   "start": 38.81,
+   "end": 39.257
+  },
+  {
+   "w": "ocurrir",
+   "start": 39.257,
+   "end": 39.703
+  },
+  {
+   "w": "en",
+   "start": 39.703,
+   "end": 39.883
+  },
+  {
+   "w": "una",
+   "start": 39.883,
+   "end": 40.197
+  },
+  {
+   "w": "zona",
+   "start": 40.197,
+   "end": 40.51
+  },
+  {
+   "w": "gris",
+   "start": 40.51,
+   "end": 40.69
+  },
+  {
+   "w": "entre",
+   "start": 40.69,
+   "end": 41.003
+  },
+  {
+   "w": "estar",
+   "start": 41.003,
+   "end": 41.317
+  },
+  {
+   "w": "despierto",
+   "start": 41.317,
+   "end": 41.763
+  },
+  {
+   "w": "y",
+   "start": 41.763,
+   "end": 41.943
+  },
+  {
+   "w": "dormido.",
+   "start": 41.943,
+   "end": 42.39
+  },
+  {
+   "w": "Así",
+   "start": 43.05,
+   "end": 43.287
+  },
+  {
+   "w": "que",
+   "start": 43.287,
+   "end": 43.424
+  },
+  {
+   "w": "no,",
+   "start": 43.424,
+   "end": 43.56
+  },
+  {
+   "w": "no",
+   "start": 44.03,
+   "end": 44.209
+  },
+  {
+   "w": "te",
+   "start": 44.209,
+   "end": 44.388
+  },
+  {
+   "w": "fuiste",
+   "start": 44.388,
+   "end": 44.699
+  },
+  {
+   "w": "de",
+   "start": 44.699,
+   "end": 44.878
+  },
+  {
+   "w": "viaje",
+   "start": 44.878,
+   "end": 45.189
+  },
+  {
+   "w": "astral...",
+   "start": 45.189,
+   "end": 45.5
+  },
+  {
+   "w": "solo",
+   "start": 46.19,
+   "end": 46.429
+  },
+  {
+   "w": "te",
+   "start": 46.429,
+   "end": 46.566
+  },
+  {
+   "w": "quedaste",
+   "start": 46.566,
+   "end": 46.907
+  },
+  {
+   "w": "a",
+   "start": 46.907,
+   "end": 47.044
+  },
+  {
+   "w": "medio",
+   "start": 47.044,
+   "end": 47.283
+  },
+  {
+   "w": "camino",
+   "start": 47.283,
+   "end": 47.623
+  },
+  {
+   "w": "de",
+   "start": 47.623,
+   "end": 47.761
+  },
+  {
+   "w": "la",
+   "start": 47.761,
+   "end": 47.898
+  },
+  {
+   "w": "almohada.",
+   "start": 47.898,
+   "end": 48.34
+  }
+ ]
+}
