@@ -6,6 +6,8 @@ import {
 // Títere vectorial del personaje, calcado sobre la referencia (887 x 1577 px).
 // Todas las formas están en las coordenadas de la imagen de referencia en su pose de reposo
 // (manos en la cadera); los brazos y la cabeza giran alrededor de sus articulaciones.
+// IMPORTANTE: renderizar con --concurrency=1. Con varias pestañas en paralelo, Chromium
+// pinta mal el filtro del contorno exterior en algunos fotogramas.
 
 const C = {
   linea: '#111111',
@@ -46,6 +48,27 @@ const capsula = (p0: P, p1: P, r0: number, r1: number) => {
   return `M${A} L${B} A${r1},${r1} 0 0 0 ${Cc} L${D} A${r0},${r0} 0 0 0 ${A} Z`;
 };
 
+// extremidad con sombra propia: base en tono sombra + parte iluminada desplazada hacia arriba
+const Extremidad: React.FC<{ p0: P; p1: P; r0: number; r1: number }> = ({ p0, p1, r0, r1 }) => {
+  const dx = p1[0] - p0[0];
+  const dy = p1[1] - p0[1];
+  const L = Math.hypot(dx, dy);
+  let nx = -dy / L;
+  let ny = dx / L;
+  if (ny > 0) { nx = -nx; ny = -ny; }
+  const o = 7;
+  const q0: P = [p0[0] + nx * o, p0[1] + ny * o];
+  const q1: P = [p1[0] + nx * o, p1[1] + ny * o];
+  return (
+    <>
+      <path d={capsula(p0, p1, r0, r1)} fill={C.pielSombra} stroke={C.linea} strokeWidth={LW} />
+      <path d={capsula(q0, q1, r0 - 8, r1 - 8)} fill={C.piel} />
+      <path d={`M${p0[0] - nx * (r0 - 9)},${p0[1] - ny * (r0 - 9)} L${p1[0] - nx * (r1 - 9)},${p1[1] - ny * (r1 - 9)}`}
+        stroke={C.pielRosa} strokeWidth={3} strokeLinecap="round" opacity={0.5} />
+    </>
+  );
+};
+
 // ---------------- POSES DE REPOSO (medidas en la referencia) ----------------
 const IZQ = { hombro: [234, 528] as P, codo: [166, 662] as P, muneca: [302, 792] as P };
 const DER = { hombro: [612, 522] as P, codo: [688, 646] as P, muneca: [612, 772] as P };
@@ -62,27 +85,25 @@ const PIVOTE: Record<'izq' | 'der', P> = { izq: [282, 470], der: [580, 462] };
 const PunoIzq: React.FC = () => (
   <g strokeLinejoin="round" strokeLinecap="round">
     <path
-      d="M290,772 Q300,752 322,742 Q340,733 356,733 Q374,734 382,746 Q388,758 378,768 Q388,776 384,790 Q392,800 384,812 Q380,826 362,830 Q340,830 322,818 Q306,812 296,802 Z"
+      d="M294,802 Q298,770 320,752 Q340,736 360,734 Q380,736 388,750 Q392,762 384,768 Q394,778 390,792 Q396,806 386,816 Q382,832 362,834 Q344,834 328,824 Q310,818 294,808 Z"
       fill={C.piel} stroke={C.linea} strokeWidth={LW}
     />
-    <path d="M356,733 Q350,748 360,760 Q372,764 378,768" fill="none" stroke={C.linea} strokeWidth={4.5} />
-    <path d="M360,786 Q372,788 384,790" fill="none" stroke={C.linea} strokeWidth={4} />
-    <path d="M354,806 Q370,808 384,812" fill="none" stroke={C.linea} strokeWidth={4} />
-    <path d="M326,790 Q338,784 344,794" fill="none" stroke={C.linea} strokeWidth={3.5} />
-    <path d="M300,800 Q318,812 340,818" fill="none" stroke={C.pielSombra} strokeWidth={8} opacity={0.8} />
+    {/* sombra del dorso */}
+    <path d="M298,800 Q318,812 336,820 Q352,828 366,830 Q346,834 326,824 Q308,816 296,806 Z" fill={C.pielSombra} />
+    <path d="M354,770 Q370,790 368,826 L380,824 Q388,800 382,770 Z" fill={C.pielSombra} opacity={0.6} />
+    {/* pulgar sobre el índice */}
+    <path d="M338,752 Q358,744 380,758 L372,764 Q356,756 342,760 Z" fill={C.linea} />
+    {/* dedos doblados */}
+    <path d="M388,772 Q370,774 354,784" fill="none" stroke={C.linea} strokeWidth={4.5} />
+    <path d="M391,794 Q372,798 356,806" fill="none" stroke={C.linea} strokeWidth={4.5} />
+    <path d="M386,815 Q370,818 354,822" fill="none" stroke={C.linea} strokeWidth={4} />
+    <path d="M384,758 Q388,764 386,770 M390,782 Q394,788 391,794 M390,804 Q392,810 388,816" fill="none" stroke={C.pielRosa} strokeWidth={3} />
   </g>
 );
+// el puño derecho es el izquierdo en espejo
 const PunoDer: React.FC = () => (
-  <g strokeLinejoin="round" strokeLinecap="round">
-    <path
-      d="M612,774 Q600,752 578,742 Q560,733 544,734 Q526,736 520,750 Q518,762 528,770 Q518,778 522,792 Q516,804 526,814 Q536,826 556,826 Q578,824 594,814 Q606,806 612,796 Z"
-      fill={C.piel} stroke={C.linea} strokeWidth={LW}
-    />
-    <path d="M544,734 Q550,750 540,762 Q532,768 528,770" fill="none" stroke={C.linea} strokeWidth={4.5} />
-    <path d="M540,788 Q530,790 522,792" fill="none" stroke={C.linea} strokeWidth={4} />
-    <path d="M546,806 Q534,810 526,814" fill="none" stroke={C.linea} strokeWidth={4} />
-    <path d="M570,792 Q562,784 556,794" fill="none" stroke={C.linea} strokeWidth={3.5} />
-    <path d="M600,800 Q584,812 562,818" fill="none" stroke={C.pielSombra} strokeWidth={8} opacity={0.8} />
+  <g transform="translate(907 -4) scale(-1 1)">
+    <PunoIzq />
   </g>
 );
 // mano abierta (eje +x = dirección del antebrazo, origen en la muñeca)
@@ -126,7 +147,7 @@ const Brazo: React.FC<BrazoProps> = ({ lado, a1, a2, abierta }) => {
     <g transform={`rotate(${d1} ${PIVOTE[lado][0]} ${PIVOTE[lado][1]})`}>
       {/* antebrazo + mano */}
       <g transform={`rotate(${d2} ${R.codo[0]} ${R.codo[1]})`}>
-        <path d={capsula(R.codo, R.muneca, 25, 21)} fill={C.piel} stroke={C.linea} strokeWidth={LW} />
+        <Extremidad p0={R.codo} p1={R.muneca} r0={25} r1={21} />
         {abierta > 0.5 ? (
           <g transform={`translate(${R.muneca[0]} ${R.muneca[1]}) rotate(${r2})`}>
             <ManoAbierta lado={s} />
@@ -134,27 +155,27 @@ const Brazo: React.FC<BrazoProps> = ({ lado, a1, a2, abierta }) => {
         ) : lado === 'izq' ? <PunoIzq /> : <PunoDer />}
       </g>
       {/* brazo */}
-      <path d={capsula(R.hombro, R.codo, 27, 25)} fill={C.piel} stroke={C.linea} strokeWidth={LW} />
-      {/* sombra de la manga sobre el brazo */}
-      {lado === 'izq' ? (
-        <path d="M170,604 Q195,622 214,640 L206,652 Q186,640 164,626 Z" fill={C.pielRosa} opacity={0.75} />
-      ) : (
-        <path d="M692,588 Q668,614 646,646 L656,656 Q680,630 700,606 Z" fill={C.pielRosa} opacity={0.75} />
-      )}
+      <Extremidad p0={R.hombro} p1={R.codo} r0={27} r1={25} />
       {/* manga raglán */}
       {lado === 'izq' ? (
         <g strokeLinejoin="round">
           <path d="M318,430 Q282,446 256,458 Q214,520 162,592 Q210,622 262,650 L298,598 Q318,560 326,520 Z"
             fill={C.rojo} stroke={C.linea} strokeWidth={LW} />
           <path d="M296,470 Q286,560 262,646 L300,600 Q318,560 324,520 Z" fill={C.rojoSombra} />
-          <path d="M240,520 Q226,560 204,600" fill="none" stroke={C.rojoSombra} strokeWidth={6} strokeLinecap="round" opacity={0.6} />
+          <path d="M256,458 Q236,500 214,540 L232,548 Q252,506 270,470 Z" fill={C.rojoSombra} opacity={0.55} />
+          <path d="M171,579 Q220,604 268,636" fill="none" stroke={C.rojoOscuro} strokeWidth={4} strokeLinecap="round" />
+          <path d="M300,486 L284,522 M308,520 L292,548 M226,560 L244,586" fill="none" stroke={C.rojoOscuro} strokeWidth={3.5} strokeLinecap="round" />
+          <path d="M276,452 Q300,440 316,436" fill="none" stroke="#ff5a5f" strokeWidth={5} strokeLinecap="round" opacity={0.6} />
         </g>
       ) : (
         <g strokeLinejoin="round">
           <path d="M546,422 Q580,430 600,438 Q646,510 690,582 Q650,622 602,652 L574,606 Q560,560 556,516 Z"
             fill={C.rojo} stroke={C.linea} strokeWidth={LW} />
           <path d="M576,470 Q590,560 604,648 L574,606 Q562,560 558,516 Z" fill={C.rojoSombra} />
-          <path d="M624,520 Q640,556 660,600" fill="none" stroke={C.rojoSombra} strokeWidth={6} strokeLinecap="round" opacity={0.6} />
+          <path d="M600,438 Q624,480 650,524 L632,534 Q608,490 588,450 Z" fill={C.rojoSombra} opacity={0.55} />
+          <path d="M682,570 Q640,606 598,640" fill="none" stroke={C.rojoOscuro} strokeWidth={4} strokeLinecap="round" />
+          <path d="M570,486 L584,522 M566,522 L578,548 M640,562 L620,588" fill="none" stroke={C.rojoOscuro} strokeWidth={3.5} strokeLinecap="round" />
+          <path d="M560,430 Q580,436 596,444" fill="none" stroke="#ff5a5f" strokeWidth={5} strokeLinecap="round" opacity={0.6} />
         </g>
       )}
     </g>
@@ -162,7 +183,7 @@ const Brazo: React.FC<BrazoProps> = ({ lado, a1, a2, abierta }) => {
 };
 
 // ---------------- CABEZA ----------------
-const Cabeza: React.FC<{ ojo: number; boca: number; mirada: number; ceja: number }> = ({ ojo, boca, mirada, ceja }) => {
+const Cabeza: React.FC<{ ojo: number; boca: number; mirada: number; ceja: number; pelo: number; peloY: number }> = ({ ojo, boca, mirada, ceja, pelo, peloY }) => {
   const abierto = ojo > 0.25;
   const h = 4 + boca * 22; // apertura de la boca
   return (
@@ -178,15 +199,28 @@ const Cabeza: React.FC<{ ojo: number; boca: number; mirada: number; ceja: number
         fill={C.piel} stroke={C.linea} strokeWidth={LW} />
       <path d="M330,282 Q346,282 354,300 Q346,312 334,306" fill={C.pielRosa} opacity={0.85} />
       <path d="M326,278 Q340,276 350,290" fill="none" stroke={C.linea} strokeWidth={4} />
-      {/* pelo */}
-      <path
-        d="M326,262 L314,250 L298,230 L292,214 L278,210 L283,186 L300,160 L300,130 L320,126 L330,108 L354,82 L372,74 L420,64 L470,57 L483,66 L490,100 L510,108 L534,118 L546,150 L534,156 L547,178 L536,186 L530,222 L522,206 L516,236 L506,250 L500,228 L488,196 L466,170 L452,158 L436,180 L420,200 L406,178 L384,158 L372,182 L364,216 L358,262 Z"
-        fill={C.pelo} stroke={C.linea} strokeWidth={LW}
-      />
-      {/* mechones */}
-      <path d="M352,112 L372,160 M394,92 L410,140 L420,196 M450,86 L466,140 M484,120 L512,170 M320,150 L340,200"
-        fill="none" stroke={C.peloLuz} strokeWidth={5} />
-      <path d="M436,180 L452,158 L466,170" fill="none" stroke={C.linea} strokeWidth={4} />
+      {/* sombra del flequillo sobre la frente */}
+      <defs>
+        <clipPath id="cara">
+          <path d="M360,150 L356,212 Q356,282 370,310 Q396,336 440,342 Q472,334 492,306 Q504,280 506,212 L500,150 Z" />
+        </clipPath>
+      </defs>
+      <g clipPath="url(#cara)">
+        <path d="M326,262 L314,250 L298,230 L292,214 L278,210 L283,186 L300,160 L300,130 L320,126 L330,108 L354,82 L372,74 L420,64 L470,57 L483,66 L490,100 L510,108 L534,118 L546,150 L534,156 L547,178 L536,186 L530,222 L522,206 L516,236 L506,250 L500,228 L488,196 L466,170 L452,158 L436,180 L420,200 L406,178 L384,158 L372,182 L364,216 L358,262 Z" fill={C.pielSombra} transform="translate(4 13)" />
+        <path d="M356,250 Q362,290 380,316 L366,318 Q352,290 352,250 Z" fill={C.pielSombra} opacity={0.7} />
+      </g>
+      {/* pelo (con rebote propio) */}
+      <g transform={`rotate(${pelo} 430 230) translate(0 ${peloY})`}>
+        <path d="M326,262 L314,250 L298,230 L292,214 L278,210 L283,186 L300,160 L300,130 L320,126 L330,108 L354,82 L372,74 L420,64 L470,57 L483,66 L490,100 L510,108 L534,118 L546,150 L534,156 L547,178 L536,186 L530,222 L522,206 L516,236 L506,250 L500,228 L488,196 L466,170 L452,158 L436,180 L420,200 L406,178 L384,158 L372,182 L364,216 L358,262 Z" fill={C.pelo} stroke={C.linea} strokeWidth={LW} />
+        {/* planos de luz */}
+        <path d="M360,96 L420,72 L468,66 L476,84 L452,94 L414,102 L380,120 L362,124 Z" fill={C.peloLuz} />
+        <path d="M302,166 L318,140 L338,128 L330,154 L314,178 Z" fill={C.peloLuz} />
+        <path d="M494,112 L520,122 L536,146 L516,140 Z" fill={C.peloLuz} />
+        {/* mechones */}
+        <path d="M352,112 L372,160 M394,92 L410,140 L420,196 M450,86 L466,140 M484,120 L512,170 M320,150 L340,200 M300,200 L316,236 M524,180 L520,206"
+          fill="none" stroke={C.linea} strokeWidth={3} opacity={0.55} />
+        <path d="M436,180 L452,158 L466,170" fill="none" stroke={C.linea} strokeWidth={4} />
+      </g>
       {/* cejas */}
       <path d={`M372,${198 - ceja} Q394,${186 - ceja} 420,${194 - ceja}`} fill="none" stroke={C.linea} strokeWidth={7} />
       <path d={`M448,${194 - ceja} Q470,${184 - ceja} 492,${194 - ceja}`} fill="none" stroke={C.linea} strokeWidth={7} />
@@ -194,8 +228,15 @@ const Cabeza: React.FC<{ ojo: number; boca: number; mirada: number; ceja: number
       {[{ cx: 394, cy: 240, rx: 32, ry: 41 }, { cx: 467, cy: 237, rx: 33, ry: 43 }].map((g, i) => (
         <g key={i}>
           <ellipse cx={g.cx} cy={g.cy} rx={g.rx} ry={g.ry} fill={C.blanco} stroke={C.linea} strokeWidth={LW} />
+          <path d={`M${g.cx + g.rx * 0.2},${g.cy + g.ry * 0.85} Q${g.cx + g.rx * 0.85},${g.cy + g.ry * 0.6} ${g.cx + g.rx * 0.9},${g.cy}`}
+            fill="none" stroke="#e6eaf2" strokeWidth={6} strokeLinecap="round" />
+          <path d={`M${g.cx - g.rx * 0.7},${g.cy - g.ry * 0.35} Q${g.cx - g.rx * 0.55},${g.cy - g.ry * 0.7} ${g.cx - g.rx * 0.2},${g.cy - g.ry * 0.82}`}
+            fill="none" stroke="#cfe3f5" strokeWidth={4} strokeLinecap="round" />
           {abierto ? (
-            <ellipse cx={(i === 0 ? 411 : 452) + mirada * 12} cy={g.cy + 1} rx={4.5} ry={10 * ojo} fill={C.linea} />
+            <g>
+              <ellipse cx={(i === 0 ? 411 : 452) + mirada * 12} cy={g.cy + 1} rx={5} ry={10.5 * ojo} fill={C.linea} />
+              <circle cx={(i === 0 ? 412.5 : 453.5) + mirada * 12} cy={g.cy - 4 * ojo} r={1.8} fill={C.blanco} />
+            </g>
           ) : (
             <path d={`M${g.cx - 18},${g.cy + 2} Q${g.cx},${g.cy + 12} ${g.cx + 18},${g.cy + 2}`} fill="none" stroke={C.linea} strokeWidth={5} />
           )}
@@ -237,51 +278,79 @@ const Torso: React.FC<{ pi: number; pd: number }> = ({ pi, pd }) => (
     <path d="M362,736 L382,724 L388,760 L372,790 L392,812 L380,828 L362,820 Z" fill={C.blancoSombra} opacity={pi} />
     <path d="M548,730 L528,724 L520,750 L536,778 L508,800 L516,820 L548,812 Z" fill={C.blancoSombra} opacity={pd} />
     <path d="M510,808 L546,792" stroke={C.blancoSombra} strokeWidth={4} opacity={pd} />
+    {/* sombras del panel blanco y arrugas */}
+    <path d="M545,485 L556,600 L566,736 L548,720 L540,600 L532,500 Z" fill={C.blancoSombra} />
+    <path d="M395,451 L482,447 L470,462 L404,466 Z" fill={C.blancoSombra} opacity={0.8} />
+    <path d="M344,560 L358,600 M552,560 L540,604" stroke={C.blancoSombra} strokeWidth={4} />
+    <path d="M318,600 L326,650 M572,600 L566,650" stroke={C.rojoOscuro} strokeWidth={3.5} />
     {/* cuello redondo */}
+    <path d="M384,392 Q430,430 476,390 L470,404 Q430,424 392,404 Z" fill={C.pielSombra} />
     <path d="M376,386 Q430,452 484,384 Q470,404 430,420 Q392,406 376,386 Z" fill={C.rojo} stroke={C.linea} strokeWidth={LW} />
     <path d="M392,410 Q432,434 470,410" fill="none" stroke={C.rojoOscuro} strokeWidth={4} />
   </g>
 );
 
 // ---------------- PANTALÓN Y TENIS ----------------
-const Piernas: React.FC = () => (
-  <g strokeLinejoin="round" strokeLinecap="round">
-    {/* tenis */}
-    <path d="M262,1530 Q250,1560 268,1572 L350,1576 Q366,1566 354,1540 Z" fill={C.blanco} stroke={C.linea} strokeWidth={LW} />
-    <path d="M262,1556 L352,1560 L350,1576 L268,1574 Z" fill={C.suela} />
-    <path d="M520,1520 Q500,1560 526,1574 L672,1576 Q690,1566 680,1546 Q640,1530 600,1520 Z" fill={C.blanco} stroke={C.linea} strokeWidth={LW} />
-    <path d="M620,1540 Q656,1548 682,1552 L680,1576 L640,1576 Q630,1560 620,1540 Z" fill={C.suela} />
-    <path d="M540,1524 L566,1550 M560,1520 L590,1546" stroke={C.linea} strokeWidth={4} />
-    {/* pantalón */}
-    <path
-      d="M317,845 Q450,890 583,845 Q590,930 592,1003 Q600,1090 608,1170 Q620,1250 625,1320 Q634,1400 642,1462 Q630,1484 617,1503 Q628,1524 633,1545 Q560,1566 475,1562 Q460,1540 450,1512 Q440,1490 433,1470 Q442,1400 450,1320 Q452,1150 458,966 Q448,1150 442,1112 Q430,1220 412,1320 Q404,1400 400,1487 Q412,1500 417,1512 Q410,1540 400,1562 Q320,1564 258,1553 Q234,1540 221,1520 Q232,1500 233,1487 Q220,1478 217,1470 Q226,1440 233,1403 Q250,1320 275,1237 Q290,1120 300,1020 Q306,930 317,845 Z"
-      fill={C.pantalon} stroke={C.linea} strokeWidth={LW}
-    />
-    {/* luces y sombras de tela */}
-    <path d="M340,900 Q330,1100 296,1300 Q280,1400 262,1470 L300,1480 Q330,1300 360,1100 Q372,980 380,900 Z" fill={C.pantalonLuz} />
-    <path d="M500,940 Q520,1150 560,1320 Q580,1420 600,1480 L620,1470 Q600,1380 584,1250 Q568,1100 560,960 Z" fill={C.pantalonLuz} />
-    <path d="M440,1110 Q430,1300 420,1470 L410,1480 Q414,1300 430,1120 Z" fill={C.pantalonSombra} />
-    <path d="M240,1500 Q300,1520 360,1516 Q390,1514 410,1500 L410,1530 Q330,1548 240,1526 Z" fill={C.pantalonSombra} />
-    <path d="M460,1500 Q540,1520 630,1500 L632,1530 Q540,1548 464,1530 Z" fill={C.pantalonSombra} />
-    <path d="M232,1488 Q320,1502 402,1490 M446,1484 Q540,1498 640,1466" fill="none" stroke={C.linea} strokeWidth={4} />
-    {/* pretina y bragueta */}
-    <path d="M330,880 Q450,918 574,880" fill="none" stroke={C.linea} strokeWidth={4} />
-    <path d="M500,900 Q478,930 458,966" fill="none" stroke={C.linea} strokeWidth={4} />
-    <path d="M484,920 L470,946" stroke={C.linea} strokeWidth={5} />
-    {/* costura lateral punteada */}
-    <path d="M318,880 Q300,1100 252,1420" fill="none" stroke={C.linea} strokeWidth={3.5} strokeDasharray="22 14" />
-    <path d="M582,880 Q596,1100 622,1420" fill="none" stroke={C.linea} strokeWidth={3.5} strokeDasharray="22 14" opacity={0.7} />
-    {/* bolsillo cargo izquierdo */}
-    <path d="M268,1040 L336,1038 L338,1176 Q300,1182 268,1176 Q262,1110 268,1040 Z" fill={C.pantalon} stroke={C.linea} strokeWidth={LW} />
-    <path d="M268,1036 L337,1035 L338,1088 L268,1090 Z" fill={C.pantalonLuz} stroke={C.linea} strokeWidth={LW} />
-    <circle cx={302} cy={1067} r={5} fill="none" stroke={C.linea} strokeWidth={3.5} />
-    <path d="M276,1100 L276,1168" stroke={C.pantalonSombra} strokeWidth={6} />
-    {/* bolsillo cargo derecho */}
-    <path d="M600,1046 L626,1044 Q632,1110 628,1178 L604,1178 Z" fill={C.pantalon} stroke={C.linea} strokeWidth={LW} />
-    <path d="M600,1042 L626,1042 L628,1090 L602,1092 Z" fill={C.pantalonLuz} stroke={C.linea} strokeWidth={LW} />
-    <circle cx={614} cy={1066} r={4} fill="none" stroke={C.linea} strokeWidth={3} />
-  </g>
-);
+const Piernas: React.FC<{ vuelo: number }> = ({ vuelo }) => {
+  // vuelo: -1..1, desplaza un poco los dobleces del bajo al saltar
+  const v = vuelo * 6;
+  return (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* ---- tenis ---- */}
+      <path d="M252,1536 Q246,1566 266,1574 L354,1577 Q370,1568 360,1538 Z" fill={C.blanco} stroke={C.linea} strokeWidth={LW} />
+      <path d="M258,1560 L360,1562 L356,1577 L264,1576 Z" fill={C.suela} />
+      <path d="M276,1544 L300,1552 M296,1540 L322,1550 M318,1538 L342,1548" stroke={C.linea} strokeWidth={3.5} />
+      <path d="M262,1548 Q280,1556 300,1556" fill="none" stroke={C.pielRosa} strokeWidth={4} opacity={0.5} />
+      <path d="M496,1526 Q486,1562 508,1574 L680,1577 Q700,1566 690,1546 Q650,1530 610,1518 Z" fill={C.blanco} stroke={C.linea} strokeWidth={LW} />
+      <path d="M626,1532 Q664,1540 692,1550 L688,1577 L646,1577 Q638,1556 626,1532 Z" fill={C.suela} />
+      <path d="M500,1562 L688,1566 L686,1577 L506,1576 Z" fill={C.suela} />
+      <path d="M540,1528 L568,1550 M562,1524 L592,1546 M586,1522 L612,1540" stroke={C.linea} strokeWidth={3.5} />
+      <path d="M512,1540 Q540,1552 572,1554" fill="none" stroke={C.pielRosa} strokeWidth={4} opacity={0.5} />
+      {/* ---- pantalón: silueta ---- */}
+      <path
+        d={`M317,845 Q450,890 583,845 Q590,930 592,1003 Q600,1090 608,1170 Q616,1280 620,1380 Q632,1420 645,1460 L${635 + v},1480 Q626,1508 ${615 + v},1530 Q560,1560 500,1570 L460,1545 Q452,1520 450,1500 L435,1480 Q452,1430 465,1380 Q458,1350 450,1320 Q452,1150 458,966 Q450,1040 442,1112 Q430,1220 412,1320 Q408,1350 405,1380 Q402,1440 400,1500 L415,1530 Q412,1545 405,1555 L350,1545 Q312,1556 275,1560 Q244,1556 230,1545 Q${222 - v},1528 ${217 - v},1510 L230,1488 L${215 - v},1475 Q228,1430 245,1380 Q260,1310 275,1237 Q290,1120 300,1020 Q306,930 317,845 Z`}
+        fill={C.pantalon} stroke={C.linea} strokeWidth={LW}
+      />
+      {/* planos de luz (angulares, como en la referencia) */}
+      <path d="M336,896 L392,898 L384,1010 L360,1140 L338,1290 L318,1380 L300,1452 L262,1468 L286,1380 L306,1260 L322,1110 Z" fill={C.pantalonLuz} />
+      <path d="M240,1494 L290,1484 L330,1500 L382,1512 L330,1528 L258,1530 Z" fill={C.pantalonLuz} />
+      <path d="M498,936 L556,950 L572,1080 L590,1220 L606,1350 L618,1440 L574,1456 L556,1330 L536,1200 L516,1070 Z" fill={C.pantalonLuz} />
+      <path d="M470,1496 L540,1488 L600,1496 L612,1520 L548,1534 L480,1530 Z" fill={C.pantalonLuz} />
+      {/* planos de sombra */}
+      <path d="M458,970 L446,1110 L428,1240 L414,1330 L404,1420 L400,1490 L386,1488 L392,1400 L404,1300 L424,1170 L442,1060 Z" fill={C.pantalonSombra} />
+      <path d="M460,1000 L470,1160 L478,1320 L472,1400 L462,1440 L456,1330 L456,1160 Z" fill={C.pantalonSombra} />
+      <path d="M322,860 L338,880 L330,960 L316,940 Z" fill={C.pantalonSombra} opacity={0.8} />
+      {/* dobleces del bajo */}
+      <path d={`M${222 - v},1478 Q280,1494 330,1488 L360,1500 Q384,1494 402,1498`} fill="none" stroke={C.linea} strokeWidth={4.5} />
+      <path d="M234,1520 Q300,1534 352,1528 Q380,1532 410,1526" fill="none" stroke={C.linea} strokeWidth={4} />
+      <path d={`M440,1482 Q500,1490 560,1478 L590,1486 Q616,1482 ${636 + v},1476`} fill="none" stroke={C.linea} strokeWidth={4.5} />
+      <path d="M454,1518 Q520,1530 600,1514 Q610,1520 618,1526" fill="none" stroke={C.linea} strokeWidth={4} />
+      <path d="M300,1420 L330,1452 M560,1418 L590,1446" stroke={C.linea} strokeWidth={3.5} />
+      {/* pretina, presillas, bolsillos delanteros y bragueta */}
+      <path d="M326,878 Q450,918 578,878" fill="none" stroke={C.linea} strokeWidth={4} />
+      <path d="M350,870 L352,900 M548,872 L546,902 M450,888 L450,914" stroke={C.linea} strokeWidth={5} />
+      <path d="M330,884 Q352,904 356,946" fill="none" stroke={C.linea} strokeWidth={4} />
+      <path d="M572,884 Q552,904 548,946" fill="none" stroke={C.linea} strokeWidth={4} />
+      <path d="M500,906 Q476,936 458,968" fill="none" stroke={C.linea} strokeWidth={4} />
+      <path d="M486,924 L472,948" stroke={C.linea} strokeWidth={5} />
+      {/* costuras laterales punteadas */}
+      <path d="M318,900 Q302,1100 254,1410" fill="none" stroke={C.linea} strokeWidth={3.5} strokeDasharray="22 14" />
+      <path d="M584,900 Q598,1100 622,1410" fill="none" stroke={C.linea} strokeWidth={3.5} strokeDasharray="22 14" opacity={0.7} />
+      {/* bolsillo cargo izquierdo */}
+      <path d="M266,1040 L338,1038 L340,1176 Q302,1184 268,1178 Q260,1110 266,1040 Z" fill={C.pantalon} stroke={C.linea} strokeWidth={LW} />
+      <path d="M276,1096 L330,1096 L330,1166 L278,1168 Z" fill="none" stroke={C.linea} strokeWidth={2.5} strokeDasharray="8 6" />
+      <path d="M280,1100 L280,1166" stroke={C.pantalonSombra} strokeWidth={6} />
+      <path d="M266,1034 L339,1033 L340,1088 L266,1090 Z" fill={C.pantalonLuz} stroke={C.linea} strokeWidth={LW} />
+      <path d="M272,1078 L334,1077" stroke={C.linea} strokeWidth={2.5} strokeDasharray="7 5" />
+      <circle cx={302} cy={1062} r={5.5} fill={C.pantalonSombra} stroke={C.linea} strokeWidth={3.5} />
+      {/* bolsillo cargo derecho */}
+      <path d="M600,1046 L626,1044 Q634,1110 630,1178 L604,1180 Z" fill={C.pantalon} stroke={C.linea} strokeWidth={LW} />
+      <path d="M608,1100 L612,1170" stroke={C.linea} strokeWidth={2.5} strokeDasharray="8 6" />
+      <path d="M600,1040 L626,1040 L630,1090 L602,1092 Z" fill={C.pantalonLuz} stroke={C.linea} strokeWidth={LW} />
+      <circle cx={614} cy={1064} r={4.5} fill={C.pantalonSombra} stroke={C.linea} strokeWidth={3} />
+    </g>
+  );
+};
 
 // ---------------- POSES ----------------
 const SALUDO = { a1: 228, a2: 272 };
@@ -303,7 +372,9 @@ export const Personaje: React.FC<Props> = ({ calco = false, pose = false }) => {
 
   // salto
   const agacha = pose ? 0 : interpolate(f, [150, 162, 166], [0, 1, 0], clamp) + interpolate(f, [184, 188, 198], [0, 0.8, 0], clamp);
-  const salto = pose ? 0 : interpolate(f, [164, 175, 186], [0, 1, 0], { ...clamp, easing: Easing.inOut(Easing.quad) });
+  const saltoEn = (g: number) => interpolate(g, [164, 175, 186], [0, 1, 0], { ...clamp, easing: Easing.inOut(Easing.quad) });
+  const salto = pose ? 0 : saltoEn(f);
+  const velSalto = pose ? 0 : saltoEn(f) - saltoEn(f - 2);
   const enAire = pose ? 0 : interpolate(f, [164, 170, 180, 186], [0, 1, 1, 0], clamp);
 
   const izq = {
@@ -316,7 +387,15 @@ export const Personaje: React.FC<Props> = ({ calco = false, pose = false }) => {
   };
 
   // cabeza
-  const inclinacion = pose ? 0 : Math.sin(f / 22) * 2.5 + tSaludo * -6 + interpolate(f, [130, 145, 205, 220], [0, 5, 5, 0], clamp);
+  const inclEn = (g: number) => {
+    const sub = interpolate(g, [22, 40], [0, 1], { ...clamp, easing: Easing.out(Easing.back(1.4)) });
+    const baj = interpolate(g, [108, 126], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
+    return Math.sin(g / 22) * 2.5 + sub * (1 - baj) * -6 + interpolate(g, [130, 145, 205, 220], [0, 5, 5, 0], clamp);
+  };
+  const inclinacion = pose ? 0 : inclEn(f);
+  // movimiento secundario del pelo: va con retraso respecto a la cabeza y rebota en el salto
+  const pelo = pose ? 0 : (inclEn(f) - inclEn(f - 4)) * 1.6 + Math.sin(f / 3) * 1.2 * enAire;
+  const peloY = pose ? 0 : Math.max(-10, Math.min(10, velSalto * 45));
   const parpadeos = [70, 140, 214];
   const ojo = pose ? 1 : parpadeos.reduce((o, p) => Math.min(o, interpolate(Math.abs(f - p), [0, 3], [0, 1], clamp)), 1);
   const habla = !pose && ((f >= 28 && f < 112) || (f >= 128 && f < 150) || (f >= 200 && f < 232));
@@ -368,17 +447,40 @@ export const Personaje: React.FC<Props> = ({ calco = false, pose = false }) => {
             transform: `translateY(${y}px) scale(${sx * (0.6 + 0.4 * entrada)}, ${sy * (0.6 + 0.4 * entrada)})`,
           }}
         >
-          <Piernas />
+          <defs>
+            {/* contorno exterior más grueso, como en la referencia */}
+            <filter id="contorno" filterUnits="userSpaceOnUse" x={-300} y={-500} width={1500} height={2200}>
+              <feMorphology in="SourceAlpha" operator="dilate" radius={3.2} result="grueso" />
+              <feFlood floodColor={C.linea} />
+              <feComposite in2="grueso" operator="in" result="borde" />
+              <feMerge><feMergeNode in="borde" /><feMergeNode in="SourceGraphic" /></feMerge>
+            </filter>
+          </defs>
+          <g filter="url(#contorno)">
+          <Piernas vuelo={Math.max(-1, Math.min(1, velSalto * 8))} />
           <g transform={`rotate(${resp * 0.6} 450 860)`}>
             <Cuello />
             <Torso pi={1 - Math.max(tSaludo, enAire)} pd={1 - enAire} />
             <Brazo lado="der" a1={der.a1} a2={der.a2} abierta={enAire} />
             <Brazo lado="izq" a1={izq.a1} a2={izq.a2} abierta={Math.max(tSaludo, enAire)} />
             <g transform={`rotate(${inclinacion} 428 370) translate(0 ${resp * -2})`}>
-              <Cabeza ojo={ojo} boca={boca} mirada={mirada} ceja={ceja} />
+              <Cabeza ojo={ojo} boca={boca} mirada={mirada} ceja={ceja} pelo={pelo} peloY={peloY} />
             </g>
           </g>
+          </g>
         </svg>
+        {/* polvo al aterrizar */}
+        {!pose && f >= 184 && f < 212 && (
+          <svg width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
+            {[-1, 1].flatMap((lado) => [0, 1, 2].map((k) => {
+              const t = (f - 184) / 28;
+              const x = 540 + lado * (230 + k * 40 + t * 120);
+              const yy = top + H - 20 - k * 18 - t * 40;
+              return <circle key={`${lado}${k}`} cx={x} cy={yy} r={(18 + k * 8) * (0.5 + t)} fill="#fffaf0"
+                stroke="#cdbfa8" strokeWidth={4} opacity={1 - t} />;
+            }))}
+          </svg>
+        )}
       </AbsoluteFill>
 
       <div style={{
