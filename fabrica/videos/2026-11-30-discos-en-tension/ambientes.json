@@ -1,0 +1,12 @@
+[
+ {"desde": 0, "hasta": 5.2, "tipo": "oficina"},
+ {"desde": 5.2, "hasta": 7.4, "tipo": "control", "g": 0.6},
+ {"desde": 7.4, "hasta": 11.7, "tipo": "control"},
+ {"desde": 11.7, "hasta": 23.3, "tipo": "cuerpo"},
+ {"desde": 23.3, "hasta": 26.4, "tipo": "cuerpo", "g": 0.7},
+ {"desde": 26.4, "hasta": 35.7, "tipo": "cuerpo"},
+ {"desde": 35.7, "hasta": 37.4, "tipo": "control", "g": 0.6},
+ {"desde": 37.4, "hasta": 41.3, "tipo": "oficina"},
+ {"desde": 41.3, "hasta": 42.9, "tipo": "cuerpo"},
+ {"desde": 42.9, "hasta": 46.4, "tipo": "oficina"}
+]
