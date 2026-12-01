@@ -1,0 +1,15 @@
+# Netlify: build the PWA and serve it as a single-page app.
+[build]
+  base = "fareplay"
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
