@@ -99,7 +99,11 @@ try {
 
   // Session survives reload
   await rider.reload();
-  await rider.getByRole('button', { name: 'Where to?' }).waitFor();
+  await rider.getByText('Ride completed').waitFor();
+  await rider.getByRole('button', { name: 'Done' }).click();
+  await rider.getByRole('link', { name: 'Activity' }).click();
+  await rider.locator('.list-item').nth(1).waitFor();
+  await shot(rider, '04-rider-activity');
   step('session persists after reload');
 } finally {
   await browser.close();

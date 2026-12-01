@@ -73,12 +73,16 @@ export class SupabaseBackend implements RideBackend {
   private poll: number | undefined;
   private refreshing: Promise<void> | null = null;
   private lastSimTick = 0;
+  /** User id the realtime/poll setup currently belongs to (undefined = never set up). */
+  private sessionUser: string | null | undefined = undefined;
+  private sessionChain: Promise<void> = Promise.resolve();
 
   constructor(url: string, anonKey: string) {
     this.sb = createClient(url, anonKey, { auth: { persistSession: true, autoRefreshToken: true } });
     this.sb.auth.getSession().then(({ data }) => this.onSession(data.session));
+    // Supabase recommends not awaiting other Supabase calls inside this callback.
     this.sb.auth.onAuthStateChange((_evt, session) => {
-      if ((session?.user.id ?? null) !== this.state.userId) void this.onSession(session);
+      window.setTimeout(() => void this.onSession(session), 0);
     });
   }
 
@@ -90,8 +94,17 @@ export class SupabaseBackend implements RideBackend {
   subscribe = (l: () => void) => { this.listeners.add(l); return () => { this.listeners.delete(l); }; };
   getSnapshot = () => this.state;
 
-  private async onSession(session: Session | null) {
-    this.channel?.unsubscribe();
+  /** Session changes are applied one at a time; duplicates for the same user are ignored. */
+  private onSession(session: Session | null) {
+    this.sessionChain = this.sessionChain.then(() => this.applySession(session)).catch((e) => console.error(e));
+    return this.sessionChain;
+  }
+
+  private async applySession(session: Session | null) {
+    const uid = session?.user.id ?? null;
+    if (uid === this.sessionUser) return;
+    this.sessionUser = uid;
+    if (this.channel) await this.sb.removeChannel(this.channel);
     this.channel = null;
     window.clearInterval(this.poll);
     if (!session) {
@@ -107,7 +120,7 @@ export class SupabaseBackend implements RideBackend {
     }
     this.set({ ready: true });
     this.channel = this.sb
-      .channel(`fareplay-${session.user.id}`)
+      .channel(`fareplay-${session.user.id}-${Date.now()}`)
       .on('postgres_changes', { event: '*', schema: 'public', table: 'rides' }, () => void this.refresh())
       .on('postgres_changes', { event: '*', schema: 'public', table: 'driver_profiles' }, () => void this.refresh())
       .subscribe();

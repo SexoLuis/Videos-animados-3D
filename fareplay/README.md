@@ -2,7 +2,7 @@
 
 **Fair rides. Fair play.** Plataforma de transporte tipo rideshare: el conductor conserva la tarifa completa del viaje y el 100 % de las propinas; FAREPLAY cobra una tarifa fija de **$1 por viaje**.
 
-> Estado: **Etapa 1–2 (base + prototipo navegable)**. Todo lo que no está conectado a un servicio real está marcado en la app con la etiqueta **DEMO**: mapa, GPS, búsqueda de direcciones, pagos, verificación de conductores y despacho. No se realizan viajes ni cobros reales.
+> Estado: **Etapa 3 (backend real con Supabase)**. Todo lo que no está conectado a un servicio real está marcado en la app con la etiqueta **DEMO**: mapa, GPS, búsqueda de direcciones, pagos, verificación de conductores y despacho. No se realizan viajes ni cobros reales.
 
 ## Probarlo
 
@@ -54,6 +54,17 @@ El esquema está en `supabase/migrations/0001_init.sql`:
 - **Row Level Security** en todas las tablas: cada pasajero ve solo sus viajes; un conductor ve sus viajes y, si está en línea, las solicitudes abiertas. Nadie escribe tablas directamente: solo mediante funciones que validan permisos.
 - Cuentas suspendidas no pueden operar.
 
+**Proyecto conectado:** `ngznglefvvhyoknauvoc` (región us-east-1, plan gratuito). La URL y la clave pública van en `.env.local` (no se sube al repositorio; ver `.env.example`). La confirmación de email está **desactivada para las pruebas internas**: reactivarla antes del lanzamiento público (Supabase → Authentication → Sign In / Providers → Confirm email).
+
+Prueba de punta a punta contra Supabase real (dos teléfonos, pasajero y conductor):
+
+```bash
+npm run build && npx vite preview --port 4173 &
+node e2e/supabase.mjs
+```
+
+Crea cuentas `fareplay.qa.*@gmail.com` (sin enviar correos); bórralas después desde el editor SQL de Supabase.
+
 Pruebas del esquema en Postgres local (incluye que el precio del servidor y el de la app coincidan al centavo):
 
 ```bash
@@ -62,7 +73,7 @@ bash supabase/tests/run.sh
 
 ## Pendiente (siguientes etapas)
 
-- Etapa 3: crear el proyecto Supabase, aplicar la migración y publicar la app.
+- Publicar la app (HTTPS) para instalarla en teléfonos reales.
 - Etapa 4: despacho y realtime entre dispositivos distintos.
 - Etapa 5: proveedor de mapas/rutas y GPS real (evaluar costos antes).
 - Etapa 6: pagos (p. ej. Stripe Connect) — requiere aprobación del fundador.
