@@ -1,0 +1,12 @@
+{"carpeta": "opm", "voz": "voz_noticia.mp3", "salida": "tiempos_noticia.json", "musica": "musica_noticia.wav", "semilla": "opm-s3-parte2-enero",
+ "frases": [
+  ["¡Noticia de último momento!", "¡Noticia de último momento!"],
+  ["One Punch Man vuelve en enero.", "One Punch Man vuelve en enero."],
+  ["La segunda parte de la temporada tres se estrena en Japón el nueve de enero de dos mil veintisiete.", "La segunda parte de la temporada 3 se estrena en Japón el 9 de enero de 2027."],
+  ["Y llega con un nuevo tráiler que prepara la pelea más esperada:", "Y llega con un nuevo tráiler que prepara la pelea más esperada:"],
+  ["Saitama contra Garou.", "Saitama contra Garou."],
+  ["El opening lo vuelve a cantar JAM Project, la banda del tema original.", "El opening lo vuelve a cantar JAM Project, la banda del tema original."],
+  ["Además, se suman Yoko Hikasa como Psykos y Mitsuo Iwata como el Presidente Ugly.", "Además, se suman Yoko Hikasa como Psykos y Mitsuo Iwata como el Presidente Ugly."],
+  ["¿Quién crees que gana?", "¿Quién crees que gana?"],
+  ["Te leo en los comentarios.", "Te leo en los comentarios."]
+ ]}

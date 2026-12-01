@@ -1,0 +1,12 @@
+{"carpeta": "evangelion", "voz": "voz.mp3", "salida": "tiempos.json", "musica": "musica.wav", "semilla": "eva-netflix-rebuild",
+ "frases": [
+  ["¡Atención, fans del anime!", "¡Atención, fans del anime!"],
+  ["Evangelion llega completo a Netflix.", "Evangelion llega completo a Netflix."],
+  ["El dieciocho de diciembre se estrenan en todo el mundo las cuatro películas de Rebuild of Evangelion.", "El 18 de diciembre se estrenan en todo el mundo las 4 películas de Rebuild of Evangelion."],
+  ["Uno punto once, dos punto veintidós, tres punto treinta y tres,", "1.11, 2.22, 3.33,"],
+  ["y el gran final, tres punto cero más uno punto cero uno.", "y el gran final: 3.0+1.01."],
+  ["Se suman a la serie original y a The End of Evangelion, que ya estaban en la plataforma.", "Se suman a la serie original y a The End of Evangelion, que ya estaban en la plataforma."],
+  ["Así que, por primera vez, toda la saga estará en un solo lugar.", "Así que, por primera vez, toda la saga estará en un solo lugar."],
+  ["¿Vas a hacer maratón?", "¿Vas a hacer maratón?"],
+  ["Te leo en los comentarios.", "Te leo en los comentarios."]
+ ]}
