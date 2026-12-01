@@ -1,0 +1,3 @@
+- Conos rápidos (primeros minutos) y bastones lentos (~30 min o más) (Wikipedia, Adaptation (eye)): https://en.wikipedia.org/wiki/Adaptation_(eye)
+- La rodopsina aporta ~30 min hasta ~90 % de adaptación (Univ. de Minnesota): https://open.lib.umn.edu/sensationandperception/chapter/light-transduction-draft/
+- La luz roja tenue no blanquea la rodopsina; por eso las linternas rojas (US National Park Service): https://nps.gov/articles/dark-adaptation-of-the-human-eye-and-the-value-of-red-flashlights.htm

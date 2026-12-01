@@ -1,0 +1,3 @@
+- Mecanismo: partes del sueño REM ocurren estando despierto; solo se mueven ojos y músculos de la respiración; no es dañino; ir al médico si es frecuente (nidirect / NHS): https://nidirect.gov.uk/node/12486
+- ~75 % de los episodios con alucinaciones; tipo «intruso» (presencia en el cuarto) (Sleep Foundation): https://www.sleepfoundation.org/parasomnias/sleep-paralysis
+- Frecuencia: al menos 1 de cada 10 personas alguna vez (Patient.info): https://patient.info/health/insomnia-poor-sleep/sleep-paralysis

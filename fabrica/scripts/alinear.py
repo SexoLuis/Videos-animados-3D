@@ -20,7 +20,7 @@ m=[]
 for s in segs:
     if m and (s[0]-m[-1][1])*HOP/SR<0.12: m[-1][1]=s[1]
     else: m.append(s)
-S=[(s*HOP/SR,t*HOP/SR) for s,t in m if (t-s)*HOP/SR>0.1]
+S=[(s*HOP/SR,t*HOP/SR) for s,t in m if (t-s)*HOP/SR>0.18]
 
 HABLADO={'37':'treinta y siete','39':'treinta y nueve'}
 def silabas(w):

@@ -26,3 +26,6 @@
 | 2026-12-01 | 2026-12-01-orinar-despues | ¿Sirve orinar después de la intimidad? (pedido, 35 s) | «La uretra de una mujer mide apenas cuatro centímetros.» | Sofi (con la Dra. Lupe y el barbudo) |
 | 2026-12-01 | 2026-12-01-afrodisiacos | ¿El chocolate y las ostras son afrodisíacos? (pedido, 35 s) | «El chocolate no es afrodisíaco, y la ciencia ya lo revisó.» | El Godín y Vale (con la Dra. Lupe y el barbudo «Casanova») |
 | 2026-12-01 | 2026-12-01-vph-comun | El VPH es más común de lo que crees (pedido, 35 s) | «Casi todas las personas tendrán el virus del papiloma alguna vez.» | Dra. Lupe y el barbudo |
+| 2026-12-01 | 2026-12-01-palitos-paralisis | (PRUEBA estilo palitos) La parálisis del sueño | «Despertar sin poder moverte tiene nombre: parálisis del sueño.» | stickman cabeza blanca |
+| 2026-12-01 | 2026-12-01-palitos-observado | (PRUEBA estilo palitos) ¿Por qué sentimos que alguien nos mira? | «Si sientes que alguien te mira, tu cerebro ya decidió que sí.» | stickman cabeza blanca |
+| 2026-12-01 | 2026-12-01-palitos-oscuridad | (PRUEBA estilo palitos) ¿Por qué ves mejor en la oscuridad tras unos minutos? | «Al apagar la luz quedas ciego, pero en minutos vuelves a ver.» | stickman cabeza blanca |
