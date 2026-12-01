@@ -6,7 +6,7 @@ description: Produce los videos diarios de @CortoYCurioso (curiosidades del cuer
 # Videos diarios de @CortoYCurioso
 
 Tú haces TODO: temas, guion, escenas, animación y montaje. ElevenLabs solo pone la voz.
-Por defecto: **3 videos**, tema **cuerpo humano**, estilo **barbudo cartoon** (skill `estilo-barbudo-cartoon`,
+Por defecto: **2 videos** (bajado de 3 el 1-dic-2026 para ahorrar créditos de ElevenLabs; el usuario dirá si vuelve a 3), tema **cuerpo humano**, estilo **barbudo cartoon** (skill `estilo-barbudo-cartoon`,
 más la skill `marca-de-agua-cortoycurioso`). Lee las dos skills antes de empezar si están disponibles.
 
 El video de referencia (plantilla a imitar) es `fabrica/video/src/videos/2026-11-28-sueno-despues-de-comer/Video.tsx`.
@@ -22,7 +22,7 @@ fuegos artificiales, lámpara que se apaga) y nunca con nada explícito.
 ## 0 · Preparación
 - `cd fabrica/video && npm install` si falta `node_modules`.
 - Revisa los créditos de ElevenLabs con `account_get_usage`: cada video gasta ≈750 créditos. Si no alcanzan para
-  los 3, haz los que alcancen y dilo en el resumen final.
+  los 2, haz los que alcancen y dilo en el resumen final.
 - Lee `fabrica/registro.md` para **no repetir temas**.
 
 ## 1 · Elegir los temas: cosas NUEVAS, no lo típico
@@ -31,7 +31,7 @@ fuegos artificiales, lámpara que se apaga) y nunca con nada explícito.
 El reel que mejor ha funcionado es «¿Por qué a veces huele a pescado?» (una chica en toalla en el baño):
 196 mil visualizaciones, 1,9 mil likes, 509 compartidos, 486 guardados y 528 seguidores nuevos. El público guarda y
 comparte lo que **le da pena preguntar**. Por eso:
-- **Al menos 2 de los 3 videos diarios** son de salud sexual, íntima o "vergonzosa": olores, flujo, sudor y vello
+- **Al menos 1 de los 2 videos diarios** (idealmente los 2) es de salud sexual, íntima o "vergonzosa": olores, flujo, sudor y vello
   íntimo, libido y hormonas, ciclo menstrual, erecciones y testosterona, orgasmo y cerebro, fertilidad, ITS y
   mitos, anticonceptivos, menopausia y andropausia, pene/vulva/próstata/suelo pélvico explicados con ciencia,
   gases, ano, sudor de axila, etc. El tercero puede ser de cualquier tema del cuerpo (o también de este).
@@ -66,7 +66,7 @@ Proceso:
   estornudar con los ojos abiertos, no poder hacerse cosquillas, dedos arrugados en el agua, "el corazón se
   detiene al estornudar", mariposas en el estómago, el ombligo, bostezos en general, y cualquier tema de
   `fabrica/registro.md`.
-- Elige las 3 mejores con novedad ≥ 4 y suma ≥ 15. Que no se parezcan entre sí (distintos órganos o sistemas).
+- Elige las 2 mejores con novedad ≥ 4 y suma ≥ 15. Que no se parezcan entre sí (distintos órganos o sistemas).
 - Verifica cada dato con al menos una fuente confiable (el estudio original o su nota de prensa, OMS, NIH,
   Mayo Clinic, Cleveland Clinic, MedlinePlus, universidades). Si es un estudio pequeño o preliminar, dilo en el
   guion con cautela ("un estudio reciente sugiere…"). Nada de consejos médicos peligrosos.
@@ -147,12 +147,12 @@ Hay dos vías; usa la que esté disponible en la sesión:
   `[{"desde": s, "hasta": s, "tipo": "comedor"}, ...]`. Tipos: comedor, noche, lluvia, cuerpo, control, calle,
   cocina, gimnasio, oficina, naturaleza. Cubre todo el video, cambiando de ambiente cuando cambia el lugar.
 
-## 5 · Revisión y render (los 3 a la vez)
+## 5 · Revisión y render (todos a la vez)
 - Por cada video: `fabrica/scripts/render.sh <slug> --prueba` → mira `fabrica/videos/<slug>/hoja.png` con Read y
   corrige caras tapadas, arte bajo los subtítulos, personajes cortados, marca de agua ilegible y planos vacíos.
-- **No hagas el render final de cada video por separado.** Cuando los 3 tengan su hoja de contacto aprobada,
+- **No hagas el render final de cada video por separado.** Cuando los videos del día tengan su hoja de contacto aprobada,
   renderízalos juntos en segundo plano:
-  `fabrica/scripts/render_varios.sh <slug1> <slug2> <slug3>` (≈15-20 min en total; cada uno deja `videos/<slug>/render.log`).
+  `fabrica/scripts/render_varios.sh <slug1> <slug2>` (≈10-15 min en total; cada uno deja `videos/<slug>/render.log`).
   Cada línea final debe decir `sospechosos: ninguno`; si un video falla, vuelve a lanzar solo ese con
   `fabrica/scripts/render.sh <slug>`. Mira cada `<slug>_hoja.png` antes de entregar.
 
@@ -160,5 +160,5 @@ Hay dos vías; usa la que esté disponible en la sesión:
 - Añade cada tema a `fabrica/registro.md` (fecha, slug, título, gancho, protagonista).
 - Haz commit (sin los MP4 ni mezcla.wav, que están en .gitignore) y push a la rama de la sesión.
 - Envía cada MP4 con `SendUserFile` (status `proactive`, display `render`) con un pie de una línea con el título.
-- Resumen final corto: los 3 títulos, la ruta de cada MP4, los créditos de ElevenLabs gastados/restantes y
+- Resumen final corto: los títulos, la ruta de cada MP4, los créditos de ElevenLabs gastados/restantes y
   cualquier cosa que no salió.
