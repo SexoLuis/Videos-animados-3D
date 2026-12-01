@@ -19,19 +19,19 @@ export const VALE: Def = {
   id: 'vale', nombre: 'Vale', descripcion: 'Atrevida y rápida; inventa planes en segundos.',
   piel: ['#d9a27a', '#bb8159', '#c97f6c'], escala: 0.97, ancho: 0.94, cabeza: 1, cara: 'fina',
   ojos: 'normales', pestanas: true, cejas: { color: '#2a1810', grosor: 6 },
-  pelo: { tipo: 'rizos', color: '#3a2216', luz: '#5b3826', acento: '#18b7a8' }, extras: ['aretes'],
+  pelo: { tipo: 'rizos', color: '#3a2216', luz: '#5b3826', acento: '#18b7a8' }, extras: ['aros'], iris: '#8a5a2b',
   arriba: { tipo: 'chaqueta', c1: '#f2b632', c1s: '#c98d14', c2: '#1fb5a5', c2s: '#148a7e', c3: '#ffffff', manga: 'larga' },
-  abajo: { tipo: 'vaquero', c: '#6f9fd8', cl: '#8fb7e6', cs: '#4f7fbf' },
-  zapatos: { tipo: 'tenis', c: '#ff7aa8', cs: '#d94f80', suela: '#ffffff' },
+  abajo: { tipo: 'vaquero', c: '#6f9fd8', cl: '#8fb7e6', cs: '#4f7fbf', cinturon: '#6b3e22', roto: true },
+  zapatos: { tipo: 'tenis', c: '#ff7aa8', cs: '#d94f80', suela: '#ffffff', plataforma: true },
 };
 
 export const TOMI: Def = {
   id: 'tomi', nombre: 'Tomi', descripcion: 'Grandote y tranquilo; el que siempre trae música.',
   piel: ['#8a5536', '#6d3f26', '#a0604a'], escala: 1.04, ancho: 1.14, cabeza: 1.02, cara: 'redonda',
   ojos: 'normales', cejas: { color: '#120c09', grosor: 10 },
-  pelo: { tipo: 'rapado', color: '#161210', luz: '#3a302a' }, extras: ['auriculares'],
-  arriba: { tipo: 'sudadera', c1: '#2fa35a', c1s: '#1f7a41', manga: 'larga' },
-  abajo: { tipo: 'corto', c: '#c9a66b', cl: '#dcbd86', cs: '#a8854d' },
+  pelo: { tipo: 'rapado', color: '#161210', luz: '#3a302a' }, extras: ['auriculares'], iris: '#3b2314',
+  arriba: { tipo: 'sudadera', c1: '#2fa35a', c1s: '#1f7a41', manga: 'larga', franjas: '#ffffff' },
+  abajo: { tipo: 'corto', c: '#c9a66b', cl: '#dcbd86', cs: '#a8854d', cordon: '#ffffff' },
   zapatos: { tipo: 'tenis', c: '#ffffff', cs: '#e23b3b', suela: '#e23b3b', calcetin: '#ffffff' },
 };
 
@@ -39,7 +39,7 @@ export const INES: Def = {
   id: 'ines', nombre: 'Profe Inés', descripcion: 'Científica del barrio; explica todo con un experimento.',
   piel: ['#f2c7a5', '#d9a17d', '#e39a8a'], escala: 1.02, ancho: 1, cabeza: 0.98, cara: 'adulta',
   ojos: 'gafasRect', montura: '#c0392b', cejas: { color: '#8e919b', grosor: 6 },
-  pelo: { tipo: 'mono', color: '#a9adb8', luz: '#d2d5dd', acento: '#f7c331' }, extras: ['aretes', 'arrugas'],
+  pelo: { tipo: 'mono', color: '#a9adb8', luz: '#d2d5dd', acento: '#f7c331' }, extras: ['aretes', 'arrugas'], iris: '#4f7a5a', labios: '#b8323f',
   arriba: { tipo: 'bata', c1: '#ffffff', c1s: '#dfe4ea', c2: '#7b4fc9', c2s: '#5b36a0', manga: 'larga' },
   abajo: { tipo: 'vaquero', c: '#2e3a59', cl: '#3e4c70', cs: '#212a42' },
   zapatos: { tipo: 'botas', c: '#7a4524', cs: '#5a3018', suela: '#2a1a10' },
@@ -49,7 +49,7 @@ export const BRUNO: Def = {
   id: 'bruno', nombre: 'Bruno', descripcion: 'El hermano pequeño; nunca se está quieto.',
   piel: ['#f6c9a0', '#dfa77c', '#ec9a86'], escala: 0.74, ancho: 1.02, cabeza: 1.22, cara: 'redonda',
   ojos: 'normales', cejas: { color: '#8a4320', grosor: 6 },
-  pelo: { tipo: 'gorro', color: '#c8642a', luz: '#e07c3e', acento: '#2f6fd6', acento2: '#ffffff' }, extras: ['pecas'],
+  pelo: { tipo: 'gorro', color: '#c8642a', luz: '#e07c3e', acento: '#2f6fd6', acento2: '#ffffff' }, extras: ['pecas', 'tirita'], iris: '#3d7fc1',
   arriba: { tipo: 'peto', c1: '#3f6fb5', c1s: '#2c5390', c2: '#ffd23f', c2s: '#d9a90f', c3: '#2b3a67', manga: 'corta' },
   abajo: { tipo: 'corto', c: '#3f6fb5', cl: '#5a8bd0', cs: '#2c5390' },
   zapatos: { tipo: 'tenis', c: '#46b34a', cs: '#2e8a33', suela: '#ffffff', calcetin: '#ffffff' },
