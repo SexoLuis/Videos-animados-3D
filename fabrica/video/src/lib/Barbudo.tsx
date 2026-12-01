@@ -23,10 +23,13 @@ const ojo = (x: number, mira: [number, number], parpado: number, bl: number, cer
   return (
     <g key={x}>
       <ellipse cx={x} cy={-30} rx={38} ry={ry * bl} fill="#fff" stroke={INK} strokeWidth={SW} />
+      <path d={`M${x - 32},${-30 + ry * bl * 0.55} Q${x},${-30 + ry * bl * 0.95} ${x + 32},${-30 + ry * bl * 0.55}`} fill="none" stroke="#c8d4e4" strokeWidth={5} strokeLinecap="round" />
       <circle cx={x + mira[0] * 14} cy={-30 + mira[1] * 14 * bl} r={19 * Math.min(1, bl + 0.2)} fill="#6b3a20" stroke={INK} strokeWidth={3} />
+      <circle cx={x + mira[0] * 14} cy={-30 + mira[1] * 14 * bl + 3} r={14 * Math.min(1, bl + 0.2)} fill="#c88a50" opacity={0.35} />
       <circle cx={x + mira[0] * 14} cy={-30 + mira[1] * 14 * bl} r={11 * Math.min(1, bl + 0.2)} fill={INK} />
       <circle cx={x + mira[0] * 14 - 6} cy={-30 + mira[1] * 14 * bl - 7} r={6} fill="#fff" />
       <circle cx={x + mira[0] * 14 + 7} cy={-30 + mira[1] * 14 * bl + 6} r={2.5} fill="#fff" />
+      {parpado <= 0.02 && <path d={`M${x - 38},-32 Q${x},${-30 - ry * bl - 8} ${x + 38},-32`} fill="none" stroke={INK} strokeWidth={8} strokeLinecap="round" />}
       {parpado > 0.02 && (
         <path d={`M${x - 42},-30 L${x - 42},${-30 - ry - 4} L${x + 42},${-30 - ry - 4} L${x + 42},-30 L${x + 40},${-30 - ry + parpado * ry * 1.4} Q${x},${-30 - ry + parpado * ry * 1.4 + 8} ${x - 40},${-30 - ry + parpado * ry * 1.4} Z`}
           fill={PIEL} />
@@ -94,22 +97,30 @@ export const Cabeza: React.FC<CabezaProps> = ({ boca = 'sonrisa', cejas = 'norma
       {/* ojos y cejas */}
       {ojo(-56, mira, parpado, bl, dormido)}
       {ojoGuino ? <path d="M22,-28 Q56,-44 90,-28" fill="none" stroke={INK} strokeWidth={8} strokeLinecap="round" /> : ojo(56, mira, parpado, bl, dormido)}
-      <rect x={-92} y={-102 + hi} width={72} height={18} rx={9} fill={PELO} transform={`rotate(${ai},-56,${-93 + hi})`} />
-      <rect x={20} y={-102 + hd} width={72} height={18} rx={9} fill={PELO} transform={`rotate(${ad},56,${-93 + hd})`} />
+      {[[-1, ai, hi], [1, ad, hd]].map(([sg, a, h]) => (
+        <g key={sg} transform={`rotate(${a},${sg * 56},${-94 + h})`}>
+          <path d={`M${sg * 18},${-104 + h} Q${sg * 56},${-120 + h} ${sg * 96},${-98 + h} Q${sg * 98},${-90 + h} ${sg * 92},${-89 + h} Q${sg * 56},${-102 + h} ${sg * 20},${-84 + h} Q${sg * 10},${-94 + h} ${sg * 18},${-104 + h} Z`} fill={PELO} stroke={INK} strokeWidth={3} strokeLinejoin="round" />
+          <path d={`M${sg * 30},${-100 + h} Q${sg * 56},${-110 + h} ${sg * 84},${-98 + h}`} fill="none" stroke="#4a4246" strokeWidth={3} strokeLinecap="round" />
+        </g>
+      ))}
       {/* nariz */}
       <path d="M-18,14 Q-24,42 0,46 Q24,42 18,14" fill={PIEL_S} stroke={INK} strokeWidth={5} strokeLinecap="round" />
+      <path d="M-12,36 q4,4 8,2 M12,36 q-4,4 -8,2" fill="none" stroke={INK} strokeWidth={3} strokeLinecap="round" />
+      <ellipse cx={-6} cy={22} rx={4} ry={6} fill="#fff" opacity={0.45} />
       {/* barba con hueco para la boca */}
       <path d="M-152,10 Q-146,170 -58,212 Q0,238 58,212 Q146,170 152,10 Q128,70 96,74 Q60,60 0,62 Q-60,60 -96,74 Q-128,70 -152,10 Z" fill={PELO} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
       <ellipse cx={0} cy={112} rx={58} ry={38} fill={color} stroke={INK} strokeWidth={5} />
       {/* bigote */}
       <path d="M-70,70 Q-36,52 0,66 Q36,52 70,70 Q40,88 0,78 Q-40,88 -70,70 Z" fill={PELO} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
-      {[[-118, 60], [-96, 120], [-60, 168], [0, 196], [60, 168], [96, 120], [118, 60], [-30, 150], [30, 150]].map(([bx, by], i) => (
+      <path d="M-120,96 Q-110,150 -70,186" fill="none" stroke="#5a5256" strokeWidth={8} strokeLinecap="round" opacity={0.7} />
+      <path d="M-50,72 Q-30,64 -12,70 M50,72 Q30,64 12,70" fill="none" stroke="#4a4246" strokeWidth={3} strokeLinecap="round" />
+      {[[-118, 60], [-96, 120], [-60, 168], [0, 196], [60, 168], [96, 120], [118, 60], [-30, 150], [30, 150], [-132, 100], [132, 100], [-84, 150], [84, 150], [-30, 186], [30, 186], [-110, 30], [110, 30]].map(([bx, by], i) => (
         <path key={i} d={`M${bx - 10},${by} q10,-12 20,0`} fill="none" stroke="#4a4246" strokeWidth={4} strokeLinecap="round" />
       ))}
       {(parpado > 0.3 || cejas === 'cansado') && [-56, 56].map((x) => <path key={x} d={`M${x - 26},20 Q${x},32 ${x + 26},20`} fill="none" stroke={PIEL_S} strokeWidth={6} strokeLinecap="round" />)}
       {/* boca */}
       <g transform="translate(0,112)">
-        {boca === 'sonrisa' && <path d="M-30,-6 Q0,20 30,-6" fill="none" stroke={INK} strokeWidth={7} strokeLinecap="round" />}
+        {boca === 'sonrisa' && <g><path d="M-30,-6 Q0,20 30,-6" fill="none" stroke={INK} strokeWidth={7} strokeLinecap="round" /><path d="M-36,-10 l-6,-3 M36,-10 l6,-3" stroke={INK} strokeWidth={4} strokeLinecap="round" /><path d="M-10,20 Q0,24 10,20" fill="none" stroke={PIEL_S} strokeWidth={4} strokeLinecap="round" /></g>}
         {boca === 'grande' && <path d="M-36,-12 Q0,34 36,-12 Z" fill="#7a2030" stroke={INK} strokeWidth={6} strokeLinejoin="round" />}
         {boca === 'culpable' && <path d="M-34,-4 Q-10,8 6,0 Q22,-8 34,-14" fill="none" stroke={INK} strokeWidth={7} strokeLinecap="round" />}
         {boca === 'plana' && <path d="M-26,0 L26,0" stroke={INK} strokeWidth={7} strokeLinecap="round" />}
@@ -141,12 +152,15 @@ export const Brazo: React.FC<{ s: [number, number]; e: [number, number]; m: [num
     <path d={`M${e[0]},${e[1]} L${m[0]},${m[1]}`} stroke={PIEL} strokeWidth={50} />
     <path d={`M${s[0]},${s[1]} L${(s[0] + e[0] * 2) / 3},${(s[1] + e[1] * 2) / 3}`} stroke={ROJO} strokeWidth={62} />
     <path d={`M${(s[0] + e[0] * 2) / 3},${(s[1] + e[1] * 2) / 3} L${(s[0] * 0.3 + e[0] * 2.7) / 3},${(s[1] * 0.3 + e[1] * 2.7) / 3}`} stroke={ROJO_S} strokeWidth={66} strokeLinecap="butt" />
+    <path d={`M${s[0]},${s[1]} L${(s[0] + e[0] * 1.6) / 2.6},${(s[1] + e[1] * 1.6) / 2.6}`} stroke="#fff" strokeWidth={10} opacity={0.18} />
+    {s[0] < 0 && (() => { const wx = e[0] * 0.25 + m[0] * 0.75, wy = e[1] * 0.25 + m[1] * 0.75; return <g><circle cx={wx} cy={wy} r={28} fill="#3a3a44" stroke={INK} strokeWidth={4} /><circle cx={wx} cy={wy} r={16} fill="#f4f1ea" stroke={INK} strokeWidth={3} /><path d={`M${wx},${wy} l0,-10 M${wx},${wy} l7,3`} stroke={INK} strokeWidth={3} /></g>; })()}
     <g transform={`translate(${m[0]},${m[1]}) rotate(${manoRot})`}>
       {mano === 'señala' && <rect x={-9} y={-78} width={20} height={60} rx={10} fill={PIEL} stroke={INK} strokeWidth={SW} />}
       <circle r={36} fill={PIEL} stroke={INK} strokeWidth={SW} />
       {mano === 'abierta' && [-24, -8, 8, 24].map((x) => <g key={x}><rect x={x - 8} y={-58} width={17} height={34} rx={8.5} fill={PIEL} stroke={INK} strokeWidth={5} /><rect x={x - 4} y={-54} width={9} height={8} rx={3} fill="#fbd5c0" /></g>)}
       <ellipse cx={10} cy={10} rx={18} ry={14} fill={PIEL_S} opacity={0.5} />
-      {mano === 'puño' && <path d="M-20,-8 L20,-8 M-20,6 L20,6" stroke={INK} strokeWidth={4} />}
+      {mano !== 'señala' && <path d="M-34,-6 Q-52,-16 -48,-36 Q-40,-40 -30,-24" fill={PIEL} stroke={INK} strokeWidth={4} strokeLinejoin="round" />}
+      {mano === 'puño' && <path d="M-20,-14 q6,-6 12,0 M-4,-14 q6,-6 12,0 M12,-14 q6,-6 12,0 M-20,4 L20,4" stroke={INK} strokeWidth={4} />}
     </g>
   </g>
 );
@@ -164,6 +178,10 @@ export const Torso: React.FC<{ panza?: number; alto?: number }> = ({ panza = 0, 
       <path d="M-50,-10 Q0,36 50,-10" fill="none" stroke={ROJO_S} strokeWidth={8} strokeLinecap="round" />
       <path d="M-140,120 Q-110,170 -130,230 M120,90 Q100,150 130,210 M-60,300 Q-20,320 20,300" fill="none" stroke={ROJO_S} strokeWidth={6} strokeLinecap="round" />
       <rect x={-130} y={70} width={70} height={60} rx={8} fill="none" stroke={ROJO_S} strokeWidth={6} />
+      <path d="M-124,84 h58" stroke={ROJO_S} strokeWidth={4} strokeDasharray="6 6" />
+      <path d="M-150,60 Q-162,240 -152,410" fill="none" stroke="#fff" strokeWidth={12} strokeLinecap="round" opacity={0.2} />
+      <path d="M-152,30 Q-130,8 -106,-4 M152,30 Q130,8 106,-4" fill="none" stroke={ROJO_S} strokeWidth={4} strokeDasharray="7 7" />
+      <path d={`M-186,${alto - 14} L186,${alto - 14}`} stroke={ROJO_S} strokeWidth={4} strokeDasharray="10 8" />
       {panza > 0.05 && <path d={`M${-120 - p * 0.6},${alto * 0.62} Q0,${alto * 0.7 + p * 0.3} ${120 + p * 0.6},${alto * 0.62}`} fill="none" stroke={ROJO_S} strokeWidth={8} strokeLinecap="round" />}
       <path d={`M-175,40 Q-172,-6 -110,-10 L110,-10 Q172,-6 175,40 Q${190 + p},${alto * 0.6} 190,${alto} L-190,${alto} Q${-190 - p},${alto * 0.6} -175,40 Z`} fill="none" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
     </g>

@@ -116,6 +116,7 @@ Hay dos vías; usa la que esté disponible en la sesión:
   | El Godín | estar sentado, estrés, vista cansada, café, oficina | `REPARTO.oficinista` |
   | Sofi | pareja del barbudo (temas de pareja) | `REPARTO.pareja` |
   Parejas fijas: el barbudo + Sofi, El Godín + Vale, Don Chema + Doña Rosa.
+  Accesorios de detalle (campo `extras` en Rasgos): Lupe aretes+gafete+pluma, Chema coderas+cadena, Vale smartwatch+audífonos, Tito mochila+curita, Rosa perlas+cuchara, Sofi aros+collar, Godín cordón con gafete+plumas; el barbudo trae reloj. Hoja de presentación: `ENTRY=src/Presentacion.tsx ESCALA=1 node stills.mjs 0 1 2 …`.
   `<Persona>` tiene la misma API que `<Barbudo>` (hombros en x,y; `cabeza={{ boca, cejas, mira, parpado, sudor, dormido… }}`;
   `brazoI`/`brazoD`). Si un tema pide un personaje nuevo, créalo como un `Rasgos` más en `REPARTO` (mismo estilo).
 - Planea **12-16 planos de 2-5 s**. Cada plano muestra **literalmente** lo que dice la voz en ese momento.
