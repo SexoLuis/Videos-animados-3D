@@ -11,23 +11,30 @@ import useReveal from '../hooks/useReveal'
 const INITIAL = 8
 
 export default function FreeStuff() {
-  const { search, setSearch, openModal } = useApp()
+  const { search, setSearch, openModal, requireAuth, dataVersion } = useApp()
   const [category, setCategory] = useState('all')
   const [items, setItems] = useState([])
+  const [isSample, setIsSample] = useState(false)
+  const [loadError, setLoadError] = useState('')
   const [loading, setLoading] = useState(true)
   const [showAll, setShowAll] = useState(false)
 
   useEffect(() => {
     let alive = true
     setLoading(true)
-    getFreeItems({ category, query: search.query }).then((data) => {
-      if (alive) {
-        setItems(data)
-        setLoading(false)
-      }
-    })
+    setLoadError('')
+    getFreeItems({ category, query: search.query })
+      .then((res) => {
+        if (!alive) return
+        setItems(res.items)
+        setIsSample(res.isSample)
+      })
+      .catch((e) => alive && (setItems([]), setLoadError(e.message)))
+      .finally(() => alive && setLoading(false))
     return () => (alive = false)
-  }, [category, search.query])
+  }, [category, search.query, dataVersion])
+
+  const post = () => requireAuth(() => openModal('post', { type: 'item' }), 'Create a free account to give things away.')
 
   useReveal([items.length])
 
@@ -41,7 +48,7 @@ export default function FreeStuff() {
           title="Free stuff near you"
           subtitle="Give things a second life. Find something you need."
           action={
-            <Button variant="outline" onClick={() => openModal('post', { type: 'item' })}>
+            <Button variant="outline" onClick={post}>
               Post a free item
             </Button>
           }
@@ -59,6 +66,16 @@ export default function FreeStuff() {
               <X className="h-3.5 w-3.5" /> Clear
             </button>
           </div>
+        )}
+
+        {isSample && !loading && (
+          <p className="mb-5 inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-medium text-navy/70 ring-1 ring-navy/8">
+            <span className="h-1.5 w-1.5 rounded-full bg-lime" /> Sample listings shown until neighbors post in your area.{' '}
+            <button onClick={post} className="font-semibold text-navy underline decoration-lime decoration-2 underline-offset-2">Post the first item</button>
+          </p>
+        )}
+        {loadError && (
+          <p role="alert" className="mb-5 rounded-xl bg-red-50 px-3 py-2.5 text-sm text-red-700">We couldn’t load items right now: {loadError}</p>
         )}
 
         {/* Filters */}

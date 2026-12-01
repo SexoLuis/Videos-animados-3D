@@ -30,11 +30,13 @@ export default function ItemCard({ item, onOpen }) {
             <span className="flex min-w-0 items-center gap-1">
               <MapPin className="h-3.5 w-3.5 shrink-0" />
               <span className="truncate">
-                <span className="hidden sm:inline">{item.location.neighborhood}, </span>
+                {item.location.neighborhood && <span className="hidden sm:inline">{item.location.neighborhood}, </span>}
                 {item.location.city}
               </span>
             </span>
-            <span className="shrink-0 rounded-full bg-mist px-2 py-0.5 font-semibold text-navy">{formatDistance(item.distanceMi)}</span>
+            {item.distanceMi != null && (
+              <span className="shrink-0 rounded-full bg-mist px-2 py-0.5 font-semibold text-navy">{formatDistance(item.distanceMi)}</span>
+            )}
           </div>
           <p className="mt-2 flex items-center gap-1 text-xs text-navy/45">
             <Clock className="h-3.5 w-3.5" /> {timeAgo(item.postedAt)}

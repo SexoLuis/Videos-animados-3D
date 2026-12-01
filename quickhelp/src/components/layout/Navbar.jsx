@@ -3,6 +3,8 @@ import { Menu, X } from 'lucide-react'
 import Logo from '../ui/Logo'
 import Button from '../ui/Button'
 import { useApp } from '../../context/AppContext'
+import UserMenu, { Avatar, displayName } from './UserMenu'
+import { signOut } from '../../services/api'
 
 const links = [
   { href: '#home', label: 'Home' },
@@ -12,7 +14,7 @@ const links = [
 ]
 
 export default function Navbar() {
-  const { openModal } = useApp()
+  const { openModal, user, profile, authReady, notify } = useApp()
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const [active, setActive] = useState('#home')
@@ -73,13 +75,19 @@ export default function Navbar() {
           ))}
         </ul>
 
-        <div className="hidden items-center gap-2 lg:flex">
-          <Button variant="ghost" size="sm" onClick={() => auth('signin')}>
-            Sign in
-          </Button>
-          <Button variant="navy" size="sm" onClick={() => auth('signup')}>
-            Get started
-          </Button>
+        <div className={`hidden items-center gap-2 transition-opacity lg:flex ${authReady ? 'opacity-100' : 'opacity-0'}`}>
+          {user ? (
+            <UserMenu />
+          ) : (
+            <>
+              <Button variant="ghost" size="sm" onClick={() => auth('signin')}>
+                Sign in
+              </Button>
+              <Button variant="navy" size="sm" onClick={() => auth('signup')}>
+                Get started
+              </Button>
+            </>
+          )}
         </div>
 
         <button
@@ -115,14 +123,41 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
-          <div className="mt-4 grid grid-cols-2 gap-3">
-            <Button variant="outline" onClick={() => auth('signin')}>
-              Sign in
-            </Button>
-            <Button variant="navy" onClick={() => auth('signup')}>
-              Get started
-            </Button>
-          </div>
+          {user ? (
+            <div className="mt-4 rounded-2xl bg-mist p-3">
+              <div className="flex items-center gap-3 px-1 pb-3">
+                <Avatar name={displayName(profile, user)} />
+                <div className="min-w-0">
+                  <p className="truncate font-semibold">{displayName(profile, user)}</p>
+                  <p className="truncate text-xs text-navy/55">{user.email}</p>
+                </div>
+              </div>
+              <div className="grid grid-cols-2 gap-2">
+                <Button variant="navy" size="sm" onClick={() => { setOpen(false); openModal('post', { type: 'item' }) }}>
+                  Post an item
+                </Button>
+                <Button
+                  variant="outline"
+                  size="sm"
+                  onClick={async () => {
+                    setOpen(false)
+                    try { await signOut(); notify('You’re signed out') } catch (e) { notify('Couldn’t sign out', e.message) }
+                  }}
+                >
+                  Sign out
+                </Button>
+              </div>
+            </div>
+          ) : (
+            <div className="mt-4 grid grid-cols-2 gap-3">
+              <Button variant="outline" onClick={() => auth('signin')}>
+                Sign in
+              </Button>
+              <Button variant="navy" onClick={() => auth('signup')}>
+                Get started
+              </Button>
+            </div>
+          )}
         </div>
       </div>
     </header>

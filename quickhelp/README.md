@@ -11,7 +11,7 @@ npm run dev      # desarrollo en http://localhost:5173
 npm run build    # versión de producción en dist/
 ```
 
-Stack: **React 18 + Vite + Tailwind CSS v4**, tipografía **Sora** (self-hosted vía `@fontsource/sora`), iconos `lucide-react`.
+Stack: **React 18 + Vite + Tailwind CSS v4 + Supabase** (cuentas, base de datos y fotos), tipografía **Sora** (self-hosted vía `@fontsource/sora`), iconos `lucide-react`.
 
 ## Estructura
 
@@ -42,15 +42,39 @@ src/
 
 El logo (`components/ui/Logo.jsx` y `public/favicon.svg`) es una **versión vectorial provisional**. Al tener el SVG original, reemplazar los `path` de `LogoMark`.
 
-## Próximos pasos (preparado, no implementado)
+## Backend (Supabase)
 
-Todo pasa por `services/api.js`, así que conectar un backend (p. ej. Supabase) no requiere tocar la interfaz:
+Proyecto Supabase **QuickHelp** (región us-east-1). La configuración pública está en `.env`
+(`VITE_SUPABASE_URL` y `VITE_SUPABASE_PUBLISHABLE_KEY`; la clave publicable es pública por diseño,
+la seguridad la dan las políticas RLS). **Nunca** pongas la clave `service_role`/secret en el frontend.
 
-- Registro / inicio de sesión → `signUp`, `signIn` (formularios ya en `AuthModal`)
-- Publicar artículos y servicios + subida de fotos → `createFreeItem`, `createServiceOffer` (`PostModal` ya tiene selector de foto)
-- Reclamar artículos → `requestItem`; solicitar ayuda → `requestHelp`
-- Ubicación real → `Hero.jsx` (geolocalización del navegador ya funciona; falta geocodificación)
-- Perfiles, mensajería, notificaciones → nuevas funciones en `api.js`
-- Páginas About / Privacy / Terms → hoy muestran "coming soon" (`Footer.jsx`)
+Esquema en `supabase/migrations/`:
 
-Las fotos de ejemplo vienen de Unsplash; si alguna no carga, se muestra un ícono de respaldo con los colores de la marca.
+| Tabla | Qué guarda | Quién puede |
+|---|---|---|
+| `profiles` | Nombre y ciudad de cada usuario (se crea sola al registrarse) | Todos leen; cada uno edita el suyo |
+| `free_items` | Artículos gratis (foto en el bucket `item-photos`) | Todos leen; solo el dueño crea/edita/borra |
+| `service_offers` | Servicios ofrecidos por categoría | Todos leen los activos; solo el dueño edita |
+| `item_requests` | Pedidos de un artículo (+ mensaje) | Solo quien pide y el dueño del artículo |
+| `service_requests` | Pedidos de ayuda a un vecino | Solo quien pide y quien ofrece |
+
+Las fotos se guardan en `item-photos/<id-del-usuario>/...` (máx. 5 MB, JPG/PNG/WebP/HEIC).
+
+**Datos de ejemplo:** mientras no exista ningún artículo o servicio real, la web muestra los ejemplos
+de `src/data/` marcados como "Sample" (no se pueden pedir). Al publicarse el primero real, desaparecen.
+
+### Configuración pendiente en el panel de Supabase (Authentication → URL Configuration)
+
+Cuando la web tenga su dominio definitivo, pon ese dominio como **Site URL** y añádelo a
+**Redirect URLs**. El enlace del correo de confirmación lleva ahí. El correo integrado de Supabase
+solo permite unos pocos envíos por hora: antes del lanzamiento conviene configurar un SMTP propio
+(Authentication → Emails → SMTP Settings).
+
+## Próximos pasos
+
+- Mensajería entre vecinos (las tablas de pedidos ya existen como punto de partida)
+- Panel "Mi actividad": mis artículos, pedidos recibidos, aceptar/rechazar, marcar como entregado
+- Distancia real: guardar coordenadas y calcular cercanía
+- Notificaciones (correo/push) cuando alguien pide tu artículo
+- Recuperar contraseña y editar perfil
+- Páginas About / Privacy / Terms (hoy muestran "coming soon")
