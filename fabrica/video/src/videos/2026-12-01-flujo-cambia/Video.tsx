@@ -197,7 +197,7 @@ const Tazon: React.FC<{ x: number; y: number; s?: number; gira?: number; cara?: 
 
 /** Dos dedos que estiran una hebra transparente (clara de huevo). d = mitad de la separación */
 const Estira: React.FC<{ x: number; y: number; d: number; s?: number; piel?: string }> = ({ x, y, d, s = 1, piel = SOFI.piel }) => {
-  const th = Math.max(7, 40 - d * 0.1), sag = d * 0.12;
+  const th = Math.max(14, 40 - d * 0.08), sag = d * 0.12;
   const xl = -d, xr = d;
   const hebra = `M${xl},-34 C${xl + 70},-34 -90,${sag - th} 0,${sag - th} C90,${sag - th} ${xr - 70},-34 ${xr},-34 L${xr},34 C${xr - 70},34 90,${sag + th} 0,${sag + th} C-90,${sag + th} ${xl + 70},34 ${xl},34 Z`;
   const dedo = (sg: number) => (
@@ -247,8 +247,8 @@ const Cocina: React.FC<{ x0?: number; barraY?: number }> = ({ x0 = 0, barraY = 1
     {Array.from({ length: 16 }).map((_, r) => Array.from({ length: 16 }).map((_, c) => (
       <rect key={r + '-' + c} x={x0 - 400 + c * 120 + 6} y={300 + r * 120 + 6} width={108} height={108} rx={10} fill="#386070" opacity={(r + c) % 2 ? 0.9 : 0.6} />
     )))}
-    <rect x={x0 + 120} y={560} width={300} height={34} rx={8} fill="#8a5a3a" {...P} />
-    {['#ff8a5a', '#ffd23f', '#7ed957'].map((c, i) => <g key={c}><rect x={x0 + 150 + i * 90} y={470} width={64} height={90} rx={14} fill={c} {...P} strokeWidth={5} /><rect x={x0 + 146 + i * 90} y={456} width={72} height={24} rx={6} fill="#c8ccd8" {...P} strokeWidth={4} /></g>)}
+    <rect x={x0 + 120} y={720} width={300} height={34} rx={8} fill="#8a5a3a" {...P} />
+    {['#ff8a5a', '#ffd23f', '#7ed957'].map((c, i) => <g key={c}><rect x={x0 + 150 + i * 90} y={630} width={64} height={90} rx={14} fill={c} {...P} strokeWidth={5} /><rect x={x0 + 146 + i * 90} y={616} width={72} height={24} rx={6} fill="#c8ccd8" {...P} strokeWidth={4} /></g>)}
     <rect x={x0 - 400} y={barraY} width={1880} height={80} fill="#c8a070" {...P} />
     <rect x={x0 - 400} y={barraY + 80} width={1880} height={1000} fill="#8a5a3a" {...P} />
     {[0, 1, 2, 3].map((k) => <rect key={k} x={x0 - 300 + k * 420} y={barraY + 130} width={360} height={300} rx={14} fill="#7a4e32" {...P} strokeWidth={5} />)}
@@ -614,7 +614,7 @@ const P9: React.FC = () => { // Cerca de la ovulación, se pone transparente, re
   const tilt = ip(f, [80, 92], [0, -14]) * (f < 104 ? 1 : 0);
   const desliza = ip(f, [82, 102], [0, 1], (x) => x * x);
   const estira = f >= 104;
-  const d = ip(f, [104, 128], [50, 380]) + (f > 128 ? Math.sin((f - 128) / 2) * 12 * Math.exp(-(f - 128) / 10) : 0);
+  const d = ip(f, [104, 128], [50, 320]) + (f > 128 ? Math.sin((f - 128) / 2) * 12 * Math.exp(-(f - 128) / 10) : 0);
   return (
     <Stage fondo="noche" bokeh={false}>
       <Cam cx={540} cy={ip(f, [0, 50, 139], [880, 1060, 1080])} s={ip(f, [0, 50, 139], [1.05, 1.0, 1.1])}>
@@ -708,7 +708,7 @@ const P12: React.FC = () => { // Después, la progesterona lo vuelve espeso otra
         <Hormona x={900 + (1 - llega) * 400} y={680} s={0.75} c={PROGE} acc="casco" ojos="feliz" boca="sonrisa" brazos={[110, 20]} />
         <GotaFlujo x={860} y={1500} s={0.7} t={espeso > 0.5 ? 'espeso' : 'elastico'} c={mix(TEX_C.elastico, TEX_C.espeso, espeso)} ojos={espeso > 0.5 ? 'feliz' : 'normal'} />
         {[0, 1, 2].map((i) => {
-          const x = choque ? ip(f, [76, 92], [330, 120 - i * 30]) - i * 70 : ip(f, [0, 60], [-200, 300]) - i * 110;
+          const x = choque ? ip(f, [76, 92], [330, 260 - i * 20]) - i * 70 : ip(f, [0, 60], [-200, 300]) - i * 110;
           const y = 1300 + i * 110 + (choque ? -Math.sin(lin(f, [76, 92], [0, Math.PI])) * 60 : 0);
           return <Nadador key={i} x={x} y={y} s={0.75} rot={choque ? -15 : 0} gorro={['#ff5a7a', '#ffd23f', '#6ec8ff'][i]} ojos={choque ? 'susto' : 'feliz'} seed={i} />;
         })}
