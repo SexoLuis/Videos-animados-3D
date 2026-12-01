@@ -9,19 +9,21 @@ import '@fontsource/bebas-neue/400.css';
 
 // Noticia anime en estilo "caricatura tipo palitos": un muñeco con linterna recorre un pasillo
 // oscuro e ilumina, una a una, imágenes OFICIALES (AniList) de lo que cuenta la narración.
-const FPS = 30;
-const POP = 'Poppins, sans-serif';
-const BEBAS = '"Bebas Neue", Poppins, sans-serif';
-const TINTA = '#0b0c0e';
+export const FPS = 30;
+export const POP = 'Poppins, sans-serif';
+export const BEBAS = '"Bebas Neue", Poppins, sans-serif';
+export const TINTA = '#0b0c0e';
 // Marca de agua de la página de anime (NO usar @CortoYCurioso en los videos de anime)
+// Volumen de la música de fondo (el usuario la pidió más baja que el 50 % inicial)
+export const VOL_MUSICA = 0.18;
 export const MARCA_ANIME = '@Podrias olvidar a tu ex pero jamás esta escena';
-const AMARILLO = '#ffd400';
-const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
-const frac = (n: number) => { const x = Math.sin(n * 12.9898 + 78.233) * 43758.5453; return x - Math.floor(x); };
+export const AMARILLO = '#ffd400';
+export const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
+export const frac = (n: number) => { const x = Math.sin(n * 12.9898 + 78.233) * 43758.5453; return x - Math.floor(x); };
 
 // ---------- estaciones: una pared con un cuadro por bloque de la noticia ----------
 type Est = { t: number; img: string; w: number; h: number; pos?: string; nota?: string[] };
-export type EstCfg = { frase: number; img: string; ancho?: boolean; pos?: string; nota?: string[] };
+export type EstCfg = { frase: number; img: string; ancho?: boolean; pos?: string; nota?: string[]; modo?: 'libro'; contador?: number };
 type Tiempos = { duracion: number; lead: number; frases: { t: string; a: number; b: number }[]; palabras: { t: string; a: number; b: number }[] };
 export type Cfg = {
   T: Tiempos; carpeta: string; voz: string; musica: string; credito: string;
@@ -50,10 +52,11 @@ const recorrido = (EST: Est[], t: number) => {
 };
 
 // ---------- muñeco (rig de cinemática directa) ----------
-type Rig = { phase: number; walk: number; aim: number; expr: 'neutral' | 'alert' | 'scared'; eye: number; blink: boolean; torch: number; frente: number; lean: number };
-const L = { torso: 142, muslo: 95, tibia: 95, brazo: 62, cab: 82 };
+export type Rig = { phase: number; walk: number; aim: number; expr: 'neutral' | 'alert' | 'scared'; eye: number; blink: boolean; torch: number; frente: number; lean: number;
+  obj?: 'linterna' | 'nada' | 'palomitas'; mochila?: boolean; sentado?: boolean; espalda?: boolean; bufanda?: number; brazoB?: number };
+export const L = { torso: 142, muslo: 95, tibia: 95, brazo: 62, cab: 82 };
 
-const piernas = (r: Rig) => {
+export const piernas = (r: Rig) => {
   const amp = 0.27 + 0.33 * r.walk;
   const pie = (ph: number) => {
     const a = amp * Math.sin(ph) * Math.max(r.walk, 0.0001 + r.walk);
@@ -62,24 +65,28 @@ const piernas = (r: Rig) => {
     const p = { x: rod.x + Math.sin(a - k) * L.tibia, y: rod.y + Math.cos(a - k) * L.tibia };
     return { rod, p };
   };
+  if (r.sentado) {
+    const s1 = { rod: { x: 92, y: 8 }, p: { x: 104, y: 104 } }, s2 = { rod: { x: 86, y: 12 }, p: { x: 92, y: 106 } };
+    return { A: s1, B: s2, alto: 106 };
+  }
   const A = pie(r.phase), B = pie(r.phase + Math.PI);
   return { A, B, alto: Math.max(A.p.y, B.p.y) };
 };
 // hombro y punta de la linterna en coordenadas locales (cadera = 0,0 antes de escalar)
-const hombro = (r: Rig) => ({ x: r.lean * 30, y: -L.torso + 14 });
+export const hombro = (r: Rig) => ({ x: r.lean * 30, y: -L.torso + 14 });
 const puntaLinterna = (r: Rig) => {
   const h = hombro(r);
   return { x: h.x + Math.cos(r.aim) * (L.brazo * 2 + 52), y: h.y + Math.sin(r.aim) * (L.brazo * 2 + 52) };
 };
 
-const Muneco: React.FC<{ r: Rig; x: number; y: number; s: number; f: number }> = ({ r, x, y, s, f }) => {
+export const Muneco: React.FC<{ r: Rig; x: number; y: number; s: number; f: number }> = ({ r, x, y, s, f }) => {
   const pl = piernas(r);
   const cadY = -pl.alto; // la cadera se recoloca para que el pie más bajo toque el suelo
   const h = hombro(r);
   const cabeza = { x: h.x + r.lean * 18, y: h.y - L.cab - 22 + Math.sin(f / 18) * 2 * (1 - r.walk) };
   const mano = { x: h.x + Math.cos(r.aim) * L.brazo * 2, y: h.y + Math.sin(r.aim) * L.brazo * 2 };
   const codo = { x: h.x + Math.cos(r.aim) * L.brazo + 4, y: h.y + Math.sin(r.aim) * L.brazo + 8 };
-  const bAng = 1.75 + Math.sin(r.phase) * 0.6 * r.walk;
+  const bAng = r.brazoB ?? 1.75 + Math.sin(r.phase) * 0.6 * r.walk;
   const manoB = { x: h.x + Math.cos(bAng) * L.brazo * 1.9, y: h.y + Math.sin(bAng) * L.brazo * 1.9 };
   const ln = { stroke: TINTA, strokeWidth: 11, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const, fill: 'none' };
   const ojoRx = 7.5 * r.eye, ojoRy = (r.blink ? 1.5 : 11.5) * r.eye;
@@ -90,11 +97,11 @@ const Muneco: React.FC<{ r: Rig; x: number; y: number; s: number; f: number }> =
       <ellipse cx={0} cy={pl.alto + 4} rx={70} ry={10} fill="#000" opacity={0.45} />
       {/* brazo trasero y mochila */}
       <path d={`M${h.x},${h.y} L${manoB.x},${manoB.y}`} {...ln} />
-      <g transform={`translate(${h.x - 34},${h.y + 18}) rotate(${-4 + r.lean * 6})`}>
+      {r.mochila !== false && <g transform={`translate(${h.x - 34},${h.y + 18}) rotate(${-4 + r.lean * 6})`}>
         <rect x={-42} y={0} width={52} height={96} rx={14} fill="#3a3632" stroke={TINTA} strokeWidth={7} />
         <path d="M-42,22 Q-16,6 10,22" fill="#4a4540" stroke={TINTA} strokeWidth={6} />
         <rect x={-34} y={52} width={30} height={28} rx={6} fill="#4a4540" stroke={TINTA} strokeWidth={5} />
-      </g>
+      </g>}
       {/* piernas */}
       {[pl.B, pl.A].map((p, i) => (
         <g key={i}>
@@ -106,19 +113,35 @@ const Muneco: React.FC<{ r: Rig; x: number; y: number; s: number; f: number }> =
       <path d={`M0,0 L${h.x},${h.y - 10}`} {...ln} />
       {/* brazo con linterna */}
       <path d={`M${h.x},${h.y} L${codo.x},${codo.y} L${mano.x},${mano.y}`} {...ln} />
-      <g transform={`translate(${mano.x},${mano.y}) rotate(${deg(r.aim)})`}>
+      {(r.obj ?? 'linterna') === 'palomitas' && (
+        <g transform={`translate(${mano.x},${mano.y - 30})`}>
+          {[-26, -10, 6, 22].map((cx, k) => <circle key={k} cx={cx} cy={-34 + (k % 2) * 6} r={13} fill="#fff4cc" stroke={TINTA} strokeWidth={3} />)}
+          <path d="M-38,-30 L38,-30 L28,52 L-28,52 Z" fill="#fff" stroke={TINTA} strokeWidth={6} strokeLinejoin="round" />
+          {[-22, 0, 22].map((cx) => <path key={cx} d={`M${cx - 6},-30 L${cx + 6},-30 L${cx * 0.75 + 4},52 L${cx * 0.75 - 4},52 Z`} fill="#d7263d" />)}
+        </g>
+      )}
+      {(r.obj ?? 'linterna') === 'linterna' && <g transform={`translate(${mano.x},${mano.y}) rotate(${deg(r.aim)})`}>
         <rect x={-8} y={-11} width={58} height={22} rx={5} fill="#15161a" stroke={TINTA} strokeWidth={4} />
         <rect x={44} y={-17} width={16} height={34} rx={4} fill="#22242a" stroke={TINTA} strokeWidth={4} />
         <ellipse cx={60} cy={0} rx={5} ry={14} fill={r.torch > 0.5 ? '#fff6cf' : '#555'} />
         {r.torch > 0.5 && <circle cx={64} cy={0} r={9} fill="#fffbe6" opacity={0.9} />}
-      </g>
+      </g>}
+      {r.bufanda !== undefined && (
+        <g>
+          <path d={`M${h.x - 26},${h.y - 14} q26,14 52,0`} stroke="#c81d25" strokeWidth={22} strokeLinecap="round" fill="none" />
+          <path d={`M${h.x - 20},${h.y - 8} C${h.x - 80},${h.y - 4 + Math.sin(r.bufanda) * 20} ${h.x - 130},${h.y + 10 + Math.sin(r.bufanda + 1.3) * 28} ${h.x - 190},${h.y + Math.sin(r.bufanda + 2.4) * 36}`}
+            stroke="#c81d25" strokeWidth={20} strokeLinecap="round" fill="none" />
+          <path d={`M${h.x - 20},${h.y - 8} C${h.x - 80},${h.y - 4 + Math.sin(r.bufanda) * 20} ${h.x - 130},${h.y + 10 + Math.sin(r.bufanda + 1.3) * 28} ${h.x - 190},${h.y + Math.sin(r.bufanda + 2.4) * 36}`}
+            stroke={TINTA} strokeWidth={4} fill="none" opacity={0.6} transform="translate(0,9)" />
+        </g>
+      )}
       {/* cabeza */}
       <g transform={`translate(${cabeza.x},${cabeza.y})`}>
         <circle r={L.cab} fill="url(#cabezaG)" stroke={TINTA} strokeWidth={8.5} />
         <path d={`M${-L.cab + 8},10 A${L.cab - 8},${L.cab - 8} 0 0 0 ${-10},${L.cab - 6}`} stroke="url(#sombraG)" strokeWidth={22} fill="none" opacity={0.55} />
         {[0, 1, 2, 3].map((k) => <path key={k} d={`M${-62 + k * 10},${18 + k * 12} l14,-10`} stroke="#25304a" strokeWidth={3.5} opacity={0.45} strokeLinecap="round" />)}
         {/* ojos: perfil (1 ojo) → 3/4 (2 ojos) según "frente" */}
-        {r.frente < 0.5 ? (
+        {r.espalda ? null : r.frente < 0.5 ? (
           <ellipse cx={58} cy={-6} rx={ojoRx} ry={ojoRy} fill={TINTA} />
         ) : (
           <>
@@ -126,7 +149,7 @@ const Muneco: React.FC<{ r: Rig; x: number; y: number; s: number; f: number }> =
             <ellipse cx={26} cy={-6} rx={ojoRx} ry={ojoRy} fill={TINTA} />
           </>
         )}
-        {r.expr === 'scared' && (
+        {r.expr === 'scared' && !r.espalda && (
           <>
             {(r.frente < 0.5 ? [58] : [-14, 26]).map((cx) => <circle key={cx} cx={cx + 2} cy={-10} r={3} fill="#fff" />)}
             {(r.frente < 0.5 ? [58] : [-14, 26]).map((cx) => <path key={`c${cx}`} d={`M${cx - 12},-30 L${cx + 12},-38`} stroke={TINTA} strokeWidth={5} strokeLinecap="round" transform={`scale(${cx < 6 ? -1 : 1},1) translate(${cx < 6 ? -2 * cx : 0},0)`} />)}
@@ -207,7 +230,7 @@ const Cuadro: React.FC<{ e: Est; i: number; luz: number; carpeta: string }> = ({
 };
 
 // ---------- amenaza: silueta negra sólida con ojos ----------
-const Sombra: React.FC<{ x: number; p: number; f: number }> = ({ x, p, f }) => {
+export const Sombra: React.FC<{ x: number; p: number; f: number }> = ({ x, p, f }) => {
   if (p <= 0) return null;
   const sub = (1 - p) * 700;
   const ond = (k: number) => Math.sin(f / 7 + k) * 10;
@@ -418,7 +441,7 @@ const Comp: React.FC = () => {
       <AbsoluteFill style={{ background: '#000', opacity: negro }} />
 
       <Sequence from={Math.round(cfg.T.lead * FPS)}><Audio src={staticFile(`${cfg.carpeta}/${cfg.voz}`)} /></Sequence>
-      <Audio src={staticFile(`${cfg.carpeta}/${cfg.musica}`)} volume={(fx) => 0.5 * interpolate(fx, [0, 15, duracion - 30, duracion], [0, 1, 1, 0], clamp)} />
+      <Audio src={staticFile(`${cfg.carpeta}/${cfg.musica}`)} volume={(fx) => VOL_MUSICA * interpolate(fx, [0, 15, duracion - 30, duracion], [0, 1, 1, 0], clamp)} />
     </AbsoluteFill>
   );
 };

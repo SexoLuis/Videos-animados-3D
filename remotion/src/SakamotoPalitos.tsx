@@ -413,7 +413,7 @@ export const SakamotoPalitos: React.FC = () => {
       <AbsoluteFill style={{ background: '#000', opacity: negro }} />
 
       <Sequence from={Math.round(T.lead * FPS)}><Audio src={staticFile('sakamoto/voz_eleven.mp3')} /></Sequence>
-      <Audio src={staticFile('sakamoto/musica_palitos.wav')} volume={(fx) => 0.5 * interpolate(fx, [0, 15, DURACION_PALITOS - 30, DURACION_PALITOS], [0, 1, 1, 0], clamp)} />
+      <Audio src={staticFile('sakamoto/musica_palitos.wav')} volume={(fx) => 0.18 * interpolate(fx, [0, 15, DURACION_PALITOS - 30, DURACION_PALITOS], [0, 1, 1, 0], clamp)} />
     </AbsoluteFill>
   );
 };
