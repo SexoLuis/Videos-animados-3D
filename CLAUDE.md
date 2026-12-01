@@ -14,6 +14,14 @@
   (`graphql.anilist.co` + `s4.anilist.co`). Crédito pequeño en pantalla.
 - Música de fondo baja: 18 % (`VOL_MUSICA` en `AnimePalitos.tsx`). El usuario pidió bajarla del 50 %.
 - Contenido: noticias recientes (verificadas en varias fuentes), alternando con curiosidades poco conocidas.
+  **Preferir animes muy populares** (One Piece, Jujutsu Kaisen, Demon Slayer, Chainsaw Man, Solo Leveling, Dragon Ball,
+  SPY x FAMILY, Dandadan…): el usuario rechazó temas menos llamativos.
+- **Las imágenes oficiales deben dominar la pantalla** (el usuario se quejó de "poca imagen del anime"). Formato preferido:
+  `crearGaleria` en `remotion/src/AnimeGaleria.tsx` — póster/banner/trío de personajes casi a pantalla completa, un plano
+  nuevo cada 2-4 s con transiciones variadas, rótulos grandes, y el muñeco de palitos pequeño en una esquina reaccionando.
+  Las imágenes se bajan con `python3 proyectos/anime/imagenes.py <carpeta> <prefijo>:<id_anilist>[:<n_personajes>] …`
+  y se escalan 2x con nitidez a `remotion/public/<carpeta>/hd/` (ver comando ffmpeg en el historial: lanczos + unsharp).
+  Ejemplos: `remotion/src/anime/noticias2.ts`. No etiquetar una imagen con algo que no muestra (p. ej. un arco con arte de otra película).
 - Plantilla: `crearAnime(cfg)` en `remotion/src/AnimeEscenas.tsx` (usa el muñeco y el pasillo de `AnimePalitos.tsx`); cada video se configura en
   `remotion/src/anime/videos.ts` y se registra en `remotion/src/Root.tsx`.
 
