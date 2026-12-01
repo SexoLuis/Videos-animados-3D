@@ -34,13 +34,13 @@ export const PStage: React.FC<{ children: React.ReactNode; bg?: string; tinta?: 
           <circle cx={4.5} cy={4.5} r={1.6} fill="#000" />
         </pattern>
         <radialGradient id={id + 'vin'} cx="50%" cy="50%" r="72%">
-          <stop offset="0.55" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.8" />
+          <stop offset="0.65" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.35" />
         </radialGradient>
       </defs>
       <g filter={tinta ? `url(#${id}ink)` : undefined}>{children}</g>
       <rect width={1080} height={1920} fill={`url(#${id}trama)`} opacity={0.07} />
-      <rect width={1080} height={1920} fill="#1a2a55" opacity={0.12} style={{ mixBlendMode: 'soft-light' }} />
-      <rect width={1080} height={1920} filter={`url(#${id}grano)`} opacity={0.16} style={{ mixBlendMode: 'overlay' }} />
+      <rect width={1080} height={1920} fill="#ffcf8a" opacity={0.10} style={{ mixBlendMode: 'soft-light' }} />
+      <rect width={1080} height={1920} filter={`url(#${id}grano)`} opacity={0.09} style={{ mixBlendMode: 'overlay' }} />
       <rect width={1080} height={1920} fill={`url(#${id}vin)`} />
     </svg>
   );
@@ -59,7 +59,9 @@ export type Luz =
   | { tipo: 'punto'; x: number; y: number; r: number; fuerza?: number };
 
 /** Capa de oscuridad con agujeros de luz (máscara) y, encima, el resplandor cálido en modo screen. */
-export const Oscuridad: React.FC<{ luces: Luz[]; opacidad?: number; calido?: string }> = ({ luces, opacidad = 0.82, calido = '#ffd690' }) => {
+/** Cuánto oscurece la capa de sombra (el usuario pidió escenas claras y de colores llamativos) */
+export const NIVEL_SOMBRA = 0.3;
+export const Oscuridad: React.FC<{ luces: Luz[]; opacidad?: number; calido?: string; forzar?: boolean }> = ({ luces, opacidad = 0.82, calido = '#ffd690', forzar = false }) => {
   const id = 'os' + useId().replace(/[^a-zA-Z0-9]/g, '');
   const conos = luces.map((l, i) => {
     if (l.tipo === 'punto') return null;
@@ -91,7 +93,7 @@ export const Oscuridad: React.FC<{ luces: Luz[]; opacidad?: number; calido?: str
           {luces.map((l, i) => l.tipo === 'punto' && <circle key={'p' + i} cx={l.x} cy={l.y} r={l.r} fill={`url(#${id}p${i})`} />)}
         </mask>
       </defs>
-      <rect x={-2000} y={-2000} width={6000} height={6000} fill="#02040b" opacity={opacidad} mask={`url(#${id}m)`} />
+      <rect x={-2000} y={-2000} width={6000} height={6000} fill="#140a2a" opacity={forzar ? opacidad : opacidad * NIVEL_SOMBRA} mask={`url(#${id}m)`} />
       <g style={{ mixBlendMode: 'screen' }}>
         {conos.map((c) => c && <path key={'w' + c.i} d={c.d} fill={`url(#${id}w${c.i})`} />)}
       </g>
@@ -249,13 +251,13 @@ export const Pasillo: React.FC<{ vx?: number; vy?: number; fluo?: number }> = ({
   const W = 1080, H = 1920;
   // marco del fondo
   const bw = 230, bh = 330, bx = vx - bw / 2, by = vy - bh * 0.62;
-  const pared = '#4d5968', zocalo = '#3a5a57';
+  const pared = '#f2c14e', zocalo = '#2a9d8f';
   const st = { stroke: TINTA, strokeWidth: 5, strokeLinejoin: 'round' as const };
   const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
   return (
     <g>
       {/* techo */}
-      <polygon points={`0,0 ${W},0 ${bx + bw},${by} ${bx},${by}`} fill="#2a3140" {...st} />
+      <polygon points={`0,0 ${W},0 ${bx + bw},${by} ${bx},${by}`} fill="#f7ede2" {...st} />
       {Array.from({ length: 6 }).map((_, i) => {
         const t = 1 - Math.pow(0.62, i + 1);
         return <line key={i} x1={lerp(0, bx, t)} y1={lerp(0, by, t)} x2={lerp(W, bx + bw, t)} y2={lerp(0, by, t)} stroke={TINTA} strokeWidth={3} />;
@@ -265,16 +267,16 @@ export const Pasillo: React.FC<{ vx?: number; vy?: number; fluo?: number }> = ({
       <rect x={vx - 90} y={lerp(0, by, 0.62)} width={180} height={18} rx={6} fill={fluo > 0.6 ? '#eaf4ff' : '#6a7480'} {...st} strokeWidth={4} />
       {/* paredes */}
       <polygon points={`0,0 ${bx},${by} ${bx},${by + bh} 0,${H}`} fill={pared} {...st} />
-      <polygon points={`${W},0 ${bx + bw},${by} ${bx + bw},${by + bh} ${W},${H}`} fill="#45505e" {...st} />
+      <polygon points={`${W},0 ${bx + bw},${by} ${bx + bw},${by + bh} ${W},${H}`} fill="#e9a93c" {...st} />
       {/* zócalos */}
       <polygon points={`0,${H * 0.62} ${bx},${by + bh * 0.62} ${bx},${by + bh} 0,${H}`} fill={zocalo} {...st} />
-      <polygon points={`${W},${H * 0.62} ${bx + bw},${by + bh * 0.62} ${bx + bw},${by + bh} ${W},${H}`} fill="#33504e" {...st} />
+      <polygon points={`${W},${H * 0.62} ${bx + bw},${by + bh * 0.62} ${bx + bw},${by + bh} ${W},${H}`} fill="#21867a" {...st} />
       {/* suelo */}
-      <polygon points={`0,${H} ${bx},${by + bh} ${bx + bw},${by + bh} ${W},${H}`} fill="#1d2326" {...st} />
+      <polygon points={`0,${H} ${bx},${by + bh} ${bx + bw},${by + bh} ${W},${H}`} fill="#b5754a" {...st} />
       {Array.from({ length: 9 }).map((_, i) => <line key={i} x1={vx + (i - 4) * 260} y1={H} x2={bx + bw / 2 + (i - 4) * 26} y2={by + bh} stroke={TINTA} strokeWidth={2} opacity={0.6} />)}
       {/* fondo: ventana con luna y ramas */}
-      <rect x={bx} y={by} width={bw} height={bh} fill="#1a2233" {...st} />
-      <rect x={bx + bw * 0.22} y={by + bh * 0.12} width={bw * 0.56} height={bh * 0.42} fill="#25406a" {...st} strokeWidth={4} />
+      <rect x={bx} y={by} width={bw} height={bh} fill="#e76f51" {...st} />
+      <rect x={bx + bw * 0.22} y={by + bh * 0.12} width={bw * 0.56} height={bh * 0.42} fill="#5aa9e6" {...st} strokeWidth={4} />
       <circle cx={bx + bw * 0.62} cy={by + bh * 0.24} r={14} fill="#f4f0d8" />
       <path d={`M${bx + bw * 0.22},${by + bh * 0.4} q30,-20 60,-10 q20,-24 46,-18`} stroke={TINTA} strokeWidth={4} fill="none" />
       {/* puertas a los lados */}
@@ -284,7 +286,7 @@ export const Pasillo: React.FC<{ vx?: number; vy?: number; fluo?: number }> = ({
         const y1b = lerp(H, by + bh, t), y2b = lerp(H, by + bh, t + 0.16);
         return (
           <g key={i}>
-            <polygon points={`${x1},${y1t} ${x2},${y2t} ${x2},${y2b} ${x1},${y1b}`} fill="#4a3424" {...st} />
+            <polygon points={`${x1},${y1t} ${x2},${y2t} ${x2},${y2b} ${x1},${y1b}`} fill="#d62828" {...st} />
             {[0.33, 0.66].map((k) => <line key={k} x1={lerp(x1, x2, k)} y1={lerp(y1t, y2t, k)} x2={lerp(x1, x2, k)} y2={lerp(y1b, y2b, k)} stroke={TINTA} strokeWidth={2} opacity={0.6} />)}
             <circle cx={lerp(x1, x2, 0.82)} cy={lerp(lerp(y1t, y1b, 0.55), lerp(y2t, y2b, 0.55), 0.82)} r={6 * (1 - t * 0.6)} fill="#c8a040" stroke={TINTA} strokeWidth={2} />
           </g>
@@ -297,13 +299,13 @@ export const Pasillo: React.FC<{ vx?: number; vy?: number; fluo?: number }> = ({
       {Array.from({ length: 10 }).map((_, i) => {
         const t = hash(i) * 0.8, x = lerp(0, bx, t), y = lerp(H * 0.15, by + bh * 0.1, t) + hash(i + 3) * lerp(H * 0.4, bh * 0.4, t);
         const r = 30 * (1 - t * 0.8);
-        return <polygon key={i} points={`${x},${y} ${x + r},${y + r * 0.3} ${x + r * 0.7},${y + r} ${x - r * 0.3},${y + r * 0.8}`} fill="#66727f" stroke={TINTA} strokeWidth={2} />;
+        return <polygon key={i} points={`${x},${y} ${x + r},${y + r * 0.3} ${x + r * 0.7},${y + r} ${x - r * 0.3},${y + r * 0.8}`} fill="#f6d27a" stroke={TINTA} strokeWidth={2} />;
       })}
-      {[0.1, 0.4].map((t, i) => <rect key={'h' + i} x={lerp(0, bx, t) + 10} y={lerp(H * 0.2, by, t)} width={18 * (1 - t)} height={lerp(H * 0.4, bh * 0.4, t)} fill="#2e3a44" opacity={0.5} />)}
+      {[0.1, 0.4].map((t, i) => <rect key={'h' + i} x={lerp(0, bx, t) + 10} y={lerp(H * 0.2, by, t)} width={18 * (1 - t)} height={lerp(H * 0.4, bh * 0.4, t)} fill="#c98f2a" opacity={0.35} />)}
       {/* charco que refleja la ventana */}
-      <ellipse cx={vx + 120} cy={H - 260} rx={170} ry={30} fill="#2a3a5a" opacity={0.6} />
+      <ellipse cx={vx + 120} cy={H - 260} rx={170} ry={30} fill="#5aa9e6" opacity={0.5} />
       {/* escombros */}
-      {Array.from({ length: 12 }).map((_, i) => <polygon key={'e' + i} points={`${120 + hash(i) * 840},${H - 120 - hash(i + 1) * 200} l${10 + hash(i + 2) * 20},-6 l6,14 l-18,6 Z`} fill="#3a3e44" stroke={TINTA} strokeWidth={2} />)}
+      {Array.from({ length: 12 }).map((_, i) => <polygon key={'e' + i} points={`${120 + hash(i) * 840},${H - 120 - hash(i + 1) * 200} l${10 + hash(i + 2) * 20},-6 l6,14 l-18,6 Z`} fill="#8d6e63" stroke={TINTA} strokeWidth={2} />)}
       {/* tablón apoyado */}
       <polygon points={`${W - 160},${H * 0.66} ${W - 120},${H * 0.66} ${W - 40},${H - 80} ${W - 80},${H - 80}`} fill="#5a4030" {...st} />
     </g>
@@ -315,21 +317,21 @@ export const RecamaraOscura: React.FC<{ children?: React.ReactNode; luna?: numbe
   const st = { stroke: TINTA, strokeWidth: 5, strokeLinejoin: 'round' as const };
   return (
     <g>
-      <rect x={-400} y={-400} width={1880} height={1900} fill="#3a4554" />
-      <rect x={-400} y={1100} width={1880} height={400} fill="#30484a" {...st} />
+      <rect x={-400} y={-400} width={1880} height={1900} fill="#8ecae6" />
+      <rect x={-400} y={1100} width={1880} height={400} fill="#ffb703" {...st} />
       {Array.from({ length: 14 }).map((_, i) => {
         const x = -300 + hash(i) * 1600, y = 100 + hash(i + 5) * 900, r = 20 + hash(i + 2) * 26;
-        return <polygon key={i} points={`${x},${y} ${x + r},${y + r * 0.3} ${x + r * 0.7},${y + r} ${x - r * 0.3},${y + r * 0.8}`} fill="#4c5868" stroke={TINTA} strokeWidth={2} />;
+        return <polygon key={i} points={`${x},${y} ${x + r},${y + r * 0.3} ${x + r * 0.7},${y + r} ${x - r * 0.3},${y + r * 0.8}`} fill="#a9d6ec" stroke={TINTA} strokeWidth={2} />;
       })}
       {/* ventana */}
-      <rect x={640} y={300} width={300} height={380} fill="#1b2c4c" {...st} />
+      <rect x={640} y={300} width={300} height={380} fill="#3a2f8a" {...st} />
       <circle cx={860} cy={390} r={34} fill="#f4f0d8" opacity={luna} />
       <path d="M640,560 q60,-40 110,-20 q40,-50 90,-30" stroke={TINTA} strokeWidth={6} fill="none" />
       <line x1={790} y1={300} x2={790} y2={680} stroke={TINTA} strokeWidth={6} /><line x1={640} y1={490} x2={940} y2={490} stroke={TINTA} strokeWidth={6} />
       {/* puerta con perchero */}
-      <rect x={60} y={460} width={300} height={700} fill="#3a2a20" {...st} />
+      <rect x={60} y={460} width={300} height={700} fill="#e76f51" {...st} />
       <circle cx={320} cy={820} r={10} fill="#c8a040" stroke={TINTA} strokeWidth={3} />
-      <rect x={-400} y={1500} width={1880} height={600} fill="#1a1d22" />
+      <rect x={-400} y={1500} width={1880} height={600} fill="#b5754a" />
       {children}
     </g>
   );
@@ -342,16 +344,16 @@ export const CamaAcostado: React.FC<{ hx: number; hy: number; expr?: Expr; mirad
   const r = Math.sin(f / 18) * 8 * respira;
   return (
     <g>
-      <rect x={hx - 200} y={hy + 40} width={900} height={120} rx={10} fill="#4a3424" {...st} />
-      <rect x={hx - 230} y={hy - 160} width={50} height={330} rx={8} fill="#4a3424" {...st} />
-      <path d={`M${hx - 140},${hy + 20} Q${hx - 160},${hy - 40} ${hx - 80},${hy - 50} L${hx + 40},${hy - 40} Q${hx + 90},${hy - 20} ${hx + 70},${hy + 30} Z`} fill="#c8ccd4" {...st} />
+      <rect x={hx - 200} y={hy + 40} width={900} height={120} rx={10} fill="#9c6644" {...st} />
+      <rect x={hx - 230} y={hy - 160} width={50} height={330} rx={8} fill="#9c6644" {...st} />
+      <path d={`M${hx - 140},${hy + 20} Q${hx - 160},${hy - 40} ${hx - 80},${hy - 50} L${hx + 40},${hy - 40} Q${hx + 90},${hy - 20} ${hx + 70},${hy + 30} Z`} fill="#ffffff" {...st} />
       {!vacia && (
         <g transform={`translate(${hx - 20},${hy - 60}) rotate(-80)`}>
           <CabezaPalito expr={expr} mirada={mirada} sudor={sudor} luzDesde={1} />
         </g>
       )}
-      <path d={`M${hx + 50},${hy + 46 - r} Q${hx + 300},${hy - 40 - r} ${hx + 560},${hy - 10} L${hx + 700},${hy + 50} L${hx + 50},${hy + 60} Z`} fill="#3d4a66" {...st} />
-      <path d={`M${hx + 80},${hy + 30 - r} Q${hx + 320},${hy - 30 - r} ${hx + 560},${hy}`} fill="none" stroke="#5a6a8a" strokeWidth={8} />
+      <path d={`M${hx + 50},${hy + 46 - r} Q${hx + 300},${hy - 40 - r} ${hx + 560},${hy - 10} L${hx + 700},${hy + 50} L${hx + 50},${hy + 60} Z`} fill="#e63946" {...st} />
+      <path d={`M${hx + 80},${hy + 30 - r} Q${hx + 320},${hy - 30 - r} ${hx + 560},${hy}`} fill="none" stroke="#ff8a95" strokeWidth={8} />
     </g>
   );
 };

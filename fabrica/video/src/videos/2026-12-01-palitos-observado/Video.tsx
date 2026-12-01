@@ -74,9 +74,9 @@ const P1: React.FC = () => { // Si sientes que alguien te mira, tu cerebro ya de
 const P2: React.FC = () => { // Un estudio de dos mil trece lo comprobó: cuando no se ve bien hacia dónde mira alguien, asumimos que nos mira a nosotros.
   const f = useCurrentFrame();
   return (
-    <PStage bg="#101420">
+    <PStage bg="#ffd166">
       <PCam cx={540} cy={1060} s={ip(f, [0, 212], [1.0, 1.08])} ruido={0.5}>
-        <rect x={-200} y={-200} width={1480} height={2400} fill="#141824" />
+        <rect x={-200} y={-200} width={1480} height={2400} fill="#ffd166" />
         {[[110, 520], [560, 520], [110, 1000], [560, 1000]].map(([x, y], i) => (
           <g key={i} opacity={pop(f, i * 8)}>
             <Panel x={x} y={y} w={410} h={440}>
@@ -100,9 +100,9 @@ const P3: React.FC = () => { // Pixelaron los ojos de varias caras, y aunque est
   const f = useCurrentFrame();
   const giro = ip(f, [10, 80], [0, 0.9]);
   return (
-    <PStage bg="#0e1220">
+    <PStage bg="#06d6a0">
       <PCam cx={540} cy={1000} s={ip(f, [0, 205], [1.0, 1.15])}>
-        <rect x={-200} y={-200} width={1480} height={2400} fill="#121624" />
+        <rect x={-200} y={-200} width={1480} height={2400} fill="#06d6a0" />
         <Panel x={90} y={480} w={900} h={760}>
           <CaraPixel x={540} y={860} s={3.4} turn={giro} />
         </Panel>
@@ -121,19 +121,19 @@ const P4: React.FC = () => { // ¿Por qué? Porque ignorar una mirada podía sal
   const p = { x: 380, y: 1640, s: 0.9, phase: ph, walk: f < 80 ? 1 : 0, aim: -40, torch: true, mochila: true, expr: (f < 80 ? 'neutral' : 'miedo') as any, turn: f < 80 ? 0.4 : 0.9, sudor: f >= 80 };
   const [lx, ly] = puntaLinterna(p);
   return (
-    <PStage bg="#070a10">
+    <PStage bg="#7b2cbf">
       <PCam cx={ip(f, [0, 165], [440, 560])} cy={1340} s={ip(f, [0, 165], [1.3, 1.45])}>
-        <rect x={-300} y={-300} width={1700} height={2400} fill="#101826" />
+        <rect x={-300} y={-300} width={1700} height={2400} fill="#7b2cbf" />
         <circle cx={820} cy={420} r={50} fill="#f4f0d8" />
         {/* árboles y arbustos en silueta */}
         {Array.from({ length: 6 }).map((_, i) => (
           <g key={i}>
-            <rect x={-100 + i * 240} y={300} width={50} height={1400} fill="#05070c" />
-            {[0, 1, 2].map((k) => <path key={k} d={`M${-75 + i * 240},${500 + k * 200} l${(k % 2 ? 1 : -1) * 140},-80`} stroke="#05070c" strokeWidth={18} strokeLinecap="round" />)}
+            <rect x={-100 + i * 240} y={300} width={50} height={1400} fill="#1b4332" />
+            {[0, 1, 2].map((k) => <path key={k} d={`M${-75 + i * 240},${500 + k * 200} l${(k % 2 ? 1 : -1) * 140},-80`} stroke="#1b4332" strokeWidth={18} strokeLinecap="round" />)}
           </g>
         ))}
-        {Array.from({ length: 5 }).map((_, i) => <ellipse key={'b' + i} cx={100 + i * 230} cy={1560} rx={180} ry={110} fill="#070b10" />)}
-        <rect x={-300} y={1640} width={1700} height={600} fill="#0a0e12" />
+        {Array.from({ length: 5 }).map((_, i) => <ellipse key={'b' + i} cx={100 + i * 230} cy={1560} rx={180} ry={110} fill="#2d6a4f" />)}
+        <rect x={-300} y={1640} width={1700} height={600} fill="#40916c" />
         <Palito {...p} />
         <Oscuridad luces={[{ tipo: 'cono', x: lx, y: ly, ang: p.aim, largo: 1000, abre: 16 }, { tipo: 'punto', x: 820, y: 420, r: 260, fuerza: 0.6 }, { tipo: 'punto', x: 380, y: 1400, r: 380, fuerza: 0.5 }]} calido="#ffd690" />
         {/* ojos en los arbustos, encima de la oscuridad */}
@@ -149,7 +149,7 @@ const P5: React.FC = () => { // Así que tu cerebro prefiere equivocarse a lo se
   const f = useCurrentFrame();
   const sirena = f % 20 < 10;
   return (
-    <PStage bg="#0c0f18">
+    <PStage bg="#ef476f">
       <PCam cx={540} cy={1050} s={ip(f, [0, 95], [1.05, 1.15])}>
         <g transform="translate(540,1150) scale(3.2)"><CabezaPalito expr="alerta" sudor mirada={[Math.sin(f / 4), 0]} /></g>
         {/* sirena sobre la cabeza */}

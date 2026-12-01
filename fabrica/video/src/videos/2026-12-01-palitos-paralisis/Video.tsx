@@ -44,7 +44,7 @@ const P1: React.FC = () => { // Despertar sin poder moverte tiene nombre: parál
 const P2: React.FC = () => { // Pasa cuando una parte del sueño REM sigue activa aunque tú ya despertaste.
   const f = useCurrentFrame();
   return (
-    <PStage bg="#0b0f1c">
+    <PStage bg="#4361ee">
       <PCam cx={540} cy={1060} s={ip(f, [0, 150], [1.1, 1.25])}>
         {/* cabeza grande: mitad despierta (luz de luna) y mitad en el sueño (estrellas y remolinos) */}
         <g transform="translate(540,1080) scale(3.4)">

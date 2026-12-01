@@ -77,7 +77,7 @@ const P1: React.FC = () => { // Al apagar la luz quedas ciego, pero en minutos v
       <PCam cx={540} cy={ip(f, [0, 125], [1150, 1050])} s={ip(f, [0, 125], [1.0, 1.3])}>
         <Pasillo vy={760} fluo={0} />
         <Palito {...p} />
-        <Oscuridad luces={off ? [] : [{ tipo: 'cono', x: lx, y: ly, ang: p.aim, largo: 1100, abre: 16 }]} opacidad={off ? ip(f, [22, 30, 120], [0.82, 0.99, 0.72]) : 0.82} />
+        <Oscuridad luces={off ? [] : [{ tipo: 'cono', x: lx, y: ly, ang: p.aim, largo: 1100, abre: 16 }]} opacidad={off && f < 50 ? ip(f, [22, 28, 50], [0.5, 0.97, 0.5]) : 0.82} forzar={off && f < 50} />
         {off && f < 70 && [-24, 24].map((dx) => <ellipse key={dx} cx={540 + dx} cy={1650 - 1.25 * 420} rx={8} ry={12} fill="#fff" opacity={0.85} />)}
       </PCam>
     </PStage>
@@ -87,7 +87,7 @@ const P1: React.FC = () => { // Al apagar la luz quedas ciego, pero en minutos v
 const P2: React.FC = () => { // Tus ojos tienen dos equipos: los conos, para la luz y los colores, y los bastones, para la oscuridad.
   const f = useCurrentFrame();
   return (
-    <PStage bg="#0c1020">
+    <PStage bg="#118ab2">
       <PCam cx={540} cy={1050} s={ip(f, [0, 205], [1.15, 1.0])} ruido={0.5}>
         {/* ojo gigante al fondo */}
         <circle cx={540} cy={760} r={330} fill="#e8ecf2" {...st} strokeWidth={10} />
@@ -107,7 +107,7 @@ const P3: React.FC = () => { // Los conos se ajustan primero, en los primeros mi
   const f = useCurrentFrame();
   const sube = ip(f, [10, 70], [0, 0.35]);
   return (
-    <PStage bg="#0c1020">
+    <PStage bg="#118ab2">
       <PCam cx={540} cy={1100} s={ip(f, [0, 100], [1.1, 1.2])}>
         {COLS.map((c, i) => <ConoCel key={i} x={250 + i * 200} y={1450} s={1.1} c={c} brazo={Math.abs(Math.sin(f / 3 + i))} />)}
         {/* medidor de visión */}
@@ -124,7 +124,7 @@ const P4: React.FC = () => { // Pero los bastones necesitan fabricar un pigmento
   const f = useCurrentFrame();
   const nivel = ip(f, [20, 210], [0.05, 0.92], (x) => x);
   return (
-    <PStage bg="#0c1020">
+    <PStage bg="#118ab2">
       <PCam cx={540} cy={1120} s={ip(f, [0, 230], [1.05, 1.0])}>
         {[0, 1, 2].map((i) => <Tanque key={i} x={240 + i * 300} y={1480} nivel={nivel} />)}
         {[0, 1, 2].map((i) => <BastonCel key={i} x={360 + i * 300} y={1500} s={0.75} bombea={1} />)}
@@ -141,7 +141,7 @@ const P5: React.FC = () => { // Y una luz brillante lo deshace en un instante.
   const flash = lin(f, [20, 24, 50], [0, 1, 0]);
   const vacio = f > 24;
   return (
-    <PStage bg="#0c1020">
+    <PStage bg="#118ab2">
       <PCam cx={540} cy={1150} s={1.0}>
         {[0, 1, 2].map((i) => <Tanque key={i} x={240 + i * 300} y={1480} nivel={vacio ? 0.04 : 0.92} />)}
         {[0, 1, 2].map((i) => <BastonCel key={i} x={360 + i * 300} y={1500} s={0.75} mareado={vacio} />)}
@@ -157,11 +157,11 @@ const P6: React.FC = () => { // Por eso los astrónomos usan linternas rojas: la
   const p = { x: 420, y: 1650, s: 1.0, aim: 40, torch: true, expr: 'alivio' as any, turn: 0.3 };
   const [lx, ly] = puntaLinterna(p);
   return (
-    <PStage bg="#060914">
+    <PStage bg="#3a0ca3">
       <PCam cx={ip(f, [0, 170], [560, 600])} cy={ip(f, [0, 170], [1380, 1340])} s={ip(f, [0, 170], [1.4, 1.5])}>
-        <rect x={-300} y={-300} width={1700} height={2400} fill="#0a1028" />
+        <rect x={-300} y={-300} width={1700} height={2400} fill="#3a0ca3" />
         {Array.from({ length: 80 }).map((_, i) => <circle key={i} cx={hash(i) * 1080} cy={hash(i + 9) * 1300} r={1.5 + hash(i + 3) * 3} fill="#fff" opacity={0.4 + 0.5 * Math.abs(Math.sin(f / 15 + i))} />)}
-        <rect x={-300} y={1650} width={1700} height={600} fill="#06080c" />
+        <rect x={-300} y={1650} width={1700} height={600} fill="#2d6a4f" />
         {/* telescopio */}
         <g transform="translate(760,1650)">
           <path d="M-60,0 L0,-260 L60,0 M0,-260 L0,0" stroke={TINTA} strokeWidth={12} fill="none" />
