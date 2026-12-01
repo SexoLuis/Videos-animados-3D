@@ -6,4 +6,6 @@ e2e/screens/
 .env
 .env.*
 !.env.example
+!.env.production
 e2e/screens-live/
+.netlify/
