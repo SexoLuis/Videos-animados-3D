@@ -3,12 +3,15 @@ import { BottomNav } from '../../components/Nav';
 import { Avatar, DemoBadge, Icon, Row, TopBar } from '../../components/ui';
 import { PRICING } from '../../config/pricing';
 import { initials, money } from '../../lib/format';
-import { service } from '../../state/service';
+import { useState } from 'react';
+import { service, useTapConfirm } from '../../state/service';
 import { useUser } from '../../state/session';
 
 export function Account() {
   const user = useUser();
   const nav = useNavigate();
+  const [notice, setNotice] = useState('');
+  const resetConfirm = useTapConfirm();
 
   return (
     <div className="screen with-nav">
@@ -40,12 +43,13 @@ export function Account() {
 
         <div className="card">
           <p className="eyebrow">Safety & support</p>
-          <button className="list-btn" onClick={() => alert('Support and incident reporting will be connected before launch. In an emergency, call 911.')}>
+          <button className="list-btn" onClick={() => setNotice('Support and incident reporting will be connected before launch. In an emergency, call 911.')}>
             <Icon name="shield" /> <span className="grow">Report a safety issue</span> <DemoBadge />
           </button>
-          <button className="list-btn" onClick={() => alert('Help center coming soon.')}>
+          <button className="list-btn" onClick={() => setNotice('Help center coming soon.')}>
             <Icon name="info" /> <span className="grow">Help</span> <DemoBadge />
           </button>
+          {notice && <p className="demo-note" role="status">{notice}</p>}
         </div>
 
         <button className="btn btn-secondary" onClick={async () => { await service.signOut(); nav('/', { replace: true }); }}>
@@ -55,13 +59,13 @@ export function Account() {
           <button
             className="btn btn-text danger"
             onClick={async () => {
-              if (confirm('Erase all demo accounts and rides on this device?')) {
+              if (resetConfirm.tap()) {
                 await service.resetDemoData();
                 nav('/', { replace: true });
               }
             }}
           >
-            Reset demo data
+            {resetConfirm.armed ? 'Tap again to erase all demo data' : 'Reset demo data'}
           </button>
         )}
         <p className="fine-print">FAREPLAY v0.1 · Early preview ({service.mode === 'demo' ? 'local demo mode' : 'connected'}). Name and brand are provisional.</p>

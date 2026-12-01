@@ -7,5 +7,7 @@ e2e/screens/
 .env.*
 !.env.example
 !.env.production
+!.env.artifact
 e2e/screens-live/
 .netlify/
+dist-artifact/

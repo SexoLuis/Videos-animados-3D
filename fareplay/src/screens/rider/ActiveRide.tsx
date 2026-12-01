@@ -5,7 +5,7 @@ import { DemoBadge, DemoNote } from '../../components/ui';
 import { money } from '../../lib/format';
 import { driverPosition, etaMinutes, streetPath } from '../../lib/rideProgress';
 import { RIDER_CAN_CANCEL, STATUS_LABEL } from '../../lib/rideStatus';
-import { service, useAction, useDb, useNow } from '../../state/service';
+import { service, useAction, useDb, useNow, useTapConfirm } from '../../state/service';
 import { useUser } from '../../state/session';
 
 export function ActiveRide() {
@@ -15,6 +15,7 @@ export function ActiveRide() {
   const nav = useNavigate();
   const { id } = useParams();
   const { busy, error, run } = useAction();
+  const cancelConfirm = useTapConfirm();
   const ride = service.getRide(id);
 
   if (!ride || ride.riderId !== user.id) return <Navigate to="/rider" replace />;
@@ -35,7 +36,7 @@ export function ActiveRide() {
     : [ride.pickup, ride.dropoff];
 
   function cancel() {
-    if (!confirm('Cancel this ride? No charge applies.')) return;
+    if (!cancelConfirm.tap()) return;
     void run(() => service.cancelRide(ride!.id));
   }
 
@@ -96,7 +97,9 @@ export function ActiveRide() {
 
             {error && <p className="error" role="alert">{error}</p>}
             {RIDER_CAN_CANCEL.includes(ride.status) && (
-              <button className="btn btn-text danger" disabled={busy} onClick={cancel}>Cancel ride</button>
+              <button className="btn btn-text danger" disabled={busy} onClick={cancel}>
+                {cancelConfirm.armed ? 'Tap again to cancel (no charge)' : 'Cancel ride'}
+              </button>
             )}
             {ride.driver?.simulated && <p className="fine-print center">Driver, vehicle and movement are simulated for this demo.</p>}
           </div>

@@ -1,5 +1,8 @@
 import type { ReactNode } from 'react';
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, HashRouter, Navigate, Route, Routes } from 'react-router-dom';
+
+// The single-file preview has no server routing, so it keeps the route in the URL hash.
+const Router = import.meta.env.VITE_TARGET === 'artifact' ? HashRouter : BrowserRouter;
 import type { Role } from './services/types';
 import { useSession } from './state/session';
 import { LogoMark } from './components/Logo';
@@ -38,7 +41,7 @@ function Home() {
 
 export function App() {
   return (
-      <BrowserRouter>
+      <Router>
         <div className="app">
           <Routes>
             <Route path="/" element={<Home />} />
@@ -61,6 +64,6 @@ export function App() {
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </div>
-      </BrowserRouter>
+      </Router>
   );
 }

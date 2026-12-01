@@ -6,7 +6,7 @@ import { initials, money } from '../../lib/format';
 import { driverPayout } from '../../lib/pricing';
 import { driverPosition, etaMinutes, streetPath } from '../../lib/rideProgress';
 import { DRIVER_ACTION_LABEL, STATUS_LABEL } from '../../lib/rideStatus';
-import { service, useAction, useDb, useNow } from '../../state/service';
+import { service, useAction, useDb, useNow, useTapConfirm } from '../../state/service';
 import { useUser } from '../../state/session';
 
 const DRIVER_STATUS: Record<string, string> = {
@@ -23,6 +23,7 @@ export function DriverTrip() {
   const nav = useNavigate();
   const { id } = useParams();
   const { busy, error, run } = useAction();
+  const cancelConfirm = useTapConfirm();
   const ride = service.getRide(id);
   if (!ride || ride.driver?.id !== user.id) return <Navigate to="/driver" replace />;
 
@@ -98,9 +99,9 @@ export function DriverTrip() {
           <button
             className="btn btn-text danger"
             disabled={busy}
-            onClick={() => confirm('Cancel this trip?') && void run(() => service.cancelRide(ride.id))}
+            onClick={() => cancelConfirm.tap() && void run(() => service.cancelRide(ride.id))}
           >
-            Cancel trip
+            {cancelConfirm.armed ? 'Tap again to cancel' : 'Cancel trip'}
           </button>
         )}
       </section>

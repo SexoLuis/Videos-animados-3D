@@ -21,7 +21,8 @@ const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL as string | undefined;
 const SUPABASE_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
 
 function createBackend(): RideBackend {
-  if (SUPABASE_URL && SUPABASE_KEY) return new SupabaseBackend(SUPABASE_URL, SUPABASE_KEY);
+  // The shareable single-file preview always runs in local demo mode.
+  if (import.meta.env.VITE_TARGET !== 'artifact' && SUPABASE_URL && SUPABASE_KEY) return new SupabaseBackend(SUPABASE_URL, SUPABASE_KEY);
   const demo = new LocalDemoBackend(webStorage('localStorage'), webStorage('sessionStorage'));
   // Real-time sync between tabs (rider tab <-> driver tab).
   window.addEventListener('storage', () => demo.sync());
@@ -71,4 +72,24 @@ export function useAction() {
     }
   }
   return { busy, error, run, setError };
+}
+
+/** Two-tap confirmation for destructive buttons (no browser dialogs). */
+export function useTapConfirm(timeoutMs = 4000) {
+  const [armed, setArmed] = useState(false);
+  useEffect(() => {
+    if (!armed) return;
+    const id = window.setTimeout(() => setArmed(false), timeoutMs);
+    return () => window.clearTimeout(id);
+  }, [armed, timeoutMs]);
+  /** Returns true when the action should run (second tap). */
+  function tap() {
+    if (armed) {
+      setArmed(false);
+      return true;
+    }
+    setArmed(true);
+    return false;
+  }
+  return { armed, tap };
 }
