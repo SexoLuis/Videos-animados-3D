@@ -17,3 +17,6 @@
 | 2026-11-30 | 2026-11-30-deseo-calendario | Tu deseo tiene calendario (pedido, 35 s) | «Tu deseo tiene calendario, y lo marcan tus hormonas.» | Vale |
 | 2026-11-30 | 2026-11-30-dolor-cabeza | «Hoy no, me duele la cabeza»… (pedido, 35 s) | «"Hoy no, me duele la cabeza"... podría ser justo al revés.» | Doña Rosa y Don Chema |
 | 2026-11-30 | 2026-11-30-beso-bacterias | Un beso de 10 s pasa 80 millones de bacterias (pedido, 35 s) | «Un beso de diez segundos pasa ochenta millones de bacterias.» | El Godín y Vale |
+| 2026-12-01 | 2026-12-01-esperma-no-se-acaba | ¿Se está acabando el esperma? | «Tu esperma no se está acabando, y hay datos nuevos.» | el barbudo (con la Dra. Lupe) |
+| 2026-12-01 | 2026-12-01-flujo-cambia | ¿Por qué tu flujo cambia durante el mes? | «Tu flujo cambia de textura cada semana, y es a propósito.» | Sofi (con la Dra. Lupe) |
+| 2026-12-01 | 2026-12-01-vino-vs-cerveza | ¿El vino y la cerveza le hacen lo mismo a tu corazón? | «El vino y la cerveza no le hacen lo mismo a tu corazón.» | Dra. Lupe (con el barbudo) |
