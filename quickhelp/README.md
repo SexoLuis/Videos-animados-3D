@@ -2,6 +2,12 @@
 
 **Good people. Nearby.** Plataforma comunitaria local (Virginia, EE. UU.) para encontrar ayuda, servicios y artículos gratis.
 
+## En vivo
+
+https://quickhelp-va-z6r0.netlify.app (Netlify, proyecto `quickhelp-va-z6r0`). La compilación usa `netlify.toml`;
+las variables `VITE_SUPABASE_URL` y `VITE_SUPABASE_PUBLISHABLE_KEY` están configuradas en Netlify
+(Netlify no sube el archivo `.env`). Las versiones de prueba (no producción) piden inicio de sesión del equipo.
+
 ## Ejecutar
 
 ```bash
@@ -65,8 +71,8 @@ de `src/data/` marcados como "Sample" (no se pueden pedir). Al publicarse el pri
 
 ### Configuración pendiente en el panel de Supabase (Authentication → URL Configuration)
 
-Cuando la web tenga su dominio definitivo, pon ese dominio como **Site URL** y añádelo a
-**Redirect URLs**. El enlace del correo de confirmación lleva ahí. El correo integrado de Supabase
+Pon `https://quickhelp-va-z6r0.netlify.app` como **Site URL** y añade
+`https://quickhelp-va-z6r0.netlify.app/**` a **Redirect URLs** (y el dominio propio cuando exista). El enlace del correo de confirmación lleva ahí. El correo integrado de Supabase
 solo permite unos pocos envíos por hora: antes del lanzamiento conviene configurar un SMTP propio
 (Authentication → Emails → SMTP Settings).
 
