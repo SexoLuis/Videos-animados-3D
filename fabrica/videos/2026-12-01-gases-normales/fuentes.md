@@ -1,0 +1,3 @@
+- NIDDK: de 8 a 14 veces al día en promedio, hasta 25 es normal; el gas viene del aire tragado y de bacterias del intestino grueso; el olor, de gases con azufre: https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes
+- MedlinePlus: la mayor parte del tiempo el gas no huele; el olor lo dan pequeñas cantidades de gases con azufre: https://medlineplus.gov/gas.html?amp=
+- Cleveland Clinic: flatulencia, causas (fibra, frijoles, brócoli), cuándo ir al médico: https://my.clevelandclinic.org/health/symptoms/flatulence · https://health.clevelandclinic.org/why-do-farts-smell

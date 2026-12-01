@@ -20,3 +20,6 @@
 | 2026-12-01 | 2026-12-01-esperma-no-se-acaba | ¿Se está acabando el esperma? | «Tu esperma no se está acabando, y hay datos nuevos.» | el barbudo (con la Dra. Lupe) |
 | 2026-12-01 | 2026-12-01-flujo-cambia | ¿Por qué tu flujo cambia durante el mes? | «Tu flujo cambia de textura cada semana, y es a propósito.» | Sofi (con la Dra. Lupe) |
 | 2026-12-01 | 2026-12-01-vino-vs-cerveza | ¿El vino y la cerveza le hacen lo mismo a tu corazón? | «El vino y la cerveza no le hacen lo mismo a tu corazón.» | Dra. Lupe (con el barbudo) |
+| 2026-12-01 | 2026-12-01-axila-bacteria | ¿Por qué huele la axila? | «Tu sudor no huele: el olor lo fabrica una bacteria.» | Vale (con la Dra. Lupe) |
+| 2026-12-01 | 2026-12-01-testosterona-edad | La menopausia no baja tu testosterona | «La menopausia no le baja la testosterona a las mujeres.» | Doña Rosa (con la Dra. Lupe) |
+| 2026-12-01 | 2026-12-01-gases-normales | ¿Cuántos gases al día son normales? | «Tirar gases hasta veinticinco veces al día es normal.» | El Godín (con Vale) |

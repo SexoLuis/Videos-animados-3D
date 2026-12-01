@@ -1,0 +1,2 @@
+[{"desde": 0, "hasta": 12.6, "tipo": "oficina", "g": 0.6}, {"desde": 12.6, "hasta": 29.5, "tipo": "cuerpo", "g": 0.8},
+ {"desde": 29.5, "hasta": 35.5, "tipo": "oficina", "g": 0.5}, {"desde": 35.5, "hasta": 40.85, "tipo": "control", "g": 0.5}, {"desde": 40.85, "hasta": 46.3, "tipo": "oficina", "g": 0.6}]

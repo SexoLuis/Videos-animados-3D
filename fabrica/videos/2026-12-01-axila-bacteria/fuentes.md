@@ -1,0 +1,3 @@
+- Rudden et al. 2020, Scientific Reports (Universidad de York + Unilever): la enzima ShPatB ("enzima del olor") de Staphylococcus hominis convierte precursores sin olor del sudor axilar en tioalcoholes; al insertar el gen en estafilococos que no olían, empezaron a producir olor: https://www.nature.com/articles/s41598-020-68860-z
+- Nota de prensa y cobertura: https://sciencedaily.com/releases/2020/07/200727114642.htm · https://www.york.ac.uk/research/themes/body-odour-bacteria/ · https://www.snexplores.org/article/scientists-identify-the-chemistry-of-b-o
+- Bacterias de la axila y tioalcoholes (olor a azufre/cebolla): https://www.npr.org/sections/health-shots/2015/03/31/396573607/meet-the-bacteria-that-make-a-stink-i
