@@ -20,8 +20,11 @@ export function cents(n: number) {
 export function quoteFare(distanceMi: number, durationMin: number, tip = 0): FareQuote {
   if (!(distanceMi >= 0) || !(durationMin >= 0)) throw new Error('Invalid trip metrics');
   if (!(tip >= 0)) throw new Error('Invalid tip');
-  const raw = PRICING.baseFare + PRICING.perMile * distanceMi + PRICING.perMinute * durationMin;
-  const driverFare = cents(Math.max(PRICING.minimumDriverFare, raw));
+  // Exact integer math in thousandths of a dollar (matches the server's numeric math).
+  const c = (n: number) => Math.round(n * 100);
+  const tenths = Math.round(distanceMi * 10);
+  const mills = c(PRICING.baseFare) * 10 + c(PRICING.perMile) * tenths + c(PRICING.perMinute) * Math.round(durationMin) * 10;
+  const driverFare = Math.max(c(PRICING.minimumDriverFare), Math.round(mills / 10)) / 100;
   return withTip({ driverFare, platformFee: PRICING.platformFee, taxesAndFees: PRICING.taxesAndFees, tip: 0, total: 0 }, tip);
 }
 

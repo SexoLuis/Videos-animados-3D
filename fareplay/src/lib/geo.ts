@@ -27,10 +27,9 @@ export interface RouteEstimate {
 /** Demo route estimate. Replaced by a real routing provider in Stage 5. */
 export function estimateRoute(from: LatLng, to: LatLng): RouteEstimate {
   const distanceMi = round1(haversineMiles(from, to) * DEMO_ROUTING.roadFactor);
-  const durationMin = Math.max(
-    3,
-    Math.round((distanceMi / DEMO_ROUTING.avgSpeedMph) * 60 + DEMO_ROUTING.overheadMinutes),
-  );
+  // Integer math (tenths of a mile) so the result matches the server's exact decimals.
+  const tenths = Math.round(distanceMi * 10);
+  const durationMin = Math.max(3, Math.round((tenths * 6) / DEMO_ROUTING.avgSpeedMph) + DEMO_ROUTING.overheadMinutes);
   return { distanceMi, durationMin, source: 'demo' };
 }
 

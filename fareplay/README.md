@@ -42,9 +42,27 @@ Instalar como app: en iPhone (Safari) *Compartir → Añadir a pantalla de inici
 
 Estados del viaje: `requested → accepted → driver_en_route → picked_up → in_progress → completed` (o `cancelled`).
 
+## Modo Supabase (Etapa 3)
+
+La app funciona en dos modos, elegidos automáticamente:
+
+- **Demo local** (por defecto): sin backend, datos en el navegador.
+- **Supabase**: si `.env.local` define `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY` (ver `.env.example`). Cuentas reales con email y contraseña, base de datos Postgres y actualizaciones en tiempo real entre dispositivos.
+
+El esquema está en `supabase/migrations/0001_init.sql`:
+- El **servidor calcula el precio** (tarifa fija de $1 en `pricing_config`) y aplica la máquina de estados del viaje; la app nunca decide montos ni estados.
+- **Row Level Security** en todas las tablas: cada pasajero ve solo sus viajes; un conductor ve sus viajes y, si está en línea, las solicitudes abiertas. Nadie escribe tablas directamente: solo mediante funciones que validan permisos.
+- Cuentas suspendidas no pueden operar.
+
+Pruebas del esquema en Postgres local (incluye que el precio del servidor y el de la app coincidan al centavo):
+
+```bash
+bash supabase/tests/run.sh
+```
+
 ## Pendiente (siguientes etapas)
 
-- Etapa 3: Supabase (cuentas reales, base de datos, reglas de acceso por fila).
+- Etapa 3: crear el proyecto Supabase, aplicar la migración y publicar la app.
 - Etapa 4: despacho y realtime entre dispositivos distintos.
 - Etapa 5: proveedor de mapas/rutas y GPS real (evaluar costos antes).
 - Etapa 6: pagos (p. ej. Stripe Connect) — requiere aprobación del fundador.

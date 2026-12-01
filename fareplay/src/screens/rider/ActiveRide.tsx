@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { Navigate, useNavigate, useParams } from 'react-router-dom';
 import { DemoMap, type MapMarker } from '../../components/DemoMap';
 import { DriverCard, ProgressSteps, Receipt, TipPicker, TripPoints } from '../../components/RideParts';
@@ -6,7 +5,7 @@ import { DemoBadge, DemoNote } from '../../components/ui';
 import { money } from '../../lib/format';
 import { driverPosition, etaMinutes, streetPath } from '../../lib/rideProgress';
 import { RIDER_CAN_CANCEL, STATUS_LABEL } from '../../lib/rideStatus';
-import { errorMessage, service, useDb, useNow } from '../../state/service';
+import { service, useAction, useDb, useNow } from '../../state/service';
 import { useUser } from '../../state/session';
 
 export function ActiveRide() {
@@ -15,7 +14,7 @@ export function ActiveRide() {
   const user = useUser();
   const nav = useNavigate();
   const { id } = useParams();
-  const [error, setError] = useState('');
+  const { busy, error, run } = useAction();
   const ride = service.getRide(id);
 
   if (!ride || ride.riderId !== user.id) return <Navigate to="/rider" replace />;
@@ -37,7 +36,7 @@ export function ActiveRide() {
 
   function cancel() {
     if (!confirm('Cancel this ride? No charge applies.')) return;
-    try { service.cancelRide(ride!.id, 'rider', user.id); } catch (e) { setError(errorMessage(e)); }
+    void run(() => service.cancelRide(ride!.id));
   }
 
   const finished = ride.status === 'completed' || ride.status === 'cancelled';
@@ -50,7 +49,7 @@ export function ActiveRide() {
         {finished ? (
           <div className="stack">
             <Receipt ride={ride} />
-            {ride.status === 'completed' && <TipPicker ride={ride} riderId={user.id} />}
+            {ride.status === 'completed' && <TipPicker ride={ride} />}
             <div className="sheet-cta">
               <button className="btn btn-primary btn-lg" onClick={() => nav('/rider', { replace: true })}>Done</button>
             </div>
@@ -81,7 +80,7 @@ export function ActiveRide() {
                       Your request is visible to drivers who are online. To test, open FAREPLAY in another tab and sign in as a driver —
                       or use the built-in demo driver.
                     </p>
-                    <button className="btn btn-secondary" onClick={() => service.useSimulatedDriver(ride.id, user.id)}>
+                    <button className="btn btn-secondary" disabled={busy} onClick={() => void run(() => service.useSimulatedDriver(ride.id))}>
                       Use simulated demo driver
                     </button>
                   </div>
@@ -97,7 +96,7 @@ export function ActiveRide() {
 
             {error && <p className="error" role="alert">{error}</p>}
             {RIDER_CAN_CANCEL.includes(ride.status) && (
-              <button className="btn btn-text danger" onClick={cancel}>Cancel ride</button>
+              <button className="btn btn-text danger" disabled={busy} onClick={cancel}>Cancel ride</button>
             )}
             {ride.driver?.simulated && <p className="fine-print center">Driver, vehicle and movement are simulated for this demo.</p>}
           </div>

@@ -9,8 +9,8 @@ import { useUser } from '../../state/session';
 
 export function Activity() {
   useDb();
-  const user = useUser();
-  const rides = service.ridesForRider(user.id);
+  useUser();
+  const rides = service.myRides();
   return (
     <div className="screen with-nav">
       <TopBar title="Activity" />

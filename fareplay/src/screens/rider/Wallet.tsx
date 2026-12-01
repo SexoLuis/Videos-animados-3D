@@ -7,8 +7,8 @@ import { useUser } from '../../state/session';
 
 export function Wallet() {
   useDb();
-  const user = useUser();
-  const done = service.ridesForRider(user.id).filter((r) => r.status === 'completed');
+  useUser();
+  const done = service.myRides().filter((r) => r.status === 'completed');
   const sum = (f: (q: (typeof done)[number]['quote']) => number) => cents(done.reduce((s, r) => s + f(r.quote), 0));
 
   return (

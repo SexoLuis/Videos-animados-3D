@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import { Navigate, useNavigate, useSearchParams } from 'react-router-dom';
 import { DemoMap } from '../../components/DemoMap';
 import { FareBreakdown } from '../../components/FareBreakdown';
@@ -6,17 +6,16 @@ import { DemoBadge, Icon, TopBar } from '../../components/ui';
 import { miles, minutes, money } from '../../lib/format';
 import { findPlace } from '../../lib/places';
 import { streetPath } from '../../lib/rideProgress';
-import { errorMessage, service } from '../../state/service';
+import { service, useAction } from '../../state/service';
 import { useUser } from '../../state/session';
 
 export function Confirm() {
-  const user = useUser();
+  useUser();
   const nav = useNavigate();
   const [params] = useSearchParams();
   const from = findPlace(params.get('from'));
   const to = findPlace(params.get('to'));
-  const [error, setError] = useState('');
-  const [busy, setBusy] = useState(false);
+  const { busy, error, run } = useAction();
 
   const est = useMemo(() => {
     if (!from || !to || from.id === to.id) return null;
@@ -26,14 +25,10 @@ export function Confirm() {
   if (!from || !to || !est) return <Navigate to="/rider/search" replace />;
 
   function request() {
-    setBusy(true);
-    try {
-      const ride = service.requestRide(user.id, from!, to!);
-      nav(`/rider/ride/${ride.id}`, { replace: true });
-    } catch (e) {
-      setError(errorMessage(e));
-      setBusy(false);
-    }
+    void run(async () => {
+      const id = await service.requestRide(from!, to!);
+      nav(`/rider/ride/${id}`, { replace: true });
+    });
   }
 
   return (
@@ -78,7 +73,7 @@ export function Confirm() {
         <div className="sheet-cta">
           {error && <p className="error" role="alert">{error}</p>}
           <button className="btn btn-primary btn-lg" disabled={busy} onClick={request}>
-            Request FAREPLAY · {money(est.quote.total)}
+            {busy ? 'Requesting…' : `Request FAREPLAY · ${money(est.quote.total)}`}
           </button>
         </div>
       </section>

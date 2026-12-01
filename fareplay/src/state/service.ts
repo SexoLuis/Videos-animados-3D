@@ -1,33 +1,39 @@
 import { useEffect, useState, useSyncExternalStore } from 'react';
-import { LocalDemoRideService, ServiceError } from '../services/rideService';
+import type { RideBackend } from '../services/backend';
+import { LocalDemoBackend } from '../services/localDemoBackend';
+import { ServiceError, type KeyValueStorage } from '../services/rideService';
+import { SupabaseBackend } from '../services/supabaseBackend';
 
-function browserStorage() {
+function webStorage(kind: 'localStorage' | 'sessionStorage'): KeyValueStorage {
   try {
-    const k = '__fareplay_probe__';
-    window.localStorage.setItem(k, '1');
-    window.localStorage.removeItem(k);
-    return window.localStorage;
+    const s = window[kind];
+    s.setItem('__fareplay_probe__', '1');
+    s.removeItem('__fareplay_probe__');
+    return s;
   } catch {
     // Private mode / blocked storage: fall back to memory so the app still runs.
     const m = new Map<string, string>();
-    return {
-      getItem: (key: string) => m.get(key) ?? null,
-      setItem: (key: string, v: string) => void m.set(key, v),
-      removeItem: (key: string) => void m.delete(key),
-    };
+    return { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => void m.set(k, v), removeItem: (k) => void m.delete(k) };
   }
 }
 
-export const service = new LocalDemoRideService(browserStorage());
+const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL as string | undefined;
+const SUPABASE_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
 
-if (typeof window !== 'undefined') {
+function createBackend(): RideBackend {
+  if (SUPABASE_URL && SUPABASE_KEY) return new SupabaseBackend(SUPABASE_URL, SUPABASE_KEY);
+  const demo = new LocalDemoBackend(webStorage('localStorage'), webStorage('sessionStorage'));
   // Real-time sync between tabs (rider tab <-> driver tab).
-  window.addEventListener('storage', () => service.sync());
-  // Drive the simulated demo driver from any open tab.
-  window.setInterval(() => service.tickSimulation(), 1000);
+  window.addEventListener('storage', () => demo.sync());
+  return demo;
 }
 
-/** Re-renders whenever demo data changes (in this tab or another). */
+export const service: RideBackend = createBackend();
+
+// Drive the simulated demo driver while the app is open.
+window.setInterval(() => service.tickSimulation(), 1000);
+
+/** Re-renders whenever data changes. */
 export function useDb() {
   return useSyncExternalStore(service.subscribe, service.getSnapshot, service.getSnapshot);
 }
@@ -46,4 +52,23 @@ export function errorMessage(e: unknown) {
   if (e instanceof ServiceError) return e.message;
   console.error(e);
   return 'Something went wrong. Please try again.';
+}
+
+/** Runs an async action with busy + error state. */
+export function useAction() {
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  async function run<T>(fn: () => Promise<T>): Promise<T | undefined> {
+    setBusy(true);
+    setError('');
+    try {
+      return await fn();
+    } catch (e) {
+      setError(errorMessage(e));
+      return undefined;
+    } finally {
+      setBusy(false);
+    }
+  }
+  return { busy, error, run, setError };
 }

@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { Navigate, useNavigate, useParams } from 'react-router-dom';
 import { DemoMap, type MapMarker } from '../../components/DemoMap';
 import { ProgressSteps, TripPoints } from '../../components/RideParts';
@@ -7,7 +6,7 @@ import { initials, money } from '../../lib/format';
 import { driverPayout } from '../../lib/pricing';
 import { driverPosition, etaMinutes, streetPath } from '../../lib/rideProgress';
 import { DRIVER_ACTION_LABEL, STATUS_LABEL } from '../../lib/rideStatus';
-import { errorMessage, service, useDb, useNow } from '../../state/service';
+import { service, useAction, useDb, useNow } from '../../state/service';
 import { useUser } from '../../state/session';
 
 const DRIVER_STATUS: Record<string, string> = {
@@ -23,7 +22,7 @@ export function DriverTrip() {
   const user = useUser();
   const nav = useNavigate();
   const { id } = useParams();
-  const [error, setError] = useState('');
+  const { busy, error, run } = useAction();
   const ride = service.getRide(id);
   if (!ride || ride.driver?.id !== user.id) return <Navigate to="/driver" replace />;
 
@@ -37,9 +36,6 @@ export function DriverTrip() {
   const eta = etaMinutes(ride, now);
   const action = DRIVER_ACTION_LABEL[ride.status];
 
-  function act(fn: () => void) {
-    try { fn(); setError(''); } catch (e) { setError(errorMessage(e)); }
-  }
 
   if (ride.status === 'completed' || ride.status === 'cancelled') {
     return (
@@ -94,14 +90,15 @@ export function DriverTrip() {
         <TripPoints ride={ride} />
         {error && <p className="error" role="alert">{error}</p>}
         {action && (
-          <button className="btn btn-primary btn-lg" onClick={() => act(() => service.advanceRide(ride.id, user.id))}>
+          <button className="btn btn-primary btn-lg" disabled={busy} onClick={() => void run(() => service.advanceRide(ride.id))}>
             {action}
           </button>
         )}
         {(ride.status === 'accepted' || ride.status === 'driver_en_route') && (
           <button
             className="btn btn-text danger"
-            onClick={() => confirm('Cancel this trip?') && act(() => service.cancelRide(ride.id, 'driver', user.id))}
+            disabled={busy}
+            onClick={() => confirm('Cancel this trip?') && void run(() => service.cancelRide(ride.id))}
           >
             Cancel trip
           </button>

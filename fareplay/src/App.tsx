@@ -1,7 +1,8 @@
 import type { ReactNode } from 'react';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import type { Role } from './services/types';
-import { SessionProvider, useSession } from './state/session';
+import { useSession } from './state/session';
+import { LogoMark } from './components/Logo';
 import { Account } from './screens/shared/Account';
 import { SignIn } from './screens/shared/SignIn';
 import { Welcome } from './screens/shared/Welcome';
@@ -17,21 +18,26 @@ import { DriverTrip } from './screens/driver/DriverTrip';
 import { Earnings } from './screens/driver/Earnings';
 
 function Require({ role, children }: { role?: Role; children: ReactNode }) {
-  const { user } = useSession();
+  const { user, ready } = useSession();
+  if (!ready) return <Splash />;
   if (!user) return <Navigate to="/" replace />;
   if (role && user.role !== role) return <Navigate to={user.role === 'rider' ? '/rider' : '/driver'} replace />;
   return <>{children}</>;
 }
 
+function Splash() {
+  return <div className="splash"><LogoMark size={64} /></div>;
+}
+
 function Home() {
-  const { user } = useSession();
+  const { user, ready } = useSession();
+  if (!ready) return <Splash />;
   if (user) return <Navigate to={user.role === 'rider' ? '/rider' : '/driver'} replace />;
   return <Welcome />;
 }
 
 export function App() {
   return (
-    <SessionProvider>
       <BrowserRouter>
         <div className="app">
           <Routes>
@@ -56,6 +62,5 @@ export function App() {
           </Routes>
         </div>
       </BrowserRouter>
-    </SessionProvider>
   );
 }

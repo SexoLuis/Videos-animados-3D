@@ -2,12 +2,11 @@ import { Link, useNavigate } from 'react-router-dom';
 import { Logo } from '../../components/Logo';
 import { Avatar } from '../../components/ui';
 import { initials } from '../../lib/format';
-import { useDb } from '../../state/service';
-import { useSession } from '../../state/session';
+import { service, useDb } from '../../state/service';
 
 export function Welcome() {
-  const db = useDb();
-  const { signIn } = useSession();
+  useDb();
+  const accounts = service.localAccounts();
   const nav = useNavigate();
 
   return (
@@ -21,15 +20,18 @@ export function Welcome() {
         <Link to="/signin?role=rider" className="btn btn-primary btn-lg">Get a ride</Link>
         <Link to="/signin?role=driver" className="btn btn-ghost-light btn-lg">Drive with FAREPLAY</Link>
 
-        {db.users.length > 0 && (
+        {service.mode === 'supabase' && (
+          <Link to="/signin?mode=signin" className="btn btn-text light-link">I already have an account</Link>
+        )}
+        {accounts.length > 0 && (
           <div className="welcome-accounts">
             <p className="eyebrow light">Continue as (demo accounts on this device)</p>
-            {db.users.map((u) => (
+            {accounts.map((u) => (
               <button
                 key={u.id}
                 className="account-chip"
-                onClick={() => {
-                  signIn(u.id);
+                onClick={async () => {
+                  await service.signInAs(u.id);
                   nav(u.role === 'rider' ? '/rider' : '/driver');
                 }}
               >
@@ -43,7 +45,7 @@ export function Welcome() {
           </div>
         )}
         <p className="fine-print light">
-          Early preview. Rides, payments, maps and GPS are simulated. No real trips are dispatched and no cards are charged.
+          Early preview. Payments, maps and GPS are simulated. No real trips are dispatched and no cards are charged.
         </p>
       </div>
     </div>

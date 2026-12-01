@@ -4,11 +4,10 @@ import { Avatar, DemoBadge, Icon, Row, TopBar } from '../../components/ui';
 import { PRICING } from '../../config/pricing';
 import { initials, money } from '../../lib/format';
 import { service } from '../../state/service';
-import { useSession, useUser } from '../../state/session';
+import { useUser } from '../../state/session';
 
 export function Account() {
   const user = useUser();
-  const { signOut } = useSession();
   const nav = useNavigate();
 
   return (
@@ -49,22 +48,23 @@ export function Account() {
           </button>
         </div>
 
-        <button className="btn btn-secondary" onClick={() => { signOut(); nav('/', { replace: true }); }}>
+        <button className="btn btn-secondary" onClick={async () => { await service.signOut(); nav('/', { replace: true }); }}>
           Sign out / switch account
         </button>
-        <button
-          className="btn btn-text danger"
-          onClick={() => {
-            if (confirm('Erase all demo accounts and rides on this device?')) {
-              service.resetDemoData();
-              signOut();
-              nav('/', { replace: true });
-            }
-          }}
-        >
-          Reset demo data
-        </button>
-        <p className="fine-print">FAREPLAY v0.1 · Early preview. Name and brand are provisional.</p>
+        {service.mode === 'demo' && (
+          <button
+            className="btn btn-text danger"
+            onClick={async () => {
+              if (confirm('Erase all demo accounts and rides on this device?')) {
+                await service.resetDemoData();
+                nav('/', { replace: true });
+              }
+            }}
+          >
+            Reset demo data
+          </button>
+        )}
+        <p className="fine-print">FAREPLAY v0.1 · Early preview ({service.mode === 'demo' ? 'local demo mode' : 'connected'}). Name and brand are provisional.</p>
       </div>
       <BottomNav role={user.role} />
     </div>

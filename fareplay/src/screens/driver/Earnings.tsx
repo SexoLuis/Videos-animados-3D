@@ -7,8 +7,8 @@ import { useUser } from '../../state/session';
 
 export function Earnings() {
   useDb();
-  const user = useUser();
-  const done = service.ridesForDriver(user.id).filter((r) => r.status === 'completed');
+  useUser();
+  const done = service.myRides().filter((r) => r.status === 'completed');
   const fares = cents(done.reduce((s, r) => s + r.quote.driverFare, 0));
   const tips = cents(done.reduce((s, r) => s + r.quote.tip, 0));
 

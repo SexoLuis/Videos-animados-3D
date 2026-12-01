@@ -1,9 +1,8 @@
-import { useState } from 'react';
 import { PRICING } from '../config/pricing';
 import { dateTime, initials, miles, money } from '../lib/format';
 import { PROGRESS_STEPS, STATUS_LABEL, stepIndex } from '../lib/rideStatus';
 import type { Ride } from '../services/types';
-import { errorMessage, service } from '../state/service';
+import { service, useAction } from '../state/service';
 import { FareBreakdown } from './FareBreakdown';
 import { Avatar, DemoBadge } from './ui';
 
@@ -45,8 +44,8 @@ export function TripPoints({ ride }: { ride: Ride }) {
   );
 }
 
-export function TipPicker({ ride, riderId }: { ride: Ride; riderId: string }) {
-  const [error, setError] = useState('');
+export function TipPicker({ ride }: { ride: Ride }) {
+  const { busy, error, run } = useAction();
   return (
     <div className="tip-picker">
       <p className="eyebrow">Add a tip · 100% goes to {ride.driver?.name.split(' ')[0] ?? 'your driver'}</p>
@@ -55,9 +54,8 @@ export function TipPicker({ ride, riderId }: { ride: Ride; riderId: string }) {
           <button
             key={t}
             className={`chip${ride.quote.tip === t ? ' chip-on' : ''}`}
-            onClick={() => {
-              try { service.setTip(ride.id, riderId, t); setError(''); } catch (e) { setError(errorMessage(e)); }
-            }}
+            disabled={busy}
+            onClick={() => void run(() => service.setTip(ride.id, t))}
           >
             {t === 0 ? 'No tip' : money(t)}
           </button>

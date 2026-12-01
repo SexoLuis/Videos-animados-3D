@@ -1,36 +1,33 @@
-import { useState } from 'react';
 import { Navigate, useNavigate } from 'react-router-dom';
 import { DemoMap } from '../../components/DemoMap';
 import { BottomNav } from '../../components/Nav';
 import { DemoBadge, Icon } from '../../components/ui';
 import { miles, minutes, money } from '../../lib/format';
 import { cents } from '../../lib/pricing';
-import { errorMessage, service, useDb } from '../../state/service';
+import { service, useAction, useDb } from '../../state/service';
 import { useUser } from '../../state/session';
 
 export function DriverHome() {
   useDb();
   const user = useUser();
   const nav = useNavigate();
-  const [error, setError] = useState('');
+  const { busy, error, run } = useAction();
 
   if (!user.driver) return <Navigate to="/driver/onboarding" replace />;
-  const active = service.activeRideForDriver(user.id);
+  const active = service.myActiveRide();
   if (active) return <Navigate to={`/driver/trip/${active.id}`} replace />;
 
   const online = user.driver.online;
-  const requests = online ? service.openRequestsFor(user.id) : [];
+  const requests = service.openRequests();
   const startOfDay = new Date().setHours(0, 0, 0, 0);
-  const today = service.ridesForDriver(user.id).filter((r) => r.status === 'completed' && r.createdAt >= startOfDay);
+  const today = service.myRides().filter((r) => r.status === 'completed' && r.createdAt >= startOfDay);
   const todayEarned = cents(today.reduce((s, r) => s + r.quote.driverFare + r.quote.tip, 0));
 
   function accept(id: string) {
-    try {
-      service.acceptRide(id, user.id);
+    void run(async () => {
+      await service.acceptRide(id);
       nav(`/driver/trip/${id}`);
-    } catch (e) {
-      setError(errorMessage(e));
-    }
+    });
   }
 
   return (
@@ -54,7 +51,8 @@ export function DriverHome() {
         <div className="sheet-handle" />
         <button
           className={`online-toggle${online ? ' on' : ''}`}
-          onClick={() => service.setDriverOnline(user.id, !online)}
+          disabled={busy}
+          onClick={() => void run(() => service.setDriverOnline(!online))}
           aria-pressed={online}
         >
           <Icon name="power" />
@@ -94,8 +92,8 @@ export function DriverHome() {
               Rider {r.riderName.split(' ')[0]} pays {money(r.quote.total)} = your {money(r.quote.driverFare)} + FAREPLAY {money(r.quote.platformFee)}
             </p>
             <div className="btn-row">
-              <button className="btn btn-secondary" onClick={() => service.declineRide(r.id, user.id)}>Decline</button>
-              <button className="btn btn-primary grow" onClick={() => accept(r.id)}>Accept</button>
+              <button className="btn btn-secondary" disabled={busy} onClick={() => void run(() => service.declineRide(r.id))}>Decline</button>
+              <button className="btn btn-primary grow" disabled={busy} onClick={() => accept(r.id)}>Accept</button>
             </div>
           </article>
         ))}

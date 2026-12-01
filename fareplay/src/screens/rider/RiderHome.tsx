@@ -13,10 +13,10 @@ export function RiderHome() {
   useDb();
   const user = useUser();
   const nav = useNavigate();
-  const active = service.activeRideForRider(user.id);
+  const active = service.myActiveRide();
   if (active) return <Navigate to={`/rider/ride/${active.id}`} replace />;
 
-  const recent = Array.from(new Map(service.ridesForRider(user.id).map((r) => [r.dropoff.id, r.dropoff])).values()).slice(0, 2);
+  const recent = Array.from(new Map(service.myRides().map((r) => [r.dropoff.id, r.dropoff])).values()).slice(0, 2);
   const suggestions = recent.length ? recent : DEMO_PLACES.filter((p) => SUGGESTED.includes(p.id)).slice(0, 3);
   const firstName = user.name.split(' ')[0];
 

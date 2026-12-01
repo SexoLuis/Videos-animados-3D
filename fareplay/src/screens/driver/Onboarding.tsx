@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { DemoBadge, DemoNote, Icon, TopBar } from '../../components/ui';
-import { errorMessage, service } from '../../state/service';
+import { service, useAction } from '../../state/service';
 import { useUser } from '../../state/session';
 
 const CHECKS = [
@@ -13,19 +13,17 @@ const CHECKS = [
 ];
 
 export function Onboarding() {
-  const user = useUser();
+  useUser();
   const nav = useNavigate();
   const [v, setV] = useState({ make: '', model: '', color: '', plate: '' });
-  const [error, setError] = useState('');
+  const { busy, error, run } = useAction();
 
   function submit(e: FormEvent) {
     e.preventDefault();
-    try {
-      service.completeDriverOnboarding(user.id, v);
+    void run(async () => {
+      await service.completeDriverOnboarding(v);
       nav('/driver', { replace: true });
-    } catch (err) {
-      setError(errorMessage(err));
-    }
+    });
   }
 
   const field = (k: keyof typeof v, label: string, ph: string) => (
@@ -61,7 +59,7 @@ export function Onboarding() {
         </DemoNote>
 
         {error && <p className="error" role="alert">{error}</p>}
-        <button className="btn btn-primary btn-lg" type="submit">Save and continue <DemoBadge /></button>
+        <button className="btn btn-primary btn-lg" type="submit" disabled={busy}>Save and continue <DemoBadge /></button>
       </form>
     </div>
   );
