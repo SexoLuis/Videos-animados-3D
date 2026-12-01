@@ -8,8 +8,8 @@ import { useCurrentFrame } from 'remotion';
 import { INK, SW, Gota } from './base';
 import type { CabezaProps } from './Barbudo';
 
-export type Peinado = 'afro' | 'calvo' | 'coleta' | 'gorra' | 'chongo' | 'raya';
-export type Ropa = 'playera' | 'bata' | 'tirantes' | 'sueter' | 'camisa' | 'mandil' | 'albornoz';
+export type Peinado = 'afro' | 'calvo' | 'coleta' | 'gorra' | 'chongo' | 'raya' | 'copete';
+export type Ropa = 'playera' | 'bata' | 'tirantes' | 'sueter' | 'camisa' | 'mandil' | 'albornoz' | 'sudadera';
 export type Extra = 'aretes' | 'aros' | 'perlas' | 'collar' | 'gafete' | 'cordon' | 'pluma' | 'reloj' | 'smartwatch' | 'audifonos' | 'mochila' | 'curita' | 'coderas' | 'cadena' | 'cuchara';
 export interface Rasgos {
   nombre: string;
@@ -19,11 +19,12 @@ export interface Rasgos {
   ropa: Ropa; color: string; colorS: string; color2?: string; manga: 'corta' | 'larga' | 'ninguna';
   accesorio?: string; // color de la banda (deportista) o de la gorra (niño)
   iris?: string; // color del iris
+  lentesPasta?: string; // lentes cuadrados de pasta gruesa de este color (en vez de los redondos)
   extras?: Extra[]; // accesorios de detalle
   cara?: [number, number]; // radios de la cara
 }
 
-export const REPARTO: Record<'doctora' | 'abuelo' | 'deportista' | 'nino' | 'abuela' | 'oficinista' | 'pareja', Rasgos> = {
+export const REPARTO: Record<'doctora' | 'abuelo' | 'deportista' | 'nino' | 'abuela' | 'oficinista' | 'pareja' | 'leo', Rasgos> = {
   doctora: { nombre: 'Dra. Lupe', piel: '#a8673f', pielS: '#8a5030', cachete: '#d0606a', peinado: 'afro', pelo: '#2a1a14', peloBrillo: '#4a3226',
     lentes: true, pestañas: true, labios: '#b8404a', ropa: 'bata', color: '#f4f6f8', colorS: '#d4dae2', color2: '#3fb8a8', manga: 'larga', iris: '#4a2a14', extras: ['aretes', 'gafete', 'pluma'] },
   abuelo: { nombre: 'Don Chema', piel: '#f0c8a0', pielS: '#d8a47c', cachete: '#f08a80', peinado: 'calvo', pelo: '#eeeeee', peloBrillo: '#ffffff',
@@ -38,6 +39,8 @@ export const REPARTO: Record<'doctora' | 'abuelo' | 'deportista' | 'nino' | 'abu
     pestañas: true, labios: '#c0506a', ropa: 'playera', color: '#8a7ae0', colorS: '#6a5ac0', manga: 'corta', accesorio: '#f59ac0', iris: '#3a2418', extras: ['aros', 'collar'] },
   oficinista: { nombre: 'El Godín', piel: '#f1b38a', pielS: '#dc9670', cachete: '#f0857f', peinado: 'raya', pelo: '#3a2a1e', peloBrillo: '#5a4434',
     ropa: 'camisa', color: '#cfe4f8', colorS: '#a8c4e0', color2: '#d0404a', manga: 'larga', iris: '#4a3018', extras: ['cordon', 'pluma'] },
+  leo: { nombre: 'Leo', piel: '#d9a273', pielS: '#bd8558', cachete: '#e8807a', peinado: 'copete', pelo: '#241a16', peloBrillo: '#4a3a32',
+    lentes: true, lentesPasta: '#1d191a', ropa: 'sudadera', color: '#2fb5a6', colorS: '#21948a', color2: '#f4f1ea', manga: 'larga', iris: '#5a3a1a', extras: ['audifonos'] },
 };
 
 const CEJAS: Record<string, [number, number, number, number]> = {
@@ -156,6 +159,14 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos }> = ({ r, boca =
         );
       case 'chongo':
         return <path d={`M${-rx + 2},-30 Q${-rx},${-ry - 10} 0,${-ry - 12} Q${rx},${-ry - 10} ${rx - 2},-30 Q${rx - 30},-120 0,-122 Q${-rx + 30},-120 ${-rx + 2},-30 Z`} fill={r.pelo} {...P} />;
+      case 'copete':
+        return (
+          <g>
+            <path d={`M${-rx + 2},-24 Q${-rx - 12},${-ry - 20} -20,${-ry - 30} Q40,${-ry - 70} 100,${-ry - 40} Q${rx + 16},${-ry - 10} ${rx - 2},-30 Q${rx - 24},-96 70,-104 Q90,-130 40,-128 Q20,-104 -10,-112 Q-20,-140 -60,-118 Q${-rx + 30},-110 ${-rx + 2},-24 Z`} fill={r.pelo} {...P} />
+            <path d="M-30,-196 Q30,-236 90,-206" fill="none" stroke={r.peloBrillo} strokeWidth={8} strokeLinecap="round" />
+            <path d="M-110,-120 Q-90,-170 -40,-186 M110,-110 Q120,-150 90,-180" fill="none" stroke={r.peloBrillo} strokeWidth={6} strokeLinecap="round" />
+          </g>
+        );
       case 'raya':
         return (
           <g>
@@ -216,7 +227,17 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos }> = ({ r, boca =
       {r.pecas && [[-100, 14], [-84, 24], [-110, 30], [100, 14], [84, 24], [110, 30], [-20, 30], [20, 30]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={4} fill={r.pielS} />)}
       {ojo(-54, dormido)}
       {ojoGuino ? <path d="M22,-26 Q54,-42 86,-26" fill="none" stroke={INK} strokeWidth={8} strokeLinecap="round" /> : ojo(54, dormido)}
-      {r.lentes && (
+      {r.lentes && r.lentesPasta && (
+        <g>
+          <line x1={-112} y1={-40} x2={-rx + 2} y2={-48} stroke={r.lentesPasta} strokeWidth={12} strokeLinecap="round" />
+          <line x1={112} y1={-40} x2={rx - 2} y2={-48} stroke={r.lentesPasta} strokeWidth={12} strokeLinecap="round" />
+          {[-56, 56].map((x) => <rect key={x} x={x - 54} y={-80} width={108} height={92} rx={22} fill="#cfeaff" fillOpacity={0.2} stroke={r.lentesPasta} strokeWidth={14} />)}
+          <path d="M-4,-40 Q0,-50 4,-40" fill="none" stroke={r.lentesPasta} strokeWidth={12} />
+          {[-56, 56].map((x) => <path key={x} d={`M${x - 36},-58 L${x - 16},-70 M${x - 38},-40 L${x - 8},-62`} stroke="#fff" strokeWidth={6} strokeLinecap="round" opacity={0.6} />)}
+          {[-56, 56].map((x) => <rect key={'b' + x} x={x - 54} y={-80} width={108} height={92} rx={22} fill="none" stroke={INK} strokeWidth={3} />)}
+        </g>
+      )}
+      {r.lentes && !r.lentesPasta && (
         <g fill="#cfeaff" fillOpacity={0.18} stroke={INK} strokeWidth={7}>
           <circle cx={-54} cy={-28} r={50} /><circle cx={54} cy={-28} r={50} />
           <path d="M-4,-34 Q0,-42 4,-34" fill="none" />
@@ -344,6 +365,16 @@ export const TorsoPersona: React.FC<{ r: Rasgos; panza?: number; alto?: number }
               <path d={`M-12,30 L12,30 L22,${alto * 0.7} L0,${alto * 0.8} L-22,${alto * 0.7} Z`} fill={r.color2} {...P} strokeWidth={4} />
               <rect x={-16} y={20} width={32} height={22} rx={6} fill={r.color2} {...P} strokeWidth={4} />
               <rect x={70} y={90} width={60} height={50} rx={6} fill="none" stroke={r.colorS} strokeWidth={6} />
+            </g>
+          )}
+          {r.ropa === 'sudadera' && (
+            <g>
+              {/* capucha detrás del cuello, cordones, bolsillo canguro */}
+              <path d="M-110,-8 Q-120,-50 -60,-46 Q0,-30 60,-46 Q120,-50 110,-8 Q60,30 0,30 Q-60,30 -110,-8 Z" fill={r.colorS} {...P} strokeWidth={5} />
+              <path d="M-50,-10 Q0,30 50,-10" fill="none" stroke={INK} strokeWidth={5} />
+              {[-26, 26].map((x) => <g key={x}><path d={`M${x},14 q${x > 0 ? 6 : -6},50 0,${100 + (x > 0 ? 10 : 0)}`} fill="none" stroke={r.color2} strokeWidth={8} strokeLinecap="round" /><rect x={x - 6} y={110 + (x > 0 ? 10 : 0)} width={12} height={20} rx={4} fill="#c8ccd8" stroke={INK} strokeWidth={3} /></g>)}
+              <path d={`M-110,${alto * 0.62} L-80,${alto * 0.46} L80,${alto * 0.46} L110,${alto * 0.62} L110,${alto - 20} L-110,${alto - 20} Z`} fill="none" stroke={r.colorS} strokeWidth={7} strokeLinejoin="round" />
+              <path d={`M-182,${alto - 30} L182,${alto - 30}`} stroke={r.colorS} strokeWidth={12} />
             </g>
           )}
           {r.ropa === 'albornoz' && (

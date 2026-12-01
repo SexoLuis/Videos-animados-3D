@@ -29,3 +29,5 @@
 | 2026-12-01 | 2026-12-01-palitos-paralisis | (PRUEBA estilo palitos) La parálisis del sueño | «Despertar sin poder moverte tiene nombre: parálisis del sueño.» | stickman cabeza blanca |
 | 2026-12-01 | 2026-12-01-palitos-observado | (PRUEBA estilo palitos) ¿Por qué sentimos que alguien nos mira? | «Si sientes que alguien te mira, tu cerebro ya decidió que sí.» | stickman cabeza blanca |
 | 2026-12-01 | 2026-12-01-palitos-oscuridad | (PRUEBA estilo palitos) ¿Por qué ves mejor en la oscuridad tras unos minutos? | «Al apagar la luz quedas ciego, pero en minutos vuelves a ver.» | stickman cabeza blanca |
+| 2026-12-01 | 2026-12-01-entrecerrar-ojos-lentes | ¿Por qué entrecerrar los ojos te hace ver mejor? (pedido, estilo «chico lentes», 35 s) | «Entrecerrar los ojos sí te hace ver mejor, y no es tu imaginación.» | el chico de lentes (con la Profe Inés) |
+| 2026-12-01 | 2026-12-01-entrecerrar-ojos | (versión alternativa barbudo cartoon, mismo audio) | ídem | Leo (nuevo, chico de lentes del reparto barbudo) |
