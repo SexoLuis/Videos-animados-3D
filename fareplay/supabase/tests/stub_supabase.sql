@@ -8,3 +8,6 @@ grant usage on schema auth to anon, authenticated;
 grant execute on function auth.uid() to anon, authenticated;
 grant usage on schema public to anon, authenticated;
 create publication supabase_realtime;
+-- Reproduce Supabase's default privileges (new tables/functions are granted to API roles).
+alter default privileges in schema public grant all on tables to anon, authenticated;
+alter default privileges in schema public grant execute on functions to anon, authenticated;

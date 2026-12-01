@@ -13,7 +13,7 @@ $RUN $PGBIN/pg_ctl -D "$DIR/data" -o "-k $DIR -p 54329 -c listen_addresses=''" -
 PSQL="psql -h $DIR -p 54329 -U postgres -v ON_ERROR_STOP=1 -q -X -o /dev/null"
 $PSQL -c 'create database t' postgres
 $PSQL -f tests/stub_supabase.sql t
-$PSQL -f migrations/0001_init.sql t
+for f in migrations/*.sql; do $PSQL -f "$f" t; done
 $PSQL -f tests/test_rides.sql t
 psql -h $DIR -p 54329 -U postgres -X -At -c "select json_agg(json_build_object('from', a.id, 'to', b.id, 'q', quote_trip(a.id, b.id))) from places a, places b where a.id <> b.id" t > "$DIR/quotes.json"
 echo "SQL tests passed"

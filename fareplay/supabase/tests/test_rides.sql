@@ -47,6 +47,10 @@ select set_driver_online(true);
 select pg_temp.as_user('00000000-0000-0000-0000-00000000000d');
 select create_profile('Eve Other', 'rider');
 
+-- Internal helpers cannot be called by users
+select pg_temp.expect_error($$select _set_status(gen_random_uuid(), 'completed')$$, 'permission denied');
+select pg_temp.expect_error($$select _me()$$, 'permission denied');
+
 -- Direct writes are blocked
 select pg_temp.expect_error($$insert into rides (rider_id) values (auth.uid())$$, 'permission denied');
 select pg_temp.expect_error($$update profiles set suspended = false$$, 'permission denied');

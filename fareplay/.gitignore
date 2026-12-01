@@ -6,3 +6,4 @@ e2e/screens/
 .env
 .env.*
 !.env.example
+e2e/screens-live/

@@ -359,7 +359,9 @@ revoke all on all tables in schema public from anon, authenticated;
 grant select on public.pricing_config, public.places to anon, authenticated;
 grant select on public.profiles, public.driver_profiles, public.rides to authenticated;
 
-revoke execute on all functions in schema public from public, anon;
+-- Supabase grants EXECUTE on new functions to anon/authenticated by default:
+-- revoke everything, then allow only the public API (internal _helpers stay private).
+revoke execute on all functions in schema public from public, anon, authenticated;
 grant execute on function
   public.quote_trip(text, text), public.create_profile(text, text),
   public.complete_driver_onboarding(text, text, text, text), public.set_driver_online(boolean),
