@@ -1,0 +1,53 @@
+@import 'tailwindcss';
+
+/* QuickHelp brand tokens — official palette only */
+@theme {
+  --color-navy: #0a1f44;
+  --color-lime: #b8f36b;
+  --color-mist: #f2f5f7;
+  --font-sans: 'Sora', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --shadow-soft: 0 1px 2px rgb(10 31 68 / 0.04), 0 8px 24px -8px rgb(10 31 68 / 0.12);
+  --shadow-lift: 0 2px 4px rgb(10 31 68 / 0.05), 0 18px 40px -12px rgb(10 31 68 / 0.22);
+  --animate-float: float 6s ease-in-out infinite;
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-white font-sans text-navy antialiased;
+  }
+  ::selection {
+    @apply bg-lime text-navy;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-navy;
+  }
+}
+
+/* Scroll reveal (see hooks/useReveal.js) */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  *, *::before, *::after { animation: none !important; }
+}
