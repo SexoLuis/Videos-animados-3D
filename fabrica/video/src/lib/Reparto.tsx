@@ -9,7 +9,7 @@ import { INK, SW, Gota } from './base';
 import type { CabezaProps } from './Barbudo';
 
 export type Peinado = 'afro' | 'calvo' | 'coleta' | 'gorra' | 'chongo' | 'raya';
-export type Ropa = 'playera' | 'bata' | 'tirantes' | 'sueter' | 'camisa' | 'mandil';
+export type Ropa = 'playera' | 'bata' | 'tirantes' | 'sueter' | 'camisa' | 'mandil' | 'albornoz';
 export interface Rasgos {
   nombre: string;
   piel: string; pielS: string; cachete: string;
@@ -300,6 +300,18 @@ export const TorsoPersona: React.FC<{ r: Rasgos; panza?: number; alto?: number }
               <path d={`M-12,30 L12,30 L22,${alto * 0.7} L0,${alto * 0.8} L-22,${alto * 0.7} Z`} fill={r.color2} {...P} strokeWidth={4} />
               <rect x={-16} y={20} width={32} height={22} rx={6} fill={r.color2} {...P} strokeWidth={4} />
               <rect x={70} y={90} width={60} height={50} rx={6} fill="none" stroke={r.colorS} strokeWidth={6} />
+            </g>
+          )}
+          {r.ropa === 'albornoz' && (
+            <g>
+              {/* bata de baño: cuello en V con solapas cruzadas y cinturón anudado (color2 = solapas/cinturón) */}
+              <path d={`M-58,-10 L4,${alto * 0.3} L58,-10 Z`} fill={r.piel} {...P} strokeWidth={4} />
+              <path d={`M58,-10 L4,${alto * 0.3} L-12,${alto * 0.62} L-40,${alto * 0.62} L-6,${alto * 0.24} L30,-10 Z`} fill={r.color2 ?? r.colorS} {...P} strokeWidth={5} />
+              <path d={`M-58,-10 L4,${alto * 0.3} L60,${alto * 0.62} L92,${alto * 0.62} L14,${alto * 0.2} L-30,-10 Z`} fill={r.color2 ?? r.colorS} {...P} strokeWidth={5} />
+              <rect x={-182} y={alto * 0.6} width={364} height={40} rx={14} fill={r.color2 ?? r.colorS} {...P} strokeWidth={5} />
+              <path d={`M30,${alto * 0.64} l-30,110 l36,6 Z M40,${alto * 0.64} l40,104 l32,-14 Z`} fill={r.color2 ?? r.colorS} {...P} strokeWidth={5} />
+              <ellipse cx={36} cy={alto * 0.64} rx={26} ry={22} fill={r.color2 ?? r.colorS} {...P} strokeWidth={5} />
+              {[[-120, 0.82], [-60, 0.9], [100, 0.86], [140, 0.95]].map(([x, k], i) => <path key={i} d={`M${x},${alto * k} q8,-10 16,0`} fill="none" stroke={r.colorS} strokeWidth={5} strokeLinecap="round" />)}
             </g>
           )}
           {r.ropa === 'mandil' && (
