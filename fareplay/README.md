@@ -4,6 +4,13 @@
 
 > Estado: **Etapa 3 (backend real con Supabase)**. Todo lo que no está conectado a un servicio real está marcado en la app con la etiqueta **DEMO**: mapa, GPS, búsqueda de direcciones, pagos, verificación de conductores y despacho. No se realizan viajes ni cobros reales.
 
+## Enlaces
+
+- **App publicada (conectada a Supabase):** https://fareplay-app.netlify.app — Netlify la vuelve a publicar sola con cada cambio en la rama `claude/trusting-tesla-ienksy` (carpeta base `fareplay`).
+- **Demo sin conexión (un solo archivo):** `npx vite build --mode artifact && node scripts/make-artifact.mjs <salida.html>`.
+
+Nota: Netlify añade a los sitios nuevos una insignia publicitaria ("Powered by Netlify") abajo a la derecha que puede tapar botones.
+
 ## Probarlo
 
 ```bash

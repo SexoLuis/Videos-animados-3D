@@ -18,6 +18,14 @@ const browser = await chromium.launch();
 const errors = [];
 async function phone(name) {
   const ctx = await browser.newContext({ ...devices['iPhone 13'] });
+  // Netlify injects a promo badge on hosted sites that can cover bottom buttons.
+  // Test-only: remove it so clicks reach the app (the published app is unchanged).
+  if (process.env.E2E_HIDE_NETLIFY_BADGE) {
+    await ctx.addInitScript(() => {
+      new MutationObserver(() => document.getElementById('nl-badge-frame')?.remove())
+        .observe(document, { childList: true, subtree: true });
+    });
+  }
   const p = await ctx.newPage();
   p.on('pageerror', (e) => errors.push(`${name}: ${e.message}`));
   p.on('console', (m) => m.type() === 'error' && errors.push(`${name} console: ${m.text()}`));
