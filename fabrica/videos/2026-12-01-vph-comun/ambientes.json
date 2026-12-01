@@ -1,0 +1,2 @@
+[{"desde":0,"hasta":3.9,"tipo":"calle","g":0.6},{"desde":3.9,"hasta":11.35,"tipo":"oficina","g":0.5},{"desde":11.35,"hasta":23.35,"tipo":"cuerpo"},
+ {"desde":23.35,"hasta":28.5,"tipo":"oficina","g":0.5},{"desde":28.5,"hasta":35.0,"tipo":"gimnasio","g":0.6}]

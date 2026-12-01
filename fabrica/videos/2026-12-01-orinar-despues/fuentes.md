@@ -1,0 +1,4 @@
+- Uretra femenina ~4 cm frente a ~20 cm en hombres; por eso más infecciones urinarias (UCLA Health): https://www.uclahealth.org/news/article/utis-reflect-underlying-biology-not-cleanliness
+- Evidencia débil: un solo estudio caso-control pequeño (225 mujeres); orinar dentro de 15 min "podría ser ligeramente protector" (J Fam Pract / MDedge): https://mdedge.com/content/does-postcoital-voiding-prevent-urinary-tract-infections-young-women
+- Análisis de la evidencia (McGill Office for Science and Society): https://www.mcgill.ca/oss/article/health-and-nutrition-you-asked/does-peeing-after-sex-prevent-utis
+- "No hay evidencia sólida… pero no hace daño" (Medical News Today): https://www.medicalnewstoday.com/articles/327380.php

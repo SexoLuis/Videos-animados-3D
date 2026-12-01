@@ -1,0 +1,2 @@
+[{"desde":0,"hasta":4.3,"tipo":"comedor"},{"desde":4.3,"hasta":8.75,"tipo":"oficina","g":0.5},{"desde":8.75,"hasta":14.7,"tipo":"cuerpo"},
+ {"desde":14.7,"hasta":21.4,"tipo":"comedor"},{"desde":21.4,"hasta":26.2,"tipo":"cuerpo","g":0.6},{"desde":26.2,"hasta":35.0,"tipo":"comedor"}]

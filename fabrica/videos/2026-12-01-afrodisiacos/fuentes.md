@@ -1,0 +1,2 @@
+- Revisión de 2015: sin efecto afrodisíaco demostrado del chocolate (Time; Global News): https://time.com/3984196/aphrodisiacs-that-work/ · https://globalnews.ca/news/2153173/do-natural-aphrodisiacs-work-heres-what-scientists-found-about-chocolate-oysters/
+- Chocolate y serotonina; ostras sin estudios controlados; el deseo es en gran parte psicológico (Cleveland Clinic; NPR): https://health.clevelandclinic.org/what-are-aphrodisiacs · https://www.npr.org/sections/thesalt/2015/07/04/417366802/aphrodisiacs-can-spark-sexual-imagination-but-probably-not-libido

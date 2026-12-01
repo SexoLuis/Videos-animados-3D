@@ -1,0 +1,3 @@
+- ~85 % de las personas tendrán una infección por VPH; es la ITS más común; vacuna más útil antes de la exposición (CDC, Clinical Overview of HPV): https://www.cdc.gov/hpv/hcp/clinical-overview/index.html
+- 9 de cada 10 infecciones se eliminan solas en unos 2 años; las que persisten pueden causar verrugas y cáncer (CDC): https://www.cdc.gov/std/hpv/stdfact-hpv.htm · https://www.cdc.gov/hpv/about
+- Mismo dato (American Cancer Society): https://www.cancer.org/healthy/cancer-causes/infectious-agents/hpv.html

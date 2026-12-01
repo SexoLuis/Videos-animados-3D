@@ -23,3 +23,6 @@
 | 2026-12-01 | 2026-12-01-axila-bacteria | ¿Por qué huele la axila? | «Tu sudor no huele: el olor lo fabrica una bacteria.» | Vale (con la Dra. Lupe) |
 | 2026-12-01 | 2026-12-01-testosterona-edad | La menopausia no baja tu testosterona | «La menopausia no le baja la testosterona a las mujeres.» | Doña Rosa (con la Dra. Lupe) |
 | 2026-12-01 | 2026-12-01-gases-normales | ¿Cuántos gases al día son normales? | «Tirar gases hasta veinticinco veces al día es normal.» | El Godín (con Vale) |
+| 2026-12-01 | 2026-12-01-orinar-despues | ¿Sirve orinar después de la intimidad? (pedido, 35 s) | «La uretra de una mujer mide apenas cuatro centímetros.» | Sofi (con la Dra. Lupe y el barbudo) |
+| 2026-12-01 | 2026-12-01-afrodisiacos | ¿El chocolate y las ostras son afrodisíacos? (pedido, 35 s) | «El chocolate no es afrodisíaco, y la ciencia ya lo revisó.» | El Godín y Vale (con la Dra. Lupe y el barbudo «Casanova») |
+| 2026-12-01 | 2026-12-01-vph-comun | El VPH es más común de lo que crees (pedido, 35 s) | «Casi todas las personas tendrán el virus del papiloma alguna vez.» | Dra. Lupe y el barbudo |
