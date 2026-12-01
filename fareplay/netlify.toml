@@ -1,6 +1,5 @@
 # Netlify: build the PWA and serve it as a single-page app.
 [build]
-  base = "fareplay"
   command = "npm run build"
   publish = "dist"
 
