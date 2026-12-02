@@ -2,8 +2,43 @@ import { History } from "lucide-react";
 import type { ActivityLogRow } from "@/lib/database.types";
 import { MoneyText } from "@/components/ui/money";
 import { isCurrencyCode } from "@/lib/money";
+import { categoryLabel } from "@/lib/finance/categories";
 
 const ACTION_LABEL = { crear: "Agregaste", actualizar: "Actualizaste", eliminar: "Eliminaste" } as const;
+
+function describe(it: ActivityLogRow): { text: string; amount: number | null } {
+  const s = (it.summary ?? {}) as Record<string, unknown>;
+  const name = typeof s.name === "string" ? s.name : "registro";
+  const amount = typeof s.amount_minor === "number" ? s.amount_minor : typeof s.balance_minor === "number" ? s.balance_minor : null;
+
+  switch (it.entity) {
+    case "movimiento": {
+      const kind = s.kind;
+      const label = kind === "ajuste" ? "Ajustaste el saldo" : kind === "ingreso" ? "Registraste un ingreso" : "Registraste un gasto";
+      if (it.action === "eliminar") return { text: `Eliminaste el movimiento “${categoryLabel(name)}”`, amount };
+      return { text: kind === "ajuste" ? label : `${label}: ${categoryLabel(name)}`, amount };
+    }
+    case "obligacion":
+    case "ingreso_esperado": {
+      const what = it.entity === "obligacion" ? "el pago" : "el ingreso";
+      if (it.action === "actualizar" && typeof s.paused === "boolean")
+        return { text: `${s.paused ? "Pausaste" : "Reanudaste"} ${what} “${name}”`, amount: null };
+      return { text: `${ACTION_LABEL[it.action]} ${what} “${name}”`, amount };
+    }
+    case "reserva": {
+      const status = s.status;
+      if (status === "pagada") return { text: `Se usó lo apartado para “${name}”`, amount };
+      if (status === "liberada") return { text: `Liberaste lo apartado para “${name}”`, amount: null };
+      return { text: `Apartaste dinero para “${name}”`, amount };
+    }
+    default: {
+      if (s.archived) return { text: `Archivaste la cuenta “${name}”`, amount: null };
+      if (it.action === "actualizar" && typeof s.previous_balance_minor === "number")
+        return { text: `Cambiaste el saldo inicial de “${name}”`, amount };
+      return { text: `${ACTION_LABEL[it.action]} la cuenta “${name}”`, amount };
+    }
+  }
+}
 
 export function ActivityList({ items, timezone }: { items: ActivityLogRow[]; timezone: string }) {
   if (!items.length) {
@@ -18,22 +53,18 @@ export function ActivityList({ items, timezone }: { items: ActivityLogRow[]; tim
     <ol className="space-y-3.5">
       {items.map((it) => {
         const s = (it.summary ?? {}) as Record<string, unknown>;
-        const name = typeof s.name === "string" ? s.name : "registro";
         const currency = isCurrencyCode(s.currency) ? s.currency : null;
-        const balance = typeof s.balance_minor === "number" ? s.balance_minor : null;
-        let text = `${ACTION_LABEL[it.action]} la cuenta “${name}”`;
-        if (s.archived) text = `Archivaste la cuenta “${name}”`;
-        const balanceChanged = it.action === "actualizar" && typeof s.previous_balance_minor === "number";
+        const { text, amount } = describe(it);
         return (
           <li key={it.id} className="flex gap-3">
             <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-accent-ink" />
             <div className="min-w-0 text-sm">
               <p className="text-ink">
-                {balanceChanged ? `Ajustaste el saldo de “${name}”` : text}
-                {currency && balance !== null && !s.archived ? (
+                {text}
+                {currency && amount !== null ? (
                   <>
                     {" · "}
-                    <MoneyText amountMinor={balance} currency={currency} className="font-semibold" />
+                    <MoneyText amountMinor={amount} currency={currency} className="font-semibold" />
                   </>
                 ) : null}
               </p>

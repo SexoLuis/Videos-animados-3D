@@ -5,6 +5,7 @@ import {
   House,
   ListChecks,
   PiggyBank,
+  Receipt,
   Settings,
   SlidersHorizontal,
   Split,
@@ -17,6 +18,7 @@ export type NavItem = { href: string; label: string; icon: LucideIcon; phase: nu
 
 export const NAV_ITEMS: NavItem[] = [
   { href: "/inicio", label: t.nav.inicio, icon: House, phase: 1 },
+  { href: "/movimientos", label: t.nav.movimientos, icon: Receipt, phase: 2 },
   { href: "/ingresos", label: t.nav.ingresos, icon: Wallet, phase: 2 },
   { href: "/obligaciones", label: t.nav.obligaciones, icon: ListChecks, phase: 2 },
   { href: "/planificar", label: t.nav.planificar, icon: Split, phase: 3 },
@@ -29,4 +31,4 @@ export const NAV_ITEMS: NavItem[] = [
 ];
 
 /** Accesos de la barra inferior en móvil. El resto vive en "Más". */
-export const MOBILE_PRIMARY = ["/inicio", "/obligaciones", "/planificar", "/calendario"];
+export const MOBILE_PRIMARY = ["/inicio", "/movimientos", "/planificar", "/obligaciones"];

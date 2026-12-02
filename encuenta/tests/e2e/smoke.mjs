@@ -145,7 +145,7 @@ try {
     const page = await pageA.locator("main").innerText();
     check(page.includes("1,000.00"), "saldo ajustado a $1,000.00 USD");
     check(page.includes("3,500.00") && page.includes("MXN"), "MXN se muestra por separado");
-    check(page.includes("Ajustaste el saldo de “Banco DEMO”"), "el ajuste aparece en la actividad");
+    check(page.includes("Ajustaste el saldo"), "el ajuste aparece en la actividad");
     await shot(pageA, "movil-inicio");
   }
 

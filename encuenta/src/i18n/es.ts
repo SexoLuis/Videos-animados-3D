@@ -6,6 +6,7 @@ export const es = {
   brand: { name: "EnCuenta", tagline: "Tu dinero, siempre en cuenta." },
   nav: {
     inicio: "Inicio",
+    movimientos: "Movimientos",
     ingresos: "Mis ingresos",
     obligaciones: "Mis obligaciones",
     planificar: "Planificar cheque",

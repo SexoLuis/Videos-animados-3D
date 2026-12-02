@@ -9,9 +9,9 @@ import { SubmitButton } from "@/components/ui/submit-button";
 import { Button } from "@/components/ui/button";
 import { toDecimalString, type CurrencyCode } from "@/lib/money";
 
-type Props = { id: string; name: string; kindLabel: string; currency: CurrencyCode; balanceMinor: number };
+type Props = { id: string; name: string; kindLabel: string; currency: CurrencyCode; balanceMinor: number; reservedMinor?: number };
 
-export function AccountRow({ id, name, kindLabel, currency, balanceMinor }: Props) {
+export function AccountRow({ id, name, kindLabel, currency, balanceMinor, reservedMinor = 0 }: Props) {
   const [editing, setEditing] = useState(false);
   const [confirmArchive, setConfirmArchive] = useState(false);
   const [state, action] = useActionState<FormState, FormData>(async (prev, fd) => {
@@ -29,7 +29,15 @@ export function AccountRow({ id, name, kindLabel, currency, balanceMinor }: Prop
           </span>
           <div className="min-w-0">
             <p className="truncate font-medium">{name}</p>
-            <p className="text-xs text-muted">{kindLabel} · {currency}</p>
+            <p className="text-xs text-muted">
+              {kindLabel} · {currency}
+              {reservedMinor > 0 ? (
+                <>
+                  {" · apartado "}
+                  <MoneyText amountMinor={reservedMinor} currency={currency} />
+                </>
+              ) : null}
+            </p>
           </div>
         </div>
         <div className="flex items-center gap-1">
@@ -64,7 +72,7 @@ export function AccountRow({ id, name, kindLabel, currency, balanceMinor }: Prop
             {state.fields?.balance || state.error ? (
               <p className="mt-1 text-sm text-danger" role="alert">{state.fields?.balance ?? state.error}</p>
             ) : (
-              <p className="mt-1 text-xs text-muted">El ajuste queda registrado en tu actividad con el saldo anterior.</p>
+              <p className="mt-1 text-xs text-muted">Escribe lo que hay hoy en la cuenta. La diferencia se guarda como ajuste en tus movimientos.</p>
             )}
           </div>
           <SubmitButton size="md">Guardar</SubmitButton>

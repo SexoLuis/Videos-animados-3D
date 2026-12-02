@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { Bell, ShieldCheck } from "lucide-react";
 import { PageHeader } from "@/components/layout/page-header";
-import { Card, CardHeader, PhaseBadge } from "@/components/ui/card";
+import { Card, CardHeader } from "@/components/ui/card";
 import { AccountForm } from "@/components/finance/account-form";
 import { ProfileForm } from "./profile-form";
 import { AccountRow } from "./account-row";
 import { getProfile, requireUser } from "@/lib/auth/session";
 import { isCurrencyCode } from "@/lib/money";
+import { loadAccounts } from "@/lib/data/finance";
 import { ACCOUNT_KINDS } from "@/lib/validation/settings";
 import { signOutAction } from "../../(auth)/actions";
 import { Button } from "@/components/ui/button";
@@ -14,30 +15,26 @@ import { Button } from "@/components/ui/button";
 export const metadata: Metadata = { title: "Configuración" };
 
 export default async function ConfiguracionPage() {
-  const { supabase, user } = await requireUser();
+  const { user } = await requireUser();
   const profile = await getProfile();
-  const { data: accounts } = await supabase
-    .from("financial_accounts")
-    .select("*")
-    .eq("is_archived", false)
-    .order("created_at");
+  const accounts = await loadAccounts();
   const primary = isCurrencyCode(profile.primary_currency) ? profile.primary_currency : "USD";
 
   return (
     <>
       <PageHeader title="Configuración" subtitle="Tu perfil, tus cuentas y tus preferencias." />
-      <div className="grid gap-5 lg:grid-cols-[1.25fr_1fr]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-5 lg:grid-cols-[1.25fr_1fr]">
         <div className="flex min-w-0 flex-col gap-5">
           <Card>
             <CardHeader title="Perfil" />
             <ProfileForm profile={profile} email={user.email ?? ""} />
           </Card>
           <Card>
-            <CardHeader title="Notificaciones" action={<PhaseBadge phase={2} />} />
+            <CardHeader title="Avisos" />
             <p className="flex items-start gap-3 text-[14.5px] leading-relaxed text-muted">
               <Bell size={18} className="mt-0.5 shrink-0" />
-              Avisos de vencimientos, pagos sin reserva suficiente, metas e ingresos registrados. Podrás elegir cuáles
-              recibir cuando lleguen las obligaciones.
+              En Inicio verás avisos de pagos vencidos, pagos próximos sin dinero apartado e ingresos que no han
+              llegado. Las notificaciones al teléfono aún no están disponibles.
             </p>
           </Card>
         </div>
@@ -46,14 +43,15 @@ export default async function ConfiguracionPage() {
             <CardHeader title="Tus cuentas" eyebrow="Dinero total" />
             {accounts?.length ? (
               <ul className="mb-6 divide-y divide-line">
-                {accounts.filter((a) => isCurrencyCode(a.currency)).map((a) => (
+                {accounts.map((a) => (
                   <AccountRow
                     key={a.id}
                     id={a.id}
                     name={a.name}
                     kindLabel={ACCOUNT_KINDS.find((k) => k.value === a.kind)?.label ?? "Cuenta"}
-                    currency={a.currency as "USD" | "MXN"}
-                    balanceMinor={a.opening_balance_minor}
+                    currency={a.currency}
+                    balanceMinor={a.balance_minor}
+                    reservedMinor={a.reserved_minor}
                   />
                 ))}
               </ul>

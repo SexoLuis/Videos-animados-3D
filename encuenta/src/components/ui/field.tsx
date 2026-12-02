@@ -2,7 +2,7 @@ import type { ComponentProps, ReactNode } from "react";
 import { cx } from "./cx";
 
 export const inputClass =
-  "w-full h-12 rounded-xl border border-line bg-surface px-3.5 text-ink placeholder:text-muted/70 outline-none transition-colors focus:border-accent-ink focus:ring-2 focus:ring-accent/40 aria-[invalid=true]:border-danger";
+  "w-full min-w-0 h-12 rounded-xl border border-line bg-surface px-3.5 text-ink placeholder:text-muted/70 outline-none transition-colors focus:border-accent-ink focus:ring-2 focus:ring-accent/40 aria-[invalid=true]:border-danger [&::-webkit-date-and-time-value]:text-left";
 
 export function Field({
   label,

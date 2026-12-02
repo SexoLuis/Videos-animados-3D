@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, CalendarClock, Info, ListChecks, TrendingUp, Wallet } from "lucide-react";
-import { loadDashboard } from "@/lib/data/dashboard";
+import { AlertTriangle, ArrowRight, CalendarClock, Info, ListChecks, Plus, TrendingUp, Wallet } from "lucide-react";
+import { loadDashboard, type DashboardData } from "@/lib/data/dashboard";
+import { StateChip } from "@/components/finance/state-chip";
+import { categoryLabel } from "@/lib/finance/categories";
+import { formatShort, relativeDay } from "@/lib/dates";
+import { ButtonLink } from "@/components/ui/button";
 import { PageHeader } from "@/components/layout/page-header";
-import { Card, CardHeader, PhaseBadge } from "@/components/ui/card";
+import { Card, CardHeader } from "@/components/ui/card";
 import { MoneyText } from "@/components/ui/money";
 import { FormMessage } from "@/components/ui/field";
 import { AccountForm } from "@/components/finance/account-form";
@@ -30,6 +34,13 @@ export default async function InicioPage({ searchParams }: PageProps<"/inicio">)
       <PageHeader
         title={firstName ? `Hola, ${firstName}` : "Hola"}
         subtitle={<span className="block first-letter:uppercase">{today}</span>}
+        action={
+          accounts.length ? (
+            <ButtonLink href="/movimientos" size="sm" aria-label="Registrar gasto o ingreso">
+              <Plus size={16} /> Registrar
+            </ButtonLink>
+          ) : undefined
+        }
       />
 
       {sp.aviso === "contrasena" ? (
@@ -41,7 +52,7 @@ export default async function InicioPage({ searchParams }: PageProps<"/inicio">)
       {accounts.length === 0 ? (
         <Onboarding primary={primary} />
       ) : (
-        <div className="grid gap-5 lg:grid-cols-[1.35fr_1fr]">
+        <div className="grid grid-cols-[minmax(0,1fr)] gap-5 lg:grid-cols-[1.35fr_1fr]">
           <div className="flex min-w-0 flex-col gap-5">
             <MoneyHero snap={snapshots[0]} />
             {snapshots.length > 1 ? (
@@ -54,16 +65,17 @@ export default async function InicioPage({ searchParams }: PageProps<"/inicio">)
             {snapshots.length > 1 ? (
               <p className="flex items-start gap-2 px-1 text-[13px] leading-relaxed text-muted">
                 <Info size={15} className="mt-0.5 shrink-0" />
-                Mostramos USD y MXN por separado. No sumamos monedas distintas sin un tipo de cambio identificado; el
-                total combinado con fuente y fecha llega en la Fase 4.
+                Mostramos USD y MXN por separado. No sumamos monedas distintas sin un tipo de cambio identificado
+                (con fuente y fecha).
               </p>
             ) : null}
 
+            <Alerts data={data} />
             <div className="grid gap-5 md:grid-cols-2">
-              <UpcomingCard />
-              <IncomeCard />
+              <UpcomingCard data={data} />
+              <IncomeCard data={data} />
             </div>
-            <MonthlyCard />
+            <MonthlyCard data={data} />
           </div>
 
           <div className="flex min-w-0 flex-col gap-5">
@@ -88,7 +100,14 @@ export default async function InicioPage({ searchParams }: PageProps<"/inicio">)
                         <p className="text-xs text-muted">{ACCOUNT_KINDS.find((k) => k.value === a.kind)?.label}</p>
                       </div>
                     </div>
-                    <MoneyText amountMinor={a.opening_balance_minor} currency={a.currency} className="font-semibold" />
+                    <div className="text-right">
+                      <MoneyText amountMinor={a.balance_minor} currency={a.currency} className="font-semibold" />
+                      {a.reserved_minor > 0 ? (
+                        <p className="text-xs text-muted">
+                          apartado <MoneyText amountMinor={a.reserved_minor} currency={a.currency} />
+                        </p>
+                      ) : null}
+                    </div>
                   </li>
                 ))}
               </ul>
@@ -147,8 +166,8 @@ function MoneyHero({ snap }: { snap: CurrencySnapshot }) {
       </dl>
       {committed === 0 ? (
         <p className="mt-4 rounded-xl bg-white/[0.06] px-3.5 py-2.5 text-[13px] leading-relaxed text-hero-muted">
-          Aún no tienes dinero apartado. Cuando registres obligaciones (Fase 2), lo comprometido se descontará de lo
-          disponible sin tocar tu saldo.
+          Aún no tienes dinero apartado. Cuando apartes dinero para un pago, se descuenta de lo disponible sin tocar
+          tu saldo.
         </p>
       ) : null}
       {snap.overCommitted ? (
@@ -192,51 +211,174 @@ function ModuleEmpty({ icon: Icon, text, href, cta }: { icon: typeof ListChecks;
   );
 }
 
-function UpcomingCard() {
+function Alerts({ data }: { data: DashboardData }) {
+  const { overdue, unfunded, lateIncome } = data.alerts;
+  if (!overdue.length && !unfunded.length && !lateIncome.length) return null;
+  return (
+    <section aria-label="Avisos" className="flex flex-col gap-2">
+      {overdue.length ? (
+        <AlertLine tone="danger" href="/obligaciones">
+          {overdue.length === 1 ? `“${overdue[0].item.name}” está vencido` : `${overdue.length} pagos vencidos`} sin registrar como pagado.
+        </AlertLine>
+      ) : null}
+      {unfunded.length ? (
+        <AlertLine tone="warning" href="/obligaciones">
+          {unfunded.length === 1
+            ? `A “${unfunded[0].item.name}” le falta dinero apartado`
+            : `${unfunded.length} pagos de los próximos ${data.windowDays} días no tienen todo el dinero apartado`}
+          .
+        </AlertLine>
+      ) : null}
+      {lateIncome.length ? (
+        <AlertLine tone="warning" href="/ingresos">
+          {lateIncome.length === 1 ? `“${lateIncome[0].item.name}” no se ha registrado` : `${lateIncome.length} ingresos esperados no se han registrado`}
+          . Si ya llegó, márcalo; no cuenta como dinero hasta entonces.
+        </AlertLine>
+      ) : null}
+    </section>
+  );
+}
+
+function AlertLine({ tone, href, children }: { tone: "danger" | "warning"; href: string; children: React.ReactNode }) {
+  return (
+    <Link
+      href={href}
+      className={
+        "flex items-start gap-2.5 rounded-2xl px-4 py-3 text-[14px] leading-snug " +
+        (tone === "danger" ? "bg-danger-bg text-danger" : "bg-warning-bg text-warning")
+      }
+    >
+      <AlertTriangle size={17} className="mt-0.5 shrink-0" />
+      <span className="min-w-0 flex-1">{children}</span>
+      <ArrowRight size={16} className="mt-0.5 shrink-0" />
+    </Link>
+  );
+}
+
+function UpcomingCard({ data }: { data: DashboardData }) {
+  const list = data.upcomingPayments;
   return (
     <Card>
-      <CardHeader title="Próximos pagos" action={<PhaseBadge phase={2} />} />
-      <ModuleEmpty
-        icon={CalendarClock}
-        text="Aquí verás lo que vence pronto y si ya tienes el dinero apartado para cada pago."
-        href="/obligaciones"
-        cta="Ver obligaciones"
+      <CardHeader
+        title="Próximos pagos"
+        eyebrow={`Próximos ${data.windowDays} días`}
+        action={<Link href="/obligaciones" className="text-sm font-semibold text-accent-ink hover:underline">Ver todos</Link>}
       />
+      {list.length ? (
+        <ul className="space-y-3">
+          {list.map((o) => (
+            <li key={o.key} className="flex items-center justify-between gap-3">
+              <div className="min-w-0">
+                <p className="truncate font-medium">{o.item.name}</p>
+                <p className="text-[13px] text-muted">
+                  <span className="first-letter:uppercase">{formatShort(o.dueOn)}</span> · {relativeDay(o.dueOn, data.today)}
+                </p>
+              </div>
+              <div className="flex flex-col items-end gap-1">
+                <MoneyText amountMinor={o.item.amountMinor} currency={o.item.currency} className="font-semibold" />
+                <StateChip state={o.state} />
+              </div>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <ModuleEmpty
+          icon={CalendarClock}
+          text={data.hasPlannedItems ? "No tienes pagos pendientes en estos días." : "Agrega tus pagos fijos (renta, luz, envíos) para ver cuándo vencen y si ya tienes el dinero apartado."}
+          href="/obligaciones"
+          cta={data.hasPlannedItems ? "Ver obligaciones" : "Agregar pagos"}
+        />
+      )}
     </Card>
   );
 }
 
-function IncomeCard() {
+function IncomeCard({ data }: { data: DashboardData }) {
+  const next = data.expectedIncome[0];
+  const last = data.lastIncome;
   return (
     <Card>
-      <CardHeader title="Ingresos" action={<PhaseBadge phase={2} />} />
-      <ModuleEmpty
-        icon={Wallet}
-        text="Tus últimos cheques y la fecha estimada del próximo. Los ingresos estimados nunca cuentan como dinero recibido."
-        href="/ingresos"
-        cta="Ver ingresos"
+      <CardHeader
+        title="Ingresos"
+        action={<Link href="/ingresos" className="text-sm font-semibold text-accent-ink hover:underline">Ver</Link>}
       />
+      {next || last ? (
+        <div className="space-y-4">
+          {next ? (
+            <div>
+              <p className="text-[13px] text-muted">Próximo esperado · no cuenta hasta que llegue</p>
+              <p className="mt-0.5 font-medium">{next.item.name}</p>
+              <p className="text-[13px] text-muted">
+                <span className="first-letter:uppercase">{formatShort(next.dueOn)}</span> · {relativeDay(next.dueOn, data.today)} · aprox.{" "}
+                <MoneyText amountMinor={next.item.amountMinor} currency={next.item.currency} className="font-semibold text-ink" />
+              </p>
+            </div>
+          ) : null}
+          {last ? (
+            <div>
+              <p className="text-[13px] text-muted">Último recibido</p>
+              <p className="mt-0.5 font-medium">{last.description || categoryLabel(last.category)}</p>
+              <p className="text-[13px] text-muted">
+                {formatShort(last.occurred_on)} · <MoneyText amountMinor={last.amount_minor} currency={last.currency} className="font-semibold text-ink" />
+              </p>
+            </div>
+          ) : null}
+        </div>
+      ) : (
+        <ModuleEmpty
+          icon={Wallet}
+          text="Agrega tu cheque para saber cuándo llega el próximo. Los ingresos esperados nunca cuentan como dinero recibido."
+          href="/ingresos"
+          cta="Agregar ingreso"
+        />
+      )}
     </Card>
   );
 }
 
-function MonthlyCard() {
+function MonthlyCard({ data }: { data: DashboardData }) {
   return (
     <Card>
-      <CardHeader title="Resumen del mes" action={<PhaseBadge phase={2} />} />
-      <ModuleEmpty
-        icon={TrendingUp}
-        text="Ingresos, gastos, ahorro y la evolución de tu dinero mes a mes, en cuanto registres movimientos."
-        href="/ingresos"
-        cta="Empezar a registrar"
+      <CardHeader
+        title="Resumen del mes"
+        action={<Link href="/movimientos" className="text-sm font-semibold text-accent-ink hover:underline">Movimientos</Link>}
       />
+      {data.monthly.length ? (
+        <div className="space-y-4">
+          {data.monthly.map((m) => (
+            <dl key={m.currency} className="grid grid-cols-3 gap-3">
+              <div>
+                <dt className="text-[13px] text-muted">Entró</dt>
+                <dd className="mt-0.5 font-semibold"><MoneyText amountMinor={m.income} currency={m.currency} /></dd>
+              </div>
+              <div>
+                <dt className="text-[13px] text-muted">Salió</dt>
+                <dd className="mt-0.5 font-semibold"><MoneyText amountMinor={m.spent} currency={m.currency} /></dd>
+              </div>
+              <div>
+                <dt className="text-[13px] text-muted">Diferencia</dt>
+                <dd className={"mt-0.5 font-semibold " + (m.income - m.spent < 0 ? "text-danger" : "text-accent-ink")}>
+                  <MoneyText amountMinor={m.income - m.spent} currency={m.currency} />
+                </dd>
+              </div>
+            </dl>
+          ))}
+        </div>
+      ) : (
+        <ModuleEmpty
+          icon={TrendingUp}
+          text="Registra tus gastos e ingresos y aquí verás cuánto entró y cuánto salió este mes."
+          href="/movimientos"
+          cta="Registrar un gasto"
+        />
+      )}
     </Card>
   );
 }
 
 function Onboarding({ primary }: { primary: "USD" | "MXN" }) {
   return (
-    <div className="grid gap-5 lg:grid-cols-[1fr_1.1fr]">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-5 lg:grid-cols-[1fr_1.1fr]">
       <section className="rise rounded-[1.75rem] bg-hero p-7 text-hero-ink shadow-card">
         <p className="text-sm font-medium text-lime">Primer paso</p>
         <h2 className="mt-2 font-display text-[28px] font-bold leading-tight tracking-[-0.025em]">
@@ -247,7 +389,7 @@ function Onboarding({ primary }: { primary: "USD" | "MXN" }) {
           total. Después registrarás tus pagos para saber cuánto está comprometido y cuánto queda disponible.
         </p>
         <ol className="mt-6 space-y-3 text-[14.5px]">
-          {["Agrega tus cuentas y saldos", "Registra tus obligaciones (renta, servicios, envíos)", "Reparte tu próximo cheque"].map(
+          {["Agrega tus cuentas y saldos", "Registra tus pagos fijos (renta, servicios, envíos)", "Aparta dinero para cada pago"].map(
             (s, i) => (
               <li key={s} className="flex items-center gap-3">
                 <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-full text-[13px] font-bold ${i === 0 ? "bg-lime text-graphite" : "bg-white/10 text-hero-muted"}`}>
