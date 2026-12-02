@@ -16,6 +16,10 @@ estómago, corazón, pulmones, intestino, mensajeros, rayos, ojitos), `Escenario
 control, ventana, reloj, platos) y `Utileria.tsx` (Bacteria, Gas, Hormona con accesorios —gorro, corona, capa, casco,
 lentes, moño—, Corazon/Corazones, Cifra para números grandes, BurbujaSueno, Cobija, CamaPareja y Nieve) y `Nadador.tsx`
 (espermatozoide caricatura con gorro de natación/googles y hélice de ADN).
+`Invierno.tsx` tiene escenarios con mucho detalle (pedido del usuario el 2-dic-2026: "todas las escenas más detalladas"):
+NocheNevada, CalleNavidad, CasaNevada, Sala + Sillon, Consultorio, TejidoCuerpo (interior del cuerpo con vasos y células),
+Posada, Playa y utilería (Vaho, Carambanos, Pino, MunecoNieve, Farol, Corona, LucesNavidad, Farolito, Pinata, Nochebuena, OllaPonche).
+**Ningún plano sobre fondo liso**: cada plano lleva un escenario completo (lugar o interior del cuerpo) más utilería animada.
 Para temas íntimos, mira como ejemplos los videos `2026-11-30-sueno-intimidad`, `-tienda-campana`, `-deseo-calendario`,
 `-dolor-cabeza` y `-beso-bacterias`: todo se cuenta con metáforas (hormonas con accesorios, plomería, montaña rusa,
 fuegos artificiales, lámpara que se apaga) y nunca con nada explícito.
