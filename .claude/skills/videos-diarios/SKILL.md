@@ -19,6 +19,8 @@ lentes, moño—, Corazon/Corazones, Cifra para números grandes, BurbujaSueno, 
 `Invierno.tsx` tiene escenarios con mucho detalle (pedido del usuario el 2-dic-2026: "todas las escenas más detalladas"):
 NocheNevada, CalleNavidad, CasaNevada, Sala + Sillon, Consultorio, TejidoCuerpo (interior del cuerpo con vasos y células),
 Posada, Playa y utilería (Vaho, Carambanos, Pino, MunecoNieve, Farol, Corona, LucesNavidad, Farolito, Pinata, Nochebuena, OllaPonche).
+`Escenas2.tsx`: Bano, Parque, SalaTomografia, Aula (pizarrón), Lab3D + Bacilo, Gardnerella, PlacaPetri, Robot, Esqueleto,
+Balanza, Grasita, Musculito, Columna, CorteTomografia, RayoDolor, Lupa e Icono (íconos de sistemas del cuerpo).
 **Ningún plano sobre fondo liso**: cada plano lleva un escenario completo (lugar o interior del cuerpo) más utilería animada.
 Para temas íntimos, mira como ejemplos los videos `2026-11-30-sueno-intimidad`, `-tienda-campana`, `-deseo-calendario`,
 `-dolor-cabeza` y `-beso-bacterias`: todo se cuenta con metáforas (hormonas con accesorios, plomería, montaña rusa,
@@ -96,6 +98,9 @@ Hay dos vías; usa la que esté disponible en la sesión:
 - **A) Conector de ElevenLabs** (herramientas `mcp__ElevenLabs__*`; cárgalas con ToolSearch "elevenlabs speech"):
   `creative_generate_speech` con `voice_id: c6SfcYrb2t09NHXiT80T` (Jarnathan), `model_id: eleven_v4`,
   `generations_count: 1`, y como `prompt` el texto EXACTO de `guion.txt`.
+- El resultado trae `words` (tiempos exactos por palabra). Guárdalos en `fabrica/videos/<slug>/palabras_elevenlabs.json`
+  (lista de `{start, end, type}` en el mismo orden que las palabras del guion): `alinear.py` los usa tal cual y los
+  subtítulos quedan clavados a la voz. Sin ese archivo, cae al alineador por energía (puede desfasarse ~1 s).
 - Espera con `creative_get_flow_run_status` (respeta `poll_after_seconds`). **Nunca** repitas la llamada de
   generación para reintentar: cobra otra vez.
   Descarga el `content_url` con `curl -sSf -o narracion.mp3 "<url>"` en la carpeta del video.

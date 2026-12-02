@@ -1,0 +1,13 @@
+  0.00-  3.56  Tu forma de caminar delata cómo está tu cuerpo entero.
+  3.76-  5.72  Y no hablo solo de tus piernas.
+  6.00- 12.96  En Israel, científicos del Instituto Weizmann grabaron en tres dimensiones a más de tres mil adultos caminando.
+ 13.04- 16.72  Una inteligencia artificial aprendió a leer cada movimiento:
+ 16.88- 19.60  cadera, torso, brazos y pasos.
+ 19.84- 26.56  Ese andar se relacionó con señales de dieciocho sistemas del cuerpo, desde el azúcar y el corazón hasta el sueño.
+ 26.80- 29.36  Las piernas hablaban más del metabolismo;
+ 29.40- 31.60  el torso, del sueño y los hábitos.
+ 32.00- 35.28  Y sumó información aunque ya se supiera la edad y el peso.
+ 35.68- 40.88  Todavía no sirve para diagnosticar a nadie, pero podría avisar antes de que algo falle.
+ 40.96- 42.16  Así que cuidado:
+ 42.24- 44.88  tu caminado te está echando de cabeza.
+(tiempos exactos de ElevenLabs)

@@ -33,3 +33,6 @@
 | 2026-12-01 | 2026-12-01-entrecerrar-ojos | (versión alternativa barbudo cartoon, mismo audio) | ídem | Leo (nuevo, chico de lentes del reparto barbudo) |
 | 2026-12-02 | 2026-12-02-frio-testiculos | ¿Por qué con frío suben los testículos? | «Con el frío, tus testículos suben solos, y es a propósito.» | el barbudo (con la Dra. Lupe; «los gemelos» con gorro) |
 | 2026-12-02 | 2026-12-02-frio-orinar | ¿Por qué el frío te da ganas de orinar? | «El frío obliga a tus riñones a fabricar más orina.» | Don Chema (con Doña Rosa, posada) |
+| 2026-12-02 | 2026-12-02-flora-25-tipos | Hay 25 tipos de flora íntima (pedido: 3 extra) | «No existe una sola flora íntima normal: hay veinticinco tipos.» | Sofi (con la Dra. Lupe) |
+| 2026-12-02 | 2026-12-02-espalda-abdomen | Los abdominales grandes no protegen tu espalda (pedido: 3 extra) | «Tener abdominales grandes no te protege del dolor de espalda.» | El Godín (con Vale y la Dra. Lupe) |
+| 2026-12-02 | 2026-12-02-caminar-revela | Tu forma de caminar delata tu salud (pedido: 3 extra) | «Tu forma de caminar delata cómo está tu cuerpo entero.» | Doña Rosa (con la Dra. Lupe, un robot de IA y Don Chema) |

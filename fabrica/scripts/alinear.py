@@ -6,6 +6,23 @@ import numpy as np, re, json, subprocess, sys
 import os
 D=sys.argv[1] if len(sys.argv)>1 else "."
 os.chdir(D)
+# Si existe palabras_elevenlabs.json (tiempos por palabra que devuelve el conector de ElevenLabs), se usan tal cual:
+# son exactos y evitan desfases del alineador por energía.
+if os.path.exists('palabras_elevenlabs.json'):
+    texto=open('guion.txt',encoding='utf-8').read().split()
+    el=[x for x in json.load(open('palabras_elevenlabs.json',encoding='utf-8')) if x.get('type','word')=='word']
+    if len(el)==len(texto):
+        out=[{'w':w,'start':round(x['start'],3),'end':round(x['end'],3)} for w,x in zip(texto,el)]
+        dur=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0','narracion.mp3'],capture_output=True,text=True).stdout)
+        json.dump({'duracion':dur,'palabras':out},open('tiempos.json','w'),ensure_ascii=False,indent=1)
+        frase=[]
+        for o in out:
+            frase.append(o)
+            if re.search(r'[.?!:;]$',o['w']): print(f"{frase[0]['start']:6.2f}-{frase[-1]['end']:6.2f}  "+' '.join(x['w'] for x in frase)); frase=[]
+        if frase: print(f"{frase[0]['start']:6.2f}-{frase[-1]['end']:6.2f}  "+' '.join(x['w'] for x in frase))
+        print('(tiempos exactos de ElevenLabs)')
+        sys.exit(0)
+    print('AVISO: palabras_elevenlabs.json no coincide con guion.txt (', len(el), 'vs', len(texto), '); uso el alineador por energía')
 SR=16000; HOP=160
 raw=subprocess.run(['ffmpeg','-v','error','-i','narracion.mp3','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout
 a=np.frombuffer(raw,dtype=np.float32)

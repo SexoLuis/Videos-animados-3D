@@ -1,0 +1,590 @@
+{
+ "duracion": 44.826122,
+ "palabras": [
+  {
+   "w": "Tu",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "w": "forma",
+   "start": 0.28,
+   "end": 0.4
+  },
+  {
+   "w": "de",
+   "start": 0.48,
+   "end": 0.56
+  },
+  {
+   "w": "caminar",
+   "start": 0.667,
+   "end": 1.04
+  },
+  {
+   "w": "delata",
+   "start": 1.2,
+   "end": 1.6
+  },
+  {
+   "w": "cómo",
+   "start": 1.68,
+   "end": 1.92
+  },
+  {
+   "w": "está",
+   "start": 2.04,
+   "end": 2.24
+  },
+  {
+   "w": "tu",
+   "start": 2.32,
+   "end": 2.48
+  },
+  {
+   "w": "cuerpo",
+   "start": 2.52,
+   "end": 2.8
+  },
+  {
+   "w": "entero.",
+   "start": 2.88,
+   "end": 3.56
+  },
+  {
+   "w": "Y",
+   "start": 3.76,
+   "end": 3.84
+  },
+  {
+   "w": "no",
+   "start": 3.92,
+   "end": 4
+  },
+  {
+   "w": "hablo",
+   "start": 4.08,
+   "end": 4.24
+  },
+  {
+   "w": "solo",
+   "start": 4.32,
+   "end": 4.56
+  },
+  {
+   "w": "de",
+   "start": 4.6,
+   "end": 4.64
+  },
+  {
+   "w": "tus",
+   "start": 4.72,
+   "end": 4.88
+  },
+  {
+   "w": "piernas.",
+   "start": 4.96,
+   "end": 5.72
+  },
+  {
+   "w": "En",
+   "start": 6,
+   "end": 6.08
+  },
+  {
+   "w": "Israel,",
+   "start": 6.16,
+   "end": 6.8
+  },
+  {
+   "w": "científicos",
+   "start": 6.92,
+   "end": 7.44
+  },
+  {
+   "w": "del",
+   "start": 7.48,
+   "end": 7.52
+  },
+  {
+   "w": "Instituto",
+   "start": 7.6,
+   "end": 8.08
+  },
+  {
+   "w": "Weizmann",
+   "start": 8.16,
+   "end": 8.72
+  },
+  {
+   "w": "grabaron",
+   "start": 8.8,
+   "end": 9.2
+  },
+  {
+   "w": "en",
+   "start": 9.32,
+   "end": 9.44
+  },
+  {
+   "w": "tres",
+   "start": 9.56,
+   "end": 9.68
+  },
+  {
+   "w": "dimensiones",
+   "start": 9.96,
+   "end": 10.4
+  },
+  {
+   "w": "a",
+   "start": 10.48,
+   "end": 10.56
+  },
+  {
+   "w": "más",
+   "start": 10.6,
+   "end": 10.72
+  },
+  {
+   "w": "de",
+   "start": 10.8,
+   "end": 10.88
+  },
+  {
+   "w": "tres",
+   "start": 10.96,
+   "end": 11.12
+  },
+  {
+   "w": "mil",
+   "start": 11.28,
+   "end": 11.44
+  },
+  {
+   "w": "adultos",
+   "start": 11.6,
+   "end": 11.92
+  },
+  {
+   "w": "caminando.",
+   "start": 12,
+   "end": 12.96
+  },
+  {
+   "w": "Una",
+   "start": 13.04,
+   "end": 13.12
+  },
+  {
+   "w": "inteligencia",
+   "start": 13.2,
+   "end": 13.68
+  },
+  {
+   "w": "artificial",
+   "start": 13.76,
+   "end": 14.4
+  },
+  {
+   "w": "aprendió",
+   "start": 14.48,
+   "end": 14.88
+  },
+  {
+   "w": "a",
+   "start": 14.92,
+   "end": 14.96
+  },
+  {
+   "w": "leer",
+   "start": 15.04,
+   "end": 15.36
+  },
+  {
+   "w": "cada",
+   "start": 15.4,
+   "end": 15.6
+  },
+  {
+   "w": "movimiento:",
+   "start": 15.68,
+   "end": 16.72
+  },
+  {
+   "w": "cadera,",
+   "start": 16.88,
+   "end": 17.44
+  },
+  {
+   "w": "torso,",
+   "start": 17.56,
+   "end": 18.08
+  },
+  {
+   "w": "brazos",
+   "start": 18.12,
+   "end": 18.64
+  },
+  {
+   "w": "y",
+   "start": 18.72,
+   "end": 18.8
+  },
+  {
+   "w": "pasos.",
+   "start": 18.88,
+   "end": 19.6
+  },
+  {
+   "w": "Ese",
+   "start": 19.84,
+   "end": 20.08
+  },
+  {
+   "w": "andar",
+   "start": 20.16,
+   "end": 20.48
+  },
+  {
+   "w": "se",
+   "start": 20.56,
+   "end": 20.64
+  },
+  {
+   "w": "relacionó",
+   "start": 20.72,
+   "end": 21.12
+  },
+  {
+   "w": "con",
+   "start": 21.2,
+   "end": 21.28
+  },
+  {
+   "w": "señales",
+   "start": 21.36,
+   "end": 21.68
+  },
+  {
+   "w": "de",
+   "start": 21.76,
+   "end": 21.84
+  },
+  {
+   "w": "dieciocho",
+   "start": 21.96,
+   "end": 22.48
+  },
+  {
+   "w": "sistemas",
+   "start": 22.56,
+   "end": 23.04
+  },
+  {
+   "w": "del",
+   "start": 23.08,
+   "end": 23.12
+  },
+  {
+   "w": "cuerpo,",
+   "start": 23.28,
+   "end": 23.84
+  },
+  {
+   "w": "desde",
+   "start": 23.92,
+   "end": 24.04
+  },
+  {
+   "w": "el",
+   "start": 24.08,
+   "end": 24.16
+  },
+  {
+   "w": "azúcar",
+   "start": 24.24,
+   "end": 24.64
+  },
+  {
+   "w": "y",
+   "start": 24.68,
+   "end": 24.72
+  },
+  {
+   "w": "el",
+   "start": 24.76,
+   "end": 24.8
+  },
+  {
+   "w": "corazón",
+   "start": 24.88,
+   "end": 25.36
+  },
+  {
+   "w": "hasta",
+   "start": 25.52,
+   "end": 25.76
+  },
+  {
+   "w": "el",
+   "start": 25.8,
+   "end": 25.84
+  },
+  {
+   "w": "sueño.",
+   "start": 25.92,
+   "end": 26.56
+  },
+  {
+   "w": "Las",
+   "start": 26.8,
+   "end": 26.96
+  },
+  {
+   "w": "piernas",
+   "start": 27.04,
+   "end": 27.52
+  },
+  {
+   "w": "hablaban",
+   "start": 27.6,
+   "end": 28
+  },
+  {
+   "w": "más",
+   "start": 28.04,
+   "end": 28.16
+  },
+  {
+   "w": "del",
+   "start": 28.24,
+   "end": 28.32
+  },
+  {
+   "w": "metabolismo;",
+   "start": 28.4,
+   "end": 29.36
+  },
+  {
+   "w": "el",
+   "start": 29.4,
+   "end": 29.44
+  },
+  {
+   "w": "torso,",
+   "start": 29.6,
+   "end": 30.08
+  },
+  {
+   "w": "del",
+   "start": 30.16,
+   "end": 30.24
+  },
+  {
+   "w": "sueño",
+   "start": 30.32,
+   "end": 30.72
+  },
+  {
+   "w": "y",
+   "start": 30.8,
+   "end": 30.88
+  },
+  {
+   "w": "los",
+   "start": 30.96,
+   "end": 31.04
+  },
+  {
+   "w": "hábitos.",
+   "start": 31.08,
+   "end": 31.6
+  },
+  {
+   "w": "Y",
+   "start": 32,
+   "end": 32.08
+  },
+  {
+   "w": "sumó",
+   "start": 32.2,
+   "end": 32.36
+  },
+  {
+   "w": "información",
+   "start": 32.4,
+   "end": 32.96
+  },
+  {
+   "w": "aunque",
+   "start": 33.12,
+   "end": 33.36
+  },
+  {
+   "w": "ya",
+   "start": 33.44,
+   "end": 33.6
+  },
+  {
+   "w": "se",
+   "start": 33.68,
+   "end": 33.76
+  },
+  {
+   "w": "supiera",
+   "start": 33.84,
+   "end": 34.16
+  },
+  {
+   "w": "la",
+   "start": 34.2,
+   "end": 34.24
+  },
+  {
+   "w": "edad",
+   "start": 34.32,
+   "end": 34.64
+  },
+  {
+   "w": "y",
+   "start": 34.68,
+   "end": 34.72
+  },
+  {
+   "w": "el",
+   "start": 34.76,
+   "end": 34.8
+  },
+  {
+   "w": "peso.",
+   "start": 34.96,
+   "end": 35.28
+  },
+  {
+   "w": "Todavía",
+   "start": 35.68,
+   "end": 36.08
+  },
+  {
+   "w": "no",
+   "start": 36.12,
+   "end": 36.16
+  },
+  {
+   "w": "sirve",
+   "start": 36.24,
+   "end": 36.48
+  },
+  {
+   "w": "para",
+   "start": 36.56,
+   "end": 36.64
+  },
+  {
+   "w": "diagnosticar",
+   "start": 36.72,
+   "end": 37.32
+  },
+  {
+   "w": "a",
+   "start": 37.36,
+   "end": 37.4
+  },
+  {
+   "w": "nadie,",
+   "start": 37.44,
+   "end": 38
+  },
+  {
+   "w": "pero",
+   "start": 38.04,
+   "end": 38.16
+  },
+  {
+   "w": "podría",
+   "start": 38.24,
+   "end": 38.64
+  },
+  {
+   "w": "avisar",
+   "start": 38.8,
+   "end": 39.2
+  },
+  {
+   "w": "antes",
+   "start": 39.28,
+   "end": 39.6
+  },
+  {
+   "w": "de",
+   "start": 39.68,
+   "end": 39.72
+  },
+  {
+   "w": "que",
+   "start": 39.76,
+   "end": 39.84
+  },
+  {
+   "w": "algo",
+   "start": 39.92,
+   "end": 40.08
+  },
+  {
+   "w": "falle.",
+   "start": 40.24,
+   "end": 40.88
+  },
+  {
+   "w": "Así",
+   "start": 40.96,
+   "end": 41.12
+  },
+  {
+   "w": "que",
+   "start": 41.2,
+   "end": 41.28
+  },
+  {
+   "w": "cuidado:",
+   "start": 41.32,
+   "end": 42.16
+  },
+  {
+   "w": "tu",
+   "start": 42.24,
+   "end": 42.32
+  },
+  {
+   "w": "caminado",
+   "start": 42.36,
+   "end": 42.96
+  },
+  {
+   "w": "te",
+   "start": 43.04,
+   "end": 43.12
+  },
+  {
+   "w": "está",
+   "start": 43.2,
+   "end": 43.4
+  },
+  {
+   "w": "echando",
+   "start": 43.44,
+   "end": 43.92
+  },
+  {
+   "w": "de",
+   "start": 44,
+   "end": 44.08
+  },
+  {
+   "w": "cabeza.",
+   "start": 44.16,
+   "end": 44.88
+  }
+ ]
+}

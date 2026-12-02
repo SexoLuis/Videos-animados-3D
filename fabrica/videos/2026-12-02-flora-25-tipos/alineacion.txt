@@ -1,0 +1,14 @@
+  0.00-  3.04  No existe una sola flora íntima normal:
+  3.16-  5.12  hay veinticinco tipos.
+  5.36-  9.68  Pero lo sorprendente es que ni la bacteria más temida es siempre mala.
+ 10.24- 14.00  Durante años, los médicos dividieron la flora íntima en dos:
+ 14.08- 19.60  buena, dominada por lactobacilos, o mala, dominada por una bacteria llamada Gardnerella.
+ 20.24- 25.60  Un estudio de la Universidad de Maryland revisó los genes de esas comunidades, no solo sus nombres.
+ 26.00- 31.48  Encontró veinticinco tipos distintos, y seis estaban dominados por Gardnerella.
+ 31.76- 33.52  Pero no se portaban igual:
+ 33.60- 37.68  uno tenía poca inflamación y producía ácido láctico, como los buenos.
+ 38.16- 40.88  Todavía falta saber qué significa para la salud.
+ 41.28- 44.64  Si hay mal olor, picazón o ardor, ve al médico.
+ 45.20- 48.16  Así que tus bacterias no son buenas o malas:
+ 48.24- 49.84  depende de lo que hacen.
+(tiempos exactos de ElevenLabs)
