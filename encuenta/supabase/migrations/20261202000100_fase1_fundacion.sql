@@ -260,3 +260,14 @@ create trigger financial_accounts_activity
 revoke all on public.profiles, public.financial_accounts, public.activity_log from anon;
 revoke execute on function public.handle_new_user() from anon, authenticated;
 revoke execute on function public.log_financial_account_change() from anon, authenticated;
+
+-- ---------------------------------------------------------------------
+-- Permisos explícitos para la API de datos (no dependemos de que el
+-- proyecto conceda acceso automático a las tablas nuevas). Solo lo
+-- mínimo que usa la app; RLS sigue filtrando fila por fila.
+-- ---------------------------------------------------------------------
+grant usage on schema public to anon, authenticated;
+grant select on public.currencies to anon, authenticated;
+grant select, update on public.profiles to authenticated;
+grant select, insert, update, delete on public.financial_accounts to authenticated;
+grant select on public.activity_log to authenticated;
