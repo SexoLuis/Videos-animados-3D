@@ -165,6 +165,21 @@ export type ManualRateRow = {
   created_at: string;
 };
 
+export type RemittanceQuoteRow = {
+  id: string;
+  user_id: string;
+  provider: string;
+  source: "manual" | "wise_api";
+  send_currency: string;
+  receive_currency: string;
+  pay_minor: number;
+  fee_minor: number | null;
+  receive_minor: number;
+  quoted_at: string;
+  note: string | null;
+  created_at: string;
+};
+
 type Owned<Row> = Omit<Row, "id" | "user_id" | "created_at" | "updated_at"> & { id?: string; user_id?: string };
 
 export type CurrencyRow = { code: string; name_es: string; symbol: string; decimals: number; is_enabled: boolean };
@@ -206,6 +221,12 @@ export type Database = {
         Omit<Owned<SavingsGoalRow>, "target_date" | "is_active"> & Partial<Pick<SavingsGoalRow, "target_date" | "is_active">>
       >;
       goal_contributions: Table<GoalContributionRow, never, never>;
+      remittance_quotes: Table<
+        RemittanceQuoteRow,
+        Omit<Owned<RemittanceQuoteRow>, "source" | "fee_minor" | "quoted_at" | "note"> &
+          Partial<Pick<RemittanceQuoteRow, "source" | "fee_minor" | "quoted_at" | "note">>,
+        never
+      >;
       manual_exchange_rates: Table<ManualRateRow, Omit<Owned<ManualRateRow>, "note"> & { note?: string | null }, never>;
     };
     Views: {
