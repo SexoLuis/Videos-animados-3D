@@ -184,7 +184,24 @@ try {
   await page.goto(`${BASE}/movimientos`);
   check(await seen(page, "Ajuste de saldo"), "ajuste aparece como movimiento (−86.80)");
 
-  console.log("9. Aislamiento");
+  console.log("9. Gasto con fecha futura no toca el saldo");
+  {
+    const future = new Date(Date.now() + 8 * 86400000).toISOString().slice(0, 10);
+    await page.goto(`${BASE}/movimientos`);
+    await page.fill("#mv-amount", "200");
+    await page.selectOption("#mv-category", "comida");
+    await page.fill("#mv-desc", "Comida futura DEMO");
+    await page.fill("#mv-date", future);
+    await page.getByRole("button", { name: "Registrar gasto" }).click();
+    check(await seen(page, "programado para el"), "aviso: gasto programado");
+    check(await seen(page, "Programado"), "aparece marcado como programado");
+    h = await hero(page);
+    check(h.includes("2,000.00") && h.includes("1,500.00"), "total sigue en 2,000.00 · disponible 1,500.00 (300 apartado + 200 programado)");
+    check(await seen(page, "Movimientos programados"), "Inicio muestra los programados");
+    await shot(page, "f2-inicio-programado");
+  }
+
+  console.log("10. Aislamiento");
   const other = await browser.newContext();
   const p2 = await other.newPage();
   const email2 = `otro.${run}@demo.local`;

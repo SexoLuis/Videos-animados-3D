@@ -24,13 +24,16 @@ export default async function MovimientosPage({ searchParams }: PageProps<"/movi
   const options = toAccountOptions(accounts);
 
   const totals = CURRENCY_CODES.map((c) => {
-    const list = movements.filter((m) => m.currency === c && m.kind !== "ajuste");
+    const list = movements.filter((m) => m.currency === c && m.kind !== "ajuste" && m.occurred_on <= today);
+    const scheduledOut = -movements
+      .filter((m) => m.currency === c && m.occurred_on > today && m.amount_minor < 0)
+      .reduce((s, m) => s + m.amount_minor, 0);
     const income = list.filter((m) => m.kind === "ingreso").reduce((s, m) => s + m.amount_minor, 0);
     const spent = -list.filter((m) => m.kind === "gasto").reduce((s, m) => s + m.amount_minor, 0);
     const byCat = new Map<string, number>();
     for (const m of list) if (m.kind === "gasto") byCat.set(m.category, (byCat.get(m.category) ?? 0) - m.amount_minor);
     const top = [...byCat.entries()].sort((a, b) => b[1] - a[1]).slice(0, 4);
-    return { currency: c, income, spent, net: income - spent, top, count: list.length };
+    return { currency: c, income, spent, net: income - spent, top, count: list.length + (scheduledOut ? 1 : 0), scheduledOut };
   }).filter((t) => t.count > 0);
 
   return (
@@ -61,6 +64,12 @@ export default async function MovimientosPage({ searchParams }: PageProps<"/movi
                   </dd>
                 </div>
               </dl>
+              {t.scheduledOut > 0 ? (
+                <p className="mt-3 text-[13px] text-muted">
+                  Programado para después de hoy: <MoneyText amountMinor={t.scheduledOut} currency={t.currency} className="font-semibold text-ink-2" />{" "}
+                  (aún no se descuenta de tu saldo).
+                </p>
+              ) : null}
               {t.top.length ? (
                 <ul className="mt-4 space-y-2 border-t border-line pt-4">
                   {t.top.map(([cat, amount]) => (
@@ -89,7 +98,7 @@ export default async function MovimientosPage({ searchParams }: PageProps<"/movi
             )}
           </div>
           {movements.length ? (
-            <MovementList movements={movements} accounts={accounts} groupByDay />
+            <MovementList movements={movements} accounts={accounts} groupByDay today={today} />
           ) : (
             <p className="flex items-center gap-2 text-sm text-muted">
               <Receipt size={16} /> No hay movimientos en este mes.

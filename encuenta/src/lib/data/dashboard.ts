@@ -38,7 +38,13 @@ export async function loadDashboard() {
   const snapshots = orderByPrimary(
     computeSnapshot(
       accounts.map((a) => ({ id: a.id, currency: a.currency, balanceMinor: a.balance_minor })),
-      reservations,
+      [
+        ...reservations,
+        // Gastos con fecha futura: comprometen dinero sin tocar el saldo hasta su día.
+        ...accounts
+          .filter((a) => a.scheduled_out_minor > 0)
+          .map((a) => ({ id: `programado:${a.id}`, currency: a.currency, amountMinor: a.scheduled_out_minor, status: "activa" as const })),
+      ],
     ),
     primary,
   );
@@ -55,8 +61,9 @@ export async function loadDashboard() {
     lateIncome,
   };
 
+  const applied = movements.filter((m) => m.occurred_on <= today);
   const monthly = CURRENCY_CODES.map((c) => {
-    const list = movements.filter((m) => m.currency === c);
+    const list = applied.filter((m) => m.currency === c);
     return {
       currency: c,
       income: list.filter((m) => m.kind === "ingreso").reduce((s, m) => s + m.amount_minor, 0),
@@ -65,7 +72,8 @@ export async function loadDashboard() {
     };
   }).filter((m) => m.count > 0);
 
-  const lastIncome = movements.find((m) => m.kind === "ingreso") ?? null;
+  const lastIncome = applied.find((m) => m.kind === "ingreso") ?? null;
+  const scheduled = movements.filter((m) => m.occurred_on > today);
 
   return {
     profile,
@@ -80,6 +88,7 @@ export async function loadDashboard() {
     alerts,
     monthly,
     lastIncome,
+    scheduled,
     hasPlannedItems: items.length > 0,
     activity: (activityRes.data ?? []) as ActivityLogRow[],
   };

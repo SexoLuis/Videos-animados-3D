@@ -26,17 +26,19 @@ export function MovementList({
   movements,
   accounts,
   groupByDay = false,
+  today,
 }: {
   movements: MovementLike[];
   accounts: { id: string; name: string }[];
   groupByDay?: boolean;
+  today: string;
 }) {
   const names = new Map(accounts.map((a) => [a.id, a.name]));
   if (!groupByDay) {
     return (
       <ul className="divide-y divide-line">
         {movements.map((m) => (
-          <Row key={m.id} m={m} account={names.get(m.account_id)} showDate />
+          <Row key={m.id} m={m} account={names.get(m.account_id)} showDate future={m.occurred_on > today} />
         ))}
       </ul>
     );
@@ -50,7 +52,7 @@ export function MovementList({
           <h3 className="mb-1 text-xs font-semibold uppercase tracking-[0.08em] text-muted">{formatShort(day)}</h3>
           <ul className="divide-y divide-line">
             {list.map((m) => (
-              <Row key={m.id} m={m} account={names.get(m.account_id)} />
+              <Row key={m.id} m={m} account={names.get(m.account_id)} future={m.occurred_on > today} />
             ))}
           </ul>
         </section>
@@ -59,7 +61,7 @@ export function MovementList({
   );
 }
 
-function Row({ m, account, showDate }: { m: MovementLike; account?: string; showDate?: boolean }) {
+function Row({ m, account, showDate, future }: { m: MovementLike; account?: string; showDate?: boolean; future?: boolean }) {
   const [confirm, setConfirm] = useState(false);
   const Icon = m.kind === "ingreso" ? ArrowDownLeft : m.kind === "gasto" ? ArrowUpRight : Scale;
   const title = m.description || categoryLabel(m.category);
@@ -77,7 +79,12 @@ function Row({ m, account, showDate }: { m: MovementLike; account?: string; show
             <Icon size={17} />
           </span>
           <div className="min-w-0">
-            <p className="truncate font-medium">{title}</p>
+            <p className="flex min-w-0 items-center gap-2 font-medium">
+              <span className="truncate">{title}</span>
+              {future ? (
+                <span className="shrink-0 rounded-full bg-surface-2 px-2 py-0.5 text-[11px] font-semibold text-muted">Programado</span>
+              ) : null}
+            </p>
             <p className="truncate text-[13px] text-muted">
               {showDate ? `${formatShort(m.occurred_on)} · ` : ""}
               {m.description ? `${categoryLabel(m.category)} · ` : ""}
@@ -90,7 +97,7 @@ function Row({ m, account, showDate }: { m: MovementLike; account?: string; show
           <MoneyText
             amountMinor={m.amount_minor}
             currency={m.currency}
-            className={"font-semibold " + (m.amount_minor > 0 ? "text-accent-ink" : "text-ink")}
+            className={"font-semibold " + (future ? "text-muted" : m.amount_minor > 0 ? "text-accent-ink" : "text-ink")}
           />
           <button
             type="button"

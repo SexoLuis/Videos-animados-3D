@@ -9,9 +9,9 @@ import { SubmitButton } from "@/components/ui/submit-button";
 import { Button } from "@/components/ui/button";
 import { toDecimalString, type CurrencyCode } from "@/lib/money";
 
-type Props = { id: string; name: string; kindLabel: string; currency: CurrencyCode; balanceMinor: number; reservedMinor?: number };
+type Props = { id: string; name: string; kindLabel: string; currency: CurrencyCode; balanceMinor: number; reservedMinor?: number; scheduledOutMinor?: number };
 
-export function AccountRow({ id, name, kindLabel, currency, balanceMinor, reservedMinor = 0 }: Props) {
+export function AccountRow({ id, name, kindLabel, currency, balanceMinor, reservedMinor = 0, scheduledOutMinor = 0 }: Props) {
   const [editing, setEditing] = useState(false);
   const [confirmArchive, setConfirmArchive] = useState(false);
   const [state, action] = useActionState<FormState, FormData>(async (prev, fd) => {
@@ -35,6 +35,12 @@ export function AccountRow({ id, name, kindLabel, currency, balanceMinor, reserv
                 <>
                   {" · apartado "}
                   <MoneyText amountMinor={reservedMinor} currency={currency} />
+                </>
+              ) : null}
+              {scheduledOutMinor > 0 ? (
+                <>
+                  {" · programado "}
+                  <MoneyText amountMinor={scheduledOutMinor} currency={currency} />
                 </>
               ) : null}
             </p>
@@ -72,7 +78,7 @@ export function AccountRow({ id, name, kindLabel, currency, balanceMinor, reserv
             {state.fields?.balance || state.error ? (
               <p className="mt-1 text-sm text-danger" role="alert">{state.fields?.balance ?? state.error}</p>
             ) : (
-              <p className="mt-1 text-xs text-muted">Escribe lo que hay hoy en la cuenta. La diferencia se guarda como ajuste en tus movimientos.</p>
+              <p className="mt-1 text-xs text-muted">Escribe lo que hay hoy en la cuenta (sin contar gastos programados a futuro). La diferencia se guarda como ajuste.</p>
             )}
           </div>
           <SubmitButton size="md">Guardar</SubmitButton>

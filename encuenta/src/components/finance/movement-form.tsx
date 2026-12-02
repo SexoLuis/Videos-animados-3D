@@ -75,7 +75,12 @@ export function MovementForm({
             ))}
           </Select>
         </Field>
-        <Field label="Fecha" htmlFor="mv-date" error={state.fields?.occurredOn}>
+        <Field
+          label="Fecha"
+          htmlFor="mv-date"
+          error={state.fields?.occurredOn}
+          hint="Si eliges una fecha futura, se aplica a tu saldo ese día."
+        >
           <Input id="mv-date" name="occurredOn" type="date" defaultValue={today} max="2100-12-31" />
         </Field>
         <Field label="Nota (opcional)" htmlFor="mv-desc" className="sm:col-span-2">

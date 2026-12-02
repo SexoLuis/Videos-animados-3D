@@ -52,6 +52,7 @@ export default async function ConfiguracionPage() {
                     currency={a.currency}
                     balanceMinor={a.balance_minor}
                     reservedMinor={a.reserved_minor}
+                    scheduledOutMinor={a.scheduled_out_minor}
                   />
                 ))}
               </ul>

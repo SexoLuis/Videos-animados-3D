@@ -33,7 +33,7 @@ export default async function IngresosPage() {
     (o) => o.overdue || o.dueOn >= today || o.dueOn >= addDays(today, -7),
   );
   const nextDates = Object.fromEntries(items.map((i) => [i.id, nextOccurrence(i, today)]));
-  const received = movements.filter((m) => m.kind === "ingreso");
+  const received = movements.filter((m) => m.kind === "ingreso" && m.occurred_on <= today);
   const totals = CURRENCY_CODES.map((c) => ({
     currency: c,
     total: received.filter((m) => m.currency === c).reduce((s, m) => s + m.amount_minor, 0),
@@ -58,7 +58,7 @@ export default async function IngresosPage() {
             ) : (
               <p className="mb-2 text-sm text-muted">Todavía no registras ingresos este mes.</p>
             )}
-            {received.length ? <MovementList movements={received} accounts={accounts} /> : null}
+            {received.length ? <MovementList movements={received} accounts={accounts} today={today} /> : null}
           </Card>
           <Card>
             <CardHeader title="Próximos ingresos esperados" />

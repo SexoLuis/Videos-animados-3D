@@ -121,5 +121,5 @@ export async function loadMovements(from: ISODate, to: ISODate, limit = 500): Pr
 
 /** Opciones de cuenta para formularios: lo libre = saldo − apartado. */
 export function toAccountOptions(accounts: Account[]) {
-  return accounts.map((a) => ({ id: a.id, name: a.name, currency: a.currency, freeMinor: a.balance_minor - a.reserved_minor }));
+  return accounts.map((a) => ({ id: a.id, name: a.name, currency: a.currency, freeMinor: a.balance_minor - a.reserved_minor - a.scheduled_out_minor }));
 }

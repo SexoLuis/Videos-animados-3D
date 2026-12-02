@@ -2,7 +2,8 @@
 
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
-import { requireUser } from "@/lib/auth/session";
+import { getProfile, requireUser } from "@/lib/auth/session";
+import { formatShort, todayIn } from "@/lib/dates";
 import { fieldErrors } from "@/lib/validation/auth";
 import {
   amountToMinor,
@@ -71,7 +72,19 @@ export async function createMovementAction(_: FormState, fd: FormData): Promise<
   if (error) return { error: dbMessage(error) };
   refresh();
   const label = d.kind === "gasto" ? "Gasto" : "Ingreso";
-  return { ok: true, message: `${label} de ${formatMoney(money(amt.value, cur))} registrado.`, nonce: Date.now() };
+  const amountText = formatMoney(money(amt.value, cur));
+  const profile = await getProfile();
+  if (d.occurredOn > todayIn(profile.timezone)) {
+    return {
+      ok: true,
+      message:
+        d.kind === "gasto"
+          ? `Gasto de ${amountText} programado para el ${formatShort(d.occurredOn)}. Tu saldo no cambia hasta ese día; ya no cuenta como disponible.`
+          : `Ingreso de ${amountText} programado para el ${formatShort(d.occurredOn)}. No cuenta hasta ese día.`,
+      nonce: Date.now(),
+    };
+  }
+  return { ok: true, message: `${label} de ${amountText} registrado.`, nonce: Date.now() };
 }
 
 export async function deleteMovementAction(fd: FormData): Promise<void> {

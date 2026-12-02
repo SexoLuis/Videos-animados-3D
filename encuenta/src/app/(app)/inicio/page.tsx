@@ -76,6 +76,7 @@ export default async function InicioPage({ searchParams }: PageProps<"/inicio">)
               <IncomeCard data={data} />
             </div>
             <MonthlyCard data={data} />
+            <ScheduledCard data={data} />
           </div>
 
           <div className="flex min-w-0 flex-col gap-5">
@@ -166,8 +167,8 @@ function MoneyHero({ snap }: { snap: CurrencySnapshot }) {
       </dl>
       {committed === 0 ? (
         <p className="mt-4 rounded-xl bg-white/[0.06] px-3.5 py-2.5 text-[13px] leading-relaxed text-hero-muted">
-          Aún no tienes dinero apartado. Cuando apartes dinero para un pago, se descuenta de lo disponible sin tocar
-          tu saldo.
+          Aún no tienes dinero comprometido. Lo que apartes para un pago y los gastos con fecha futura se descuentan
+          de lo disponible sin tocar tu saldo.
         </p>
       ) : null}
       {snap.overCommitted ? (
@@ -332,6 +333,33 @@ function IncomeCard({ data }: { data: DashboardData }) {
           cta="Agregar ingreso"
         />
       )}
+    </Card>
+  );
+}
+
+function ScheduledCard({ data }: { data: DashboardData }) {
+  if (!data.scheduled.length) return null;
+  const list = [...data.scheduled].sort((a, b) => (a.occurred_on < b.occurred_on ? -1 : 1)).slice(0, 5);
+  return (
+    <Card>
+      <CardHeader title="Movimientos programados" eyebrow="Aún no tocan tu saldo" />
+      <ul className="space-y-3">
+        {list.map((m) => (
+          <li key={m.id} className="flex items-center justify-between gap-3">
+            <div className="min-w-0">
+              <p className="truncate font-medium">{m.description || categoryLabel(m.category)}</p>
+              <p className="text-[13px] text-muted">
+                Se aplica el {formatShort(m.occurred_on)} · {relativeDay(m.occurred_on, data.today)}
+              </p>
+            </div>
+            <MoneyText amountMinor={m.amount_minor} currency={m.currency} className="font-semibold" />
+          </li>
+        ))}
+      </ul>
+      <p className="mt-4 text-[13px] leading-relaxed text-muted">
+        Los gastos programados ya se restan de lo disponible para que no gastes ese dinero; los ingresos programados no
+        cuentan hasta que llegue su día.
+      </p>
     </Card>
   );
 }

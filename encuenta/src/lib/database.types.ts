@@ -111,6 +111,10 @@ export type AccountBalanceRow = {
   balance_minor: number;
   reserved_minor: number;
   created_at: string;
+  /** Gastos con fecha futura: aún no tocan el saldo, pero comprometen dinero. */
+  scheduled_out_minor: number;
+  /** Ingresos con fecha futura: no cuentan hasta su día. */
+  scheduled_in_minor: number;
 };
 
 type Owned<Row> = Omit<Row, "id" | "user_id" | "created_at" | "updated_at"> & { id?: string; user_id?: string };
