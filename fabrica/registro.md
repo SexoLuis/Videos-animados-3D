@@ -31,3 +31,5 @@
 | 2026-12-01 | 2026-12-01-palitos-oscuridad | (PRUEBA estilo palitos) ¿Por qué ves mejor en la oscuridad tras unos minutos? | «Al apagar la luz quedas ciego, pero en minutos vuelves a ver.» | stickman cabeza blanca |
 | 2026-12-01 | 2026-12-01-entrecerrar-ojos-lentes | ¿Por qué entrecerrar los ojos te hace ver mejor? (pedido, estilo «chico lentes», 35 s) | «Entrecerrar los ojos sí te hace ver mejor, y no es tu imaginación.» | el chico de lentes (con la Profe Inés) |
 | 2026-12-01 | 2026-12-01-entrecerrar-ojos | (versión alternativa barbudo cartoon, mismo audio) | ídem | Leo (nuevo, chico de lentes del reparto barbudo) |
+| 2026-12-02 | 2026-12-02-frio-testiculos | ¿Por qué con frío suben los testículos? | «Con el frío, tus testículos suben solos, y es a propósito.» | el barbudo (con la Dra. Lupe; «los gemelos» con gorro) |
+| 2026-12-02 | 2026-12-02-frio-orinar | ¿Por qué el frío te da ganas de orinar? | «El frío obliga a tus riñones a fabricar más orina.» | Don Chema (con Doña Rosa, posada) |

@@ -5,7 +5,7 @@
  */
 import React from 'react';
 import { useCurrentFrame } from 'remotion';
-import { INK, SW, mix, Zzz } from './base';
+import { INK, SW, mix, Zzz, rnd } from './base';
 import { Ojitos, Boquita } from './Cuerpo';
 import { Recamara } from './Escenarios';
 
@@ -186,3 +186,17 @@ export const CamaPareja: React.FC<{ hora?: number; tono?: number; cobija?: strin
 
 /** Zzz reexportado para comodidad */
 export { Zzz };
+
+/** Nieve cayendo (copos blancos desde y0) */
+export const Nieve: React.FC<{ n?: number; o?: number; y0?: number }> = ({ n = 40, o = 1, y0 = 440 }) => {
+  const f = useCurrentFrame();
+  return (
+    <g opacity={o}>
+      {Array.from({ length: n }).map((_, i) => {
+        const y = y0 + ((f * (1.5 + rnd(i) * 2) + rnd(i + 3) * 1600) % (1920 - y0));
+        const x = rnd(i + 1) * 1080 + Math.sin(f / 25 + i) * 30;
+        return <circle key={i} cx={x} cy={y} r={5 + rnd(i + 2) * 8} fill="#fff" opacity={0.55 + rnd(i + 5) * 0.4} />;
+      })}
+    </g>
+  );
+};

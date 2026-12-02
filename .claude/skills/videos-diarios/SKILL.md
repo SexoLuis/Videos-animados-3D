@@ -14,7 +14,8 @@ La biblioteca está en `fabrica/video/src/lib/`: `base.tsx` (cámara, fondos, su
 `Barbudo.tsx` (el barbudo y sus expresiones), `Reparto.tsx` (el resto del reparto), `Cuerpo.tsx` (cerebro operador,
 estómago, corazón, pulmones, intestino, mensajeros, rayos, ojitos), `Escenarios.tsx` (comedor, recámara, sala de
 control, ventana, reloj, platos) y `Utileria.tsx` (Bacteria, Gas, Hormona con accesorios —gorro, corona, capa, casco,
-lentes, moño—, Corazon/Corazones, Cifra para números grandes, BurbujaSueno, Cobija y CamaPareja).
+lentes, moño—, Corazon/Corazones, Cifra para números grandes, BurbujaSueno, Cobija, CamaPareja y Nieve) y `Nadador.tsx`
+(espermatozoide caricatura con gorro de natación/googles y hélice de ADN).
 Para temas íntimos, mira como ejemplos los videos `2026-11-30-sueno-intimidad`, `-tienda-campana`, `-deseo-calendario`,
 `-dolor-cabeza` y `-beso-bacterias`: todo se cuenta con metáforas (hormonas con accesorios, plomería, montaña rusa,
 fuegos artificiales, lámpara que se apaga) y nunca con nada explícito.
