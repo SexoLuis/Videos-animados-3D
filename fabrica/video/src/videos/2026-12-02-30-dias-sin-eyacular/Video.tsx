@@ -229,7 +229,7 @@ const P2: React.FC = () => { // Pero el mito más famoso viene de un estudio ret
   const f = useCurrentFrame();
   const golpe = 75;
   const baja = ip(f, [golpe - 12, golpe], [-500, 0], (t) => t * t);
-  const [sx, sy] = shake(f - golpe, f > golpe && f < golpe + 12 ? 14 : 0);
+  const [sx, sy] = shake(f - golpe, f > golpe && f < golpe + 12 ? 5 * (1 - (f - golpe) / 12) : 0);
   return (
     <Stage fondo="grisMorado" bokeh={false}>
       <Cam cx={540 + sx} cy={1040 + sy} s={ip(f, [0, 70, 106], [1.0, 1.1, 1.2])}>
@@ -380,7 +380,7 @@ const P7: React.FC = () => { // ¿Y el súper pico de testosterona al séptimo d
   const golpe = 124;
   const d = Math.min(30, Math.round(p * 30));
   const hx = 140 + Math.min(d, 30) * 26, hy = 1320 - (d <= 7 ? d / 7 : Math.max(0, 1 - (d - 7) / 5)) * 520;
-  const [sx, sy] = shake(f - golpe, f > golpe && f < golpe + 12 ? 14 : 0);
+  const [sx, sy] = shake(f - golpe, f > golpe && f < golpe + 12 ? 5 * (1 - (f - golpe) / 12) : 0);
   return (
     <Stage fondo="noche" bokeh={false}>
       <Cam cx={540 + sx} cy={1040 + sy} s={ip(f, [0, 185], [1.0, 1.1])}>
