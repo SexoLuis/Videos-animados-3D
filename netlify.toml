@@ -6,3 +6,7 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# Motor de Next.js en Netlify (rutas dinámicas, Server Actions, proxy).
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
