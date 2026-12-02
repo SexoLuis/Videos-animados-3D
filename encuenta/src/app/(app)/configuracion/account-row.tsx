@@ -9,9 +9,9 @@ import { SubmitButton } from "@/components/ui/submit-button";
 import { Button } from "@/components/ui/button";
 import { toDecimalString, type CurrencyCode } from "@/lib/money";
 
-type Props = { id: string; name: string; kindLabel: string; currency: CurrencyCode; balanceMinor: number; reservedMinor?: number; scheduledOutMinor?: number };
+type Props = { id: string; name: string; kindLabel: string; currency: CurrencyCode; balanceMinor: number; reservedMinor?: number; scheduledOutMinor?: number; goalsMinor?: number };
 
-export function AccountRow({ id, name, kindLabel, currency, balanceMinor, reservedMinor = 0, scheduledOutMinor = 0 }: Props) {
+export function AccountRow({ id, name, kindLabel, currency, balanceMinor, reservedMinor = 0, scheduledOutMinor = 0, goalsMinor = 0 }: Props) {
   const [editing, setEditing] = useState(false);
   const [confirmArchive, setConfirmArchive] = useState(false);
   const [state, action] = useActionState<FormState, FormData>(async (prev, fd) => {
@@ -41,6 +41,12 @@ export function AccountRow({ id, name, kindLabel, currency, balanceMinor, reserv
                 <>
                   {" · programado "}
                   <MoneyText amountMinor={scheduledOutMinor} currency={currency} />
+                </>
+              ) : null}
+              {goalsMinor > 0 ? (
+                <>
+                  {" · ahorros "}
+                  <MoneyText amountMinor={goalsMinor} currency={currency} />
                 </>
               ) : null}
             </p>

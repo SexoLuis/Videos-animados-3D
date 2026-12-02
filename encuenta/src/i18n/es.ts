@@ -12,6 +12,7 @@ export const es = {
     planificar: "Planificar cheque",
     deudas: "Deudas",
     ahorros: "Ahorros",
+    reportes: "Reportes",
     transferencias: "Transferencias",
     calendario: "Calendario",
     simulador: "Simulador",

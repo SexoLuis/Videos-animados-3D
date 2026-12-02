@@ -7,7 +7,9 @@ import { ProfileForm } from "./profile-form";
 import { AccountRow } from "./account-row";
 import { getProfile, requireUser } from "@/lib/auth/session";
 import { isCurrencyCode } from "@/lib/money";
-import { loadAccounts } from "@/lib/data/finance";
+import { getUserContext, loadAccounts } from "@/lib/data/finance";
+import { hasBanxicoToken, loadAutoRate, loadManualRate } from "@/lib/data/fx";
+import { FxCard } from "@/components/phase4/fx-card";
 import { ACCOUNT_KINDS } from "@/lib/validation/settings";
 import { signOutAction } from "../../(auth)/actions";
 import { Button } from "@/components/ui/button";
@@ -17,7 +19,8 @@ export const metadata: Metadata = { title: "Configuración" };
 export default async function ConfiguracionPage() {
   const { user } = await requireUser();
   const profile = await getProfile();
-  const accounts = await loadAccounts();
+  const [accounts, autoRate, manualRate] = await Promise.all([loadAccounts(), loadAutoRate(), loadManualRate()]);
+  const { today } = await getUserContext();
   const primary = isCurrencyCode(profile.primary_currency) ? profile.primary_currency : "USD";
 
   return (
@@ -29,6 +32,13 @@ export default async function ConfiguracionPage() {
             <CardHeader title="Perfil" />
             <ProfileForm profile={profile} email={user.email ?? ""} />
           </Card>
+          <FxCard
+            autoRate={autoRate}
+            manualRate={manualRate}
+            source={profile.fx_source === "manual" ? "manual" : "auto"}
+            hasToken={hasBanxicoToken()}
+            today={today}
+          />
           <Card>
             <CardHeader title="Avisos" />
             <p className="flex items-start gap-3 text-[14.5px] leading-relaxed text-muted">
@@ -53,6 +63,7 @@ export default async function ConfiguracionPage() {
                     balanceMinor={a.balance_minor}
                     reservedMinor={a.reserved_minor}
                     scheduledOutMinor={a.scheduled_out_minor}
+                    goalsMinor={a.goals_minor}
                   />
                 ))}
               </ul>

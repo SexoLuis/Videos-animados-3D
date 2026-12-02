@@ -14,6 +14,7 @@ import { AccountForm } from "@/components/finance/account-form";
 import { ActivityList } from "@/components/finance/activity-list";
 import type { CurrencySnapshot } from "@/lib/finance/snapshot";
 import { ACCOUNT_KINDS } from "@/lib/validation/settings";
+import { FX_SOURCE_LABEL, formatRate } from "@/lib/finance/fx";
 
 export const metadata: Metadata = { title: "Inicio" };
 
@@ -62,13 +63,7 @@ export default async function InicioPage({ searchParams }: PageProps<"/inicio">)
                 ))}
               </div>
             ) : null}
-            {snapshots.length > 1 ? (
-              <p className="flex items-start gap-2 px-1 text-[13px] leading-relaxed text-muted">
-                <Info size={15} className="mt-0.5 shrink-0" />
-                Mostramos USD y MXN por separado. No sumamos monedas distintas sin un tipo de cambio identificado
-                (con fuente y fecha).
-              </p>
-            ) : null}
+            {snapshots.length > 1 ? <CombinedTotal data={data} /> : null}
 
             <Alerts data={data} />
             <div className="grid gap-5 md:grid-cols-2">
@@ -138,7 +133,7 @@ function MoneyHero({ snap }: { snap: CurrencySnapshot }) {
       <p className="mt-2 font-display text-[44px] font-extrabold leading-none tracking-[-0.035em] text-lime sm:text-[54px]">
         <MoneyText amountMinor={snap.available.amountMinor} currency={snap.currency} codeClassName="text-hero-ink" />
       </p>
-      <p className="mt-2 text-sm text-hero-muted">Lo que puedes gastar sin afectar tus pagos apartados.</p>
+      <p className="mt-2 text-sm text-hero-muted">Lo que puedes gastar sin afectar tus pagos apartados ni tus ahorros.</p>
 
       <div className="mt-6" aria-hidden>
         <div className="flex h-3 overflow-hidden rounded-full bg-white/10">
@@ -177,6 +172,32 @@ function MoneyHero({ snap }: { snap: CurrencySnapshot }) {
         </p>
       ) : null}
     </section>
+  );
+}
+
+function CombinedTotal({ data }: { data: DashboardData }) {
+  const c = data.combined;
+  if (!c)
+    return (
+      <p className="flex items-start gap-2 px-1 text-[13px] leading-relaxed text-muted">
+        <Info size={15} className="mt-0.5 shrink-0" />
+        Mostramos USD y MXN por separado. La suma está pendiente: no hay un tipo de cambio con fuente y fecha. Puedes
+        escribir uno en <Link href="/configuracion#tipo-de-cambio" className="font-semibold text-accent-ink hover:underline">Configuración</Link>.
+      </p>
+    );
+  return (
+    <Card className="rise" aria-label="Todo junto">
+      <p className="text-sm font-medium text-muted">Todo junto, en {c.currency} (aprox.)</p>
+      <p className="mt-1 font-display text-[26px] font-extrabold tracking-[-0.03em]" data-testid="combined-total">
+        ≈ <MoneyText amountMinor={c.availableMinor} currency={c.currency} /> <span className="text-sm font-medium text-muted">disponible</span>
+      </p>
+      <p className="mt-1 text-[13px] text-muted">
+        Total ≈ <MoneyText amountMinor={c.totalMinor} currency={c.currency} className="font-medium text-ink-2" />
+      </p>
+      <p className="mt-2 text-xs leading-relaxed text-muted">
+        1 USD = {formatRate(c.rate.ratePpm)} MXN · {FX_SOURCE_LABEL[c.rate.source]} · {formatShort(c.rate.date)}
+      </p>
+    </Card>
   );
 }
 

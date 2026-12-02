@@ -31,6 +31,16 @@ function describe(it: ActivityLogRow): { text: string; amount: number | null } {
       if (status === "liberada") return { text: `Liberaste lo apartado para “${name}”`, amount: null };
       return { text: `Apartaste dinero para “${name}”`, amount };
     }
+    case "deuda":
+      if (it.action === "actualizar") return { text: `Actualizaste la deuda “${name}”`, amount: null };
+      return { text: `${ACTION_LABEL[it.action]} la deuda “${name}”`, amount: it.action === "crear" ? amount : null };
+    case "meta":
+      return { text: `${ACTION_LABEL[it.action]} la meta “${name}”`, amount: it.action === "eliminar" ? null : amount };
+    case "aporte":
+      if (it.action === "eliminar") return { text: `Se quitó un movimiento de la meta “${name}”`, amount: null };
+      return amount !== null && amount < 0
+        ? { text: `Sacaste dinero de la meta “${name}”`, amount: -amount }
+        : { text: `Apartaste para la meta “${name}”`, amount };
     default: {
       if (s.archived) return { text: `Archivaste la cuenta “${name}”`, amount: null };
       if (it.action === "actualizar" && typeof s.previous_balance_minor === "number")

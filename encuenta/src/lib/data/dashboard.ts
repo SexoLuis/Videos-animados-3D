@@ -5,6 +5,8 @@ import { buildOccurrences } from "@/lib/finance/occurrences";
 import { addDays, monthKey, monthRange } from "@/lib/dates";
 import { CURRENCY_CODES } from "@/lib/money";
 import type { ActivityLogRow } from "@/lib/database.types";
+import { convert } from "@/lib/finance/fx";
+import { loadRate } from "./fx";
 import {
   getUserContext,
   loadAccounts,
@@ -25,13 +27,14 @@ export async function loadDashboard() {
   const to = addDays(today, windowDays);
   const month = monthRange(monthKey(today));
 
-  const [accounts, reservations, items, ctx, movements, activityRes] = await Promise.all([
+  const [accounts, reservations, items, ctx, movements, activityRes, rate] = await Promise.all([
     loadAccounts(),
     loadActiveReservations(),
     loadPlannedItems(),
     loadOccurrenceContext(from, to),
     loadMovements(month.from, month.to),
     supabase.from("activity_log").select("*").order("created_at", { ascending: false }).limit(8),
+    loadRate(),
   ]);
 
   // Disponible = saldo actual − dinero apartado (cada reserva cuenta una sola vez).
@@ -44,10 +47,25 @@ export async function loadDashboard() {
         ...accounts
           .filter((a) => a.scheduled_out_minor > 0)
           .map((a) => ({ id: `programado:${a.id}`, currency: a.currency, amountMinor: a.scheduled_out_minor, status: "activa" as const })),
+        // Dinero guardado en metas de ahorro: sigue en la cuenta pero no está libre.
+        ...accounts
+          .filter((a) => a.goals_minor > 0)
+          .map((a) => ({ id: `meta:${a.id}`, currency: a.currency, amountMinor: a.goals_minor, status: "activa" as const })),
       ],
     ),
     primary,
   );
+
+  // Suma de USD + MXN en la moneda principal, solo con un tipo de cambio identificado (fuente y fecha).
+  const combined =
+    snapshots.length > 1 && rate
+      ? {
+          currency: primary,
+          totalMinor: snapshots.reduce((s, x) => s + convert(x.total.amountMinor, x.currency, primary, rate), 0),
+          availableMinor: snapshots.reduce((s, x) => s + convert(x.available.amountMinor, x.currency, primary, rate), 0),
+          rate,
+        }
+      : null;
 
   const occurrences = buildOccurrences(items, from, to, ctx);
   const open = occurrences.filter((o) => !o.settlement && o.state !== "omitido");
@@ -83,6 +101,7 @@ export async function loadDashboard() {
     accounts,
     accountOptions: toAccountOptions(accounts),
     snapshots,
+    combined,
     upcomingPayments,
     expectedIncome,
     alerts,

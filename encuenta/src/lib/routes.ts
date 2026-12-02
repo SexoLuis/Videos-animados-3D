@@ -6,6 +6,7 @@ export const PROTECTED_PREFIXES = [
   "/planificar",
   "/deudas",
   "/ahorros",
+  "/reportes",
   "/transferencias",
   "/calendario",
   "/simulador",

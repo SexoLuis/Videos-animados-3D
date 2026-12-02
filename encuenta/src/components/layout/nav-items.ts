@@ -1,5 +1,6 @@
 import {
   ArrowLeftRight,
+  BarChart3,
   CalendarDays,
   CreditCard,
   House,
@@ -24,6 +25,7 @@ export const NAV_ITEMS: NavItem[] = [
   { href: "/planificar", label: t.nav.planificar, icon: Split, phase: 3 },
   { href: "/deudas", label: t.nav.deudas, icon: CreditCard, phase: 4 },
   { href: "/ahorros", label: t.nav.ahorros, icon: PiggyBank, phase: 4 },
+  { href: "/reportes", label: t.nav.reportes, icon: BarChart3, phase: 4 },
   { href: "/transferencias", label: t.nav.transferencias, icon: ArrowLeftRight, phase: 5 },
   { href: "/calendario", label: t.nav.calendario, icon: CalendarDays, phase: 2 },
   { href: "/simulador", label: t.nav.simulador, icon: SlidersHorizontal, phase: 3 },

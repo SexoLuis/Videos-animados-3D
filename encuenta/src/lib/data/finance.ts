@@ -3,7 +3,7 @@ import { cache } from "react";
 import { getProfile, requireUser } from "@/lib/auth/session";
 import { todayIn, type ISODate } from "@/lib/dates";
 import { isCurrencyCode, type CurrencyCode } from "@/lib/money";
-import type { AccountBalanceRow, PlannedItemRow, TransactionRow } from "@/lib/database.types";
+import type { AccountBalanceRow, DebtBalanceRow, GoalProgressRow, PlannedItemRow, TransactionRow } from "@/lib/database.types";
 import type { ActiveReservation, PlannedItem, Settlement, Skip, OccurrenceContext } from "@/lib/finance/occurrences";
 
 export type Account = Omit<AccountBalanceRow, "currency"> & { currency: CurrencyCode };
@@ -121,5 +121,22 @@ export async function loadMovements(from: ISODate, to: ISODate, limit = 500): Pr
 
 /** Opciones de cuenta para formularios: lo libre = saldo − apartado. */
 export function toAccountOptions(accounts: Account[]) {
-  return accounts.map((a) => ({ id: a.id, name: a.name, currency: a.currency, freeMinor: a.balance_minor - a.reserved_minor - a.scheduled_out_minor }));
+  return accounts.map((a) => ({ id: a.id, name: a.name, currency: a.currency, freeMinor: a.balance_minor - a.reserved_minor - a.scheduled_out_minor - a.goals_minor }));
 }
+
+export type Debt = Omit<DebtBalanceRow, "currency"> & { currency: CurrencyCode };
+export type Goal = Omit<GoalProgressRow, "currency"> & { currency: CurrencyCode };
+
+export const loadDebts = cache(async (): Promise<Debt[]> => {
+  const { supabase } = await requireUser();
+  const { data, error } = await supabase.from("debt_balances").select("*").order("created_at", { ascending: true });
+  if (error) throw new Error("No se pudieron cargar tus deudas.");
+  return (data ?? []).filter((d): d is Debt => isCurrencyCode(d.currency));
+});
+
+export const loadGoals = cache(async (): Promise<Goal[]> => {
+  const { supabase } = await requireUser();
+  const { data, error } = await supabase.from("goal_progress").select("*").order("created_at", { ascending: true });
+  if (error) throw new Error("No se pudieron cargar tus metas.");
+  return (data ?? []).filter((g): g is Goal => isCurrencyCode(g.currency));
+});
