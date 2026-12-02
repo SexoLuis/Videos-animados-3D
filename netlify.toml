@@ -1,0 +1,8 @@
+# Configuración de Netlify para EnCuenta (la app vive en la carpeta encuenta/).
+[build]
+  base = "encuenta"
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
