@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   EnCuenta · Sistema visual
+   Concepto: "cada peso en su lugar". Grafito = estructura y compromisos,
+   lima = dinero libre / disponible. Neutros con un ligero tinte verde.
+   ========================================================================== */
+
+:root {
+  /* Marca (fijos en ambos temas) */
+  --graphite: #171a1d;
+  --carbon: #30383a;
+  --lime: #b7f34a;
+  --lime-soft: #e8f0dc;
+
+  /* Tema claro */
+  --bg: #f3f5ef;
+  --surface: #ffffff;
+  --surface-2: #eef1e8;
+  --ink: #171a1d;
+  --ink-2: #3c4446;
+  --muted: #687270;
+  --line: #dfe4d8;
+  --accent-ink: #3d6a00;      /* lima legible sobre claro */
+  --accent-fill: #b7f34a;     /* relleno lima */
+  --on-accent: #171a1d;
+  --committed: #30383a;       /* barra de comprometido */
+  --hero-bg: #171a1d;
+  --nav-active: #171a1d;
+  --hero-ink: #f4f7ef;
+  --hero-muted: #a4ada8;
+  --success: #2f7d32;
+  --warning: #a15c00;
+  --warning-bg: #fff4de;
+  --danger: #c0392b;
+  --danger-bg: #fdecea;
+  --focus: #5a9a00;
+  --shadow: 0 1px 2px rgb(23 26 29 / 0.04), 0 8px 24px -12px rgb(23 26 29 / 0.12);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1113;
+    --surface: #171a1d;
+    --surface-2: #1f2427;
+    --ink: #eef2ea;
+    --ink-2: #c9d0c8;
+    --muted: #8e9893;
+    --line: #2a3134;
+    --accent-ink: #b7f34a;
+    --accent-fill: #b7f34a;
+    --on-accent: #171a1d;
+    --committed: #56625f;
+    --hero-bg: #1c2124;
+    --nav-active: #262c2f;
+    --hero-ink: #f4f7ef;
+    --hero-muted: #9aa49f;
+    --success: #7fd483;
+    --warning: #f5b84a;
+    --warning-bg: #2d2412;
+    --danger: #ff8a7a;
+    --danger-bg: #2e1a18;
+    --focus: #b7f34a;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 32px -16px rgb(0 0 0 / 0.6);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0f1113;
+  --surface: #171a1d;
+  --surface-2: #1f2427;
+  --ink: #eef2ea;
+  --ink-2: #c9d0c8;
+  --muted: #8e9893;
+  --line: #2a3134;
+  --accent-ink: #b7f34a;
+  --accent-fill: #b7f34a;
+  --on-accent: #171a1d;
+  --committed: #56625f;
+  --hero-bg: #1c2124;
+  --nav-active: #262c2f;
+  --hero-ink: #f4f7ef;
+  --hero-muted: #9aa49f;
+  --success: #7fd483;
+  --warning: #f5b84a;
+  --warning-bg: #2d2412;
+  --danger: #ff8a7a;
+  --danger-bg: #2e1a18;
+  --focus: #b7f34a;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 12px 32px -16px rgb(0 0 0 / 0.6);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent: var(--accent-fill);
+  --color-on-accent: var(--on-accent);
+  --color-committed: var(--committed);
+  --color-hero: var(--hero-bg);
+  --color-nav-active: var(--nav-active);
+  --color-hero-ink: var(--hero-ink);
+  --color-hero-muted: var(--hero-muted);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-warning-bg: var(--warning-bg);
+  --color-danger: var(--danger);
+  --color-danger-bg: var(--danger-bg);
+  --color-graphite: var(--graphite);
+  --color-carbon: var(--carbon);
+  --color-lime: var(--lime);
+  --color-lime-soft: var(--lime-soft);
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Montserrat Variable", "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --shadow-card: var(--shadow);
+  --radius-card: 1.25rem;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv11", "ss01";
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, h3 { text-wrap: balance; }
+
+.num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum", "cv11"; }
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 0.5rem;
+}
+
+/* Inputs: 16px mínimo para que Safari de iPhone no haga zoom al enfocar. */
+input, select, textarea { font-size: 16px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise 420ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .bar-grow { animation: bar-grow 700ms cubic-bezier(0.2, 0.8, 0.2, 1) both; transform-origin: left; }
+}
+@keyframes rise { from { opacity: 0.001; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes bar-grow { from { transform: scaleX(0.02); } to { transform: scaleX(1); } }
+
+.pb-safe { padding-bottom: env(safe-area-inset-bottom, 0px); }
+.pt-safe { padding-top: env(safe-area-inset-top, 0px); }
