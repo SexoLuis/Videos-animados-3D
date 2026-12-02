@@ -36,3 +36,4 @@
 | 2026-12-02 | 2026-12-02-flora-25-tipos | Hay 25 tipos de flora íntima (pedido: 3 extra) | «No existe una sola flora íntima normal: hay veinticinco tipos.» | Sofi (con la Dra. Lupe) |
 | 2026-12-02 | 2026-12-02-espalda-abdomen | Los abdominales grandes no protegen tu espalda (pedido: 3 extra) | «Tener abdominales grandes no te protege del dolor de espalda.» | El Godín (con Vale y la Dra. Lupe) |
 | 2026-12-02 | 2026-12-02-caminar-revela | Tu forma de caminar delata tu salud (pedido: 3 extra) | «Tu forma de caminar delata cómo está tu cuerpo entero.» | Doña Rosa (con la Dra. Lupe, un robot de IA y Don Chema) |
+| 2026-12-02 | 2026-12-02-30-dias-sin-eyacular | ¿Qué pasa si no eyaculas en 30 días? (pedido) | «Si no eyaculas en treinta días, tu cuerpo recicla.» | Leo (con la Dra. Lupe) |

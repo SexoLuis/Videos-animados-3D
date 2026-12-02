@@ -1,0 +1,590 @@
+{
+ "duracion": 44.826122,
+ "palabras": [
+  {
+   "w": "Si",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "w": "no",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "w": "eyaculas",
+   "start": 0.4,
+   "end": 0.88
+  },
+  {
+   "w": "en",
+   "start": 0.96,
+   "end": 1.12
+  },
+  {
+   "w": "treinta",
+   "start": 1.12,
+   "end": 1.44
+  },
+  {
+   "w": "días,",
+   "start": 1.52,
+   "end": 2.08
+  },
+  {
+   "w": "tu",
+   "start": 2.16,
+   "end": 2.24
+  },
+  {
+   "w": "cuerpo",
+   "start": 2.32,
+   "end": 2.72
+  },
+  {
+   "w": "recicla.",
+   "start": 2.88,
+   "end": 3.84
+  },
+  {
+   "w": "Pero",
+   "start": 3.893,
+   "end": 4
+  },
+  {
+   "w": "el",
+   "start": 4.04,
+   "end": 4.08
+  },
+  {
+   "w": "mito",
+   "start": 4.16,
+   "end": 4.48
+  },
+  {
+   "w": "más",
+   "start": 4.52,
+   "end": 4.72
+  },
+  {
+   "w": "famoso",
+   "start": 4.8,
+   "end": 5.28
+  },
+  {
+   "w": "viene",
+   "start": 5.36,
+   "end": 5.6
+  },
+  {
+   "w": "de",
+   "start": 5.64,
+   "end": 5.68
+  },
+  {
+   "w": "un",
+   "start": 5.76,
+   "end": 5.84
+  },
+  {
+   "w": "estudio",
+   "start": 5.96,
+   "end": 6.32
+  },
+  {
+   "w": "retractado.",
+   "start": 6.4,
+   "end": 7.24
+  },
+  {
+   "w": "Tus",
+   "start": 7.44,
+   "end": 7.6
+  },
+  {
+   "w": "testículos",
+   "start": 7.72,
+   "end": 8.16
+  },
+  {
+   "w": "fabrican",
+   "start": 8.32,
+   "end": 8.64
+  },
+  {
+   "w": "millones",
+   "start": 8.72,
+   "end": 9.2
+  },
+  {
+   "w": "de",
+   "start": 9.28,
+   "end": 9.333
+  },
+  {
+   "w": "espermatozoides",
+   "start": 9.387,
+   "end": 10.24
+  },
+  {
+   "w": "cada",
+   "start": 10.32,
+   "end": 10.56
+  },
+  {
+   "w": "día,",
+   "start": 10.64,
+   "end": 11.12
+  },
+  {
+   "w": "haya",
+   "start": 11.2,
+   "end": 11.36
+  },
+  {
+   "w": "salida",
+   "start": 11.48,
+   "end": 11.84
+  },
+  {
+   "w": "o",
+   "start": 11.92,
+   "end": 12
+  },
+  {
+   "w": "no.",
+   "start": 12.08,
+   "end": 12.44
+  },
+  {
+   "w": "Los",
+   "start": 12.64,
+   "end": 12.8
+  },
+  {
+   "w": "que",
+   "start": 12.84,
+   "end": 12.88
+  },
+  {
+   "w": "no",
+   "start": 12.96,
+   "end": 13.04
+  },
+  {
+   "w": "salen",
+   "start": 13.12,
+   "end": 13.44
+  },
+  {
+   "w": "mueren,",
+   "start": 13.68,
+   "end": 14.24
+  },
+  {
+   "w": "y",
+   "start": 14.28,
+   "end": 14.32
+  },
+  {
+   "w": "tu",
+   "start": 14.4,
+   "end": 14.48
+  },
+  {
+   "w": "cuerpo",
+   "start": 14.52,
+   "end": 14.8
+  },
+  {
+   "w": "los",
+   "start": 14.88,
+   "end": 14.96
+  },
+  {
+   "w": "desarma",
+   "start": 15.04,
+   "end": 15.6
+  },
+  {
+   "w": "y",
+   "start": 15.64,
+   "end": 15.68
+  },
+  {
+   "w": "reabsorbe.",
+   "start": 15.76,
+   "end": 16.72
+  },
+  {
+   "w": "A",
+   "start": 16.76,
+   "end": 16.8
+  },
+  {
+   "w": "veces",
+   "start": 16.88,
+   "end": 17.2
+  },
+  {
+   "w": "el",
+   "start": 17.28,
+   "end": 17.36
+  },
+  {
+   "w": "cuerpo",
+   "start": 17.413,
+   "end": 17.68
+  },
+  {
+   "w": "hace",
+   "start": 17.733,
+   "end": 17.84
+  },
+  {
+   "w": "limpieza",
+   "start": 17.92,
+   "end": 18.32
+  },
+  {
+   "w": "solo,",
+   "start": 18.4,
+   "end": 18.88
+  },
+  {
+   "w": "de",
+   "start": 18.92,
+   "end": 18.96
+  },
+  {
+   "w": "noche:",
+   "start": 19.04,
+   "end": 19.68
+  },
+  {
+   "w": "se",
+   "start": 19.72,
+   "end": 19.76
+  },
+  {
+   "w": "llama",
+   "start": 19.84,
+   "end": 20.08
+  },
+  {
+   "w": "emisión",
+   "start": 20.24,
+   "end": 20.8
+  },
+  {
+   "w": "nocturna.",
+   "start": 20.88,
+   "end": 21.76
+  },
+  {
+   "w": "Tras",
+   "start": 21.84,
+   "end": 22
+  },
+  {
+   "w": "muchos",
+   "start": 22.08,
+   "end": 22.4
+  },
+  {
+   "w": "días,",
+   "start": 22.533,
+   "end": 22.88
+  },
+  {
+   "w": "hay",
+   "start": 23,
+   "end": 23.12
+  },
+  {
+   "w": "más",
+   "start": 23.16,
+   "end": 23.36
+  },
+  {
+   "w": "espermatozoides,",
+   "start": 23.44,
+   "end": 24.56
+  },
+  {
+   "w": "pero",
+   "start": 24.6,
+   "end": 24.72
+  },
+  {
+   "w": "varios",
+   "start": 24.8,
+   "end": 25.12
+  },
+  {
+   "w": "estudios",
+   "start": 25.24,
+   "end": 25.68
+  },
+  {
+   "w": "ven",
+   "start": 25.8,
+   "end": 25.92
+  },
+  {
+   "w": "más",
+   "start": 26,
+   "end": 26.16
+  },
+  {
+   "w": "daño",
+   "start": 26.24,
+   "end": 26.56
+  },
+  {
+   "w": "en",
+   "start": 26.6,
+   "end": 26.64
+  },
+  {
+   "w": "su",
+   "start": 26.72,
+   "end": 26.8
+  },
+  {
+   "w": "ADN.",
+   "start": 26.88,
+   "end": 27.56
+  },
+  {
+   "w": "¿Y",
+   "start": 27.76,
+   "end": 27.84
+  },
+  {
+   "w": "el",
+   "start": 27.92,
+   "end": 28.04
+  },
+  {
+   "w": "súper",
+   "start": 28.16,
+   "end": 28.48
+  },
+  {
+   "w": "pico",
+   "start": 28.56,
+   "end": 28.8
+  },
+  {
+   "w": "de",
+   "start": 28.84,
+   "end": 28.88
+  },
+  {
+   "w": "testosterona",
+   "start": 28.96,
+   "end": 29.6
+  },
+  {
+   "w": "al",
+   "start": 29.64,
+   "end": 29.68
+  },
+  {
+   "w": "séptimo",
+   "start": 29.76,
+   "end": 30.08
+  },
+  {
+   "w": "día?",
+   "start": 30.16,
+   "end": 30.64
+  },
+  {
+   "w": "Ese",
+   "start": 30.88,
+   "end": 31.12
+  },
+  {
+   "w": "estudio",
+   "start": 31.24,
+   "end": 31.6
+  },
+  {
+   "w": "fue",
+   "start": 31.64,
+   "end": 31.76
+  },
+  {
+   "w": "retractado",
+   "start": 31.84,
+   "end": 32.32
+  },
+  {
+   "w": "en",
+   "start": 32.4,
+   "end": 32.48
+  },
+  {
+   "w": "2021.",
+   "start": 32.56,
+   "end": 33.84
+  },
+  {
+   "w": "Un",
+   "start": 33.92,
+   "end": 34
+  },
+  {
+   "w": "estudio",
+   "start": 34.08,
+   "end": 34.4
+  },
+  {
+   "w": "de",
+   "start": 34.44,
+   "end": 34.48
+  },
+  {
+   "w": "Harvard",
+   "start": 34.56,
+   "end": 34.96
+  },
+  {
+   "w": "asoció",
+   "start": 35.04,
+   "end": 35.44
+  },
+  {
+   "w": "eyacular",
+   "start": 35.52,
+   "end": 36
+  },
+  {
+   "w": "más",
+   "start": 36.08,
+   "end": 36.24
+  },
+  {
+   "w": "seguido",
+   "start": 36.36,
+   "end": 36.72
+  },
+  {
+   "w": "con",
+   "start": 36.8,
+   "end": 36.96
+  },
+  {
+   "w": "menos",
+   "start": 37.04,
+   "end": 37.28
+  },
+  {
+   "w": "cáncer",
+   "start": 37.36,
+   "end": 37.68
+  },
+  {
+   "w": "de",
+   "start": 37.76,
+   "end": 37.8
+  },
+  {
+   "w": "próstata,",
+   "start": 37.84,
+   "end": 38.56
+  },
+  {
+   "w": "aunque",
+   "start": 38.6,
+   "end": 38.88
+  },
+  {
+   "w": "no",
+   "start": 38.96,
+   "end": 39.04
+  },
+  {
+   "w": "prueba",
+   "start": 39.12,
+   "end": 39.36
+  },
+  {
+   "w": "causa.",
+   "start": 39.44,
+   "end": 40.16
+  },
+  {
+   "w": "Así",
+   "start": 40.24,
+   "end": 40.36
+  },
+  {
+   "w": "que",
+   "start": 40.4,
+   "end": 40.56
+  },
+  {
+   "w": "treinta",
+   "start": 40.64,
+   "end": 40.96
+  },
+  {
+   "w": "días",
+   "start": 41.04,
+   "end": 41.28
+  },
+  {
+   "w": "sin",
+   "start": 41.36,
+   "end": 41.44
+  },
+  {
+   "w": "eyacular",
+   "start": 41.52,
+   "end": 42
+  },
+  {
+   "w": "no",
+   "start": 42.16,
+   "end": 42.24
+  },
+  {
+   "w": "te",
+   "start": 42.32,
+   "end": 42.4
+  },
+  {
+   "w": "hacen",
+   "start": 42.48,
+   "end": 42.72
+  },
+  {
+   "w": "daño",
+   "start": 42.8,
+   "end": 43.12
+  },
+  {
+   "w": "ni",
+   "start": 43.36,
+   "end": 43.44
+  },
+  {
+   "w": "te",
+   "start": 43.52,
+   "end": 43.6
+  },
+  {
+   "w": "vuelven",
+   "start": 43.68,
+   "end": 44
+  },
+  {
+   "w": "superhéroe.",
+   "start": 44.16,
+   "end": 44.88
+  }
+ ]
+}
