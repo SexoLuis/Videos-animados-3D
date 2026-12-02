@@ -1,9 +1,10 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
+import { redirect } from "next/navigation";
 import { z } from "zod";
 import { getProfile, requireUser } from "@/lib/auth/session";
-import { formatShort, todayIn } from "@/lib/dates";
+import { formatShort, isISODate, todayIn } from "@/lib/dates";
 import { fieldErrors } from "@/lib/validation/auth";
 import {
   amountToMinor,
@@ -13,7 +14,7 @@ import {
   reserveSchema,
   settleSchema,
 } from "@/lib/validation/finance";
-import { formatMoney, isCurrencyCode, money, type CurrencyCode } from "@/lib/money";
+import { formatMoney, isCurrencyCode, money, parseAmount, type CurrencyCode } from "@/lib/money";
 import type { FormState } from "@/app/(app)/configuracion/actions";
 
 const entries = (fd: FormData) =>
@@ -243,4 +244,49 @@ export async function skipOccurrenceAction(fd: FormData): Promise<void> {
     await supabase.from("planned_item_skips").insert({ item_id: parsed.data.itemId, due_on: parsed.data.dueOn });
   }
   refresh();
+}
+
+// ---------------------------------------------------------------- Planificar cheque
+
+const planLinesSchema = z
+  .array(z.object({ itemId: z.string().uuid(), dueOn: z.string().refine(isISODate), amount: z.string().max(30) }))
+  .max(200);
+
+export async function applyPlanAction(_: FormState, fd: FormData): Promise<FormState> {
+  const { supabase } = await requireUser();
+  const accountId = z.string().uuid().safeParse(fd.get("accountId"));
+  if (!accountId.success) return { error: "Elige una cuenta." };
+  const cur = await accountCurrency(accountId.data);
+  if (!cur) return { error: "Elige una cuenta." };
+  let raw: unknown;
+  try {
+    raw = JSON.parse(String(fd.get("lines") ?? "[]"));
+  } catch {
+    return { error: "Plan inválido." };
+  }
+  const parsed = planLinesSchema.safeParse(raw);
+  if (!parsed.success) return { error: "Plan inválido." };
+
+  const lines: { item_id: string; due_on: string; add_minor: number }[] = [];
+  let total = 0;
+  for (const l of parsed.data) {
+    if (!l.amount.trim() || l.amount.trim() === "0") continue;
+    let value: number;
+    try {
+      value = parseAmount(l.amount, cur);
+    } catch (e) {
+      return { error: (e as Error).message };
+    }
+    if (value === 0) continue;
+    total += value;
+    lines.push({ item_id: l.itemId, due_on: l.dueOn, add_minor: value });
+  }
+  if (!lines.length) return { error: "No hay nada que apartar." };
+
+  const { error } = await supabase.rpc("apply_reservation_plan", { p_account_id: accountId.data, p_lines: lines });
+  if (error) return { error: dbMessage(error, cur) };
+  refresh();
+  revalidatePath("/planificar");
+  // La propuesta cambia tras apartar; el aviso se muestra en la página recargada.
+  redirect(`/planificar?cuenta=${accountId.data}&aplicado=${total}&pagos=${lines.length}`);
 }

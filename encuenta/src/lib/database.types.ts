@@ -161,6 +161,10 @@ export type Database = {
         Args: { p_item_id: string; p_due_on: string; p_account_id: string; p_amount_minor: number; p_occurred_on: string };
         Returns: string;
       };
+      apply_reservation_plan: {
+        Args: { p_account_id: string; p_lines: { item_id: string; due_on: string; add_minor: number }[] };
+        Returns: number;
+      };
       adjust_account_balance: {
         Args: { p_account_id: string; p_new_balance_minor: number; p_on: string };
         Returns: string | null;

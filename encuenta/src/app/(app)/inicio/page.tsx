@@ -223,7 +223,7 @@ function Alerts({ data }: { data: DashboardData }) {
         </AlertLine>
       ) : null}
       {unfunded.length ? (
-        <AlertLine tone="warning" href="/obligaciones">
+        <AlertLine tone="warning" href="/planificar">
           {unfunded.length === 1
             ? `A “${unfunded[0].item.name}” le falta dinero apartado`
             : `${unfunded.length} pagos de los próximos ${data.windowDays} días no tienen todo el dinero apartado`}
