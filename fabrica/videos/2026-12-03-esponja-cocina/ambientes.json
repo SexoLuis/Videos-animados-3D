@@ -1,0 +1,3 @@
+[{"desde": 0, "hasta": 3.2, "tipo": "calle", "g": 0.5}, {"desde": 3.2, "hasta": 6.56, "tipo": "cocina", "g": 0.6}, {"desde": 6.56, "hasta": 14.33, "tipo": "control", "g": 0.4},
+ {"desde": 14.33, "hasta": 19.67, "tipo": "cuerpo", "g": 0.6}, {"desde": 19.67, "hasta": 24.0, "tipo": "cocina", "g": 0.6}, {"desde": 24.0, "hasta": 26.33, "tipo": "naturaleza", "g": 0.6},
+ {"desde": 26.33, "hasta": 47.6, "tipo": "cocina", "g": 0.6}]

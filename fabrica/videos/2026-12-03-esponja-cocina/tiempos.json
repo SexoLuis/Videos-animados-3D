@@ -1,0 +1,560 @@
+{
+ "duracion": 45.792653,
+ "palabras": [
+  {
+   "w": "Tu",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "esponja",
+   "start": 0.24,
+   "end": 0.56
+  },
+  {
+   "w": "de",
+   "start": 0.6,
+   "end": 0.64
+  },
+  {
+   "w": "cocina",
+   "start": 0.72,
+   "end": 1.2
+  },
+  {
+   "w": "es",
+   "start": 1.28,
+   "end": 1.36
+  },
+  {
+   "w": "un",
+   "start": 1.44,
+   "end": 1.52
+  },
+  {
+   "w": "hotel",
+   "start": 1.72,
+   "end": 1.92
+  },
+  {
+   "w": "de",
+   "start": 1.96,
+   "end": 2.0
+  },
+  {
+   "w": "bacterias.",
+   "start": 2.08,
+   "end": 3.0
+  },
+  {
+   "w": "Pero",
+   "start": 3.2,
+   "end": 3.36
+  },
+  {
+   "w": "el",
+   "start": 3.4,
+   "end": 3.44
+  },
+  {
+   "w": "truco",
+   "start": 3.52,
+   "end": 3.76
+  },
+  {
+   "w": "para",
+   "start": 3.84,
+   "end": 3.92
+  },
+  {
+   "w": "limpiarla",
+   "start": 4.0,
+   "end": 4.56
+  },
+  {
+   "w": "está",
+   "start": 4.72,
+   "end": 5.04
+  },
+  {
+   "w": "en",
+   "start": 5.12,
+   "end": 5.2
+  },
+  {
+   "w": "tu",
+   "start": 5.24,
+   "end": 5.28
+  },
+  {
+   "w": "microondas.",
+   "start": 5.44,
+   "end": 6.28
+  },
+  {
+   "w": "Investigadores",
+   "start": 6.56,
+   "end": 7.28
+  },
+  {
+   "w": "alemanes",
+   "start": 7.4,
+   "end": 7.92
+  },
+  {
+   "w": "analizaron",
+   "start": 8.04,
+   "end": 8.56
+  },
+  {
+   "w": "catorce",
+   "start": 8.6,
+   "end": 9.12
+  },
+  {
+   "w": "esponjas",
+   "start": 9.2,
+   "end": 9.68
+  },
+  {
+   "w": "usadas",
+   "start": 9.76,
+   "end": 10.24
+  },
+  {
+   "w": "y",
+   "start": 10.4,
+   "end": 10.453
+  },
+  {
+   "w": "encontraron",
+   "start": 10.507,
+   "end": 11.12
+  },
+  {
+   "w": "trescientas",
+   "start": 11.28,
+   "end": 11.76
+  },
+  {
+   "w": "sesenta",
+   "start": 11.84,
+   "end": 12.24
+  },
+  {
+   "w": "y",
+   "start": 12.32,
+   "end": 12.4
+  },
+  {
+   "w": "dos",
+   "start": 12.44,
+   "end": 12.48
+  },
+  {
+   "w": "especies",
+   "start": 12.64,
+   "end": 13.12
+  },
+  {
+   "w": "de",
+   "start": 13.16,
+   "end": 13.2
+  },
+  {
+   "w": "bacterias.",
+   "start": 13.28,
+   "end": 13.92
+  },
+  {
+   "w": "En",
+   "start": 14.32,
+   "end": 14.4
+  },
+  {
+   "w": "algunas",
+   "start": 14.48,
+   "end": 14.8
+  },
+  {
+   "w": "zonas",
+   "start": 14.88,
+   "end": 15.2
+  },
+  {
+   "w": "había",
+   "start": 15.28,
+   "end": 15.52
+  },
+  {
+   "w": "decenas",
+   "start": 15.6,
+   "end": 16.24
+  },
+  {
+   "w": "de",
+   "start": 16.32,
+   "end": 16.4
+  },
+  {
+   "w": "miles",
+   "start": 16.56,
+   "end": 16.88
+  },
+  {
+   "w": "de",
+   "start": 16.96,
+   "end": 17.0
+  },
+  {
+   "w": "millones",
+   "start": 17.04,
+   "end": 17.6
+  },
+  {
+   "w": "en",
+   "start": 17.68,
+   "end": 17.92
+  },
+  {
+   "w": "un",
+   "start": 18.0,
+   "end": 18.16
+  },
+  {
+   "w": "solo",
+   "start": 18.24,
+   "end": 18.4
+  },
+  {
+   "w": "centímetro.",
+   "start": 18.48,
+   "end": 19.2
+  },
+  {
+   "w": "Es",
+   "start": 19.68,
+   "end": 19.84
+  },
+  {
+   "w": "lógico:",
+   "start": 19.96,
+   "end": 20.56
+  },
+  {
+   "w": "está",
+   "start": 20.64,
+   "end": 20.88
+  },
+  {
+   "w": "húmeda,",
+   "start": 20.92,
+   "end": 21.6
+  },
+  {
+   "w": "tibia",
+   "start": 21.64,
+   "end": 22.08
+  },
+  {
+   "w": "y",
+   "start": 22.16,
+   "end": 22.24
+  },
+  {
+   "w": "llena",
+   "start": 22.32,
+   "end": 22.64
+  },
+  {
+   "w": "de",
+   "start": 22.72,
+   "end": 22.76
+  },
+  {
+   "w": "restos",
+   "start": 22.8,
+   "end": 23.12
+  },
+  {
+   "w": "de",
+   "start": 23.2,
+   "end": 23.24
+  },
+  {
+   "w": "comida.",
+   "start": 23.28,
+   "end": 23.76
+  },
+  {
+   "w": "El",
+   "start": 24.16,
+   "end": 24.24
+  },
+  {
+   "w": "paraíso",
+   "start": 24.4,
+   "end": 24.96
+  },
+  {
+   "w": "de",
+   "start": 25.0,
+   "end": 25.04
+  },
+  {
+   "w": "un",
+   "start": 25.12,
+   "end": 25.16
+  },
+  {
+   "w": "microbio.",
+   "start": 25.2,
+   "end": 25.76
+  },
+  {
+   "w": "El",
+   "start": 26.32,
+   "end": 26.4
+  },
+  {
+   "w": "Departamento",
+   "start": 26.56,
+   "end": 27.04
+  },
+  {
+   "w": "de",
+   "start": 27.08,
+   "end": 27.12
+  },
+  {
+   "w": "Agricultura",
+   "start": 27.16,
+   "end": 27.76
+  },
+  {
+   "w": "de",
+   "start": 27.8,
+   "end": 27.84
+  },
+  {
+   "w": "Estados",
+   "start": 27.92,
+   "end": 28.24
+  },
+  {
+   "w": "Unidos",
+   "start": 28.32,
+   "end": 28.72
+  },
+  {
+   "w": "recomienda",
+   "start": 28.8,
+   "end": 29.28
+  },
+  {
+   "w": "mojarla",
+   "start": 29.36,
+   "end": 29.92
+  },
+  {
+   "w": "y",
+   "start": 30.0,
+   "end": 30.04
+  },
+  {
+   "w": "meterla",
+   "start": 30.08,
+   "end": 30.64
+  },
+  {
+   "w": "un",
+   "start": 30.72,
+   "end": 30.8
+  },
+  {
+   "w": "minuto",
+   "start": 30.88,
+   "end": 31.2
+  },
+  {
+   "w": "al",
+   "start": 31.24,
+   "end": 31.28
+  },
+  {
+   "w": "microondas,",
+   "start": 31.36,
+   "end": 32.16
+  },
+  {
+   "w": "o",
+   "start": 32.24,
+   "end": 32.4
+  },
+  {
+   "w": "lavarla",
+   "start": 32.48,
+   "end": 32.88
+  },
+  {
+   "w": "en",
+   "start": 32.92,
+   "end": 32.96
+  },
+  {
+   "w": "el",
+   "start": 33.0,
+   "end": 33.04
+  },
+  {
+   "w": "lavavajillas",
+   "start": 33.12,
+   "end": 33.76
+  },
+  {
+   "w": "con",
+   "start": 33.84,
+   "end": 33.92
+  },
+  {
+   "w": "secado",
+   "start": 34.0,
+   "end": 34.24
+  },
+  {
+   "w": "caliente.",
+   "start": 34.32,
+   "end": 35.2
+  },
+  {
+   "w": "Ojo:",
+   "start": 35.28,
+   "end": 35.92
+  },
+  {
+   "w": "nunca",
+   "start": 36.08,
+   "end": 36.4
+  },
+  {
+   "w": "la",
+   "start": 36.48,
+   "end": 36.56
+  },
+  {
+   "w": "metas",
+   "start": 36.68,
+   "end": 36.96
+  },
+  {
+   "w": "seca,",
+   "start": 37.04,
+   "end": 37.44
+  },
+  {
+   "w": "porque",
+   "start": 37.52,
+   "end": 37.68
+  },
+  {
+   "w": "puede",
+   "start": 37.76,
+   "end": 37.92
+  },
+  {
+   "w": "quemarse.",
+   "start": 37.96,
+   "end": 38.88
+  },
+  {
+   "w": "Y",
+   "start": 38.92,
+   "end": 38.96
+  },
+  {
+   "w": "aun",
+   "start": 39.0,
+   "end": 39.12
+  },
+  {
+   "w": "así,",
+   "start": 39.2,
+   "end": 39.68
+  },
+  {
+   "w": "cámbiala",
+   "start": 39.76,
+   "end": 40.16
+  },
+  {
+   "w": "cada",
+   "start": 40.24,
+   "end": 40.4
+  },
+  {
+   "w": "una",
+   "start": 40.56,
+   "end": 40.72
+  },
+  {
+   "w": "o",
+   "start": 40.8,
+   "end": 40.84
+  },
+  {
+   "w": "dos",
+   "start": 40.88,
+   "end": 41.04
+  },
+  {
+   "w": "semanas.",
+   "start": 41.08,
+   "end": 42.0
+  },
+  {
+   "w": "Así",
+   "start": 42.08,
+   "end": 42.24
+  },
+  {
+   "w": "que",
+   "start": 42.4,
+   "end": 42.56
+  },
+  {
+   "w": "esa",
+   "start": 42.68,
+   "end": 42.8
+  },
+  {
+   "w": "esponja",
+   "start": 42.88,
+   "end": 43.28
+  },
+  {
+   "w": "vieja...",
+   "start": 43.36,
+   "end": 44.24
+  },
+  {
+   "w": "ya",
+   "start": 44.32,
+   "end": 44.48
+  },
+  {
+   "w": "cumplió",
+   "start": 44.56,
+   "end": 44.88
+  },
+  {
+   "w": "su",
+   "start": 44.96,
+   "end": 45.04
+  },
+  {
+   "w": "servicio.",
+   "start": 45.16,
+   "end": 45.84
+  }
+ ]
+}
