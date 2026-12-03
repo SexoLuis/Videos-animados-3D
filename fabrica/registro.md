@@ -46,3 +46,4 @@
 | (antes, fuera de la fábrica) | (fuera de la fábrica) | ¿A dónde se va la grasa cuando bajas de peso? (ya publicado antes; NO repetir) | se exhala como CO2 | — |
 | 2026-12-03 | 2026-12-03-grasa-exhalas | (REPETIDO, no publicar) Cuando bajas de peso, la grasa sale por tu boca | «Cuando bajas de peso, la grasa sale por tu boca.» | Vale (con El Godín y la Dra. Lupe) |
 | 2026-12-03 | 2026-12-03-nariz-turnos | Ahora mismo respiras casi solo por un lado de la nariz (reemplaza al de la grasa) | «Ahora mismo respiras casi solo por un lado de la nariz.» | Don Chema (con Doña Rosa y la Dra. Lupe) |
+| 2026-12-03 | 2026-12-03-palitos-nariz | (versión estilo palitos, pedido) Ahora mismo respiras casi solo por un lado de la nariz | ídem (mismo audio) | stickman cabeza blanca |
