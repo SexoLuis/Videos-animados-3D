@@ -1,0 +1,12 @@
+  0.00-  2.32  Lavar el pollo crudo no lo limpia:
+  2.40-  3.72  riega bacterias.
+  3.92-  6.72  Pero lo sorprendente es dónde terminan.
+  6.96- 12.96  El Departamento de Agricultura de Estados Unidos grabó a trescientas personas cocinando pollo y ensalada.
+ 13.20- 18.48  De quienes lavaron el pollo, sesenta de cada cien terminaron con bacterias en el fregadero.
+ 18.56- 23.76  Y catorce de cada cien seguían con bacterias aunque ya habían limpiado el fregadero.
+ 23.80- 29.92  El chorro de agua salpica gotitas con microbios como salmonela a la tarja, la barra y los trastes.
+ 30.00- 34.00  Ni el agua, ni el limón, ni el vinagre matan esas bacterias.
+ 34.04- 39.12  Lo que sí funciona es cocinarlo bien, hasta setenta y cuatro grados por dentro.
+ 39.20- 41.92  Así que, abuela, con todo respeto:
+ 41.96- 44.56  el pollo no se baña, se cocina.
+(tiempos exactos de ElevenLabs)

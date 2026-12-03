@@ -1,0 +1,585 @@
+{
+ "duracion": 44.512653,
+ "palabras": [
+  {
+   "w": "Lavar",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "el",
+   "start": 0.4,
+   "end": 0.48
+  },
+  {
+   "w": "pollo",
+   "start": 0.6,
+   "end": 0.72
+  },
+  {
+   "w": "crudo",
+   "start": 0.8,
+   "end": 1.12
+  },
+  {
+   "w": "no",
+   "start": 1.28,
+   "end": 1.36
+  },
+  {
+   "w": "lo",
+   "start": 1.44,
+   "end": 1.52
+  },
+  {
+   "w": "limpia:",
+   "start": 1.6,
+   "end": 2.32
+  },
+  {
+   "w": "riega",
+   "start": 2.4,
+   "end": 2.8
+  },
+  {
+   "w": "bacterias.",
+   "start": 2.933,
+   "end": 3.72
+  },
+  {
+   "w": "Pero",
+   "start": 3.92,
+   "end": 4.08
+  },
+  {
+   "w": "lo",
+   "start": 4.24,
+   "end": 4.32
+  },
+  {
+   "w": "sorprendente",
+   "start": 4.36,
+   "end": 5.12
+  },
+  {
+   "w": "es",
+   "start": 5.28,
+   "end": 5.44
+  },
+  {
+   "w": "dónde",
+   "start": 5.52,
+   "end": 5.84
+  },
+  {
+   "w": "terminan.",
+   "start": 5.92,
+   "end": 6.72
+  },
+  {
+   "w": "El",
+   "start": 6.96,
+   "end": 7.04
+  },
+  {
+   "w": "Departamento",
+   "start": 7.12,
+   "end": 7.68
+  },
+  {
+   "w": "de",
+   "start": 7.72,
+   "end": 7.76
+  },
+  {
+   "w": "Agricultura",
+   "start": 7.8,
+   "end": 8.4
+  },
+  {
+   "w": "de",
+   "start": 8.44,
+   "end": 8.48
+  },
+  {
+   "w": "Estados",
+   "start": 8.56,
+   "end": 8.88
+  },
+  {
+   "w": "Unidos",
+   "start": 8.96,
+   "end": 9.36
+  },
+  {
+   "w": "grabó",
+   "start": 9.44,
+   "end": 9.68
+  },
+  {
+   "w": "a",
+   "start": 9.76,
+   "end": 9.84
+  },
+  {
+   "w": "trescientas",
+   "start": 10.0,
+   "end": 10.48
+  },
+  {
+   "w": "personas",
+   "start": 10.56,
+   "end": 11.04
+  },
+  {
+   "w": "cocinando",
+   "start": 11.12,
+   "end": 11.52
+  },
+  {
+   "w": "pollo",
+   "start": 11.68,
+   "end": 11.92
+  },
+  {
+   "w": "y",
+   "start": 12.08,
+   "end": 12.12
+  },
+  {
+   "w": "ensalada.",
+   "start": 12.16,
+   "end": 12.96
+  },
+  {
+   "w": "De",
+   "start": 13.2,
+   "end": 13.28
+  },
+  {
+   "w": "quienes",
+   "start": 13.32,
+   "end": 13.52
+  },
+  {
+   "w": "lavaron",
+   "start": 13.6,
+   "end": 13.92
+  },
+  {
+   "w": "el",
+   "start": 14.0,
+   "end": 14.08
+  },
+  {
+   "w": "pollo,",
+   "start": 14.24,
+   "end": 14.72
+  },
+  {
+   "w": "sesenta",
+   "start": 14.88,
+   "end": 15.28
+  },
+  {
+   "w": "de",
+   "start": 15.36,
+   "end": 15.44
+  },
+  {
+   "w": "cada",
+   "start": 15.52,
+   "end": 15.68
+  },
+  {
+   "w": "cien",
+   "start": 15.84,
+   "end": 16.08
+  },
+  {
+   "w": "terminaron",
+   "start": 16.16,
+   "end": 16.56
+  },
+  {
+   "w": "con",
+   "start": 16.64,
+   "end": 16.72
+  },
+  {
+   "w": "bacterias",
+   "start": 16.8,
+   "end": 17.36
+  },
+  {
+   "w": "en",
+   "start": 17.4,
+   "end": 17.44
+  },
+  {
+   "w": "el",
+   "start": 17.48,
+   "end": 17.52
+  },
+  {
+   "w": "fregadero.",
+   "start": 17.6,
+   "end": 18.48
+  },
+  {
+   "w": "Y",
+   "start": 18.56,
+   "end": 18.64
+  },
+  {
+   "w": "catorce",
+   "start": 18.72,
+   "end": 19.2
+  },
+  {
+   "w": "de",
+   "start": 19.28,
+   "end": 19.36
+  },
+  {
+   "w": "cada",
+   "start": 19.44,
+   "end": 19.6
+  },
+  {
+   "w": "cien",
+   "start": 19.68,
+   "end": 19.92
+  },
+  {
+   "w": "seguían",
+   "start": 20.16,
+   "end": 20.56
+  },
+  {
+   "w": "con",
+   "start": 20.64,
+   "end": 20.72
+  },
+  {
+   "w": "bacterias",
+   "start": 20.827,
+   "end": 21.28
+  },
+  {
+   "w": "aunque",
+   "start": 21.32,
+   "end": 21.6
+  },
+  {
+   "w": "ya",
+   "start": 21.68,
+   "end": 21.84
+  },
+  {
+   "w": "habían",
+   "start": 21.92,
+   "end": 22.16
+  },
+  {
+   "w": "limpiado",
+   "start": 22.24,
+   "end": 22.64
+  },
+  {
+   "w": "el",
+   "start": 22.68,
+   "end": 22.72
+  },
+  {
+   "w": "fregadero.",
+   "start": 22.76,
+   "end": 23.76
+  },
+  {
+   "w": "El",
+   "start": 23.8,
+   "end": 23.84
+  },
+  {
+   "w": "chorro",
+   "start": 24.0,
+   "end": 24.24
+  },
+  {
+   "w": "de",
+   "start": 24.28,
+   "end": 24.32
+  },
+  {
+   "w": "agua",
+   "start": 24.4,
+   "end": 24.64
+  },
+  {
+   "w": "salpica",
+   "start": 24.72,
+   "end": 25.12
+  },
+  {
+   "w": "gotitas",
+   "start": 25.24,
+   "end": 25.68
+  },
+  {
+   "w": "con",
+   "start": 25.76,
+   "end": 25.84
+  },
+  {
+   "w": "microbios",
+   "start": 26.0,
+   "end": 26.32
+  },
+  {
+   "w": "como",
+   "start": 26.4,
+   "end": 26.56
+  },
+  {
+   "w": "salmonela",
+   "start": 26.68,
+   "end": 27.2
+  },
+  {
+   "w": "a",
+   "start": 27.28,
+   "end": 27.36
+  },
+  {
+   "w": "la",
+   "start": 27.4,
+   "end": 27.44
+  },
+  {
+   "w": "tarja,",
+   "start": 27.6,
+   "end": 28.08
+  },
+  {
+   "w": "la",
+   "start": 28.12,
+   "end": 28.16
+  },
+  {
+   "w": "barra",
+   "start": 28.24,
+   "end": 28.56
+  },
+  {
+   "w": "y",
+   "start": 28.72,
+   "end": 28.76
+  },
+  {
+   "w": "los",
+   "start": 28.8,
+   "end": 28.96
+  },
+  {
+   "w": "trastes.",
+   "start": 29.04,
+   "end": 29.92
+  },
+  {
+   "w": "Ni",
+   "start": 30.0,
+   "end": 30.08
+  },
+  {
+   "w": "el",
+   "start": 30.12,
+   "end": 30.16
+  },
+  {
+   "w": "agua,",
+   "start": 30.24,
+   "end": 30.64
+  },
+  {
+   "w": "ni",
+   "start": 30.72,
+   "end": 30.76
+  },
+  {
+   "w": "el",
+   "start": 30.8,
+   "end": 30.88
+  },
+  {
+   "w": "limón,",
+   "start": 31.0,
+   "end": 31.44
+  },
+  {
+   "w": "ni",
+   "start": 31.52,
+   "end": 31.56
+  },
+  {
+   "w": "el",
+   "start": 31.6,
+   "end": 31.68
+  },
+  {
+   "w": "vinagre",
+   "start": 31.76,
+   "end": 32.32
+  },
+  {
+   "w": "matan",
+   "start": 32.48,
+   "end": 32.8
+  },
+  {
+   "w": "esas",
+   "start": 32.84,
+   "end": 33.04
+  },
+  {
+   "w": "bacterias.",
+   "start": 33.147,
+   "end": 34.0
+  },
+  {
+   "w": "Lo",
+   "start": 34.04,
+   "end": 34.08
+  },
+  {
+   "w": "que",
+   "start": 34.16,
+   "end": 34.24
+  },
+  {
+   "w": "sí",
+   "start": 34.32,
+   "end": 34.4
+  },
+  {
+   "w": "funciona",
+   "start": 34.48,
+   "end": 35.04
+  },
+  {
+   "w": "es",
+   "start": 35.16,
+   "end": 35.28
+  },
+  {
+   "w": "cocinarlo",
+   "start": 35.4,
+   "end": 36.0
+  },
+  {
+   "w": "bien,",
+   "start": 36.08,
+   "end": 36.56
+  },
+  {
+   "w": "hasta",
+   "start": 36.6,
+   "end": 36.8
+  },
+  {
+   "w": "setenta",
+   "start": 36.88,
+   "end": 37.28
+  },
+  {
+   "w": "y",
+   "start": 37.36,
+   "end": 37.44
+  },
+  {
+   "w": "cuatro",
+   "start": 37.52,
+   "end": 37.76
+  },
+  {
+   "w": "grados",
+   "start": 37.84,
+   "end": 38.16
+  },
+  {
+   "w": "por",
+   "start": 38.24,
+   "end": 38.32
+  },
+  {
+   "w": "dentro.",
+   "start": 38.4,
+   "end": 39.12
+  },
+  {
+   "w": "Así",
+   "start": 39.2,
+   "end": 39.36
+  },
+  {
+   "w": "que,",
+   "start": 39.44,
+   "end": 39.76
+  },
+  {
+   "w": "abuela,",
+   "start": 39.84,
+   "end": 40.4
+  },
+  {
+   "w": "con",
+   "start": 40.52,
+   "end": 40.64
+  },
+  {
+   "w": "todo",
+   "start": 40.72,
+   "end": 40.88
+  },
+  {
+   "w": "respeto:",
+   "start": 40.96,
+   "end": 41.92
+  },
+  {
+   "w": "el",
+   "start": 41.96,
+   "end": 42.0
+  },
+  {
+   "w": "pollo",
+   "start": 42.16,
+   "end": 42.4
+  },
+  {
+   "w": "no",
+   "start": 42.64,
+   "end": 42.72
+  },
+  {
+   "w": "se",
+   "start": 42.8,
+   "end": 42.88
+  },
+  {
+   "w": "baña,",
+   "start": 42.96,
+   "end": 43.6
+  },
+  {
+   "w": "se",
+   "start": 43.68,
+   "end": 43.76
+  },
+  {
+   "w": "cocina.",
+   "start": 43.88,
+   "end": 44.56
+  }
+ ]
+}
