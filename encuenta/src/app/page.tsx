@@ -3,9 +3,15 @@ import { CalendarDays, ListChecks, Split } from "lucide-react";
 import { Logo } from "@/components/brand/logo";
 import { ButtonLink } from "@/components/ui/button";
 
-export default function Landing() {
+export default async function Landing({ searchParams }: PageProps<"/">) {
+  const sp = await searchParams;
   return (
     <div className="min-h-dvh">
+      {sp.cuenta === "eliminada" ? (
+        <p role="status" className="bg-lime-soft px-4 py-3 text-center text-sm text-graphite">
+          Tu cuenta y todos tus datos fueron eliminados.
+        </p>
+      ) : null}
       <header className="mx-auto flex max-w-6xl items-center justify-between px-[max(16px,env(safe-area-inset-left,0px))] py-5 sm:px-8">
         <Logo size={30} />
         <nav className="flex items-center gap-2">
@@ -56,6 +62,9 @@ export default function Landing() {
       </main>
       <footer className="border-t border-line py-8 text-center text-sm text-muted">
         EnCuenta · USD y MXN · Tus datos son privados
+        <span className="mt-2 block">
+          <Link href="/privacidad" className="hover:underline">Privacidad</Link> · <Link href="/terminos" className="hover:underline">Términos</Link>
+        </span>
       </footer>
     </div>
   );

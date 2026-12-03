@@ -110,6 +110,10 @@ export function SignUpForm() {
           <PasswordInput id="confirm" autoComplete="new-password" invalid={!!state.fields?.confirm} />
         </Field>
         <SubmitButton pendingLabel="Creando cuenta…" size="lg" className="mt-2 w-full">Crear cuenta</SubmitButton>
+        <p className="text-center text-xs text-muted">
+          Al crear tu cuenta aceptas los <Link href="/terminos" className="underline">términos</Link> y el{" "}
+          <Link href="/privacidad" className="underline">aviso de privacidad</Link>.
+        </p>
       </form>
       <p className="mt-6 text-center text-sm text-muted">
         ¿Ya tienes cuenta? <Link href="/ingresar" className="font-semibold text-ink hover:underline">Ingresar</Link>

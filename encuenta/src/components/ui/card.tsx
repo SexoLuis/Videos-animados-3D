@@ -16,11 +16,3 @@ export function CardHeader({ title, action, eyebrow }: { title: ReactNode; actio
     </header>
   );
 }
-
-export function PhaseBadge({ phase }: { phase: number }) {
-  return (
-    <span className="inline-flex items-center rounded-full border border-line px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-[0.06em] text-muted">
-      Fase {phase}
-    </span>
-  );
-}

@@ -243,6 +243,7 @@ export type Database = {
         Args: { p_item_id: string; p_due_on: string; p_account_id: string; p_amount_minor: number; p_occurred_on: string };
         Returns: string;
       };
+      delete_my_account: { Args: { p_confirm: string }; Returns: undefined };
       contribute_to_goal: { Args: { p_goal_id: string; p_amount_minor: number; p_on: string }; Returns: number };
       apply_reservation_plan: {
         Args: { p_account_id: string; p_lines: { item_id: string; due_on: string; add_minor: number }[] };

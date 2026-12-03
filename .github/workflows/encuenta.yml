@@ -1,0 +1,35 @@
+name: EnCuenta pruebas
+
+on:
+  push:
+    paths: ["encuenta/**", ".github/workflows/encuenta.yml"]
+  pull_request:
+    paths: ["encuenta/**", ".github/workflows/encuenta.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: encuenta
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: encuenta/package-lock.json
+      - run: npm ci
+      - name: Revisión de código
+        run: npm run lint
+      - name: Tipos
+        run: npm run typecheck
+      - name: Pruebas de cálculos
+        run: npm test
+      - name: Pruebas de base de datos (PostgreSQL temporal)
+        run: npm run test:db
+      - name: Compilación
+        run: npm run build

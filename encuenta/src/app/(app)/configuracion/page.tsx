@@ -10,6 +10,7 @@ import { isCurrencyCode } from "@/lib/money";
 import { getUserContext, loadAccounts } from "@/lib/data/finance";
 import { hasBanxicoToken, loadAutoRate, loadManualRate } from "@/lib/data/fx";
 import { FxCard } from "@/components/phase4/fx-card";
+import { DataCard } from "@/components/phase6/danger-zone";
 import { ACCOUNT_KINDS } from "@/lib/validation/settings";
 import { signOutAction } from "../../(auth)/actions";
 import { Button } from "@/components/ui/button";
@@ -80,6 +81,7 @@ export default async function ConfiguracionPage() {
               </div>
             </details>
           </Card>
+          <DataCard />
           <Card>
             <CardHeader title="Seguridad" />
             <p className="mb-4 flex items-start gap-3 text-[14.5px] leading-relaxed text-muted">
