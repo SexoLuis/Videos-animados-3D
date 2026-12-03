@@ -10,7 +10,7 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "test:db": "bash scripts/test-db.sh",
-    "test:e2e": "for f in smoke fase2 fase3 fase4 fase5 fase6; do node tests/e2e/$f.mjs || exit 1; done",
+    "test:e2e": "for f in smoke fase2 fase3 fase4 fase5 fase6 swipe; do node tests/e2e/$f.mjs || exit 1; done",
     "icons": "node scripts/generate-icons.mjs",
     "check": "npm run typecheck && npm run lint && npm test"
   },
