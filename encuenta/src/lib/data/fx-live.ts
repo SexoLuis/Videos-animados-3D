@@ -3,7 +3,7 @@ import { parseRateText } from "@/lib/finance/fx";
 
 /**
  * Precio en vivo USD/MXN (mercado de divisas) con la clave TWELVEDATA_API_KEY, solo en el servidor.
- * Se guarda 60 s en caché para todos los usuarios, así no se gastan consultas de más.
+ * Se guarda 2 min en caché para todos los usuarios, así no se gastan consultas de más.
  * Sin clave o si falla → null: la app no muestra ningún número.
  */
 // Solo para pruebas locales se puede apuntar a otro servidor; en producción no se define.
@@ -20,7 +20,7 @@ export async function loadLiveRate(): Promise<LiveRate | null> {
   if (!key) return null;
   try {
     const res = await fetch(`${BASE}/price?symbol=USD/MXN&apikey=${encodeURIComponent(key)}`, {
-      next: { revalidate: 60 },
+      next: { revalidate: 120 }, // plan gratis: 800 consultas al día → máx. 720
       signal: AbortSignal.timeout(5000),
     });
     if (!res.ok) return null;

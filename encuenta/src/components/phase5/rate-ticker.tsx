@@ -49,7 +49,7 @@ export function RateTicker({
       {liveOn ? (
         <>
           <LiveRate initial={live} timezone={timezone} />
-          <p className="mt-2 text-[11.5px] text-hero-muted">Precio del mercado de divisas (Twelve Data), se revisa cada minuto. Las casas de envío dan un precio más bajo.</p>
+          <p className="mt-2 text-[11.5px] text-hero-muted">Precio del mercado de divisas (Twelve Data), se revisa cada 2 minutos. Las casas de envío dan un precio más bajo.</p>
         </>
       ) : null}
       {s && history ? (
