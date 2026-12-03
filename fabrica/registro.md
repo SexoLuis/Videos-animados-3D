@@ -47,3 +47,4 @@
 | 2026-12-03 | 2026-12-03-grasa-exhalas | (REPETIDO, no publicar) Cuando bajas de peso, la grasa sale por tu boca | «Cuando bajas de peso, la grasa sale por tu boca.» | Vale (con El Godín y la Dra. Lupe) |
 | 2026-12-03 | 2026-12-03-nariz-turnos | Ahora mismo respiras casi solo por un lado de la nariz (reemplaza al de la grasa) | «Ahora mismo respiras casi solo por un lado de la nariz.» | Don Chema (con Doña Rosa y la Dra. Lupe) |
 | 2026-12-03 | 2026-12-03-palitos-nariz | (versión estilo palitos, pedido) Ahora mismo respiras casi solo por un lado de la nariz | ídem (mismo audio) | stickman cabeza blanca |
+| 2026-12-03 | 2026-12-03-bambu-crece | Cómo crece el bambú (pedido, SIN AUDIO; textos en pantalla) | «El bambú puede crecer casi un metro en un solo día.» | Tito |

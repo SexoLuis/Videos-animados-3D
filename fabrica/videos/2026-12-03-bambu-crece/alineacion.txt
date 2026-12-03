@@ -1,0 +1,14 @@
+  0.30-  4.44  El bambú puede crecer casi un metro en un solo día.
+  5.54-  7.46  Y no es un árbol:
+  7.46-  9.00  es un pasto gigante.
+ 10.10- 13.90  Primero, bajo tierra, arma una red de tallos y raíces.
+ 15.00- 17.78  Esa red guarda azúcares, como una batería.
+ 18.88- 22.68  Luego sale un brote que ya trae su grosor final.
+ 23.78- 27.24  Por dentro tiene muchos pisos, como un telescopio cerrado.
+ 28.34- 31.46  Cada nudo tiene su propia zona de crecimiento.
+ 32.56- 36.02  Todos los pisos se estiran casi a la vez.
+ 37.12- 40.58  En uno o dos meses alcanza toda su altura.
+ 41.68- 43.63  Después ya no crece más:
+ 43.63- 44.80  solo se endurece.
+ 45.90- 49.36  Y la red bajo tierra lanza el siguiente brote.
+(tiempos exactos de ElevenLabs)
