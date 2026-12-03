@@ -37,3 +37,8 @@
 | 2026-12-02 | 2026-12-02-espalda-abdomen | Los abdominales grandes no protegen tu espalda (pedido: 3 extra) | «Tener abdominales grandes no te protege del dolor de espalda.» | El Godín (con Vale y la Dra. Lupe) |
 | 2026-12-02 | 2026-12-02-caminar-revela | Tu forma de caminar delata tu salud (pedido: 3 extra) | «Tu forma de caminar delata cómo está tu cuerpo entero.» | Doña Rosa (con la Dra. Lupe, un robot de IA y Don Chema) |
 | 2026-12-02 | 2026-12-02-30-dias-sin-eyacular | ¿Qué pasa si no eyaculas en 30 días? (pedido) | «Si no eyaculas en treinta días, tu cuerpo recicla.» | Leo (con la Dra. Lupe) |
+| 2026-12-03 | 2026-12-03-cotonetes-oido | Los cotonetes empujan la cera hacia adentro (pedido: higiene) | «Limpiarte los oídos con cotonete empuja la cera hacia adentro.» | El Godín (con la Dra. Lupe) |
+| 2026-12-03 | 2026-12-03-tapa-inodoro | La nube invisible al jalar la cadena (pedido: higiene) | «Al jalar la cadena, el inodoro lanza una nube invisible.» | el barbudo (con Sofi) |
+| 2026-12-03 | 2026-12-03-esponja-cocina | Tu esponja es un hotel de bacterias (pedido: higiene) | «Tu esponja de cocina es un hotel de bacterias.» | Vale |
+| 2026-12-03 | 2026-12-03-lavar-pollo | Lavar el pollo crudo riega bacterias (pedido: higiene) | «Lavar el pollo crudo no lo limpia: riega bacterias.» | Doña Rosa y Don Chema |
+| 2026-12-03 | 2026-12-03-dormir-con-lentes | Dormir con lentes de contacto (pedido: higiene) | «Dormir con lentes de contacto multiplica el riesgo de infección.» | Leo (con la Dra. Lupe) |
