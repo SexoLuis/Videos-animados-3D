@@ -43,4 +43,5 @@
 | 2026-12-03 | 2026-12-03-lavar-pollo | Lavar el pollo crudo riega bacterias (pedido: higiene) | «Lavar el pollo crudo no lo limpia: riega bacterias.» | Doña Rosa y Don Chema |
 | 2026-12-03 | 2026-12-03-dormir-con-lentes | Dormir con lentes de contacto (pedido: higiene) | «Dormir con lentes de contacto multiplica el riesgo de infección.» | Leo (con la Dra. Lupe) |
 | 2026-12-03 | 2026-12-03-bacterias-semen | Tu semen tiene su propio ecosistema de bacterias | «Tu semen tiene su propio ecosistema de bacterias.» | el barbudo (con Sofi y la Dra. Lupe) |
-| 2026-12-03 | 2026-12-03-grasa-exhalas | Cuando bajas de peso, la grasa sale por tu boca | «Cuando bajas de peso, la grasa sale por tu boca.» | Vale (con El Godín y la Dra. Lupe) |
+| (antes, fuera de la fábrica) | (fuera de la fábrica) | ¿A dónde se va la grasa cuando bajas de peso? (ya publicado antes; NO repetir) | se exhala como CO2 | — |
+| 2026-12-03 | 2026-12-03-grasa-exhalas | (REPETIDO, no publicar) Cuando bajas de peso, la grasa sale por tu boca | «Cuando bajas de peso, la grasa sale por tu boca.» | Vale (con El Godín y la Dra. Lupe) |
