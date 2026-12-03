@@ -78,10 +78,14 @@ try {
   check(await addQuote(page, "Servicio B DEMO", "500", "8700"), "cotización B guardada");
   const rows = page.getByTestId("quote-row");
   const first = await rows.nth(0).innerText();
-  check(first.includes("Servicio B DEMO") && first.includes("Llega más"), "la que deja llegar más pesos va primero");
+  check(first.includes("Servicio B DEMO") && first.includes("Más pesos por dólar"), "la de más pesos por dólar va primero");
   check(first.includes("17.4") && first.includes("50.00") && first.includes("0.57%"), `B: 1 USD → 17.40 MXN, cuesta 50 MXN (0.57%) (vio: ${first.replace(/\s+/g, " ").slice(0, 200)})`);
   const second = await rows.nth(1).innerText();
   check(second.includes("2.69%"), "A: costo 2.69% (comisión + tipo de cambio)");
+  check(await seen(page, "cotiza el mismo monto"), "avisa que los montos son distintos");
+  const ticker = await page.locator("section[aria-label='Tipo de cambio del dólar']").innerText();
+  if (ticker.includes("vs. día anterior")) check(/[+−]\d\.\d{4}/.test(ticker) && ticker.includes("Fuente:"), "dólar hoy: cambio con signo y fuente");
+  else check(ticker.includes("pendiente"), "sin fuente: historial pendiente, sin números");
   await shot(page, "f5-transferencias");
 
   console.log("4. Ya lo envié");

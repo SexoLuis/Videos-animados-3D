@@ -64,3 +64,9 @@ export function convert(amountMinor: number, from: CurrencyCode, to: CurrencyCod
   if (!Number.isSafeInteger(n)) throw new Error("Cantidad fuera de rango.");
   return n;
 }
+
+/** Siempre 4 decimales, redondeo a la mitad hacia arriba: 17203000 → "17.2030". */
+export function formatRate4(ppm: number): string {
+  const q = Math.floor((ppm + 50) / 100); // diezmilésimas
+  return `${Math.floor(q / 10000)}.${String(q % 10000).padStart(4, "0")}`;
+}

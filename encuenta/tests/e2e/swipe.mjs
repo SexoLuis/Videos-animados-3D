@@ -11,7 +11,6 @@ const MAILPIT = process.env.MAILPIT_URL ?? "http://127.0.0.1:54324";
 const PASSWORD = "DemoClave2026";
 let failures = 0;
 const check = (c, l) => (c ? console.log("  ✓", l) : (failures++, console.log("  ✗", l)));
-const seen = (page, text) => page.locator("main").getByText(text).first().waitFor({ timeout: 10000 }).then(() => true).catch(() => false);
 
 async function emailLink(to) {
   for (let i = 0; i < 30; i++) {
