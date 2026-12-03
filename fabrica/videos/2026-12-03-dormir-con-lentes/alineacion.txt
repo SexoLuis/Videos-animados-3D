@@ -1,0 +1,10 @@
+  0.00-  3.92  Dormir con lentes de contacto multiplica el riesgo de infección.
+  4.00-  5.84  Incluso una siesta cuenta.
+  5.92- 12.00  Según los CDC de Estados Unidos, el riesgo de infección en la córnea sube de seis a ocho veces.
+ 12.24- 17.92  La córnea toma oxígeno del aire, y con el ojo cerrado y un lente encima, casi se asfixia.
+ 18.00- 23.44  Además, los microbios se quedan atrapados entre el lente y el ojo, en un lugar tibio y húmedo.
+ 23.84- 28.08  Algunas de esas infecciones dejan cicatrices y hasta pérdida de visión.
+ 28.11- 33.20  Y alrededor de un tercio de quienes usan lentes admite dormir o tomar siestas con ellos.
+ 33.44- 39.36  Si amaneces con el ojo rojo, con dolor o viendo borroso, quítate los lentes y ve al médico.
+ 39.44- 42.88  Así que antes de dormir, los lentes a su estuche.
+(tiempos exactos de ElevenLabs)
