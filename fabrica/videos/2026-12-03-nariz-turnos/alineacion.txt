@@ -1,0 +1,15 @@
+  0.00-  3.60  Ahora mismo respiras casi solo por un lado de la nariz.
+  3.84-  6.16  Tápate un orificio y luego el otro:
+  6.24-  8.16  uno deja pasar más aire.
+  8.24- 12.76  Se llama ciclo nasal, y le pasa a cuatro de cada cinco adultos.
+ 13.04- 16.52  Dentro de tu nariz hay unas almohadillas que se llenan de sangre.
+ 16.72- 20.64  Tu cerebro infla una y desinfla la otra, como dos globos.
+ 20.88- 23.60  Cada dos a seis horas, cambian de turno.
+ 23.84- 27.92  Así, el lado que descansa recupera humedad, y tu nariz no se reseca.
+ 28.32- 32.16  Y al acostarte de lado, la gravedad tapa justo el orificio de abajo.
+ 32.64- 34.00  No estás enfermo:
+ 34.04- 36.16  es tu nariz trabajando por turnos.
+ 36.40- 40.72  Pero si un lado vive tapado siempre, ahí sí, ve al médico.
+ 40.80- 42.80  Así que tu nariz no está fallando...
+ 42.85- 44.80  solo está haciendo su cambio de turno.
+(tiempos exactos de ElevenLabs)
