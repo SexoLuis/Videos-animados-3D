@@ -1,0 +1,630 @@
+{
+ "duracion": 47.490612,
+ "palabras": [
+  {
+   "w": "Tu",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "semen",
+   "start": 0.24,
+   "end": 0.48
+  },
+  {
+   "w": "tiene",
+   "start": 0.56,
+   "end": 0.72
+  },
+  {
+   "w": "su",
+   "start": 0.8,
+   "end": 0.96
+  },
+  {
+   "w": "propio",
+   "start": 1.04,
+   "end": 1.36
+  },
+  {
+   "w": "ecosistema",
+   "start": 1.44,
+   "end": 2.0
+  },
+  {
+   "w": "de",
+   "start": 2.04,
+   "end": 2.08
+  },
+  {
+   "w": "bacterias.",
+   "start": 2.16,
+   "end": 2.96
+  },
+  {
+   "w": "Y",
+   "start": 3.12,
+   "end": 3.2
+  },
+  {
+   "w": "un",
+   "start": 3.24,
+   "end": 3.28
+  },
+  {
+   "w": "estudio",
+   "start": 3.36,
+   "end": 3.68
+  },
+  {
+   "w": "nuevo",
+   "start": 3.76,
+   "end": 4.08
+  },
+  {
+   "w": "sugiere",
+   "start": 4.12,
+   "end": 4.48
+  },
+  {
+   "w": "que",
+   "start": 4.56,
+   "end": 4.64
+  },
+  {
+   "w": "podría",
+   "start": 4.72,
+   "end": 5.12
+  },
+  {
+   "w": "influir",
+   "start": 5.2,
+   "end": 5.6
+  },
+  {
+   "w": "en",
+   "start": 5.76,
+   "end": 5.84
+  },
+  {
+   "w": "tener",
+   "start": 5.92,
+   "end": 6.16
+  },
+  {
+   "w": "un",
+   "start": 6.2,
+   "end": 6.24
+  },
+  {
+   "w": "bebé.",
+   "start": 6.32,
+   "end": 6.64
+  },
+  {
+   "w": "Investigadores",
+   "start": 7.2,
+   "end": 7.92
+  },
+  {
+   "w": "en",
+   "start": 7.96,
+   "end": 8.0
+  },
+  {
+   "w": "Dinamarca",
+   "start": 8.04,
+   "end": 8.64
+  },
+  {
+   "w": "revisaron",
+   "start": 8.72,
+   "end": 9.12
+  },
+  {
+   "w": "las",
+   "start": 9.2,
+   "end": 9.28
+  },
+  {
+   "w": "bacterias",
+   "start": 9.36,
+   "end": 9.76
+  },
+  {
+   "w": "del",
+   "start": 9.84,
+   "end": 9.92
+  },
+  {
+   "w": "semen",
+   "start": 10.0,
+   "end": 10.32
+  },
+  {
+   "w": "de",
+   "start": 10.4,
+   "end": 10.48
+  },
+  {
+   "w": "casi",
+   "start": 10.56,
+   "end": 10.8
+  },
+  {
+   "w": "doscientos",
+   "start": 10.88,
+   "end": 11.52
+  },
+  {
+   "w": "hombres",
+   "start": 11.6,
+   "end": 11.92
+  },
+  {
+   "w": "que",
+   "start": 11.96,
+   "end": 12.0
+  },
+  {
+   "w": "buscaban",
+   "start": 12.08,
+   "end": 12.48
+  },
+  {
+   "w": "ser",
+   "start": 12.56,
+   "end": 12.64
+  },
+  {
+   "w": "papás.",
+   "start": 12.72,
+   "end": 13.2
+  },
+  {
+   "w": "Algunos",
+   "start": 13.68,
+   "end": 14.08
+  },
+  {
+   "w": "tenían",
+   "start": 14.16,
+   "end": 14.4
+  },
+  {
+   "w": "su",
+   "start": 14.44,
+   "end": 14.48
+  },
+  {
+   "w": "flora",
+   "start": 14.56,
+   "end": 14.8
+  },
+  {
+   "w": "en",
+   "start": 14.84,
+   "end": 14.88
+  },
+  {
+   "w": "equilibrio;",
+   "start": 14.96,
+   "end": 15.76
+  },
+  {
+   "w": "otros,",
+   "start": 15.84,
+   "end": 16.4
+  },
+  {
+   "w": "un",
+   "start": 16.48,
+   "end": 16.56
+  },
+  {
+   "w": "desorden",
+   "start": 16.64,
+   "end": 17.28
+  },
+  {
+   "w": "de",
+   "start": 17.32,
+   "end": 17.36
+  },
+  {
+   "w": "bacterias.",
+   "start": 17.44,
+   "end": 18.08
+  },
+  {
+   "w": "En",
+   "start": 18.64,
+   "end": 18.72
+  },
+  {
+   "w": "parejas",
+   "start": 18.8,
+   "end": 19.12
+  },
+  {
+   "w": "en",
+   "start": 19.2,
+   "end": 19.28
+  },
+  {
+   "w": "tratamiento",
+   "start": 19.32,
+   "end": 19.76
+  },
+  {
+   "w": "de",
+   "start": 19.84,
+   "end": 19.92
+  },
+  {
+   "w": "fertilidad,",
+   "start": 20.0,
+   "end": 20.8
+  },
+  {
+   "w": "con",
+   "start": 20.84,
+   "end": 20.88
+  },
+  {
+   "w": "la",
+   "start": 20.96,
+   "end": 21.0
+  },
+  {
+   "w": "flora",
+   "start": 21.04,
+   "end": 21.28
+  },
+  {
+   "w": "equilibrada,",
+   "start": 21.36,
+   "end": 22.24
+  },
+  {
+   "w": "ochenta",
+   "start": 22.32,
+   "end": 22.72
+  },
+  {
+   "w": "y",
+   "start": 22.76,
+   "end": 22.8
+  },
+  {
+   "w": "cinco",
+   "start": 22.96,
+   "end": 23.2
+  },
+  {
+   "w": "de",
+   "start": 23.28,
+   "end": 23.36
+  },
+  {
+   "w": "cada",
+   "start": 23.44,
+   "end": 23.68
+  },
+  {
+   "w": "cien",
+   "start": 23.84,
+   "end": 24.08
+  },
+  {
+   "w": "tuvieron",
+   "start": 24.16,
+   "end": 24.48
+  },
+  {
+   "w": "un",
+   "start": 24.56,
+   "end": 24.64
+  },
+  {
+   "w": "bebé.",
+   "start": 24.72,
+   "end": 25.2
+  },
+  {
+   "w": "Con",
+   "start": 25.44,
+   "end": 25.52
+  },
+  {
+   "w": "el",
+   "start": 25.56,
+   "end": 25.6
+  },
+  {
+   "w": "desorden,",
+   "start": 25.68,
+   "end": 26.4
+  },
+  {
+   "w": "solo",
+   "start": 26.44,
+   "end": 26.64
+  },
+  {
+   "w": "cincuenta",
+   "start": 26.72,
+   "end": 27.2
+  },
+  {
+   "w": "y",
+   "start": 27.28,
+   "end": 27.36
+  },
+  {
+   "w": "siete.",
+   "start": 27.4,
+   "end": 28.16
+  },
+  {
+   "w": "Y",
+   "start": 28.2,
+   "end": 28.24
+  },
+  {
+   "w": "lo",
+   "start": 28.28,
+   "end": 28.32
+  },
+  {
+   "w": "curioso:",
+   "start": 28.4,
+   "end": 29.2
+  },
+  {
+   "w": "un",
+   "start": 29.24,
+   "end": 29.28
+  },
+  {
+   "w": "análisis",
+   "start": 29.36,
+   "end": 29.76
+  },
+  {
+   "w": "normal",
+   "start": 29.84,
+   "end": 30.24
+  },
+  {
+   "w": "de",
+   "start": 30.28,
+   "end": 30.32
+  },
+  {
+   "w": "semen",
+   "start": 30.4,
+   "end": 30.8
+  },
+  {
+   "w": "no",
+   "start": 30.96,
+   "end": 31.04
+  },
+  {
+   "w": "lo",
+   "start": 31.12,
+   "end": 31.2
+  },
+  {
+   "w": "detecta.",
+   "start": 31.4,
+   "end": 31.76
+  },
+  {
+   "w": "Ojo:",
+   "start": 32.32,
+   "end": 32.8
+  },
+  {
+   "w": "es",
+   "start": 32.88,
+   "end": 32.96
+  },
+  {
+   "w": "una",
+   "start": 33.04,
+   "end": 33.12
+  },
+  {
+   "w": "asociación,",
+   "start": 33.2,
+   "end": 34.32
+  },
+  {
+   "w": "no",
+   "start": 34.4,
+   "end": 34.56
+  },
+  {
+   "w": "una",
+   "start": 34.64,
+   "end": 34.8
+  },
+  {
+   "w": "prueba,",
+   "start": 34.88,
+   "end": 35.44
+  },
+  {
+   "w": "y",
+   "start": 35.52,
+   "end": 35.6
+  },
+  {
+   "w": "nada",
+   "start": 35.76,
+   "end": 36.0
+  },
+  {
+   "w": "de",
+   "start": 36.08,
+   "end": 36.16
+  },
+  {
+   "w": "tomar",
+   "start": 36.24,
+   "end": 36.4
+  },
+  {
+   "w": "antibióticos",
+   "start": 36.48,
+   "end": 37.04
+  },
+  {
+   "w": "por",
+   "start": 37.12,
+   "end": 37.2
+  },
+  {
+   "w": "tu",
+   "start": 37.24,
+   "end": 37.28
+  },
+  {
+   "w": "cuenta.",
+   "start": 37.36,
+   "end": 37.76
+  },
+  {
+   "w": "Si",
+   "start": 38.16,
+   "end": 38.24
+  },
+  {
+   "w": "buscan",
+   "start": 38.32,
+   "end": 38.56
+  },
+  {
+   "w": "bebé",
+   "start": 38.64,
+   "end": 38.88
+  },
+  {
+   "w": "y",
+   "start": 38.96,
+   "end": 39.04
+  },
+  {
+   "w": "no",
+   "start": 39.12,
+   "end": 39.2
+  },
+  {
+   "w": "llega,",
+   "start": 39.28,
+   "end": 39.84
+  },
+  {
+   "w": "que",
+   "start": 39.88,
+   "end": 39.92
+  },
+  {
+   "w": "el",
+   "start": 39.96,
+   "end": 40.0
+  },
+  {
+   "w": "médico",
+   "start": 40.08,
+   "end": 40.4
+  },
+  {
+   "w": "revise",
+   "start": 40.48,
+   "end": 40.8
+  },
+  {
+   "w": "a",
+   "start": 40.84,
+   "end": 40.88
+  },
+  {
+   "w": "los",
+   "start": 40.96,
+   "end": 41.04
+  },
+  {
+   "w": "dos.",
+   "start": 41.2,
+   "end": 41.44
+  },
+  {
+   "w": "Así",
+   "start": 41.84,
+   "end": 42.0
+  },
+  {
+   "w": "que,",
+   "start": 42.08,
+   "end": 42.4
+  },
+  {
+   "w": "señores:",
+   "start": 42.48,
+   "end": 43.36
+  },
+  {
+   "w": "no",
+   "start": 43.4,
+   "end": 43.44
+  },
+  {
+   "w": "solo",
+   "start": 43.6,
+   "end": 43.76
+  },
+  {
+   "w": "cuentan",
+   "start": 43.84,
+   "end": 44.16
+  },
+  {
+   "w": "los",
+   "start": 44.24,
+   "end": 44.32
+  },
+  {
+   "w": "nadadores...",
+   "start": 44.4,
+   "end": 45.44
+  },
+  {
+   "w": "también",
+   "start": 45.52,
+   "end": 45.92
+  },
+  {
+   "w": "el",
+   "start": 46.08,
+   "end": 46.24
+  },
+  {
+   "w": "agua",
+   "start": 46.32,
+   "end": 46.56
+  },
+  {
+   "w": "donde",
+   "start": 46.64,
+   "end": 46.8
+  },
+  {
+   "w": "nadan.",
+   "start": 46.88,
+   "end": 47.52
+  }
+ ]
+}

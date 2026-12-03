@@ -42,3 +42,5 @@
 | 2026-12-03 | 2026-12-03-esponja-cocina | Tu esponja es un hotel de bacterias (pedido: higiene) | «Tu esponja de cocina es un hotel de bacterias.» | Vale |
 | 2026-12-03 | 2026-12-03-lavar-pollo | Lavar el pollo crudo riega bacterias (pedido: higiene) | «Lavar el pollo crudo no lo limpia: riega bacterias.» | Doña Rosa y Don Chema |
 | 2026-12-03 | 2026-12-03-dormir-con-lentes | Dormir con lentes de contacto (pedido: higiene) | «Dormir con lentes de contacto multiplica el riesgo de infección.» | Leo (con la Dra. Lupe) |
+| 2026-12-03 | 2026-12-03-bacterias-semen | Tu semen tiene su propio ecosistema de bacterias | «Tu semen tiene su propio ecosistema de bacterias.» | el barbudo (con Sofi y la Dra. Lupe) |
+| 2026-12-03 | 2026-12-03-grasa-exhalas | Cuando bajas de peso, la grasa sale por tu boca | «Cuando bajas de peso, la grasa sale por tu boca.» | Vale (con El Godín y la Dra. Lupe) |
