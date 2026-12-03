@@ -1,5 +1,5 @@
 /**
- * Cómo crece el bambú (2026-12-03) — video SIN AUDIO (pedido del usuario), ~52 s.
+ * Cómo crece el bambú (2026-12-03) — video SIN AUDIO (pedido del usuario), 35 s.
  * Sin narración: los textos en pantalla usan el estilo de subtítulos de la fábrica, con tiempos de lectura fijos
  * (palabras_elevenlabs.json generado a mano; narracion.mp3 es silencio solo para que la fábrica funcione; el MP4 final va sin pista de audio).
  * Protagonista: Tito. Bambú = pasto gigante; rizoma bajo tierra; brote con su grosor final; meristemo intercalar en cada nudo;
@@ -13,7 +13,7 @@ import { Ojitos, Boquita } from '../../lib/Cuerpo';
 import { Cifra } from '../../lib/Utileria';
 import tiempos from './tiempos.json';
 
-export const TOTAL = 1560;
+export const TOTAL = 1050;
 const P = { stroke: INK, strokeWidth: SW, strokeLinejoin: 'round' as const };
 const TITO = REPARTO.nino;
 const VERDE = '#5fbf4a', VERDE_S = '#3f9a36', VERDE_L = '#9fe07a';
@@ -197,7 +197,7 @@ const Calendario: React.FC<{ x: number; y: number; s?: number; dias: number }> =
 
 // =============== planos ===============
 const P1: React.FC = () => { // El bambú puede crecer casi un metro en un solo día.
-  const f = useCurrentFrame();
+  const f = useCurrentFrame() * 1.185;
   const t = ip(f, [10, 150], [0, 1], (x) => x);
   const segs = Array.from({ length: 8 }).map((_, i) => Math.max(0, Math.min(1, t * 8 - i)) * 110);
   const z = f < 8 ? ip(f, [0, 8], [0.9, 1.15]) : ip(f, [8, 160], [1.15, 1.0]);
@@ -222,7 +222,7 @@ const P1: React.FC = () => { // El bambú puede crecer casi un metro en un solo 
 };
 
 const P2: React.FC = () => { // Y no es un árbol: es un pasto gigante.
-  const f = useCurrentFrame();
+  const f = useCurrentFrame() * 1.123;
   const segs = Array(8).fill(110);
   return (
     <Stage fondo="noche" bokeh={false}>
@@ -275,7 +275,7 @@ const P4: React.FC = () => { // Esa red guarda azúcares, como una batería.
 };
 
 const P5: React.FC = () => { // Luego sale un brote que ya trae su grosor final.
-  const f = useCurrentFrame();
+  const f = useCurrentFrame() * 1.301;
   const sube = ip(f, [6, 40], [0, 1]);
   const mide = pop(f, 70);
   return (
@@ -301,7 +301,7 @@ const P5: React.FC = () => { // Luego sale un brote que ya trae su grosor final.
 };
 
 const P6: React.FC = () => { // Por dentro tiene muchos pisos, como un telescopio cerrado.
-  const f = useCurrentFrame();
+  const f = useCurrentFrame() * 1.223;
   const segs = Array(9).fill(22);
   return (
     <Stage fondo="noche" bokeh={false}>
@@ -410,7 +410,7 @@ const P11: React.FC = () => { // Y la red bajo tierra lanza el siguiente brote.
           <Rizoma x0={-100} x1={1200} y={1650} azucar={0.8} />
           {[380, 780].map((bx) => <g key={bx}><path d={`M${bx},1460 L${bx},1650`} stroke={INK} strokeWidth={24} /><path d={`M${bx},1460 L${bx},1650`} stroke="#e8c890" strokeWidth={16} /></g>)}
         </>}>
-          <Bambu x={380} y={1450} segs={Array(10).fill(110)} w={70} c={mix(VERDE, '#b8a84a', 0.6)} />
+          <Bambu x={380} y={1450} segs={Array(10).fill(110)} w={70} c={mix(VERDE, '#b8a84a', ip(f, [0, 50], [0, 0.7]))} />
           <g transform={`translate(0,${(1 - sube) * 200})`}><Brote x={780} y={1450} h={160} w={70} /></g>
           <Persona r={TITO} x={620} y={1420} s={0.8} cabeza={{ boca: 'sonrisa', cejas: guino ? 'picaro' : 'arriba', mira: guino ? [0, 0] : [0.8, 0.6], ojoGuino: guino && f < 140 }}
             brazoD={guino ? { e: [220, 40], m: [200, -110], mano: 'puño' } : undefined} />
@@ -420,10 +420,12 @@ const P11: React.FC = () => { // Y la red bajo tierra lanza el siguiente brote.
   );
 };
 
+// Versión de 35 s: P3, P7 y P10 quedan fuera del montaje (la red, las zonas y el endurecimiento ya se ven en P4, P8 y P11).
 const PLANOS: PlanoDef[] = [
-  [0, P1], [160, P2, 'barrido'], [297, P3, 'empuje'], [444, P4, 'zoom'], [560, P5, 'fundido'], [707, P6, 'iris'],
-  [844, P7, 'zoom'], [970, P8, 'destello'], [1107, P9, 'barrido'], [1244, P10, 'fundido'], [1371, P11, 'empuje'],
+  [0, P1], [135, P2, 'barrido'], [257, P4, 'empuje'], [370, P5, 'fundido'], [483, P6, 'iris'],
+  [595, P8, 'zoom'], [727, P9, 'barrido'], [859, P11, 'destello'],
 ];
-const CLAVES = ['metro', 'pasto', 'red', 'batería.', 'grosor', 'telescopio', 'nudo', 'vez.', 'meses', 'endurece.', 'brote.'];
+const CLAVES = ['metro', 'pasto', 'red', 'grosor', 'telescopio', 'nudo', 'meses', 'endurece,'];
+void P3; void P7; void P10;
 
 export const Componente: React.FC = () => <Video planos={PLANOS} total={TOTAL} palabras={tiempos.palabras} claves={CLAVES} />;
