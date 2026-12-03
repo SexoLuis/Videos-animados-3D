@@ -307,7 +307,7 @@ const P6: React.FC = () => { // En parejas en tratamiento de fertilidad, con la 
 const P7: React.FC = () => { // Con el desorden, solo cincuenta y siete.
   const f = useCurrentFrame();
   const n = lin(f, [16, 50], [85, 57]);
-  const [sx, sy] = f > 50 && f < 62 ? shake(f, 8) : [0, 0];
+  const [sx, sy] = f > 50 && f < 66 ? shake(f * 0.5, 4 * Math.exp(-(f - 50) / 6)) : [0, 0];
   return (
     <Stage fondo="calor" bokeh={false}>
       <Cam cx={600 + sx} cy={1080 + sy} s={ip(f, [0, 83], [1.08, 1.14])}>
