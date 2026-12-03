@@ -5,6 +5,7 @@ import { formatBp } from "@/lib/finance/remittance";
 import { formatShort } from "@/lib/dates";
 import { RateChart } from "./rate-chart";
 import { AutoRefresh } from "./auto-refresh";
+import { LiveRate } from "./live-rate";
 
 /** Sube = llegan más pesos por cada dólar (verde). Baja = llegan menos (rojo). Siempre con flecha y texto. */
 function Change({ c, label }: { c: RateChange; label: string }) {
@@ -29,7 +30,11 @@ export function RateTicker({
   history,
   rate,
   timezone,
+  live,
+  liveOn,
 }: {
+  live: { ratePpm: number; at: string } | null;
+  liveOn: boolean;
   history: { points: RatePoint[]; source: "banxico" | "bce" } | null;
   rate: FxRate | null;
   timezone: string;
@@ -38,15 +43,27 @@ export function RateTicker({
   return (
     <section className="rise rounded-[1.75rem] bg-hero p-6 text-hero-ink shadow-card" aria-label="Tipo de cambio del dólar">
       <div className="flex items-center justify-between gap-3">
-        <p className="text-sm font-medium text-hero-muted">Dólar hoy · pesos por 1 USD</p>
+        <p className="text-sm font-medium text-hero-muted">{liveOn ? "Dólar ahora" : "Dólar hoy"} · pesos por 1 USD</p>
         <span className="text-[11px] text-hero-muted"><AutoRefresh timezone={timezone} /></span>
       </div>
+      {liveOn ? (
+        <>
+          <LiveRate initial={live} timezone={timezone} />
+          <p className="mt-2 text-[11.5px] text-hero-muted">Precio del mercado de divisas (Twelve Data), se revisa cada minuto. Las casas de envío dan un precio más bajo.</p>
+        </>
+      ) : null}
       {s && history ? (
         <>
-          <p className="mt-2 font-display text-[44px] font-extrabold leading-none tracking-[-0.035em] text-lime">
-            <span className="num">{formatRate4(s.last.ratePpm)}</span>
-            <span className="ml-1.5 text-base font-semibold text-hero-ink/70">MXN</span>
-          </p>
+          {liveOn ? (
+            <p className="mt-5 border-t border-white/10 pt-4 text-sm text-hero-muted">
+              Oficial: <b className="num text-hero-ink">{formatRate4(s.last.ratePpm)}</b> · {formatShort(s.last.date)}
+            </p>
+          ) : (
+            <p className="mt-2 font-display text-[44px] font-extrabold leading-none tracking-[-0.035em] text-lime">
+              <span className="num">{formatRate4(s.last.ratePpm)}</span>
+              <span className="ml-1.5 text-base font-semibold text-hero-ink/70">MXN</span>
+            </p>
+          )}
           <div className="mt-3 flex flex-wrap gap-2">
             <Change c={s.day} label="vs. día anterior" />
             <Change c={s.period} label={`en ${history.points.length} días`} />
@@ -73,7 +90,7 @@ export function RateTicker({
           </dl>
           <p className="mt-3 text-[11.5px] leading-relaxed text-hero-muted">
             Fuente: {FX_SOURCE_LABEL[history.source]} · publicado {formatShort(s.last.date)}. Se publica una vez por día hábil; es de referencia, no el
-            precio al que te cambian.
+            precio al que te cambian.{liveOn ? "" : " Tiempo real: pendiente de integración."}
           </p>
         </>
       ) : (

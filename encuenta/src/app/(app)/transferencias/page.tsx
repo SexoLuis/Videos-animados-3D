@@ -11,6 +11,7 @@ import { ProviderBadge } from "@/components/phase5/provider-badge";
 import { getUserContext, loadAccounts, toAccountOptions } from "@/lib/data/finance";
 import { loadRate, loadRateHistory } from "@/lib/data/fx";
 import { loadQuotes, loadWiseQuote, wiseConfigured } from "@/lib/data/remittance";
+import { liveConfigured, loadLiveRate } from "@/lib/data/fx-live";
 import { formatRate } from "@/lib/finance/fx";
 import { PROVIDERS, costVsReference, effectiveRatePpm, formatBp, isStale, rankQuotes, type Quote } from "@/lib/finance/remittance";
 import { parseAmount, toDecimalString } from "@/lib/money";
@@ -30,12 +31,14 @@ export default async function TransferenciasPage({ searchParams }: PageProps<"/t
     } catch {}
   }
 
-  const [saved, rate, history, accounts, wise] = await Promise.all([
+  const liveOn = liveConfigured();
+  const [saved, rate, history, accounts, wise, live] = await Promise.all([
     loadQuotes(),
     loadRate(),
     loadRateHistory(),
     loadAccounts(),
     wiseOn && sendMinor ? loadWiseQuote(sendMinor) : Promise.resolve(null),
+    liveOn ? loadLiveRate() : Promise.resolve(null),
   ]);
 
   const all: Quote[] = [...(wise?.ok ? [wise.quote] : []), ...saved];
@@ -75,7 +78,7 @@ export default async function TransferenciasPage({ searchParams }: PageProps<"/t
       <PageHeader title="Transferencias" subtitle="El dólar hoy y cuánto llega a México con cada servicio." />
       <div className="grid grid-cols-[minmax(0,1fr)] gap-5 lg:grid-cols-[1.2fr_1fr]">
         <div className="flex min-w-0 flex-col gap-5">
-          <RateTicker history={history} rate={rate} timezone={profile.timezone} />
+          <RateTicker history={history} rate={rate} timezone={profile.timezone} live={live} liveOn={liveOn} />
 
           <Card>
             <CardHeader title="Tus cotizaciones" eyebrow="Dólares a pesos · mejor primero" />

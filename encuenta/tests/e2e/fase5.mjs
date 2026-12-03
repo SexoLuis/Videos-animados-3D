@@ -84,6 +84,7 @@ try {
   check(second.includes("2.69%"), "A: costo 2.69% (comisión + tipo de cambio)");
   check(await seen(page, "cotiza el mismo monto"), "avisa que los montos son distintos");
   const ticker = await page.locator("section[aria-label='Tipo de cambio del dólar']").innerText();
+  if (process.env.EXPECT_LIVE) check(ticker.includes("EN VIVO") && /\d{2}\.\d{4}/.test(ticker), "dólar en vivo con número y hora");
   if (ticker.includes("vs. día anterior")) check(/[+−]\d\.\d{4}/.test(ticker) && ticker.includes("Fuente:"), "dólar hoy: cambio con signo y fuente");
   else check(ticker.includes("pendiente"), "sin fuente: historial pendiente, sin números");
   await shot(page, "f5-transferencias");
