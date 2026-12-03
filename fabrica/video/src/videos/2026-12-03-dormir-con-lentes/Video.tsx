@@ -142,7 +142,6 @@ const P1: React.FC = () => { // Dormir con lentes de contacto multiplica el ries
               return <Bacteria key={i} x={540 + Math.cos(a) * r} y={980 + Math.sin(a) * r * 0.9} s={0.32} c={MICROBIOS[i % 5]} ojos="feliz" boca="grande" baila={0.3} seed={i} />;
             })}
           </TejidoCuerpo>
-          {f > 70 && <Cifra x={540} y={1700} texto={`×${n}`} s={0.9} />}
         </Cam>
       )}
     </Stage>
