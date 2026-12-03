@@ -1,0 +1,630 @@
+{
+ "duracion": 44.59102,
+ "palabras": [
+  {
+   "w": "Limpiarte",
+   "start": 0.0,
+   "end": 0.56
+  },
+  {
+   "w": "los",
+   "start": 0.64,
+   "end": 0.72
+  },
+  {
+   "w": "oídos",
+   "start": 0.76,
+   "end": 1.04
+  },
+  {
+   "w": "con",
+   "start": 1.12,
+   "end": 1.2
+  },
+  {
+   "w": "cotonete",
+   "start": 1.28,
+   "end": 1.84
+  },
+  {
+   "w": "empuja",
+   "start": 2.16,
+   "end": 2.64
+  },
+  {
+   "w": "la",
+   "start": 2.72,
+   "end": 2.8
+  },
+  {
+   "w": "cera",
+   "start": 2.88,
+   "end": 3.12
+  },
+  {
+   "w": "hacia",
+   "start": 3.2,
+   "end": 3.36
+  },
+  {
+   "w": "adentro.",
+   "start": 3.44,
+   "end": 4.08
+  },
+  {
+   "w": "Pero",
+   "start": 4.32,
+   "end": 4.48
+  },
+  {
+   "w": "lo",
+   "start": 4.64,
+   "end": 4.72
+  },
+  {
+   "w": "curioso",
+   "start": 4.8,
+   "end": 5.28
+  },
+  {
+   "w": "es",
+   "start": 5.44,
+   "end": 5.52
+  },
+  {
+   "w": "que",
+   "start": 5.56,
+   "end": 5.6
+  },
+  {
+   "w": "tus",
+   "start": 5.68,
+   "end": 5.84
+  },
+  {
+   "w": "oídos",
+   "start": 5.88,
+   "end": 6.32
+  },
+  {
+   "w": "ya",
+   "start": 6.4,
+   "end": 6.48
+  },
+  {
+   "w": "se",
+   "start": 6.56,
+   "end": 6.64
+  },
+  {
+   "w": "limpian",
+   "start": 6.72,
+   "end": 7.04
+  },
+  {
+   "w": "solos.",
+   "start": 7.12,
+   "end": 7.76
+  },
+  {
+   "w": "La",
+   "start": 8.0,
+   "end": 8.16
+  },
+  {
+   "w": "cera",
+   "start": 8.2,
+   "end": 8.48
+  },
+  {
+   "w": "no",
+   "start": 8.64,
+   "end": 8.8
+  },
+  {
+   "w": "es",
+   "start": 8.88,
+   "end": 8.96
+  },
+  {
+   "w": "mugre:",
+   "start": 9.04,
+   "end": 9.68
+  },
+  {
+   "w": "atrapa",
+   "start": 9.76,
+   "end": 10.08
+  },
+  {
+   "w": "polvo,",
+   "start": 10.16,
+   "end": 10.72
+  },
+  {
+   "w": "protege",
+   "start": 10.8,
+   "end": 11.12
+  },
+  {
+   "w": "la",
+   "start": 11.16,
+   "end": 11.2
+  },
+  {
+   "w": "piel",
+   "start": 11.36,
+   "end": 11.6
+  },
+  {
+   "w": "y",
+   "start": 11.84,
+   "end": 11.92
+  },
+  {
+   "w": "tiene",
+   "start": 11.96,
+   "end": 12.16
+  },
+  {
+   "w": "sustancias",
+   "start": 12.2,
+   "end": 12.8
+  },
+  {
+   "w": "que",
+   "start": 12.88,
+   "end": 12.96
+  },
+  {
+   "w": "frenan",
+   "start": 13.12,
+   "end": 13.44
+  },
+  {
+   "w": "bacterias.",
+   "start": 13.573,
+   "end": 14.32
+  },
+  {
+   "w": "Y",
+   "start": 14.56,
+   "end": 14.64
+  },
+  {
+   "w": "el",
+   "start": 14.68,
+   "end": 14.72
+  },
+  {
+   "w": "canal",
+   "start": 14.8,
+   "end": 15.04
+  },
+  {
+   "w": "del",
+   "start": 15.12,
+   "end": 15.2
+  },
+  {
+   "w": "oído",
+   "start": 15.28,
+   "end": 15.6
+  },
+  {
+   "w": "funciona",
+   "start": 15.72,
+   "end": 16.0
+  },
+  {
+   "w": "como",
+   "start": 16.08,
+   "end": 16.24
+  },
+  {
+   "w": "una",
+   "start": 16.36,
+   "end": 16.48
+  },
+  {
+   "w": "banda",
+   "start": 16.56,
+   "end": 16.84
+  },
+  {
+   "w": "transportadora:",
+   "start": 16.88,
+   "end": 18.08
+  },
+  {
+   "w": "la",
+   "start": 18.16,
+   "end": 18.24
+  },
+  {
+   "w": "piel",
+   "start": 18.32,
+   "end": 18.64
+  },
+  {
+   "w": "crece",
+   "start": 18.72,
+   "end": 18.96
+  },
+  {
+   "w": "hacia",
+   "start": 19.04,
+   "end": 19.2
+  },
+  {
+   "w": "afuera",
+   "start": 19.24,
+   "end": 19.52
+  },
+  {
+   "w": "y",
+   "start": 19.68,
+   "end": 19.76
+  },
+  {
+   "w": "saca",
+   "start": 19.84,
+   "end": 20.08
+  },
+  {
+   "w": "la",
+   "start": 20.16,
+   "end": 20.24
+  },
+  {
+   "w": "cera",
+   "start": 20.28,
+   "end": 20.56
+  },
+  {
+   "w": "poco",
+   "start": 20.72,
+   "end": 20.96
+  },
+  {
+   "w": "a",
+   "start": 21.0,
+   "end": 21.04
+  },
+  {
+   "w": "poco.",
+   "start": 21.12,
+   "end": 21.44
+  },
+  {
+   "w": "Cuando",
+   "start": 22.0,
+   "end": 22.16
+  },
+  {
+   "w": "metes",
+   "start": 22.24,
+   "end": 22.48
+  },
+  {
+   "w": "un",
+   "start": 22.56,
+   "end": 22.6
+  },
+  {
+   "w": "cotonete,",
+   "start": 22.64,
+   "end": 23.36
+  },
+  {
+   "w": "empujas",
+   "start": 23.52,
+   "end": 23.92
+  },
+  {
+   "w": "la",
+   "start": 24.0,
+   "end": 24.08
+  },
+  {
+   "w": "cera",
+   "start": 24.16,
+   "end": 24.32
+  },
+  {
+   "w": "hacia",
+   "start": 24.36,
+   "end": 24.56
+  },
+  {
+   "w": "el",
+   "start": 24.6,
+   "end": 24.64
+  },
+  {
+   "w": "tímpano",
+   "start": 24.72,
+   "end": 25.12
+  },
+  {
+   "w": "y",
+   "start": 25.2,
+   "end": 25.28
+  },
+  {
+   "w": "se",
+   "start": 25.36,
+   "end": 25.44
+  },
+  {
+   "w": "forma",
+   "start": 25.52,
+   "end": 25.76
+  },
+  {
+   "w": "un",
+   "start": 25.8,
+   "end": 25.84
+  },
+  {
+   "w": "tapón.",
+   "start": 25.96,
+   "end": 26.32
+  },
+  {
+   "w": "En",
+   "start": 26.96,
+   "end": 27.04
+  },
+  {
+   "w": "un",
+   "start": 27.12,
+   "end": 27.16
+  },
+  {
+   "w": "estudio",
+   "start": 27.2,
+   "end": 27.52
+  },
+  {
+   "w": "de",
+   "start": 27.6,
+   "end": 27.68
+  },
+  {
+   "w": "urgencias,",
+   "start": 27.76,
+   "end": 28.48
+  },
+  {
+   "w": "casi",
+   "start": 28.56,
+   "end": 28.72
+  },
+  {
+   "w": "la",
+   "start": 28.76,
+   "end": 28.8
+  },
+  {
+   "w": "mitad",
+   "start": 28.88,
+   "end": 29.28
+  },
+  {
+   "w": "de",
+   "start": 29.36,
+   "end": 29.4
+  },
+  {
+   "w": "los",
+   "start": 29.44,
+   "end": 29.6
+  },
+  {
+   "w": "tímpanos",
+   "start": 29.68,
+   "end": 30.0
+  },
+  {
+   "w": "perforados",
+   "start": 30.08,
+   "end": 30.56
+  },
+  {
+   "w": "por",
+   "start": 30.64,
+   "end": 30.72
+  },
+  {
+   "w": "objetos",
+   "start": 30.92,
+   "end": 31.2
+  },
+  {
+   "w": "fueron",
+   "start": 31.44,
+   "end": 31.68
+  },
+  {
+   "w": "por",
+   "start": 31.76,
+   "end": 31.84
+  },
+  {
+   "w": "cotonetes.",
+   "start": 31.88,
+   "end": 32.76
+  },
+  {
+   "w": "Los",
+   "start": 33.04,
+   "end": 33.12
+  },
+  {
+   "w": "otorrinos",
+   "start": 33.2,
+   "end": 33.68
+  },
+  {
+   "w": "lo",
+   "start": 33.76,
+   "end": 33.84
+  },
+  {
+   "w": "resumen",
+   "start": 33.92,
+   "end": 34.24
+  },
+  {
+   "w": "así:",
+   "start": 34.32,
+   "end": 34.96
+  },
+  {
+   "w": "no",
+   "start": 35.12,
+   "end": 35.28
+  },
+  {
+   "w": "metas",
+   "start": 35.36,
+   "end": 35.76
+  },
+  {
+   "w": "nada",
+   "start": 35.84,
+   "end": 36.08
+  },
+  {
+   "w": "más",
+   "start": 36.16,
+   "end": 36.32
+  },
+  {
+   "w": "chico",
+   "start": 36.4,
+   "end": 36.64
+  },
+  {
+   "w": "que",
+   "start": 36.72,
+   "end": 36.8
+  },
+  {
+   "w": "tu",
+   "start": 36.88,
+   "end": 36.96
+  },
+  {
+   "w": "codo.",
+   "start": 37.0,
+   "end": 37.52
+  },
+  {
+   "w": "Si",
+   "start": 37.76,
+   "end": 37.84
+  },
+  {
+   "w": "sientes",
+   "start": 37.92,
+   "end": 38.24
+  },
+  {
+   "w": "el",
+   "start": 38.32,
+   "end": 38.4
+  },
+  {
+   "w": "oído",
+   "start": 38.44,
+   "end": 38.64
+  },
+  {
+   "w": "tapado",
+   "start": 38.72,
+   "end": 39.2
+  },
+  {
+   "w": "o",
+   "start": 39.24,
+   "end": 39.28
+  },
+  {
+   "w": "te",
+   "start": 39.36,
+   "end": 39.44
+  },
+  {
+   "w": "duele,",
+   "start": 39.52,
+   "end": 40.08
+  },
+  {
+   "w": "ve",
+   "start": 40.16,
+   "end": 40.24
+  },
+  {
+   "w": "al",
+   "start": 40.32,
+   "end": 40.4
+  },
+  {
+   "w": "médico.",
+   "start": 40.52,
+   "end": 41.08
+  },
+  {
+   "w": "Así",
+   "start": 41.28,
+   "end": 41.48
+  },
+  {
+   "w": "que",
+   "start": 41.52,
+   "end": 41.68
+  },
+  {
+   "w": "el",
+   "start": 41.84,
+   "end": 41.92
+  },
+  {
+   "w": "cotonete,",
+   "start": 42.0,
+   "end": 42.8
+  },
+  {
+   "w": "solo",
+   "start": 42.88,
+   "end": 43.12
+  },
+  {
+   "w": "para",
+   "start": 43.2,
+   "end": 43.36
+  },
+  {
+   "w": "la",
+   "start": 43.4,
+   "end": 43.44
+  },
+  {
+   "w": "orejita",
+   "start": 43.52,
+   "end": 43.84
+  },
+  {
+   "w": "de",
+   "start": 43.92,
+   "end": 43.96
+  },
+  {
+   "w": "afuera.",
+   "start": 44.0,
+   "end": 44.64
+  }
+ ]
+}

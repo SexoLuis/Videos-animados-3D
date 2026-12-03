@@ -1,0 +1,13 @@
+  0.00-  4.08  Limpiarte los oídos con cotonete empuja la cera hacia adentro.
+  4.32-  7.76  Pero lo curioso es que tus oídos ya se limpian solos.
+  8.00-  9.68  La cera no es mugre:
+  9.76- 14.32  atrapa polvo, protege la piel y tiene sustancias que frenan bacterias.
+ 14.56- 18.08  Y el canal del oído funciona como una banda transportadora:
+ 18.16- 21.44  la piel crece hacia afuera y saca la cera poco a poco.
+ 22.00- 26.32  Cuando metes un cotonete, empujas la cera hacia el tímpano y se forma un tapón.
+ 26.96- 32.76  En un estudio de urgencias, casi la mitad de los tímpanos perforados por objetos fueron por cotonetes.
+ 33.04- 34.96  Los otorrinos lo resumen así:
+ 35.12- 37.52  no metas nada más chico que tu codo.
+ 37.76- 41.08  Si sientes el oído tapado o te duele, ve al médico.
+ 41.28- 44.64  Así que el cotonete, solo para la orejita de afuera.
+(tiempos exactos de ElevenLabs)
