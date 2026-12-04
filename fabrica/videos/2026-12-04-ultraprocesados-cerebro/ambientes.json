@@ -1,0 +1,3 @@
+[{"desde": 0, "hasta": 8.15, "tipo": "noche", "g": 0.35}, {"desde": 8.15, "hasta": 14.2, "tipo": "oficina", "g": 0.35},
+ {"desde": 14.2, "hasta": 18.23, "tipo": "comedor", "g": 0.4}, {"desde": 18.23, "hasta": 22.07, "tipo": "oficina", "g": 0.35},
+ {"desde": 22.07, "hasta": 41.1, "tipo": "control", "g": 0.4}, {"desde": 41.1, "hasta": 48.3, "tipo": "noche", "g": 0.35}]

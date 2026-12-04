@@ -1,0 +1,15 @@
+  0.00-  3.60  Los cólicos menstruales usan la misma química que el parto.
+  4.00-  7.68  Pero lo raro es que también te pueden mandar corriendo al baño.
+  8.00- 11.76  Cada mes, tu útero prepara una capa acolchada por si llega un bebé.
+ 12.24- 14.16  Si no llega, hay que desalojarla.
+ 14.64- 18.80  Para eso, el útero suelta unas mensajeras llamadas prostaglandinas.
+ 19.20- 23.20  Ellas dan la orden de apretar, y el músculo se contrae como un puño.
+ 23.68- 26.96  Entre más prostaglandinas, más fuertes los cólicos.
+ 27.20- 30.72  Y como el intestino vive al lado, también recibe la orden...
+ 30.80- 31.52  y se acelera.
+ 32.08- 35.04  Por eso analgésicos como el ibuprofeno ayudan:
+ 35.08- 37.28  frenan la fábrica de prostaglandinas.
+ 37.52- 40.96  Pero si el dolor no te deja hacer tu vida, ve al médico.
+ 41.20- 42.48  Así que no es drama:
+ 42.56- 45.60  tu útero está haciendo limpieza a puro apretón.
+(tiempos exactos de ElevenLabs)

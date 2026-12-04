@@ -1,0 +1,620 @@
+{
+ "duracion": 46.445714,
+ "palabras": [
+  {
+   "w": "Dos",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "w": "semanas",
+   "start": 0.32,
+   "end": 0.64
+  },
+  {
+   "w": "de",
+   "start": 0.72,
+   "end": 0.76
+  },
+  {
+   "w": "ultraprocesados",
+   "start": 0.8,
+   "end": 1.76
+  },
+  {
+   "w": "cambiaron",
+   "start": 1.8,
+   "end": 2.32
+  },
+  {
+   "w": "cómo",
+   "start": 2.48,
+   "end": 2.72
+  },
+  {
+   "w": "reacciona",
+   "start": 2.8,
+   "end": 3.28
+  },
+  {
+   "w": "un",
+   "start": 3.36,
+   "end": 3.44
+  },
+  {
+   "w": "cerebro",
+   "start": 3.48,
+   "end": 3.84
+  },
+  {
+   "w": "joven.",
+   "start": 3.92,
+   "end": 4.64
+  },
+  {
+   "w": "Y",
+   "start": 4.68,
+   "end": 4.72
+  },
+  {
+   "w": "lo",
+   "start": 4.76,
+   "end": 4.8
+  },
+  {
+   "w": "raro",
+   "start": 4.88,
+   "end": 5.2
+  },
+  {
+   "w": "es",
+   "start": 5.36,
+   "end": 5.44
+  },
+  {
+   "w": "que",
+   "start": 5.52,
+   "end": 5.6
+  },
+  {
+   "w": "solo",
+   "start": 5.76,
+   "end": 6
+  },
+  {
+   "w": "les",
+   "start": 6.08,
+   "end": 6.16
+  },
+  {
+   "w": "pasó",
+   "start": 6.24,
+   "end": 6.48
+  },
+  {
+   "w": "a",
+   "start": 6.52,
+   "end": 6.56
+  },
+  {
+   "w": "los",
+   "start": 6.64,
+   "end": 6.72
+  },
+  {
+   "w": "más",
+   "start": 6.8,
+   "end": 7.04
+  },
+  {
+   "w": "jóvenes.",
+   "start": 7.12,
+   "end": 7.88
+  },
+  {
+   "w": "Investigadores",
+   "start": 8.16,
+   "end": 8.88
+  },
+  {
+   "w": "de",
+   "start": 8.92,
+   "end": 8.96
+  },
+  {
+   "w": "Virginia",
+   "start": 9.04,
+   "end": 9.44
+  },
+  {
+   "w": "Tech",
+   "start": 9.52,
+   "end": 9.84
+  },
+  {
+   "w": "dieron",
+   "start": 9.92,
+   "end": 10.16
+  },
+  {
+   "w": "a",
+   "start": 10.2,
+   "end": 10.24
+  },
+  {
+   "w": "veintidós",
+   "start": 10.32,
+   "end": 10.8
+  },
+  {
+   "w": "jóvenes",
+   "start": 10.88,
+   "end": 11.36
+  },
+  {
+   "w": "dos",
+   "start": 11.52,
+   "end": 11.68
+  },
+  {
+   "w": "dietas,",
+   "start": 11.76,
+   "end": 12.4
+  },
+  {
+   "w": "de",
+   "start": 12.44,
+   "end": 12.48
+  },
+  {
+   "w": "dos",
+   "start": 12.56,
+   "end": 12.64
+  },
+  {
+   "w": "semanas",
+   "start": 12.72,
+   "end": 13.04
+  },
+  {
+   "w": "cada",
+   "start": 13.12,
+   "end": 13.36
+  },
+  {
+   "w": "una.",
+   "start": 13.48,
+   "end": 14.08
+  },
+  {
+   "w": "Una,",
+   "start": 14.2,
+   "end": 14.64
+  },
+  {
+   "w": "llena",
+   "start": 14.72,
+   "end": 14.96
+  },
+  {
+   "w": "de",
+   "start": 15.04,
+   "end": 15.12
+  },
+  {
+   "w": "ultraprocesados;",
+   "start": 15.2,
+   "end": 16.48
+  },
+  {
+   "w": "la",
+   "start": 16.56,
+   "end": 16.64
+  },
+  {
+   "w": "otra,",
+   "start": 16.72,
+   "end": 17.12
+  },
+  {
+   "w": "sin",
+   "start": 17.2,
+   "end": 17.28
+  },
+  {
+   "w": "ellos.",
+   "start": 17.36,
+   "end": 17.96
+  },
+  {
+   "w": "Las",
+   "start": 18.24,
+   "end": 18.4
+  },
+  {
+   "w": "dos",
+   "start": 18.48,
+   "end": 18.64
+  },
+  {
+   "w": "tenían",
+   "start": 18.72,
+   "end": 19.04
+  },
+  {
+   "w": "las",
+   "start": 19.12,
+   "end": 19.2
+  },
+  {
+   "w": "mismas",
+   "start": 19.36,
+   "end": 19.68
+  },
+  {
+   "w": "calorías",
+   "start": 19.76,
+   "end": 20.24
+  },
+  {
+   "w": "y",
+   "start": 20.28,
+   "end": 20.32
+  },
+  {
+   "w": "los",
+   "start": 20.4,
+   "end": 20.56
+  },
+  {
+   "w": "mismos",
+   "start": 20.64,
+   "end": 20.96
+  },
+  {
+   "w": "nutrientes.",
+   "start": 21.04,
+   "end": 21.68
+  },
+  {
+   "w": "Después,",
+   "start": 22.08,
+   "end": 22.8
+  },
+  {
+   "w": "les",
+   "start": 22.88,
+   "end": 22.96
+  },
+  {
+   "w": "dieron",
+   "start": 23,
+   "end": 23.2
+  },
+  {
+   "w": "una",
+   "start": 23.28,
+   "end": 23.44
+  },
+  {
+   "w": "malteada",
+   "start": 23.56,
+   "end": 24
+  },
+  {
+   "w": "y",
+   "start": 24.08,
+   "end": 24.16
+  },
+  {
+   "w": "miraron",
+   "start": 24.24,
+   "end": 24.64
+  },
+  {
+   "w": "su",
+   "start": 24.72,
+   "end": 24.8
+  },
+  {
+   "w": "cerebro",
+   "start": 24.84,
+   "end": 25.2
+  },
+  {
+   "w": "en",
+   "start": 25.24,
+   "end": 25.28
+  },
+  {
+   "w": "un",
+   "start": 25.36,
+   "end": 25.44
+  },
+  {
+   "w": "escáner.",
+   "start": 25.56,
+   "end": 26
+  },
+  {
+   "w": "En",
+   "start": 26.48,
+   "end": 26.56
+  },
+  {
+   "w": "los",
+   "start": 26.64,
+   "end": 26.72
+  },
+  {
+   "w": "de",
+   "start": 26.76,
+   "end": 26.8
+  },
+  {
+   "w": "dieciocho",
+   "start": 26.88,
+   "end": 27.36
+  },
+  {
+   "w": "a",
+   "start": 27.44,
+   "end": 27.48
+  },
+  {
+   "w": "veintiún",
+   "start": 27.52,
+   "end": 27.84
+  },
+  {
+   "w": "años,",
+   "start": 27.92,
+   "end": 28.48
+  },
+  {
+   "w": "la",
+   "start": 28.56,
+   "end": 28.64
+  },
+  {
+   "w": "zona",
+   "start": 28.72,
+   "end": 28.88
+  },
+  {
+   "w": "del",
+   "start": 28.96,
+   "end": 29.04
+  },
+  {
+   "w": "premio",
+   "start": 29.2,
+   "end": 29.52
+  },
+  {
+   "w": "y",
+   "start": 29.6,
+   "end": 29.68
+  },
+  {
+   "w": "del",
+   "start": 29.76,
+   "end": 29.84
+  },
+  {
+   "w": "autocontrol",
+   "start": 30,
+   "end": 30.56
+  },
+  {
+   "w": "reaccionó",
+   "start": 30.72,
+   "end": 31.2
+  },
+  {
+   "w": "distinto.",
+   "start": 31.36,
+   "end": 31.92
+  },
+  {
+   "w": "En",
+   "start": 32.32,
+   "end": 32.4
+  },
+  {
+   "w": "los",
+   "start": 32.48,
+   "end": 32.56
+  },
+  {
+   "w": "de",
+   "start": 32.6,
+   "end": 32.64
+  },
+  {
+   "w": "veintidós",
+   "start": 32.72,
+   "end": 33.12
+  },
+  {
+   "w": "a",
+   "start": 33.2,
+   "end": 33.28
+  },
+  {
+   "w": "veinticinco,",
+   "start": 33.32,
+   "end": 34.24
+  },
+  {
+   "w": "casi",
+   "start": 34.28,
+   "end": 34.56
+  },
+  {
+   "w": "nada",
+   "start": 34.72,
+   "end": 34.96
+  },
+  {
+   "w": "cambió.",
+   "start": 35.04,
+   "end": 35.92
+  },
+  {
+   "w": "Es",
+   "start": 35.96,
+   "end": 36
+  },
+  {
+   "w": "un",
+   "start": 36.08,
+   "end": 36.16
+  },
+  {
+   "w": "estudio",
+   "start": 36.24,
+   "end": 36.48
+  },
+  {
+   "w": "pequeño,",
+   "start": 36.56,
+   "end": 37.28
+  },
+  {
+   "w": "pero",
+   "start": 37.36,
+   "end": 37.48
+  },
+  {
+   "w": "sugiere",
+   "start": 37.52,
+   "end": 37.92
+  },
+  {
+   "w": "que",
+   "start": 38,
+   "end": 38.08
+  },
+  {
+   "w": "un",
+   "start": 38.16,
+   "end": 38.24
+  },
+  {
+   "w": "cerebro",
+   "start": 38.28,
+   "end": 38.56
+  },
+  {
+   "w": "joven",
+   "start": 38.72,
+   "end": 38.96
+  },
+  {
+   "w": "todavía",
+   "start": 39.12,
+   "end": 39.68
+  },
+  {
+   "w": "se",
+   "start": 39.76,
+   "end": 39.84
+  },
+  {
+   "w": "está",
+   "start": 39.92,
+   "end": 40.08
+  },
+  {
+   "w": "armando.",
+   "start": 40.16,
+   "end": 40.88
+  },
+  {
+   "w": "Así",
+   "start": 41.12,
+   "end": 41.28
+  },
+  {
+   "w": "que",
+   "start": 41.36,
+   "end": 41.44
+  },
+  {
+   "w": "esa",
+   "start": 41.56,
+   "end": 41.68
+  },
+  {
+   "w": "bolsa",
+   "start": 41.72,
+   "end": 41.96
+  },
+  {
+   "w": "de",
+   "start": 42,
+   "end": 42.08
+  },
+  {
+   "w": "papitas",
+   "start": 42.12,
+   "end": 42.64
+  },
+  {
+   "w": "no",
+   "start": 42.8,
+   "end": 42.88
+  },
+  {
+   "w": "solo",
+   "start": 43.04,
+   "end": 43.28
+  },
+  {
+   "w": "va",
+   "start": 43.36,
+   "end": 43.44
+  },
+  {
+   "w": "a",
+   "start": 43.48,
+   "end": 43.52
+  },
+  {
+   "w": "tu",
+   "start": 43.6,
+   "end": 43.68
+  },
+  {
+   "w": "panza...",
+   "start": 43.76,
+   "end": 44.56
+  },
+  {
+   "w": "también",
+   "start": 44.64,
+   "end": 45.04
+  },
+  {
+   "w": "opina",
+   "start": 45.16,
+   "end": 45.44
+  },
+  {
+   "w": "en",
+   "start": 45.52,
+   "end": 45.6
+  },
+  {
+   "w": "tu",
+   "start": 45.64,
+   "end": 45.68
+  },
+  {
+   "w": "cerebro.",
+   "start": 45.76,
+   "end": 46.48
+  }
+ ]
+}

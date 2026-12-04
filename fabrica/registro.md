@@ -48,3 +48,5 @@
 | 2026-12-03 | 2026-12-03-nariz-turnos | Ahora mismo respiras casi solo por un lado de la nariz (reemplaza al de la grasa) | «Ahora mismo respiras casi solo por un lado de la nariz.» | Don Chema (con Doña Rosa y la Dra. Lupe) |
 | 2026-12-03 | 2026-12-03-palitos-nariz | (versión estilo palitos, pedido) Ahora mismo respiras casi solo por un lado de la nariz | ídem (mismo audio) | stickman cabeza blanca |
 | 2026-12-03 | 2026-12-03-bambu-crece | Cómo crece el bambú (pedido, SIN AUDIO, 35 s; textos en pantalla) | «El bambú puede crecer casi un metro en un solo día.» | Tito |
+| 2026-12-04 | 2026-12-04-colicos-regla | Los cólicos menstruales usan la química del parto | «Los cólicos menstruales usan la misma química que el parto.» | Sofi (con la Dra. Lupe) |
+| 2026-12-04 | 2026-12-04-ultraprocesados-cerebro | Dos semanas de ultraprocesados y el cerebro joven | «Dos semanas de ultraprocesados cambiaron cómo reacciona un cerebro joven.» | el barbudo (con Leo, El Godín y la Dra. Lupe) |

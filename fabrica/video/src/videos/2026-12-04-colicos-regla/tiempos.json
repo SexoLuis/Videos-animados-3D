@@ -1,0 +1,620 @@
+{
+ "duracion": 45.557551,
+ "palabras": [
+  {
+   "w": "Los",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "w": "cólicos",
+   "start": 0.32,
+   "end": 0.64
+  },
+  {
+   "w": "menstruales",
+   "start": 0.72,
+   "end": 1.36
+  },
+  {
+   "w": "usan",
+   "start": 1.44,
+   "end": 1.68
+  },
+  {
+   "w": "la",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "w": "misma",
+   "start": 2,
+   "end": 2.32
+  },
+  {
+   "w": "química",
+   "start": 2.48,
+   "end": 2.8
+  },
+  {
+   "w": "que",
+   "start": 2.88,
+   "end": 2.96
+  },
+  {
+   "w": "el",
+   "start": 3,
+   "end": 3.04
+  },
+  {
+   "w": "parto.",
+   "start": 3.12,
+   "end": 3.6
+  },
+  {
+   "w": "Pero",
+   "start": 4,
+   "end": 4.16
+  },
+  {
+   "w": "lo",
+   "start": 4.24,
+   "end": 4.32
+  },
+  {
+   "w": "raro",
+   "start": 4.4,
+   "end": 4.72
+  },
+  {
+   "w": "es",
+   "start": 4.88,
+   "end": 4.96
+  },
+  {
+   "w": "que",
+   "start": 5.04,
+   "end": 5.12
+  },
+  {
+   "w": "también",
+   "start": 5.2,
+   "end": 5.44
+  },
+  {
+   "w": "te",
+   "start": 5.52,
+   "end": 5.68
+  },
+  {
+   "w": "pueden",
+   "start": 5.733,
+   "end": 5.92
+  },
+  {
+   "w": "mandar",
+   "start": 6,
+   "end": 6.24
+  },
+  {
+   "w": "corriendo",
+   "start": 6.32,
+   "end": 6.84
+  },
+  {
+   "w": "al",
+   "start": 6.88,
+   "end": 6.96
+  },
+  {
+   "w": "baño.",
+   "start": 7.04,
+   "end": 7.68
+  },
+  {
+   "w": "Cada",
+   "start": 8,
+   "end": 8.16
+  },
+  {
+   "w": "mes,",
+   "start": 8.24,
+   "end": 8.72
+  },
+  {
+   "w": "tu",
+   "start": 8.76,
+   "end": 8.8
+  },
+  {
+   "w": "útero",
+   "start": 8.88,
+   "end": 9.2
+  },
+  {
+   "w": "prepara",
+   "start": 9.28,
+   "end": 9.52
+  },
+  {
+   "w": "una",
+   "start": 9.6,
+   "end": 9.76
+  },
+  {
+   "w": "capa",
+   "start": 9.84,
+   "end": 10.08
+  },
+  {
+   "w": "acolchada",
+   "start": 10.16,
+   "end": 10.72
+  },
+  {
+   "w": "por",
+   "start": 10.8,
+   "end": 10.88
+  },
+  {
+   "w": "si",
+   "start": 10.96,
+   "end": 11.04
+  },
+  {
+   "w": "llega",
+   "start": 11.12,
+   "end": 11.32
+  },
+  {
+   "w": "un",
+   "start": 11.36,
+   "end": 11.44
+  },
+  {
+   "w": "bebé.",
+   "start": 11.52,
+   "end": 11.76
+  },
+  {
+   "w": "Si",
+   "start": 12.24,
+   "end": 12.32
+  },
+  {
+   "w": "no",
+   "start": 12.4,
+   "end": 12.48
+  },
+  {
+   "w": "llega,",
+   "start": 12.52,
+   "end": 13.12
+  },
+  {
+   "w": "hay",
+   "start": 13.2,
+   "end": 13.28
+  },
+  {
+   "w": "que",
+   "start": 13.36,
+   "end": 13.4
+  },
+  {
+   "w": "desalojarla.",
+   "start": 13.44,
+   "end": 14.16
+  },
+  {
+   "w": "Para",
+   "start": 14.64,
+   "end": 14.8
+  },
+  {
+   "w": "eso,",
+   "start": 14.88,
+   "end": 15.28
+  },
+  {
+   "w": "el",
+   "start": 15.36,
+   "end": 15.44
+  },
+  {
+   "w": "útero",
+   "start": 15.52,
+   "end": 15.84
+  },
+  {
+   "w": "suelta",
+   "start": 15.88,
+   "end": 16.16
+  },
+  {
+   "w": "unas",
+   "start": 16.24,
+   "end": 16.4
+  },
+  {
+   "w": "mensajeras",
+   "start": 16.48,
+   "end": 17.04
+  },
+  {
+   "w": "llamadas",
+   "start": 17.12,
+   "end": 17.52
+  },
+  {
+   "w": "prostaglandinas.",
+   "start": 17.68,
+   "end": 18.8
+  },
+  {
+   "w": "Ellas",
+   "start": 19.2,
+   "end": 19.52
+  },
+  {
+   "w": "dan",
+   "start": 19.6,
+   "end": 19.68
+  },
+  {
+   "w": "la",
+   "start": 19.72,
+   "end": 19.76
+  },
+  {
+   "w": "orden",
+   "start": 19.84,
+   "end": 20.08
+  },
+  {
+   "w": "de",
+   "start": 20.12,
+   "end": 20.16
+  },
+  {
+   "w": "apretar,",
+   "start": 20.24,
+   "end": 20.88
+  },
+  {
+   "w": "y",
+   "start": 20.92,
+   "end": 20.96
+  },
+  {
+   "w": "el",
+   "start": 21,
+   "end": 21.04
+  },
+  {
+   "w": "músculo",
+   "start": 21.2,
+   "end": 21.6
+  },
+  {
+   "w": "se",
+   "start": 21.68,
+   "end": 21.76
+  },
+  {
+   "w": "contrae",
+   "start": 22,
+   "end": 22.32
+  },
+  {
+   "w": "como",
+   "start": 22.4,
+   "end": 22.48
+  },
+  {
+   "w": "un",
+   "start": 22.56,
+   "end": 22.64
+  },
+  {
+   "w": "puño.",
+   "start": 22.8,
+   "end": 23.2
+  },
+  {
+   "w": "Entre",
+   "start": 23.68,
+   "end": 23.92
+  },
+  {
+   "w": "más",
+   "start": 24,
+   "end": 24.16
+  },
+  {
+   "w": "prostaglandinas,",
+   "start": 24.24,
+   "end": 25.36
+  },
+  {
+   "w": "más",
+   "start": 25.44,
+   "end": 25.6
+  },
+  {
+   "w": "fuertes",
+   "start": 25.68,
+   "end": 26
+  },
+  {
+   "w": "los",
+   "start": 26.08,
+   "end": 26.16
+  },
+  {
+   "w": "cólicos.",
+   "start": 26.24,
+   "end": 26.96
+  },
+  {
+   "w": "Y",
+   "start": 27.2,
+   "end": 27.28
+  },
+  {
+   "w": "como",
+   "start": 27.36,
+   "end": 27.44
+  },
+  {
+   "w": "el",
+   "start": 27.48,
+   "end": 27.52
+  },
+  {
+   "w": "intestino",
+   "start": 27.6,
+   "end": 28.08
+  },
+  {
+   "w": "vive",
+   "start": 28.16,
+   "end": 28.4
+  },
+  {
+   "w": "al",
+   "start": 28.44,
+   "end": 28.48
+  },
+  {
+   "w": "lado,",
+   "start": 28.56,
+   "end": 29.04
+  },
+  {
+   "w": "también",
+   "start": 29.08,
+   "end": 29.52
+  },
+  {
+   "w": "recibe",
+   "start": 29.6,
+   "end": 29.84
+  },
+  {
+   "w": "la",
+   "start": 29.92,
+   "end": 30
+  },
+  {
+   "w": "orden...",
+   "start": 30.2,
+   "end": 30.72
+  },
+  {
+   "w": "y",
+   "start": 30.8,
+   "end": 30.84
+  },
+  {
+   "w": "se",
+   "start": 30.88,
+   "end": 30.96
+  },
+  {
+   "w": "acelera.",
+   "start": 31.04,
+   "end": 31.52
+  },
+  {
+   "w": "Por",
+   "start": 32.08,
+   "end": 32.16
+  },
+  {
+   "w": "eso",
+   "start": 32.24,
+   "end": 32.4
+  },
+  {
+   "w": "analgésicos",
+   "start": 32.56,
+   "end": 33.2
+  },
+  {
+   "w": "como",
+   "start": 33.28,
+   "end": 33.36
+  },
+  {
+   "w": "el",
+   "start": 33.44,
+   "end": 33.52
+  },
+  {
+   "w": "ibuprofeno",
+   "start": 33.56,
+   "end": 34.16
+  },
+  {
+   "w": "ayudan:",
+   "start": 34.24,
+   "end": 35.04
+  },
+  {
+   "w": "frenan",
+   "start": 35.08,
+   "end": 35.44
+  },
+  {
+   "w": "la",
+   "start": 35.52,
+   "end": 35.6
+  },
+  {
+   "w": "fábrica",
+   "start": 35.68,
+   "end": 36
+  },
+  {
+   "w": "de",
+   "start": 36.08,
+   "end": 36.12
+  },
+  {
+   "w": "prostaglandinas.",
+   "start": 36.16,
+   "end": 37.28
+  },
+  {
+   "w": "Pero",
+   "start": 37.52,
+   "end": 37.68
+  },
+  {
+   "w": "si",
+   "start": 37.72,
+   "end": 37.76
+  },
+  {
+   "w": "el",
+   "start": 37.8,
+   "end": 37.84
+  },
+  {
+   "w": "dolor",
+   "start": 37.92,
+   "end": 38.16
+  },
+  {
+   "w": "no",
+   "start": 38.32,
+   "end": 38.48
+  },
+  {
+   "w": "te",
+   "start": 38.56,
+   "end": 38.64
+  },
+  {
+   "w": "deja",
+   "start": 38.72,
+   "end": 38.88
+  },
+  {
+   "w": "hacer",
+   "start": 38.92,
+   "end": 39.12
+  },
+  {
+   "w": "tu",
+   "start": 39.2,
+   "end": 39.28
+  },
+  {
+   "w": "vida,",
+   "start": 39.36,
+   "end": 39.92
+  },
+  {
+   "w": "ve",
+   "start": 40,
+   "end": 40.08
+  },
+  {
+   "w": "al",
+   "start": 40.16,
+   "end": 40.24
+  },
+  {
+   "w": "médico.",
+   "start": 40.32,
+   "end": 40.96
+  },
+  {
+   "w": "Así",
+   "start": 41.2,
+   "end": 41.4
+  },
+  {
+   "w": "que",
+   "start": 41.44,
+   "end": 41.52
+  },
+  {
+   "w": "no",
+   "start": 41.6,
+   "end": 41.68
+  },
+  {
+   "w": "es",
+   "start": 41.72,
+   "end": 41.76
+  },
+  {
+   "w": "drama:",
+   "start": 41.84,
+   "end": 42.48
+  },
+  {
+   "w": "tu",
+   "start": 42.56,
+   "end": 42.64
+  },
+  {
+   "w": "útero",
+   "start": 42.72,
+   "end": 43.04
+  },
+  {
+   "w": "está",
+   "start": 43.12,
+   "end": 43.227
+  },
+  {
+   "w": "haciendo",
+   "start": 43.253,
+   "end": 43.6
+  },
+  {
+   "w": "limpieza",
+   "start": 43.72,
+   "end": 44.16
+  },
+  {
+   "w": "a",
+   "start": 44.24,
+   "end": 44.4
+  },
+  {
+   "w": "puro",
+   "start": 44.56,
+   "end": 44.8
+  },
+  {
+   "w": "apretón.",
+   "start": 44.88,
+   "end": 45.6
+  }
+ ]
+}
