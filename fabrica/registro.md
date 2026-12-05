@@ -50,3 +50,5 @@
 | 2026-12-03 | 2026-12-03-bambu-crece | Cómo crece el bambú (pedido, SIN AUDIO, 35 s; textos en pantalla) | «El bambú puede crecer casi un metro en un solo día.» | Tito |
 | 2026-12-04 | 2026-12-04-colicos-regla | Los cólicos menstruales usan la química del parto | «Los cólicos menstruales usan la misma química que el parto.» | Sofi (con la Dra. Lupe) |
 | 2026-12-04 | 2026-12-04-ultraprocesados-cerebro | Dos semanas de ultraprocesados y el cerebro joven | «Dos semanas de ultraprocesados cambiaron cómo reacciona un cerebro joven.» | el barbudo (con Leo, El Godín y la Dra. Lupe) |
+| 2026-12-04 | 2026-12-04-ultraprocesados-cerebro-3d | (versión realista: fotos con personas + 3D Blender, pedido) Dos semanas de ultraprocesados y el cerebro joven | ídem | personas realistas (barbudo, dos jóvenes, científica) |
+| 2026-12-05 | 2026-12-05-chupeton | ¿Qué es un chupetón? (pedido) | «Un chupetón es un moretón hecho con la boca.» | Vale (con El Godín y la Dra. Lupe) |

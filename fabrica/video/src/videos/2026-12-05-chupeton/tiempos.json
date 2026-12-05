@@ -1,0 +1,610 @@
+{
+ "duracion": 46.28898,
+ "palabras": [
+  {
+   "w": "Un",
+   "start": 0,
+   "end": 0.08
+  },
+  {
+   "w": "chupetón",
+   "start": 0.16,
+   "end": 0.72
+  },
+  {
+   "w": "es",
+   "start": 0.8,
+   "end": 0.96
+  },
+  {
+   "w": "un",
+   "start": 1,
+   "end": 1.04
+  },
+  {
+   "w": "moretón",
+   "start": 1.12,
+   "end": 1.68
+  },
+  {
+   "w": "hecho",
+   "start": 1.76,
+   "end": 2
+  },
+  {
+   "w": "con",
+   "start": 2.08,
+   "end": 2.16
+  },
+  {
+   "w": "la",
+   "start": 2.24,
+   "end": 2.32
+  },
+  {
+   "w": "boca.",
+   "start": 2.36,
+   "end": 2.72
+  },
+  {
+   "w": "Pero",
+   "start": 3.12,
+   "end": 3.28
+  },
+  {
+   "w": "lo",
+   "start": 3.36,
+   "end": 3.44
+  },
+  {
+   "w": "raro",
+   "start": 3.52,
+   "end": 3.84
+  },
+  {
+   "w": "es",
+   "start": 3.92,
+   "end": 4
+  },
+  {
+   "w": "cómo",
+   "start": 4.16,
+   "end": 4.4
+  },
+  {
+   "w": "cambia",
+   "start": 4.56,
+   "end": 4.88
+  },
+  {
+   "w": "de",
+   "start": 4.92,
+   "end": 4.96
+  },
+  {
+   "w": "color,",
+   "start": 5.04,
+   "end": 5.68
+  },
+  {
+   "w": "como",
+   "start": 5.76,
+   "end": 5.84
+  },
+  {
+   "w": "un",
+   "start": 5.88,
+   "end": 5.92
+  },
+  {
+   "w": "semáforo.",
+   "start": 6,
+   "end": 7.12
+  },
+  {
+   "w": "Al",
+   "start": 7.2,
+   "end": 7.28
+  },
+  {
+   "w": "succionar",
+   "start": 7.32,
+   "end": 7.76
+  },
+  {
+   "w": "la",
+   "start": 7.84,
+   "end": 7.92
+  },
+  {
+   "w": "piel,",
+   "start": 8,
+   "end": 8.48
+  },
+  {
+   "w": "el",
+   "start": 8.56,
+   "end": 8.64
+  },
+  {
+   "w": "vacío",
+   "start": 8.76,
+   "end": 9.04
+  },
+  {
+   "w": "revienta",
+   "start": 9.12,
+   "end": 9.72
+  },
+  {
+   "w": "vasitos",
+   "start": 9.76,
+   "end": 10.16
+  },
+  {
+   "w": "diminutos",
+   "start": 10.24,
+   "end": 10.8
+  },
+  {
+   "w": "llamados",
+   "start": 10.84,
+   "end": 11.2
+  },
+  {
+   "w": "capilares.",
+   "start": 11.28,
+   "end": 12.08
+  },
+  {
+   "w": "La",
+   "start": 12.48,
+   "end": 12.56
+  },
+  {
+   "w": "sangre",
+   "start": 12.64,
+   "end": 12.88
+  },
+  {
+   "w": "se",
+   "start": 12.96,
+   "end": 13.04
+  },
+  {
+   "w": "sale",
+   "start": 13.12,
+   "end": 13.44
+  },
+  {
+   "w": "y",
+   "start": 13.68,
+   "end": 13.72
+  },
+  {
+   "w": "queda",
+   "start": 13.76,
+   "end": 14
+  },
+  {
+   "w": "atrapada",
+   "start": 14.08,
+   "end": 14.64
+  },
+  {
+   "w": "bajo",
+   "start": 14.72,
+   "end": 14.88
+  },
+  {
+   "w": "la",
+   "start": 14.92,
+   "end": 14.96
+  },
+  {
+   "w": "piel.",
+   "start": 15.04,
+   "end": 15.6
+  },
+  {
+   "w": "En",
+   "start": 15.84,
+   "end": 15.92
+  },
+  {
+   "w": "el",
+   "start": 15.96,
+   "end": 16
+  },
+  {
+   "w": "cuello",
+   "start": 16.08,
+   "end": 16.4
+  },
+  {
+   "w": "se",
+   "start": 16.44,
+   "end": 16.48
+  },
+  {
+   "w": "nota",
+   "start": 16.56,
+   "end": 16.8
+  },
+  {
+   "w": "más,",
+   "start": 16.84,
+   "end": 17.2
+  },
+  {
+   "w": "porque",
+   "start": 17.28,
+   "end": 17.44
+  },
+  {
+   "w": "ahí",
+   "start": 17.52,
+   "end": 17.68
+  },
+  {
+   "w": "la",
+   "start": 17.76,
+   "end": 17.84
+  },
+  {
+   "w": "piel",
+   "start": 18,
+   "end": 18.16
+  },
+  {
+   "w": "es",
+   "start": 18.2,
+   "end": 18.24
+  },
+  {
+   "w": "delgadita.",
+   "start": 18.32,
+   "end": 18.88
+  },
+  {
+   "w": "Primero",
+   "start": 19.28,
+   "end": 19.6
+  },
+  {
+   "w": "se",
+   "start": 19.68,
+   "end": 19.76
+  },
+  {
+   "w": "ve",
+   "start": 19.8,
+   "end": 19.84
+  },
+  {
+   "w": "rojo,",
+   "start": 20,
+   "end": 20.64
+  },
+  {
+   "w": "luego",
+   "start": 20.68,
+   "end": 20.96
+  },
+  {
+   "w": "morado.",
+   "start": 21.04,
+   "end": 21.52
+  },
+  {
+   "w": "Después,",
+   "start": 21.92,
+   "end": 22.52
+  },
+  {
+   "w": "tu",
+   "start": 22.64,
+   "end": 22.72
+  },
+  {
+   "w": "cuerpo",
+   "start": 22.8,
+   "end": 23.12
+  },
+  {
+   "w": "desarma",
+   "start": 23.28,
+   "end": 23.68
+  },
+  {
+   "w": "esa",
+   "start": 23.8,
+   "end": 23.92
+  },
+  {
+   "w": "sangre,",
+   "start": 24,
+   "end": 24.56
+  },
+  {
+   "w": "y",
+   "start": 24.6,
+   "end": 24.64
+  },
+  {
+   "w": "la",
+   "start": 24.68,
+   "end": 24.72
+  },
+  {
+   "w": "mancha",
+   "start": 24.8,
+   "end": 25.04
+  },
+  {
+   "w": "se",
+   "start": 25.12,
+   "end": 25.2
+  },
+  {
+   "w": "pone",
+   "start": 25.28,
+   "end": 25.44
+  },
+  {
+   "w": "verde",
+   "start": 25.52,
+   "end": 25.92
+  },
+  {
+   "w": "y",
+   "start": 26.08,
+   "end": 26.16
+  },
+  {
+   "w": "amarilla.",
+   "start": 26.24,
+   "end": 26.88
+  },
+  {
+   "w": "Tarda",
+   "start": 27.12,
+   "end": 27.36
+  },
+  {
+   "w": "de",
+   "start": 27.44,
+   "end": 27.52
+  },
+  {
+   "w": "unos",
+   "start": 27.64,
+   "end": 27.76
+  },
+  {
+   "w": "días",
+   "start": 27.84,
+   "end": 28.24
+  },
+  {
+   "w": "a",
+   "start": 28.28,
+   "end": 28.32
+  },
+  {
+   "w": "dos",
+   "start": 28.48,
+   "end": 28.64
+  },
+  {
+   "w": "semanas",
+   "start": 28.72,
+   "end": 29.12
+  },
+  {
+   "w": "en",
+   "start": 29.16,
+   "end": 29.2
+  },
+  {
+   "w": "desaparecer.",
+   "start": 29.28,
+   "end": 30.16
+  },
+  {
+   "w": "El",
+   "start": 30.4,
+   "end": 30.48
+  },
+  {
+   "w": "frío",
+   "start": 30.64,
+   "end": 30.88
+  },
+  {
+   "w": "en",
+   "start": 30.92,
+   "end": 30.96
+  },
+  {
+   "w": "las",
+   "start": 31.04,
+   "end": 31.12
+  },
+  {
+   "w": "primeras",
+   "start": 31.2,
+   "end": 31.52
+  },
+  {
+   "w": "horas",
+   "start": 31.6,
+   "end": 31.84
+  },
+  {
+   "w": "ayuda",
+   "start": 31.92,
+   "end": 32.16
+  },
+  {
+   "w": "un",
+   "start": 32.24,
+   "end": 32.32
+  },
+  {
+   "w": "poco;",
+   "start": 32.36,
+   "end": 32.96
+  },
+  {
+   "w": "los",
+   "start": 33.04,
+   "end": 33.12
+  },
+  {
+   "w": "trucos",
+   "start": 33.2,
+   "end": 33.44
+  },
+  {
+   "w": "caseros,",
+   "start": 33.52,
+   "end": 34.32
+  },
+  {
+   "w": "casi",
+   "start": 34.4,
+   "end": 34.72
+  },
+  {
+   "w": "nada.",
+   "start": 34.8,
+   "end": 35.52
+  },
+  {
+   "w": "Y",
+   "start": 35.56,
+   "end": 35.6
+  },
+  {
+   "w": "ojo:",
+   "start": 35.68,
+   "end": 36.24
+  },
+  {
+   "w": "en",
+   "start": 36.32,
+   "end": 36.4
+  },
+  {
+   "w": "Nueva",
+   "start": 36.44,
+   "end": 36.64
+  },
+  {
+   "w": "Zelanda,",
+   "start": 36.72,
+   "end": 37.36
+  },
+  {
+   "w": "un",
+   "start": 37.44,
+   "end": 37.52
+  },
+  {
+   "w": "caso",
+   "start": 37.64,
+   "end": 37.84
+  },
+  {
+   "w": "rarísimo",
+   "start": 37.92,
+   "end": 38.56
+  },
+  {
+   "w": "se",
+   "start": 38.64,
+   "end": 38.72
+  },
+  {
+   "w": "relacionó",
+   "start": 38.8,
+   "end": 39.2
+  },
+  {
+   "w": "con",
+   "start": 39.28,
+   "end": 39.36
+  },
+  {
+   "w": "un",
+   "start": 39.44,
+   "end": 39.52
+  },
+  {
+   "w": "pequeño",
+   "start": 39.64,
+   "end": 40.08
+  },
+  {
+   "w": "derrame.",
+   "start": 40.12,
+   "end": 40.96
+  },
+  {
+   "w": "Así",
+   "start": 41.04,
+   "end": 41.2
+  },
+  {
+   "w": "que,",
+   "start": 41.28,
+   "end": 41.6
+  },
+  {
+   "w": "la",
+   "start": 41.68,
+   "end": 41.76
+  },
+  {
+   "w": "próxima",
+   "start": 41.84,
+   "end": 42.16
+  },
+  {
+   "w": "vez,",
+   "start": 42.24,
+   "end": 42.64
+  },
+  {
+   "w": "recuerda:",
+   "start": 42.72,
+   "end": 43.68
+  },
+  {
+   "w": "es",
+   "start": 43.76,
+   "end": 43.84
+  },
+  {
+   "w": "un",
+   "start": 43.88,
+   "end": 43.92
+  },
+  {
+   "w": "moretón...",
+   "start": 44,
+   "end": 45.12
+  },
+  {
+   "w": "con",
+   "start": 45.2,
+   "end": 45.28
+  },
+  {
+   "w": "remitente.",
+   "start": 45.36,
+   "end": 46.24
+  }
+ ]
+}
