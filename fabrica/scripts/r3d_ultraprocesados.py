@@ -90,6 +90,132 @@ def luces(clave=(1, 0.92, 0.82), borde=(0.55, 0.7, 1.0), k=600, b=900):
     luz('borde', (4, 5, 4), (0, 0, 1), b, borde, 2)
     luz('relleno', (5, -4, 2), (0, 0, 1), k * 0.25, (1, 1, 1), 4)
 
+
+# ---------------- escenarios (habitaciones completas, sin fondo liso) ----------------
+def caja(nombre, loc, dims, m, bev=0.0):
+    bm = bmesh.new(); bmesh.ops.create_cube(bm, size=1)
+    o = malla(bm, nombre, loc, False); o.scale = dims
+    if bev: bevel(o, bev, 3)
+    return put(o, m)
+
+def mat_ladrillo(nombre, c1, c2, mortero, escala=6.0, rough=0.4):
+    m = bpy.data.materials.new(nombre); m.use_nodes = True; nt = m.node_tree; b = nt.nodes['Principled BSDF']
+    tx = nt.nodes.new('ShaderNodeTexBrick'); tx.inputs['Scale'].default_value = escala
+    tx.inputs['Color1'].default_value = (*c1, 1); tx.inputs['Color2'].default_value = (*c2, 1); tx.inputs['Mortar'].default_value = (*mortero, 1)
+    tx.inputs['Mortar Size'].default_value = 0.015; tx.offset = 0.5
+    co = nt.nodes.new('ShaderNodeTexCoord'); nt.links.new(co.outputs['Object'], tx.inputs['Vector'])
+    nt.links.new(tx.outputs['Color'], b.inputs['Base Color']); b.inputs['Roughness'].default_value = rough
+    bp = nt.nodes.new('ShaderNodeBump'); bp.inputs['Strength'].default_value = 0.3; nt.links.new(tx.outputs['Fac'], bp.inputs['Height']); nt.links.new(bp.outputs['Normal'], b.inputs['Normal'])
+    return m
+
+def mat_madera_piso(nombre, c=(0.32, 0.18, 0.09)):
+    m = bpy.data.materials.new(nombre); m.use_nodes = True; nt = m.node_tree; b = nt.nodes['Principled BSDF']
+    tx = nt.nodes.new('ShaderNodeTexBrick'); tx.inputs['Scale'].default_value = 1.2; tx.inputs['Brick Width'].default_value = 1.6; tx.inputs['Row Height'].default_value = 0.22
+    tx.inputs['Color1'].default_value = (*c, 1); tx.inputs['Color2'].default_value = (c[0] * 0.75, c[1] * 0.75, c[2] * 0.75, 1); tx.inputs['Mortar'].default_value = (0.05, 0.03, 0.02, 1); tx.inputs['Mortar Size'].default_value = 0.004
+    co = nt.nodes.new('ShaderNodeTexCoord'); nt.links.new(co.outputs['Object'], tx.inputs['Vector'])
+    nz = nt.nodes.new('ShaderNodeTexWave'); nz.inputs['Scale'].default_value = 3; nz.inputs['Distortion'].default_value = 8
+    mx = nt.nodes.new('ShaderNodeMix'); mx.data_type = 'RGBA'; mx.blend_type = 'MULTIPLY'; mx.inputs['Factor'].default_value = 0.25
+    nt.links.new(tx.outputs['Color'], mx.inputs['A']); nt.links.new(nz.outputs['Color'], mx.inputs['B']); nt.links.new(mx.outputs['Result'], b.inputs['Base Color'])
+    b.inputs['Roughness'].default_value = 0.3; b.inputs['Coat Weight'].default_value = 0.3
+    return m
+
+def ventana(x, y, z, w, h, color=(0.85, 0.92, 1.0), fuerza=6.0, rot=0.0):
+    pan = caja('vent', (x, y, z), (w, 0.05, h), mat('vidrioL', (0, 0, 0), emis=(color, fuerza)))
+    pan.rotation_euler = (0, 0, rot)
+    mm = mat('marco', (0.9, 0.9, 0.88), rough=0.4)
+    for k in (-0.5, 0.0, 0.5):
+        b = caja('mv', (x + k * w * math.cos(rot), y - 0.03 + k * w * math.sin(rot), z), (0.06, 0.08, h + 0.06), mm); b.rotation_euler = (0, 0, rot)
+    for k in (-0.5, 0.0, 0.5):
+        b = caja('mh', (x, y - 0.03, z + k * h), (w + 0.06, 0.08, 0.06), mm); b.rotation_euler = (0, 0, rot)
+    ld = bpy.data.lights.new('sol', 'AREA'); ld.energy = 900 * fuerza / 6; ld.color = color; ld.size = max(w, h)
+    o = bpy.data.objects.new('solv', ld); sc.collection.objects.link(o); o.location = (x, y - 0.3, z)
+    o.rotation_euler = (V(0, -1, -0.3)).to_track_quat('-Z', 'Y').to_euler()
+
+def matraz(x, y, z, c, s=1.0):
+    v = malla(cyl(0.12 * s, 0.12 * s, 0.32 * s, 24, cap=False), 'mz', (x, y, z + 0.16 * s)); v.modifiers.new('so', 'SOLIDIFY').thickness = 0.008; put(v, MAT['vidrio'])
+    put(malla(cyl(0.11 * s, 0.11 * s, 0.18 * s, 24), 'lq', (x, y, z + 0.1 * s)), mat('lq', c, rough=0.1, transm=0.6, sss=0.2))
+
+def libros(x, y, z, n=8):
+    cols = [(0.5, 0.1, 0.1), (0.1, 0.2, 0.45), (0.15, 0.35, 0.2), (0.75, 0.6, 0.3), (0.3, 0.3, 0.32), (0.6, 0.35, 0.15)]
+    xx = x
+    for k in range(n):
+        w = random.uniform(0.05, 0.09); h = random.uniform(0.28, 0.38)
+        caja('lb', (xx, y, z + h / 2), (w, 0.24, h), mat('lbm', cols[k % len(cols)], rough=0.6)); xx += w + 0.008
+
+def planta(x, y, z, s=1.0):
+    put(malla(cyl(0.18 * s, 0.13 * s, 0.32 * s, 24), 'mac', (x, y, z + 0.16 * s)), mat('mac', (0.65, 0.35, 0.22), rough=0.7))
+    for k in range(9):
+        a = k * 2.4; h = malla(ico(1, 2), 'hj', (x + math.cos(a) * 0.12 * s, y + math.sin(a) * 0.12 * s, z + (0.4 + 0.08 * (k % 3)) * s)); h.scale = (0.16 * s, 0.07 * s, 0.03 * s)
+        h.rotation_euler = (0.6, 0.3, a); put(h, MAT['hoja'])
+
+def entorno(tipo):
+    w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True
+    w.node_tree.nodes['Background'].inputs[0].default_value = (0.05, 0.05, 0.06, 1); w.node_tree.nodes['Background'].inputs[1].default_value = 0.3
+    sc.view_settings.exposure = {'lab': -1.4, 'cocina': -1.1, 'sala': -0.7}[tipo]
+    if tipo == 'lab':
+        pared = mat('paredLab', (0.62, 0.7, 0.72), rough=0.8, bump=0.05, bscale=2)
+        piso = mat_ladrillo('pisoLab', (0.55, 0.57, 0.58), (0.5, 0.52, 0.53), (0.35, 0.36, 0.37), 0.8, 0.25)
+    elif tipo == 'cocina':
+        pared = mat_ladrillo('azulejo', (0.9, 0.9, 0.87), (0.86, 0.87, 0.84), (0.6, 0.6, 0.58), 3.5, 0.15)
+        piso = mat_ladrillo('pisoCo', (0.35, 0.3, 0.27), (0.3, 0.26, 0.23), (0.15, 0.13, 0.12), 0.7, 0.35)
+    else:  # sala
+        pared = mat('paredSala', (0.42, 0.33, 0.28), rough=0.85, bump=0.05, bscale=2)
+        piso = mat_madera_piso('pisoSala')
+    caja('piso', (0, -3, -0.05), (16, 30, 0.1), piso)
+    caja('fondo', (0, 6.5, 3), (16, 0.2, 7), pared)
+    caja('izq', (-6.5, -3, 3), (0.2, 30, 7), pared); caja('der', (6.5, -3, 3), (0.2, 30, 7), pared)
+    caja('techo', (0, -3, 6.2), (16, 30, 0.2), mat('techo', (0.85, 0.85, 0.85), rough=0.9))
+    madera = mat('mueble', (0.42, 0.27, 0.15), rough=0.45, bump=0.05, bscale=5)
+    blanco = mat('blancoM', (0.88, 0.89, 0.9), rough=0.35)
+    if tipo == 'lab':
+        ventana(-2.6, 6.38, 3.2, 2.6, 2.2)
+        caja('mesadaF', (2.0, 5.9, 1.0), (4.5, 1.0, 0.08), mat('mesada', (0.12, 0.12, 0.13), rough=0.3), 0.01)
+        caja('gabF', (2.0, 5.95, 0.48), (4.5, 0.95, 0.96), blanco, 0.02)
+        for k in range(7): matraz(0.4 + k * 0.5, 5.9, 1.04, [(0.2, 0.6, 0.9), (0.9, 0.3, 0.4), (0.3, 0.8, 0.4), (0.95, 0.75, 0.2)][k % 4], 1.0 + 0.3 * (k % 2))
+        for zz in (2.2, 3.0):
+            caja('rep', (2.0, 6.2, zz), (4.2, 0.4, 0.05), blanco)
+            libros(0.2, 6.2, zz + 0.03, 6); 
+            for k in range(4): matraz(1.8 + k * 0.45, 6.2, zz + 0.03, [(0.9, 0.5, 0.1), (0.3, 0.5, 0.9)][k % 2], 0.8)
+        # monitor con señal
+        caja('mon', (-4.2, 5.9, 1.6), (1.2, 0.08, 0.75), mat('monP', (0, 0, 0), emis=((0.2, 0.55, 0.9), 2.5)))
+        caja('monM', (-4.2, 5.95, 1.6), (1.3, 0.06, 0.85), mat('monM', (0.05, 0.05, 0.05), rough=0.4))
+        caja('mesadaI', (-4.2, 5.9, 1.0), (2.6, 1.0, 0.08), mat('mesada2', (0.12, 0.12, 0.13), rough=0.3))
+        caja('gabI', (-4.2, 5.95, 0.48), (2.6, 0.95, 0.96), blanco, 0.02)
+        for k in range(3): caja('lamp', (-2 + k * 2.5, 2.5, 6.08), (1.2, 0.6, 0.04), mat('lampm', (1, 1, 1), emis=((1, 0.97, 0.92), 8)))
+        planta(-5.6, 5.6, 0.0, 1.4)
+    elif tipo == 'cocina':
+        ventana(0.0, 6.38, 3.0, 2.2, 1.8, (1.0, 0.92, 0.8), 7)
+        caja('barra', (0, 5.9, 1.0), (12, 1.0, 0.08), mat('granito', (0.15, 0.14, 0.14), rough=0.2, bump=0.05, bscale=40), 0.01)
+        caja('gabB', (0, 5.95, 0.48), (12, 0.95, 0.96), madera, 0.02)
+        for k in range(-3, 4):
+            if k == 0: continue
+            caja('gabA', (k * 1.5, 6.15, 4.4), (1.4, 0.6, 1.4), madera, 0.03)
+            caja('jal', (k * 1.5 + 0.5, 5.83, 4.0), (0.04, 0.05, 0.25), MAT['acero'])
+        put(malla(cyl(0.3, 0.3, 0.5, 32), 'olla', (-2.5, 5.9, 1.29)), MAT['acero'])
+        planta(1.8, 5.9, 1.04, 0.9); planta(-4.5, 5.9, 1.04, 0.8)
+        for k in range(3): matraz(3.2 + k * 0.3, 5.9, 1.04, [(0.9, 0.7, 0.2), (0.5, 0.2, 0.1), (0.8, 0.8, 0.7)][k], 1.2)
+        for x in (-1.2, 1.2):
+            put(malla(cyl(0.008, 0.008, 2.0, 8), 'cable', (x, 2.0, 5.2)), MAT['acero'])
+            put(malla(cyl(0.12, 0.35, 0.35, 32), 'pant', (x, 2.0, 4.1)), mat('pant', (0.1, 0.1, 0.1), rough=0.4, metal=0.6))
+            b = malla(ico(1, 3), 'foco', (x, 2.0, 3.92)); b.scale = (0.1,) * 3; put(b, mat('focoM', (1, 1, 1), emis=((1, 0.8, 0.55), 30)))
+    else:  # sala de noche
+        ventana(-3.2, 6.38, 3.0, 2.0, 2.4, (0.25, 0.35, 0.7), 2.5)
+        tela = mat('sofa', (0.22, 0.28, 0.4), rough=0.9, bump=0.2, bscale=60)
+        caja('sofaB', (1.0, 5.4, 0.45), (4.0, 1.2, 0.5), tela, 0.08); caja('sofaR', (1.0, 5.95, 1.0), (4.0, 0.3, 1.1), tela, 0.1)
+        for x in (-1.05, 3.05): caja('sofaA', (x, 5.4, 0.75), (0.3, 1.2, 0.7), tela, 0.08)
+        for x in (0.0, 2.0): caja('coj', (x, 5.6, 0.95), (1.0, 0.25, 0.6), mat('coj', (0.75, 0.45, 0.2), rough=0.9), 0.1)
+        caja('estante', (-5.2, 6.1, 2.2), (2.0, 0.6, 4.4), madera, 0.02)
+        for zz in (0.8, 1.7, 2.6, 3.5): libros(-6.0, 6.0, zz, 12)
+        put(malla(cyl(0.03, 0.03, 1.6, 12), 'pie', (4.6, 5.6, 0.8)), MAT['acero'])
+        put(malla(cyl(0.3, 0.42, 0.45, 32, cap=False), 'pantS', (4.6, 5.6, 1.75)), mat('pantS', (1, 0.85, 0.6), emis=((1, 0.65, 0.3), 6)))
+        ld = bpy.data.lights.new('lamparaS', 'POINT'); ld.energy = 250; ld.color = (1, 0.7, 0.4); ld.shadow_soft_size = 0.3
+        o = bpy.data.objects.new('lamparaS', ld); sc.collection.objects.link(o); o.location = (4.6, 5.6, 1.7)
+        tv = caja('tv', (-6.35, 2.5, 2.2), (0.05, 2.2, 1.25), mat('tvM', (0, 0, 0), emis=((0.3, 0.5, 1.0), 4)))
+        ld = bpy.data.lights.new('tvL', 'AREA'); ld.energy = 300; ld.color = (0.4, 0.55, 1.0); ld.size = 2
+        o = bpy.data.objects.new('tvL', ld); sc.collection.objects.link(o); o.location = (-6.0, 2.5, 2.2); o.rotation_euler = V(1, 0, 0).to_track_quat('-Z', 'Y').to_euler()
+        caja('tapete', (0, 1.5, 0.01), (6, 4, 0.02), mat('tapete', (0.5, 0.15, 0.12), rough=1.0, bump=0.3, bscale=80))
+        planta(5.6, 5.8, 0.0, 1.5)
+
 cd = bpy.data.cameras.new('cam'); cam = bpy.data.objects.new('cam', cd); sc.collection.objects.link(cam); sc.camera = cam
 cd.lens = 50; cd.sensor_width = 36; cd.dof.use_dof = True; cd.dof.aperture_fstop = 2.8
 foco = bpy.data.objects.new('foco', None); sc.collection.objects.link(foco)
@@ -273,7 +399,7 @@ def mesa(z=0.9, w=6, d=4):
 anim = []  # funciones f(t)
 
 if PLANO == 'p1':  # cerebro + papitas cayendo
-    estudio(); luces(k=700, b=1100)
+    entorno('lab'); luces(k=500, b=1100)
     br, val = cerebro(loc=(0, 0, 1.4), s=1.0)
     ch = [papita(f'p{k}', (random.uniform(-2.2, 2.2), random.uniform(-1.5, 1.0), 0), (random.random() * 6, random.random() * 6, 0), 0.14) for k in range(14)]
     z0 = [random.uniform(0, 6) for _ in ch]
@@ -305,7 +431,7 @@ elif PLANO == 'p3':  # 22 participantes
     anim.append(f)
 
 elif PLANO == 'p4':  # dos charolas
-    estudio(fondo=(0.03, 0.025, 0.02)); luces(k=700, b=900); mesa()
+    entorno('cocina'); luces(k=450, b=700); mesa()
     charola('u', (0, -0.75, 0.92), 'ultra', 1.0); charola('n', (0, 1.05, 0.92), 'natural', 1.0)
     def f(t):
         k = ss(0.35, 0.65, t)
@@ -313,7 +439,7 @@ elif PLANO == 'p4':  # dos charolas
     anim.append(f)
 
 elif PLANO == 'p5':  # balanza equilibrada
-    estudio(); luces(k=700, b=900)
+    entorno('lab'); luces(k=500, b=900)
     base = malla(cyl(0.6, 0.7, 0.15, 48), 'base', (0, 0, 0.075)); put(base, MAT['laton'])
     poste = malla(cyl(0.06, 0.06, 2.2, 24), 'poste', (0, 0, 1.2)); put(poste, MAT['laton'])
     viga = bpy.data.objects.new('viga', None); sc.collection.objects.link(viga); viga.location = (0, 0, 2.3)
@@ -355,7 +481,7 @@ elif PLANO == 'p6':  # malteada y escáner
 
 elif PLANO in ('p7', 'p8'):  # cerebro joven (brilla) / mayor (calmo)
     joven = PLANO == 'p7'
-    estudio(fondo=(0.02, 0.025, 0.04)); luces(k=650, b=1300, borde=(0.5, 0.7, 1.0))
+    entorno('lab'); luces(k=450, b=1300, borde=(0.5, 0.7, 1.0))
     br, val = cerebro(loc=(0, 0, 1.4), s=1.0, color=(0.78, 0.42, 0.42) if joven else (0.72, 0.46, 0.46))
     mt = malteada('mal', (1.15, -0.6, 0), 0.5)
     def f(t):
@@ -366,7 +492,7 @@ elif PLANO in ('p7', 'p8'):  # cerebro joven (brilla) / mayor (calmo)
     anim.append(f)
 
 elif PLANO == 'p9':  # cerebro en obra: andamio y bloque que baja
-    estudio(fondo=(0.035, 0.03, 0.02)); luces(k=650, b=900, borde=(1.0, 0.8, 0.5))
+    entorno('lab'); luces(k=450, b=900, borde=(1.0, 0.8, 0.5))
     br, val = cerebro(loc=(0, 0, 1.35), s=0.95)
     for i, x in enumerate((-1.3, 1.3)):
         for j, y in enumerate((-1.4, 1.4)):
@@ -389,7 +515,7 @@ elif PLANO == 'p9':  # cerebro en obra: andamio y bloque que baja
     anim.append(f)
 
 elif PLANO in ('p10', 'p11'):  # bolsa de papitas en mesa; p11 revela el cerebro detrás
-    estudio(fondo=(0.03, 0.022, 0.02)); luces(k=650, b=1100); mesa(w=8, d=6)
+    entorno('sala'); luces(k=250, b=700, clave=(1, 0.8, 0.6)); mesa(w=3.5, d=2.2)
     bg = bolsa('bolsa', (0.4, 0.0, 1.55), 1.25, 0.5); bg.rotation_euler = (math.radians(-12), 0, 0.5)
     ps = [papita(f'p{k}', (random.uniform(-1.2, 0.2), random.uniform(-1.2, 0.2), 0.94), (random.uniform(-0.3, 0.3), random.uniform(-0.3, 0.3), random.random() * 6), 0.15) for k in range(12)]
     cae = papita('cae', (0, -0.6, 3), (0, 0, 0), 0.15)
