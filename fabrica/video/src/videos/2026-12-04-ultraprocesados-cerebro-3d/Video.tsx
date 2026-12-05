@@ -89,7 +89,7 @@ const Sq = (id: string, n: number, dur: number, z: [number, number] = [1.0, 1.1]
 const P1: React.FC = () => <Corte k={66}
   a={<Foto src="barbudo" dur={66} c0={[0.51, 0.3]} z={[2.2, 1.8]} />}
   b={<Dividido arriba={<Foto src="barbudo" dur={86} c0={[0.52, 0.3]} z={[1.6, 1.7]} h={960} />} abajo={Sq('p1', 77, 152, [1.25, 1.1])} />} />;
-const P2: React.FC = () => <Foto src="jovenes" dur={117} c0={[0.3, 0.28]} c1={[0.63, 0.28]} z={[1.25, 1.15]} />;
+const P2: React.FC = () => <Foto src="jovenes" dur={117} c0={[0.3, 0.2]} c1={[0.63, 0.2]} z={[1.15, 1.05]} />;
 const P3: React.FC = () => <Corte k={100}
   a={<AbsoluteFill><Foto src="lab" dur={100} c0={[0.35, 0.5]} c1={[0.6, 0.5]} z={[1.0, 1.1]} /><Dato texto="22" desde={20} y={1400} s={0.9} /></AbsoluteFill>}
   b={<Foto src="lab" dur={93} c0={[0.45, 0.2]} z={[1.6, 1.8]} />} />;
