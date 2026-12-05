@@ -22,6 +22,9 @@ sc.render.use_persistent_data = True
 sc.view_settings.view_transform = 'AgX'
 try: sc.view_settings.look = 'AgX - Medium High Contrast'
 except Exception: pass
+if os.environ.get('FRANJA'):  # solo la mitad central (para pantalla dividida): 1080x960
+    sc.render.use_border = True; sc.render.use_crop_to_border = True
+    sc.render.border_min_x = 0; sc.render.border_max_x = 1; sc.render.border_min_y = 0.25; sc.render.border_max_y = 0.75
 sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 92
 random.seed(7)
 
@@ -486,7 +489,7 @@ elif PLANO in ('p7', 'p8'):  # cerebro joven (brilla) / mayor (calmo)
     mt = malteada('mal', (1.15, -0.6, 0), 0.5)
     def f(t):
         br.rotation_euler = (0.05, 0, math.radians((15 + 30 * t) if joven else (40 + 10 * t)))
-        val.outputs[0].default_value = (12 * ss(0.25, 0.6, t) + 2 * math.sin(t * 25) * ss(0.5, 0.7, t)) if joven else 0.6
+        val.outputs[0].default_value = (30 * ss(0.25, 0.6, t) + 6 * math.sin(t * 25) * ss(0.5, 0.7, t)) if joven else 0.6
         a = math.radians(lerp(-40, -10, t) if joven else lerp(-15, -25, t)); d = lerp(7.5, 5.6, t) if joven else 7.5
         camara((math.sin(a) * d, -math.cos(a) * d, 1.8), (0.15, 0, 1.2), fstop=2.8)
     anim.append(f)
