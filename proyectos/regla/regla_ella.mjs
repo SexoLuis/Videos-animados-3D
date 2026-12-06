@@ -216,7 +216,7 @@ const OLD = [
       for (let k = 0; k < 10; k++) { const on = k < Math.round(p * 10) * ss(.4 + i * .18, 1 + i * .18, u) + .001 * 0, lit = k < Math.round(p * 10 * ss(.4 + i * .18, 1 + i * .18, u)); ctx.beginPath(); ctx.roundRect(350 + k * 58, y + 152, 50, 28, 4); ctx.fillStyle = lit ? col : "rgba(255,255,255,.08)"; ctx.fill(); stroke(ctx, 1, "rgba(0,0,0,.6)"); }
       ctx.restore(); });
     selector(ctx, 80, 530 + cur * 250, 920, 210, ss(.6, 1, u), u);
-    figCap(ctx, 1, "Dismenorrea: la intensidad varía de una a otra", ss(.3, .8, u));
+    // figCap(ctx, 1, "Dismenorrea: la intensidad varía de una a otra", ss(.3, .8, u));
   },
   (ctx, t, u, S) => { // 2. el útero aprieta para sacar el endometrio
     bgDark(ctx, 950); const sq = ss(.3, .9, u) * (.55 + .45 * Math.sin(u * 3.3 - 1));
@@ -227,7 +227,7 @@ const OLD = [
     callout(ctx, 540 - 150 * 1.3, 960 + 20 * 1.3, 120, 1400, "miometrio (aprieta)", ss(.8, 1.4, u), AMB);
     callout(ctx, 600, 840, 900, 520, "prostaglandinas", ss(3.0, 3.6, u), AMB);
     callout(ctx, 160, 920, 120, 600, "ovario", ss(4.0, 4.6, u));
-    figCap(ctx, 1, "El útero se contrae para expulsar su capa interna", ss(.3, .8, u));
+    // figCap(ctx, 1, "El útero se contrae para expulsar su capa interna", ss(.3, .8, u));
   },
   (ctx, t, u, S) => { // 3. aprieta tanto que corta la sangre: sin oxígeno, calambre por días
     bgDark(ctx, 1000); const c = clamp(ss(0, 1.3, u) - .06 * Math.max(0, Math.sin(u * 2.2)) * ss(2, 3, u));
@@ -238,7 +238,7 @@ const OLD = [
     callout(ctx, 300, 1000, 120, 440, "fibras musculares lisas", ss(1.4, 2.0, u));
     callout(ctx, 760, 1180, 900, 440, "calambre que no suelta", ss(2.3, 2.9, u), AMB);
     { const a = ss(4.7, 5.2, u); if (a > 0) { ctx.save(); ctx.globalAlpha = a; ctx.beginPath(); ctx.roundRect(560, 1000, 420, 230, 18); ctx.fillStyle = "rgba(12,12,14,.9)"; ctx.fill(); stroke(ctx, 2, "rgba(255,211,90,.7)"); ctx.restore(); readout(ctx, 590, 1050, "DURACIÓN TÍPICA", "8 a 72", "h", a, AMB); } }
-    figCap(ctx, 2, "Isquemia: el músculo aprieta la arteria y falta oxígeno", ss(.3, .8, u));
+    // figCap(ctx, 2, "Isquemia: el músculo aprieta la arteria y falta oxígeno", ss(.3, .8, u));
   },
   (ctx, t, u, S) => { // 4. cifras: cuántas tienen cólicos y cuántas faltan a clase
     bgDark(ctx, 1000); const bs = .2;
@@ -252,7 +252,7 @@ const OLD = [
       ctx.save(); ctx.beginPath(); ctx.roundRect(400, 1430, 280, 26, 8); const bg = ctx.createLinearGradient(0, 1430, 0, 1456); bg.addColorStop(0, "#8a8aa0"); bg.addColorStop(1, "#3a3a4a"); ctx.fillStyle = bg; ctx.fill(); ctx.restore(); ctx.restore();
       callout(ctx, 600, 1418, 760, 1215, "hoy no, gracias", ss(4.0, 4.6, u), ROSA); }
     readout(ctx, 600, 1060, "FALTA A CLASE POR EL DOLOR", "20", "de cada 100", ss(3.4, 3.9, u), ROSA);
-    figCap(ctx, 3, "Metaanálisis de 21 573 jóvenes (Parry et al., 2019)", ss(.3, .8, u));
+    // figCap(ctx, 3, "Metaanálisis de 21 573 jóvenes (Parry et al., 2019)", ss(.3, .8, u));
   },
   (ctx, t, u, S) => { // 5. Oxford: el cerebro procesa distinto el dolor
     bgDark(ctx, 900);
@@ -262,7 +262,7 @@ const OLD = [
       ctx.save(); ctx.globalAlpha = ss(.4, .9, u); ctx.font = "36px PopB"; ctx.textAlign = "center"; ctx.fillStyle = col; ctx.fillText(lab, x, 1130); ctx.font = "28px PopB"; ctx.fillStyle = GRIS; ctx.fillText(act ? "el dolor no se apaga" : "el cerebro lo frena", x, 1180); ctx.restore(); }
     line(ctx, [[540, 700], [540, 1200]], 2, "rgba(237,230,218,.3)", [8, 10]);
     readout(ctx, 90, 1300, "UNIVERSIDAD DE OXFORD · 2011", "+ sensibles", "al dolor todo el mes", ss(1.6, 2.1, u), AMB);
-    figCap(ctx, 4, "Respuesta cerebral al dolor (Vincent et al., Pain 2011)", ss(.3, .8, u));
+    // figCap(ctx, 4, "Respuesta cerebral al dolor (Vincent et al., Pain 2011)", ss(.3, .8, u));
   },
   (ctx, t, u, S) => { // 6. endometriosis: si cada mes te tumba, no es normal
     bgDark(ctx, 950); uterus(ctx, 540, 920, 1.05, { lesions: ss(.3, 2.2, u), t: u, sq: .15 * Math.sin(u * 3) });
@@ -272,7 +272,7 @@ const OLD = [
     const st = 0; if (st > 0) { ctx.save(); ctx.translate(540, 1420); ctx.rotate(-.06); ctx.scale(lerp(1.4, 1, eOut(st)), lerp(1.4, 1, eOut(st))); ctx.globalAlpha = st;
       ctx.beginPath(); ctx.roundRect(-330, -70, 660, 140, 14); ctx.fillStyle = "rgba(14,10,10,.85)"; ctx.fill(); stroke(ctx, 5, "#e8413a"); ctx.beginPath(); ctx.roundRect(-318, -58, 636, 116, 10); stroke(ctx, 1.5, "rgba(232,65,58,.7)");
       ctx.font = "50px PopB"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillStyle = "#ff6a5a"; ctx.fillText("NO ES NORMAL", 0, -12); ctx.font = "30px PopB"; ctx.fillStyle = CREMA; ctx.globalAlpha = st * ss(5.2, 5.6, u); ctx.fillText("consulta a tu médico", 0, 40); ctx.restore(); }
-    figCap(ctx, 5, "Endometriosis: tejido como el endometrio fuera del útero", ss(.3, .8, u));
+    // figCap(ctx, 5, "Endometriosis: tejido como el endometrio fuera del útero", ss(.3, .8, u));
   },
   (ctx, t, u, S) => { // 7. "no le digas exagerada": el medidor de drama sigue en cero
     bgDark(ctx, 950);
@@ -280,7 +280,7 @@ const OLD = [
     gauge(ctx, 720, 1370, 160, .93 + .03 * Math.sin(u * 20), "DOLOR", ss(.6, 1.1, u), { value: "REAL", valueCol: "#ff7a6a" });
     callout(ctx, 540 - 380 * .7, 1000 - 30, 120, 1250, "lectura: cero drama", ss(1.0, 1.6, u), "#7CFFB0");
     callout(ctx, 700, 800, 940, 520, "\"exagerada\": error de lectura", ss(2.3, 2.9, u), ROSA);
-    figCap(ctx, 7, "Calibración: el dolor menstrual es real", ss(.3, .8, u));
+    // figCap(ctx, 7, "Calibración: el dolor menstrual es real", ss(.3, .8, u));
   },
   (ctx, t, u, S) => { // 8. "¿bolsa caliente o chocolate?"
     bgDark(ctx, 1000); const a1 = eBack(clamp((u - .15) / .6)), a2 = eBack(clamp((u - .45) / .6));
@@ -293,7 +293,7 @@ const OLD = [
     callout(ctx, 300, 1130, 120, 1420, "calor: alivia el cólico", ss(1.3, 1.8, u), AMB);
     callout(ctx, 790, 950, 940, 1510, "chocolate: apoyo moral", ss(2.3, 2.8, u), "#e0a070");
     { const a = ss(2.8, 3.1, u); if (a > 0) { ctx.save(); ctx.globalAlpha = a; ctx.font = "44px PopB"; ctx.textAlign = "center"; ctx.fillStyle = "#7CFFB0"; ctx.shadowColor = "#000"; ctx.shadowBlur = 10; ctx.fillText("¿por qué no las dos?", 540, 560); ctx.restore(); } }
-    figCap(ctx, 8, "Tratamiento de apoyo recomendado por la ciencia (y el cariño)", ss(.3, .8, u));
+    // figCap(ctx, 8, "Tratamiento de apoyo recomendado por la ciencia (y el cariño)", ss(.3, .8, u));
   },
 ];
 
