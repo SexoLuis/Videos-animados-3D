@@ -307,13 +307,30 @@ function painBolts(g, x, y, s, a, t) { if (a <= 0) return; g.save(); g.globalAlp
   for (let i = 0; i < 5; i++) { const an = -Math.PI / 2 + (i - 2) * .55, r0 = 120 + 10 * Math.sin(t * 9 + i), r1 = r0 + 70;
     const P = [[Math.cos(an) * r0, Math.sin(an) * r0], [Math.cos(an + .12) * (r0 + 35), Math.sin(an + .12) * (r0 + 35)], [Math.cos(an - .08) * (r0 + 40), Math.sin(an - .08) * (r0 + 40)], [Math.cos(an) * r1, Math.sin(an) * r1]];
     thick(g, P, 10, "#ffd35a"); } g.restore(); }
-const ELLA_HOOK = (ctx, t, u, S) => { // primer plano de ella con dolor → "¡no es drama!" (mirada firme a cámara)
-  const firm = ss(3.55, 3.75, u);
-  bgToon(ctx, "#5e2150", "#140812", 540, 1150); bokeh(ctx, t, 16, 4);
-  halo(ctx, 540, 1900, 520, "rgba(255,50,40,.7)", (.55 + .3 * Math.sin(u * 7)) * (1 - .5 * firm));
-  const z = lerp(1.7, 1.78, clamp(u / 3.5)) + .12 * eOut(firm), [sx, sy] = shake(u, 5 * (1 - firm));
-  ella(ctx, 540 + sx, 1160 + sy, z, { t: u, look: firm ? [0, 0] : [-.3, .5], lid: firm ? .3 : .42, brows: firm ? [-6, -6] : [16, 16], tilt: firm ? [-.3, -.3] : [.42, .42],
-    mouth: firm ? "flat" : "pain", sweat: 1 - .6 * firm, vein: eBack(clamp((u - 4.0) / .35)) });
+const ELLA_HOOK = (ctx, t, u, S) => { // gancho en 3 planos rápidos: dolor → "ellas" (tres chicas) → "¡no es drama!"
+  const shot = u < 1.72 ? 0 : u < 3.52 ? 1 : 2, v = u - [0, 1.72, 3.52][shot];
+  if (shot === 0) { // primer plano extremo con dolor
+    bgToon(ctx, "#5e2150", "#140812", 540, 1150); bokeh(ctx, t, 16, 4);
+    halo(ctx, 540, 1900, 520, "rgba(255,50,40,.7)", .55 + .3 * Math.sin(u * 7));
+    const [sx, sy] = shake(u, 6); ella(ctx, 540 + sx, 1160 + sy, lerp(1.95, 1.75, eOut(clamp(v / 1.7))), { t: u, look: [-.3, .5], lid: .42, brows: [16, 16], tilt: [.42, .42], mouth: "pain", sweat: 1 });
+  } else if (shot === 1) { // "tanto como ELLAS dicen": tres chicas distintas, mismo dolor
+    bgToon(ctx, "#2a3a66", "#0b0e1e", 540, 1150); bokeh(ctx, t, 16, 6);
+    const z = lerp(1.0, 1.1, v / 1.8); ctx.save(); ctx.translate(540, 1150); ctx.scale(z, z); ctx.translate(-540 - 8 * v, -1150);
+    const G = [[215, 1060, .66, { hair: "#c9772e", shirt: "#3fa7a0", shirtS: "#2c847e", skin: "#f7cba8" }, .15], [865, 1060, .66, { hair: "#141012", shirt: "#e8a33a", shirtS: "#c4822a", skin: "#c98a5e", skinS: "#a86c44" }, .3], [540, 1120, .8, {}, 0]];
+    G.forEach(([x, y, s, look, d], k) => { const a = eBack(clamp((v - d) / .35)); if (a <= 0) return; const [sx, sy] = shake(u + k, 3);
+      ctx.save(); ctx.translate(x + sx, y + sy); ctx.scale(a, a);
+      halo(ctx, 0, 360 * s / .5, 260 * s / .5, "rgba(255,50,40,.6)", .55 + .3 * Math.sin(u * 7 + k));
+      ella(ctx, 0, 0, s, { t: u + k, ...look, mouth: "pain", lid: .3 + .1 * k, brows: [14, 14], tilt: [.4, .4], sweat: 1, look: [k === 2 ? 0 : (k ? -.5 : .5), .3] });
+      uteroToon(ctx, 0, 420 * s / .5 - 40, .22 * s / .5, { lvl: 4, t: u + k }); painBolts(ctx, 0, 420 * s / .5 - 40, .45 * s / .5, ss(.5, .8, v), u + k);
+      ctx.restore(); });
+    ctx.restore();
+  } else { // "y no, no es DRAMA": mirada firme a cámara
+    bgToon(ctx, "#7a2432", "#1a0810", 540, 1150); bokeh(ctx, t, 16, 8);
+    const z = lerp(1.45, 1.72, eOut(clamp(v / .3))) + .04 * v; ctx.save(); ctx.translate(540, 1160); ctx.rotate(lerp(0, -.09, eOut(clamp(v / .3)))); ctx.translate(-540, -1160);
+    ella(ctx, 540, 1160, z, { t: u, look: [0, 0], lid: .3, brows: [-6, -6], tilt: [-.3, -.3], mouth: "flat", sweat: .4, vein: eBack(clamp((v - .45) / .35)) }); ctx.restore();
+  }
+  const fl = Math.max(1 - Math.abs(u - 1.72) / .09, 1 - Math.abs(u - 3.52) / .09, 0); // destello en cada corte
+  if (fl > 0) { ctx.save(); ctx.globalAlpha = fl * .85; ctx.fillStyle = "#fff"; ctx.fillRect(-600, -600, 2400, 3200); ctx.restore(); }
 };
 const ELLA_NIVELES = (ctx, t, u, S) => { // cuatro "ellas", cuatro niveles de dolor; la cámara acaba en el nivel 4
   bgToon(ctx, "#2a3a66", "#0b0e1e", 540, 1050); bokeh(ctx, t, 14, 7);

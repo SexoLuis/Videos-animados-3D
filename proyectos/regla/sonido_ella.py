@@ -25,7 +25,7 @@ def ding():
     n = int(.8 * SR); t = np.arange(n) / SR; return (np.sin(2 * np.pi * 1568 * t) + .5 * np.sin(2 * np.pi * 2349 * t)) * np.exp(-t * 5)
 START = [0, 5.3, 10.5, 15.9, 21.7, 29.1, 32.6, 35.35, 38.75, 42.6]
 for c in START[1:]: put(whoosh(), c - .3, .2)
-put(whoosh(.4), 3.55, .25)                                   # sorpresa "¡no es drama!"
+put(whoosh(.4), 1.6, .3); put(whoosh(.4), 3.42, .3)                                   # sorpresa "¡no es drama!"
 for k, tt in enumerate([5.6, 6.5, 7.3, 8.1]): put(blip(660 + 120 * k), tt, .35)
 put(rugido(), 8.9, .45)                                      # jefe final
 put(calambre(5.6), 15.95, .5)

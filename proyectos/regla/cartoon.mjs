@@ -121,12 +121,12 @@ export function barbudo(g, x, y, s, o = {}) {
 
 // ------------------------------------------------------------------ "ella": misma caricatura, pelo largo, sin barba
 export function ella(g, x, y, s, o = {}) {
-  const t = o.t || 0, SK = "#f5c09c", SKS = "#dd9c78", HR = "#3b2420";
+  const t = o.t || 0, SK = o.skin || "#f5c09c", SKS = o.skinS || "#dd9c78", HR = o.hair || "#3b2420", SH = o.shirt || "#8a5cd6", SHS = o.shirtS || "#6e44b8";
   g.save(); g.translate(x, y); g.scale(s, s);
   ink(g, () => { g.beginPath(); g.moveTo(-250, -60); g.bezierCurveTo(-300, -380, 300, -380, 250, -60); g.bezierCurveTo(290, 150, 300, 330, 250, 470); g.lineTo(-250, 470); g.bezierCurveTo(-300, 330, -290, 150, -250, -60); g.closePath(); }, HR, 7);
   ink(g, () => { g.beginPath(); g.roundRect(-56, 200, 112, 120, 30); }, SK, 6);
   const torso = () => { g.beginPath(); g.moveTo(-280, 760); g.lineTo(-282, 440); g.quadraticCurveTo(-270, 330, -140, 312); g.lineTo(140, 312); g.quadraticCurveTo(270, 330, 282, 440); g.lineTo(280, 760); g.closePath(); };
-  torso(); g.fillStyle = "#8a5cd6"; g.fill(); shadeSide(g, torso, "#6e44b8", -70, 0, "#8a5cd6"); torso(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke();
+  torso(); g.fillStyle = SH; g.fill(); shadeSide(g, torso, SHS, -70, 0, SH); torso(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke();
   ink(g, () => { g.beginPath(); g.moveTo(-86, 316); g.quadraticCurveTo(0, 400, 86, 316); }, null, 6);
   for (const sd of [-1, 1]) ink(g, E(g, sd * 214, 30, 44, 54), SK, 6);
   const face = E(g, 0, 10, 210, 246); face(); g.fillStyle = SK; g.fill(); shadeSide(g, face, SKS, -44, -10, SK); face(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke();
