@@ -13,7 +13,7 @@ export function ink(g, pathFn, fillStyle, w = 6) { pathFn(); if (fillStyle) { g.
 const E = (g, x, y, rx, ry, r = 0) => () => { g.beginPath(); g.ellipse(x, y, Math.max(.1, rx), Math.max(.1, ry), r, 0, Math.PI * 2); };
 function shadeSide(g, pathFn, shade, dx = -38, dy = -14, base, fx) { // sombra en un lado: recorta y repinta la base desplazada
   g.save(); pathFn(); g.clip(); g.fillStyle = shade; g.fillRect(-2000, -2000, 4000, 4000); g.translate(dx, dy); pathFn(); g.fillStyle = base; g.fill(); g.restore(); }
-function thick(g, pts, w, col) { // trazo grueso con contorno
+export function thick(g, pts, w, col) { // trazo grueso con contorno
   const P = () => { g.beginPath(); pts.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); };
   g.lineJoin = "round"; g.lineCap = "round"; P(); g.lineWidth = w + 12; g.strokeStyle = INK; g.stroke(); P(); g.lineWidth = w; g.strokeStyle = col; g.stroke(); }
 export function bgToon(g, c0, c1, cx = 540, cy = 1000) {
@@ -139,7 +139,12 @@ export function ella(g, x, y, s, o = {}) {
   g.beginPath(); g.moveTo(0, 40); g.quadraticCurveTo(-18, 82, 4, 86); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();
   if (o.mouth === "pain") { mouthShape(g, "grin", 0, 150, { w: 92, h: 38 }); g.beginPath(); g.moveTo(-58, 146); g.lineTo(-46, 160); g.moveTo(58, 146); g.lineTo(46, 160); g.lineWidth = 6; g.strokeStyle = INK; g.stroke(); }
   else if (o.mouth === "smile") mouthShape(g, "smile", 0, 140);
+  else if (o.mouth === "flat" || o.mouth === "O" || o.mouth === "open") mouthShape(g, o.mouth, 0, 146);
+  else if (o.mouth === "clench") mouthShape(g, "grin", 0, 150, { w: 110, h: 40 });
   else mouthShape(g, "wavy", 0, 150);
+  if (o.vein > 0) { g.save(); g.globalAlpha = o.vein; g.translate(190, -200); g.scale(o.vein, o.vein); // marca de enojo
+    for (const [rx, ry] of [[1, 1], [-1, 1], [1, -1], [-1, -1]]) { g.beginPath(); g.moveTo(rx * 12, ry * 46); g.quadraticCurveTo(rx * 12, ry * 12, rx * 46, ry * 12);
+      g.lineWidth = 22; g.strokeStyle = INK; g.lineCap = "round"; g.stroke(); g.lineWidth = 12; g.strokeStyle = "#ff3b3b"; g.stroke(); } g.restore(); }
   const sw = o.sweat || 0; if (sw > 0) { sweatDrop(g, 230, -130 + 30 * ((t * 1.3) % 1), 1.1, sw); sweatDrop(g, -238, -30 + 26 * ((t * 1.1 + .5) % 1), .9, sw); }
   g.restore();
 }
