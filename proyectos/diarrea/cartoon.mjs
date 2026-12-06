@@ -137,13 +137,14 @@ export function barbudo(g, x, y, s, o = {}) {
 export function ella(g, x, y, s, o = {}) {
   const t = o.t || 0, SK = o.skin || "#f5c09c", SKS = o.skinS || "#dd9c78", HR = o.hair || "#3b2420", SH = o.shirt || "#8a5cd6", SHS = o.shirtS || "#6e44b8";
   g.save(); g.translate(x, y); g.scale(s, s);
-  ink(g, () => { g.beginPath(); g.moveTo(-250, -60); g.bezierCurveTo(-300, -380, 300, -380, 250, -60); g.bezierCurveTo(290, 150, 300, 330, 250, 470); g.lineTo(-250, 470); g.bezierCurveTo(-300, 330, -290, 150, -250, -60); g.closePath(); }, HR, 7);
+  const hairP = () => { g.beginPath(); g.moveTo(-250, -60); g.bezierCurveTo(-300, -380, 300, -380, 250, -60); g.bezierCurveTo(290, 150, 300, 330, 250, 470); g.lineTo(-250, 470); g.bezierCurveTo(-300, 330, -290, 150, -250, -60); g.closePath(); };
+  hairP(); g.fillStyle = HR; g.fill(); g.save(); hairP(); g.clip(); shadeR(g, 0, 40, 380, .5, .25); { const Rh = rng(7); for (let i = 0; i < 160; i++) { const x0 = -270 + Rh() * 540, y0 = -300 + Rh() * 200; g.beginPath(); g.moveTo(x0, y0); g.quadraticCurveTo(x0 + (x0 > 0 ? 30 : -30), y0 + 300, x0 + (x0 > 0 ? 10 : -10), y0 + 700); g.lineWidth = 1.5 + Rh() * 2; g.strokeStyle = Rh() < .5 ? "rgba(255,220,200,.12)" : "rgba(0,0,0,.25)"; g.stroke(); } } g.restore(); hairP(); g.lineWidth = 4; g.strokeStyle = INK; g.stroke();
   ink(g, () => { g.beginPath(); g.roundRect(-56, 200, 112, 120, 30); }, SK, 6);
   const torso = () => { g.beginPath(); g.moveTo(-280, 760); g.lineTo(-282, 440); g.quadraticCurveTo(-270, 330, -140, 312); g.lineTo(140, 312); g.quadraticCurveTo(270, 330, 282, 440); g.lineTo(280, 760); g.closePath(); };
-  torso(); g.fillStyle = SH; g.fill(); shadeSide(g, torso, SHS, -70, 0, SH); torso(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke();
+  torso(); g.fillStyle = SH; g.fill(); shadeSide(g, torso, SHS, -70, 0, SH); g.save(); torso(); g.clip(); shadeR(g, 0, 560, 400, .45, .22); vol(g, torso, 24, .3, .18); g.restore(); torso(); g.lineWidth = 4; g.strokeStyle = INK; g.stroke();
   ink(g, () => { g.beginPath(); g.moveTo(-86, 316); g.quadraticCurveTo(0, 400, 86, 316); }, null, 6);
   for (const sd of [-1, 1]) ink(g, E(g, sd * 214, 30, 44, 54), SK, 6);
-  const face = E(g, 0, 10, 210, 246); face(); g.fillStyle = SK; g.fill(); shadeSide(g, face, SKS, -44, -10, SK); face(); g.lineWidth = 7; g.strokeStyle = INK; g.stroke();
+  const face = E(g, 0, 10, 210, 246); face(); g.fillStyle = SK; g.fill(); shadeSide(g, face, SKS, -44, -10, SK); g.save(); face(); g.clip(); shadeR(g, 0, 10, 240, .3, .3); vol(g, face, 20, .28, .2); g.restore(); face(); g.lineWidth = 4; g.strokeStyle = INK; g.stroke();
   // flequillo de lado
   g.save(); face(); g.clip(); ink(g, () => { g.beginPath(); g.moveTo(-240, -40); g.bezierCurveTo(-210, -200, -60, -120, 40, -170); g.bezierCurveTo(120, -110, 200, -150, 240, -40); g.lineTo(260, -300); g.lineTo(-260, -300); g.closePath(); }, HR, 6); g.restore();
   for (let i = 0; i < 5; i++) { g.beginPath(); g.moveTo(-180 + i * 80, -230); g.quadraticCurveTo(-150 + i * 80, -180, -170 + i * 80, -140); g.lineWidth = 5; g.strokeStyle = "#6a4438"; g.stroke(); }
