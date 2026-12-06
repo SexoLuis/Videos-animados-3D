@@ -1,0 +1,1087 @@
+[
+ {
+  "s": 0.0,
+  "words": [
+   {
+    "w": "¿POR",
+    "s": 0.0,
+    "k": false
+   },
+   {
+    "w": "QUÉ",
+    "s": 0.18,
+    "k": false
+   },
+   {
+    "w": "TE",
+    "s": 0.34,
+    "k": false
+   },
+   {
+    "w": "DA",
+    "s": 0.44,
+    "k": false
+   },
+   {
+    "w": "DIARREA",
+    "s": 0.58,
+    "k": true
+   }
+  ]
+ },
+ {
+  "s": 0.98,
+  "words": [
+   {
+    "w": "JUSTO",
+    "s": 0.98,
+    "k": false
+   },
+   {
+    "w": "CUANDO",
+    "s": 1.4,
+    "k": false
+   },
+   {
+    "w": "ESTÁS",
+    "s": 1.72,
+    "k": false
+   },
+   {
+    "w": "NERVIOSO?",
+    "s": 2.02,
+    "k": true
+   }
+  ]
+ },
+ {
+  "s": 2.94,
+  "words": [
+   {
+    "w": "EXAMEN,",
+    "s": 2.94,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 3.82,
+  "words": [
+   {
+    "w": "ENTREVISTA,",
+    "s": 3.82,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 4.7,
+  "words": [
+   {
+    "w": "PRIMERA",
+    "s": 4.7,
+    "k": false
+   },
+   {
+    "w": "CITA",
+    "s": 4.96,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 5.42,
+  "words": [
+   {
+    "w": "Y",
+    "s": 5.42,
+    "k": false
+   },
+   {
+    "w": "TU",
+    "s": 5.98,
+    "k": false
+   },
+   {
+    "w": "PANZA",
+    "s": 6.12,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 6.46,
+  "words": [
+   {
+    "w": "DICE",
+    "s": 6.46,
+    "k": false
+   },
+   {
+    "w": "¡AL",
+    "s": 6.72,
+    "k": false
+   },
+   {
+    "w": "BAÑO",
+    "s": 7.26,
+    "k": true
+   },
+   {
+    "w": "YA!",
+    "s": 7.6,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 8.46,
+  "words": [
+   {
+    "w": "NO",
+    "s": 8.46,
+    "k": false
+   },
+   {
+    "w": "ES",
+    "s": 8.72,
+    "k": false
+   },
+   {
+    "w": "CASUALIDAD.",
+    "s": 8.96,
+    "k": true
+   }
+  ]
+ },
+ {
+  "s": 9.86,
+  "words": [
+   {
+    "w": "TU",
+    "s": 9.86,
+    "k": false
+   },
+   {
+    "w": "INTESTINO",
+    "s": 9.96,
+    "k": false
+   },
+   {
+    "w": "TIENE",
+    "s": 10.44,
+    "k": false
+   },
+   {
+    "w": "SU",
+    "s": 10.76,
+    "k": false
+   },
+   {
+    "w": "PROPIO",
+    "s": 10.98,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 11.32,
+  "words": [
+   {
+    "w": "SISTEMA",
+    "s": 11.32,
+    "k": false
+   },
+   {
+    "w": "NERVIOSO,",
+    "s": 11.86,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 12.76,
+  "words": [
+   {
+    "w": "CIENTOS",
+    "s": 12.76,
+    "k": false
+   },
+   {
+    "w": "DE",
+    "s": 13.16,
+    "k": false
+   },
+   {
+    "w": "MILLONES",
+    "s": 13.4,
+    "k": false
+   },
+   {
+    "w": "DE",
+    "s": 13.7,
+    "k": false
+   },
+   {
+    "w": "NEURONAS.",
+    "s": 13.94,
+    "k": true
+   }
+  ]
+ },
+ {
+  "s": 14.7,
+  "words": [
+   {
+    "w": "POR",
+    "s": 14.7,
+    "k": false
+   },
+   {
+    "w": "ESO",
+    "s": 14.88,
+    "k": false
+   },
+   {
+    "w": "LE",
+    "s": 15.08,
+    "k": false
+   },
+   {
+    "w": "DICEN",
+    "s": 15.28,
+    "k": false
+   },
+   {
+    "w": "EL",
+    "s": 15.54,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 15.86,
+  "words": [
+   {
+    "w": "SEGUNDO",
+    "s": 15.86,
+    "k": false
+   },
+   {
+    "w": "CEREBRO,",
+    "s": 16.24,
+    "k": true
+   }
+  ]
+ },
+ {
+  "s": 17.02,
+  "words": [
+   {
+    "w": "Y",
+    "s": 17.02,
+    "k": false
+   },
+   {
+    "w": "ESTÁ",
+    "s": 17.16,
+    "k": false
+   },
+   {
+    "w": "CONECTADO",
+    "s": 17.36,
+    "k": false
+   },
+   {
+    "w": "DIRECTO",
+    "s": 17.86,
+    "k": false
+   },
+   {
+    "w": "CON",
+    "s": 18.36,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 18.54,
+  "words": [
+   {
+    "w": "EL",
+    "s": 18.54,
+    "k": false
+   },
+   {
+    "w": "DE",
+    "s": 18.66,
+    "k": false
+   },
+   {
+    "w": "ARRIBA.",
+    "s": 18.76,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 19.38,
+  "words": [
+   {
+    "w": "CUANDO",
+    "s": 19.38,
+    "k": false
+   },
+   {
+    "w": "TE",
+    "s": 19.52,
+    "k": false
+   },
+   {
+    "w": "PONES",
+    "s": 19.74,
+    "k": false
+   },
+   {
+    "w": "NERVIOSO,",
+    "s": 19.96,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 20.72,
+  "words": [
+   {
+    "w": "TU",
+    "s": 20.72,
+    "k": false
+   },
+   {
+    "w": "CEREBRO",
+    "s": 20.8,
+    "k": true
+   },
+   {
+    "w": "SUELTA",
+    "s": 21.18,
+    "k": false
+   },
+   {
+    "w": "UNA",
+    "s": 21.6,
+    "k": false
+   },
+   {
+    "w": "HORMONA",
+    "s": 21.82,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 22.18,
+  "words": [
+   {
+    "w": "DEL",
+    "s": 22.18,
+    "k": false
+   },
+   {
+    "w": "ESTRÉS,",
+    "s": 22.36,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 23.14,
+  "words": [
+   {
+    "w": "LA",
+    "s": 23.14,
+    "k": false
+   },
+   {
+    "w": "CRF.",
+    "s": 23.26,
+    "k": true
+   }
+  ]
+ },
+ {
+  "s": 24.52,
+  "words": [
+   {
+    "w": "Y",
+    "s": 24.52,
+    "k": false
+   },
+   {
+    "w": "ESA",
+    "s": 24.7,
+    "k": false
+   },
+   {
+    "w": "HORMONA",
+    "s": 24.86,
+    "k": false
+   },
+   {
+    "w": "LE",
+    "s": 25.24,
+    "k": false
+   },
+   {
+    "w": "DICE",
+    "s": 25.44,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 25.6,
+  "words": [
+   {
+    "w": "AL",
+    "s": 25.6,
+    "k": false
+   },
+   {
+    "w": "COLON",
+    "s": 25.78,
+    "k": false
+   },
+   {
+    "w": "¡ACELERA!",
+    "s": 25.98,
+    "k": true
+   }
+  ]
+ },
+ {
+  "s": 26.96,
+  "words": [
+   {
+    "w": "EL",
+    "s": 26.96,
+    "k": false
+   },
+   {
+    "w": "COLON",
+    "s": 27.48,
+    "k": false
+   },
+   {
+    "w": "NORMALMENTE",
+    "s": 27.74,
+    "k": false
+   },
+   {
+    "w": "SE",
+    "s": 28.38,
+    "k": false
+   },
+   {
+    "w": "TOMA",
+    "s": 28.66,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 28.9,
+  "words": [
+   {
+    "w": "SU",
+    "s": 28.9,
+    "k": false
+   },
+   {
+    "w": "TIEMPO",
+    "s": 29.08,
+    "k": false
+   },
+   {
+    "w": "PARA",
+    "s": 29.4,
+    "k": false
+   },
+   {
+    "w": "SACARLE",
+    "s": 29.7,
+    "k": false
+   },
+   {
+    "w": "EL",
+    "s": 30.14,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 30.3,
+  "words": [
+   {
+    "w": "AGUA",
+    "s": 30.3,
+    "k": true
+   },
+   {
+    "w": "A",
+    "s": 30.52,
+    "k": false
+   },
+   {
+    "w": "LO",
+    "s": 30.64,
+    "k": false
+   },
+   {
+    "w": "QUE",
+    "s": 30.7,
+    "k": false
+   },
+   {
+    "w": "COMES,",
+    "s": 30.82,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 31.42,
+  "words": [
+   {
+    "w": "PERO",
+    "s": 31.42,
+    "k": false
+   },
+   {
+    "w": "SI",
+    "s": 31.58,
+    "k": false
+   },
+   {
+    "w": "TODO",
+    "s": 31.78,
+    "k": false
+   },
+   {
+    "w": "PASA",
+    "s": 32.02,
+    "k": false
+   },
+   {
+    "w": "A",
+    "s": 32.4,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 32.6,
+  "words": [
+   {
+    "w": "TODA",
+    "s": 32.6,
+    "k": false
+   },
+   {
+    "w": "VELOCIDAD",
+    "s": 32.76,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 33.24,
+  "words": [
+   {
+    "w": "NO",
+    "s": 33.24,
+    "k": false
+   },
+   {
+    "w": "LE",
+    "s": 33.74,
+    "k": false
+   },
+   {
+    "w": "DA",
+    "s": 33.86,
+    "k": false
+   },
+   {
+    "w": "TIEMPO.",
+    "s": 33.96,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 34.68,
+  "words": [
+   {
+    "w": "RESULTADO,",
+    "s": 34.68,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 35.46,
+  "words": [
+   {
+    "w": "SALE",
+    "s": 35.46,
+    "k": false
+   },
+   {
+    "w": "AGUADO.",
+    "s": 35.78,
+    "k": true
+   }
+  ]
+ },
+ {
+  "s": 36.6,
+  "words": [
+   {
+    "w": "¿Y",
+    "s": 36.6,
+    "k": false
+   },
+   {
+    "w": "POR",
+    "s": 36.7,
+    "k": false
+   },
+   {
+    "w": "QUÉ",
+    "s": 36.9,
+    "k": false
+   },
+   {
+    "w": "TU",
+    "s": 37.04,
+    "k": false
+   },
+   {
+    "w": "CUERPO",
+    "s": 37.18,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 37.46,
+  "words": [
+   {
+    "w": "HARÍA",
+    "s": 37.46,
+    "k": false
+   },
+   {
+    "w": "ESO?",
+    "s": 37.76,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 38.42,
+  "words": [
+   {
+    "w": "MODO",
+    "s": 38.42,
+    "k": false
+   },
+   {
+    "w": "PELEAR",
+    "s": 38.82,
+    "k": false
+   },
+   {
+    "w": "O",
+    "s": 39.24,
+    "k": false
+   },
+   {
+    "w": "HUIR.",
+    "s": 39.56,
+    "k": true
+   }
+  ]
+ },
+ {
+  "s": 40.18,
+  "words": [
+   {
+    "w": "SI",
+    "s": 40.18,
+    "k": false
+   },
+   {
+    "w": "VIENE",
+    "s": 40.3,
+    "k": false
+   },
+   {
+    "w": "UN",
+    "s": 40.5,
+    "k": false
+   },
+   {
+    "w": "PELIGRO,",
+    "s": 40.64,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 41.24,
+  "words": [
+   {
+    "w": "LA",
+    "s": 41.24,
+    "k": false
+   },
+   {
+    "w": "DIGESTIÓN",
+    "s": 41.26,
+    "k": false
+   },
+   {
+    "w": "NO",
+    "s": 41.78,
+    "k": false
+   },
+   {
+    "w": "ES",
+    "s": 42.08,
+    "k": false
+   },
+   {
+    "w": "PRIORIDAD,",
+    "s": 42.28,
+    "k": true
+   }
+  ]
+ },
+ {
+  "s": 43.02,
+  "words": [
+   {
+    "w": "Y",
+    "s": 43.02,
+    "k": false
+   },
+   {
+    "w": "VACIAR",
+    "s": 43.16,
+    "k": false
+   },
+   {
+    "w": "EL",
+    "s": 43.44,
+    "k": false
+   },
+   {
+    "w": "TANQUE",
+    "s": 43.6,
+    "k": false
+   },
+   {
+    "w": "TE",
+    "s": 43.92,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 44.1,
+  "words": [
+   {
+    "w": "DEJA",
+    "s": 44.1,
+    "k": false
+   },
+   {
+    "w": "MÁS",
+    "s": 44.32,
+    "k": false
+   },
+   {
+    "w": "LIGERO",
+    "s": 44.6,
+    "k": false
+   },
+   {
+    "w": "PARA",
+    "s": 45.0,
+    "k": false
+   },
+   {
+    "w": "CORRER.",
+    "s": 45.2,
+    "k": true
+   }
+  ]
+ },
+ {
+  "s": 45.92,
+  "words": [
+   {
+    "w": "EL",
+    "s": 45.92,
+    "k": false
+   },
+   {
+    "w": "PROBLEMA",
+    "s": 46.06,
+    "k": false
+   },
+   {
+    "w": "ES",
+    "s": 46.38,
+    "k": false
+   },
+   {
+    "w": "QUE",
+    "s": 46.72,
+    "k": false
+   },
+   {
+    "w": "TU",
+    "s": 46.84,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 46.98,
+  "words": [
+   {
+    "w": "CUERPO",
+    "s": 46.98,
+    "k": false
+   },
+   {
+    "w": "NO",
+    "s": 47.28,
+    "k": false
+   },
+   {
+    "w": "DISTINGUE",
+    "s": 47.56,
+    "k": false
+   },
+   {
+    "w": "UN",
+    "s": 48.1,
+    "k": false
+   },
+   {
+    "w": "TIGRE",
+    "s": 48.26,
+    "k": true
+   }
+  ]
+ },
+ {
+  "s": 48.6,
+  "words": [
+   {
+    "w": "DE",
+    "s": 48.6,
+    "k": false
+   },
+   {
+    "w": "UN",
+    "s": 48.8,
+    "k": false
+   },
+   {
+    "w": "EXAMEN.",
+    "s": 48.96,
+    "k": true
+   }
+  ]
+ },
+ {
+  "s": 49.68,
+  "words": [
+   {
+    "w": "SI",
+    "s": 49.68,
+    "k": false
+   },
+   {
+    "w": "TE",
+    "s": 49.82,
+    "k": false
+   },
+   {
+    "w": "PASA",
+    "s": 49.94,
+    "k": false
+   },
+   {
+    "w": "CADA",
+    "s": 50.16,
+    "k": false
+   },
+   {
+    "w": "VEZ",
+    "s": 50.48,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 50.74,
+  "words": [
+   {
+    "w": "QUE",
+    "s": 50.74,
+    "k": false
+   },
+   {
+    "w": "TE",
+    "s": 50.88,
+    "k": false
+   },
+   {
+    "w": "ESTRESAS",
+    "s": 51.0,
+    "k": false
+   },
+   {
+    "w": "Y",
+    "s": 51.54,
+    "k": false
+   },
+   {
+    "w": "VIENE",
+    "s": 51.8,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 52.06,
+  "words": [
+   {
+    "w": "CON",
+    "s": 52.06,
+    "k": false
+   },
+   {
+    "w": "DOLOR,",
+    "s": 52.22,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 52.84,
+  "words": [
+   {
+    "w": "COMÉNTALO",
+    "s": 52.84,
+    "k": false
+   },
+   {
+    "w": "CON",
+    "s": 53.28,
+    "k": false
+   },
+   {
+    "w": "TU",
+    "s": 53.5,
+    "k": false
+   },
+   {
+    "w": "MÉDICO.",
+    "s": 53.6,
+    "k": true
+   }
+  ]
+ },
+ {
+  "s": 53.9,
+  "words": [
+   {
+    "w": "Y",
+    "s": 53.9,
+    "k": false
+   },
+   {
+    "w": "LA",
+    "s": 54.34,
+    "k": false
+   },
+   {
+    "w": "PRÓXIMA",
+    "s": 54.48,
+    "k": false
+   },
+   {
+    "w": "VEZ",
+    "s": 54.72,
+    "k": false
+   },
+   {
+    "w": "QUE",
+    "s": 55.06,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 55.2,
+  "words": [
+   {
+    "w": "ESTÉS",
+    "s": 55.2,
+    "k": false
+   },
+   {
+    "w": "NERVIOSO,",
+    "s": 55.44,
+    "k": false
+   }
+  ]
+ },
+ {
+  "s": 56.3,
+  "words": [
+   {
+    "w": "UBICA",
+    "s": 56.3,
+    "k": false
+   },
+   {
+    "w": "DÓNDE",
+    "s": 56.76,
+    "k": false
+   },
+   {
+    "w": "ESTÁ",
+    "s": 56.94,
+    "k": false
+   },
+   {
+    "w": "EL",
+    "s": 57.18,
+    "k": false
+   },
+   {
+    "w": "BAÑO.",
+    "s": 57.28,
+    "k": true
+   }
+  ]
+ }
+]
