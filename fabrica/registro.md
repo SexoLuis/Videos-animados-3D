@@ -52,3 +52,4 @@
 | 2026-12-04 | 2026-12-04-ultraprocesados-cerebro | Dos semanas de ultraprocesados y el cerebro joven | «Dos semanas de ultraprocesados cambiaron cómo reacciona un cerebro joven.» | el barbudo (con Leo, El Godín y la Dra. Lupe) |
 | 2026-12-04 | 2026-12-04-ultraprocesados-cerebro-3d | (versión realista: fotos con personas + 3D Blender, pedido) Dos semanas de ultraprocesados y el cerebro joven | ídem | personas realistas (barbudo, dos jóvenes, científica) |
 | 2026-12-05 | 2026-12-05-chupeton | ¿Qué es un chupetón? (pedido) | «Un chupetón es un moretón hecho con la boca.» | Vale (con El Godín y la Dra. Lupe) |
+| 2026-12-06 | 2026-12-06-regla-duele | ¿La regla duele tanto como dicen? (pedido; voz del usuario, ElevenLabs «Dan») | «Sí, la regla puede doler tanto como ellas dicen.» | Vale (con El Godín y la Dra. Lupe) |
