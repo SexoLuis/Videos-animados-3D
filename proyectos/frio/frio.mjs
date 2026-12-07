@@ -170,26 +170,26 @@ const NOEXAG = (ctx, t, u, S) => { bgToon(ctx, "#5e2150", "#140812", 540, 1100);
   ELLA(ctx, 400, 1020 + nod, .9, { t: u, look: [mic ? .8 : 0, mic ? .2 : 0], brows: [18, 18], tilt: [-.05, -.05], mouth: "smile" }); burrito(ctx, 400, 1020 + nod, .95, u, "#b98aff", "rgba(255,255,255,.2)");
   if (mic > 0) { halo(ctx, 830, 1330, 260 * mic, "rgba(160,220,255,.4)"); microscopio(ctx, 830, 1330 + (1 - mic) * 700, .95, .05); }
   for (let i = 0; i < 6; i++) { const a = i / 6 * Math.PI * 2 + u; if (mic <= 0) continue; ctx.save(); ctx.globalAlpha = mic * (.5 + .5 * Math.sin(u * 6 + i)); ctx.translate(830 + Math.cos(a) * 220, 1200 + Math.sin(a) * 200); ink(ctx, () => { ctx.beginPath(); for (let k = 0; k < 8; k++) { const r = k % 2 ? 9 : 22, an = k * Math.PI / 4; ctx.lineTo(Math.cos(an) * r, Math.sin(an) * r); } ctx.closePath(); }, "#ffe14a", 3); ctx.restore(); } };
-const MUSCULO = (ctx, t, u, S) => { bgDark(ctx, 1050); const bs = .72, Y0 = 600, bW = 520 * bs;
+const MUSCULO = (ctx, t, u, S) => { bgDark(ctx, 1050); const bs = .64, Y0 = 560, bW = 520 * bs;
   const bodies = [{ x: 280, wk: .7, heat: .55, lab: "mujer" }, { x: 800, wk: 1.25, heat: 1, lab: "hombre" }];
   for (const [i, B] of bodies.entries()) { const bx = B.x - bW / 2 * (i ? 1.08 : 1), a = ss(.1 + i * .2, .5 + i * .2, u), hot = ss(5.4, 6.2, u);
     ctx.save(); ctx.globalAlpha = a; ctx.translate(bx, Y0); ctx.scale(bs * (i ? 1.08 : 1), bs * (i ? 1.04 : .98)); ctx.drawImage(S.body, 0, 0); if (hot > 0) { ctx.globalAlpha = a * hot * B.heat * .8; ctx.drawImage(S.bodyLit, 0, 0); } ctx.restore();
     musculo(ctx, bx, Y0, bs * (i ? 1.08 : 1), B.wk, ss(1.7, 2.4, u) * a);
     if (hot > 0) { ctx.save(); ctx.globalCompositeOperation = "lighter"; glowDot(ctx, B.x, Y0 + 420 * bs, 110 * B.heat, "rgba(255,130,40,.35)", hot * B.heat); ctx.restore(); calorOlas(ctx, B.x, Y0 + 40, 300, u, hot * B.heat, i ? 7 : 3); }
     callout(ctx, B.x, Y0 + 140 * bs, i ? 960 : 110, 560, B.lab, a, i ? AZUL : ROSA); }
-  readout(ctx, 90, 1640, "MASA MUSCULAR", "menor", "en promedio", ss(2.2, 2.7, u) * (1 - ss(5.2, 5.6, u)), ROSA);
-  readout(ctx, 90, 1640, "CALOR EN REPOSO", "menor", "", ss(5.6, 6.0, u), AMB); };
+  readout(ctx, 90, 1530, "MASA MUSCULAR", "menor", "en promedio", ss(2.2, 2.7, u) * (1 - ss(5.2, 5.6, u)), ROSA);
+  readout(ctx, 90, 1530, "CALOR EN REPOSO", "menor", "", ss(5.6, 6.0, u), AMB); };
 const VASOS = (ctx, t, u, S) => { bgDark(ctx, 1050); const dil = lerp(1, .25, eIO(clamp((u - 2.8) / 1.2))), VX = 300, VY = 900;
   ctx.save(); ctx.translate(VX, VY); ctx.scale(1.6, 1.6); vesselSection(ctx, 0, 0, dil, u * 2); ctx.restore();
   for (let i = 0; i < 3; i++) estrogeno(ctx, VX + [-170, 150, 60][i] + 20 * Math.sin(u + i), VY + [-330, -300, 310][i] + 14 * Math.cos(u * 1.3 + i), .55, ss(.9 + i * .2, 1.4 + i * .2, u), u * .2 + i);
   callout(ctx, VX - 170, VY - 330, 110, 560, "estrógenos", ss(1.0, 1.4, u), "#ffb0dc");
-  callout(ctx, VX + 150, VY + 80, 110, 1380, dil < .6 ? "el vaso se estrecha" : "vaso sanguíneo", ss(2.4, 2.8, u), "#ff9a9a");
+  callout(ctx, VX + 150, VY + 80, 110, 1330, dil < .6 ? "el vaso se estrecha" : "vaso sanguíneo", ss(2.4, 2.8, u), "#ff9a9a");
   const bs = .7, bx = 760 - 260 * bs, by = 560, a = ss(4.0, 4.5, u); ctx.save(); ctx.globalAlpha = a; ctx.translate(bx, by); ctx.scale(bs, bs); ctx.drawImage(S.body, 0, 0); ctx.restore();
   const P = (p) => [bx + p[0] * bs, by + p[1] * bs], cold = [[[108, 840], 4.5], [[412, 840], 4.6], [[190, 1385], 5.6], [[330, 1385], 5.7]];
   ctx.save(); ctx.globalCompositeOperation = "lighter"; for (const [p, w] of cold) { const [x, y] = P(p); glowDot(ctx, x, y, 34, "rgba(80,170,255,.6)", ss(w, w + .3, u) * (.75 + .25 * Math.sin(u * 5))); } ctx.restore();
   for (const [p, w] of cold) { const [x, y] = P(p); if (u > w) copo(ctx, x, y - 70, 18 * ss(w, w + .3, u), u); }
   callout(ctx, ...P([412, 840]), 960, 1260, "manos", ss(4.6, 5.0, u), AZUL); callout(ctx, ...P([330, 1385]), 960, 1660, "pies", ss(5.7, 6.1, u), AZUL);
-  readout(ctx, 90, 1620, "MANOS Y PIES", "más fríos", "", ss(6.8, 7.3, u), AZUL); };
+  readout(ctx, 90, 1500, "MANOS Y PIES", "más fríos", "", ss(6.8, 7.3, u), AZUL); };
 const CICLO = (ctx, t, u, S) => { bgDark(ctx, 1050); const X0 = 150, X1 = 950, Y0 = 1350, Y1 = 760, dx = (d) => X0 + (d - 1) / 27 * (X1 - X0);
   const T = (d) => d < 14 ? .2 + .03 * Math.sin(d * 2.1) : d < 15.5 ? lerp(.15, .72, (d - 14) / 1.5) : .75 + .03 * Math.sin(d * 1.7), ty = (v) => lerp(Y0 - 60, Y1 + 40, v);
   ctx.save(); ctx.globalAlpha = ss(0, .4, u); line(ctx, [[X0, Y1], [X0, Y0], [X1 + 20, Y0]], 3, "rgba(237,230,218,.7)");
@@ -202,7 +202,7 @@ const CICLO = (ctx, t, u, S) => { bgDark(ctx, 1050); const X0 = 150, X1 = 950, Y
   callout(ctx, dx(6), ty(T(6)), 110, 600, "fase folicular", ss(.8, 1.2, u), "#ff9ab0");
   callout(ctx, dx(14), Y1 + 10, 600, 600, "ovulación", ss(1.4, 1.8, u), "#EDE6DA");
   callout(ctx, dx(22), ty(T(22)), 960, 1500, "fase lútea", ss(2.2, 2.6, u), AMB);
-  readout(ctx, 90, 1560, "PROGESTERONA ALTA", "+0,3 a 0,7 °C", "", ss(2.8, 3.3, u), AMB); };
+  readout(ctx, 90, 1500, "PROGESTERONA ALTA", "+0,3 a 0,7 °C", "", ss(2.8, 3.3, u), AMB); };
 const COBIJAS = (ctx, t, u, S) => { bgToon(ctx, "#7a4a24", "#1a0c06", 540, 1100); ventana(ctx, 600, 520, 400, 380, u); termometroT(ctx, 960, 1160, .6, .92);
   ink(ctx, () => { ctx.beginPath(); ctx.rect(-60, 1500, 1200, 460); }, "#6a4630", 7); ink(ctx, () => { ctx.beginPath(); ctx.roundRect(80, 1400, 900, 140, 40); }, "#8a5cd6", 7); // sillón
   ELLA(ctx, 470, 1060, .74, { t: u, look: [.2, -.3], lid: .3, brows: [8, 8], mouth: "smile" });
