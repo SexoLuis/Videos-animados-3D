@@ -1,0 +1,17 @@
+[
+ {"t": 0.05, "sfx": "golpe", "g": 0.5}, {"t": 1.35, "sfx": "click", "g": 0.7}, {"t": 1.5, "sfx": "viento", "d": 1.4, "g": 0.4},
+ {"t": 2.93, "sfx": "whoosh"}, {"t": 3.0, "sfx": "tictac", "d": 1.2, "g": 0.5}, {"t": 4.3, "sfx": "whoosh", "g": 0.5}, {"t": 4.7, "sfx": "castaneo", "d": 1.2, "g": 0.6},
+ {"t": 5.93, "sfx": "whoosh"}, {"t": 7.0, "sfx": "viento", "d": 3.0, "g": 0.35}, {"t": 9.6, "sfx": "golpe", "g": 0.5}, {"t": 9.8, "sfx": "castaneo", "d": 1.0, "g": 0.5},
+ {"t": 11.0, "sfx": "ding", "g": 0.6}, {"t": 11.2, "sfx": "pop", "g": 0.4},
+ {"t": 12.6, "sfx": "whoosh"}, {"t": 12.6, "sfx": "pop", "g": 0.4}, {"t": 13.1, "sfx": "pop", "g": 0.3},
+ {"t": 14.27, "sfx": "whoosh"}, {"t": 15.0, "sfx": "pop", "g": 0.4}, {"t": 15.3, "sfx": "pop", "g": 0.4}, {"t": 16.0, "sfx": "boing", "g": 0.4}, {"t": 16.3, "sfx": "boing", "g": 0.4}, {"t": 16.6, "sfx": "boing", "g": 0.4},
+ {"t": 18.2, "sfx": "whoosh"}, {"t": 21.5, "sfx": "ronquido", "d": 1.2, "g": 0.4},
+ {"t": 22.53, "sfx": "whoosh"}, {"t": 23.4, "sfx": "pop", "g": 0.4}, {"t": 24.0, "sfx": "click", "g": 0.5}, {"t": 24.8, "sfx": "click", "g": 0.5}, {"t": 25.6, "sfx": "click", "g": 0.5},
+ {"t": 26.87, "sfx": "whoosh"}, {"t": 27.5, "sfx": "castaneo", "d": 1.5, "g": 0.5}, {"t": 29.4, "sfx": "viento", "d": 1.2, "g": 0.3},
+ {"t": 30.6, "sfx": "whoosh", "g": 0.5}, {"t": 30.8, "sfx": "pop", "g": 0.3}, {"t": 31.1, "sfx": "pop", "g": 0.3},
+ {"t": 32.17, "sfx": "whoosh"}, {"t": 33.0, "sfx": "burbujas", "d": 1.6, "g": 0.3},
+ {"t": 35.4, "sfx": "whoosh"}, {"t": 36.4, "sfx": "golpe", "g": 0.4}, {"t": 37.1, "sfx": "golpe", "g": 0.4}, {"t": 37.8, "sfx": "golpe", "g": 0.4},
+ {"t": 39.6, "sfx": "whoosh", "g": 0.5}, {"t": 41.3, "sfx": "ding", "g": 0.5},
+ {"t": 42.6, "sfx": "whoosh"}, {"t": 44.0, "sfx": "click", "g": 0.6}, {"t": 44.3, "sfx": "click", "g": 0.6}, {"t": 45.3, "sfx": "golpe", "g": 0.6},
+ {"t": 45.83, "sfx": "whoosh"}, {"t": 46.2, "sfx": "viento", "d": 1.5, "g": 0.35}, {"t": 47.3, "sfx": "campanita", "g": 0.6}, {"t": 47.7, "sfx": "risa_tuba", "g": 0.6}
+]

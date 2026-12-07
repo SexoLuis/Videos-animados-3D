@@ -1,0 +1,630 @@
+{
+ "duracion": 46.8375,
+ "palabras": [
+  {
+   "w": "¿Eres",
+   "start": 0.12,
+   "end": 0.412
+  },
+  {
+   "w": "de",
+   "start": 0.412,
+   "end": 0.58
+  },
+  {
+   "w": "las",
+   "start": 0.58,
+   "end": 0.747
+  },
+  {
+   "w": "mujeres",
+   "start": 0.747,
+   "end": 1.164
+  },
+  {
+   "w": "que",
+   "start": 1.164,
+   "end": 1.331
+  },
+  {
+   "w": "encienden",
+   "start": 1.331,
+   "end": 1.747
+  },
+  {
+   "w": "el",
+   "start": 1.747,
+   "end": 1.915
+  },
+  {
+   "w": "aire",
+   "start": 1.915,
+   "end": 2.207
+  },
+  {
+   "w": "acondicionado",
+   "start": 2.207,
+   "end": 2.996
+  },
+  {
+   "w": "y",
+   "start": 2.996,
+   "end": 3.164
+  },
+  {
+   "w": "cinco",
+   "start": 3.164,
+   "end": 3.456
+  },
+  {
+   "w": "minutos",
+   "start": 3.456,
+   "end": 3.872
+  },
+  {
+   "w": "después",
+   "start": 3.872,
+   "end": 4.164
+  },
+  {
+   "w": "están",
+   "start": 4.164,
+   "end": 4.456
+  },
+  {
+   "w": "buscando",
+   "start": 4.456,
+   "end": 4.872
+  },
+  {
+   "w": "una",
+   "start": 4.872,
+   "end": 5.164
+  },
+  {
+   "w": "cobija?",
+   "start": 5.164,
+   "end": 5.58
+  },
+  {
+   "w": "¿O",
+   "start": 6.05,
+   "end": 6.217
+  },
+  {
+   "w": "de",
+   "start": 6.217,
+   "end": 6.384
+  },
+  {
+   "w": "las",
+   "start": 6.384,
+   "end": 6.551
+  },
+  {
+   "w": "que",
+   "start": 6.551,
+   "end": 6.718
+  },
+  {
+   "w": "entran",
+   "start": 6.718,
+   "end": 7.009
+  },
+  {
+   "w": "a",
+   "start": 7.009,
+   "end": 7.175
+  },
+  {
+   "w": "una",
+   "start": 7.175,
+   "end": 7.466
+  },
+  {
+   "w": "oficina",
+   "start": 7.466,
+   "end": 8.004
+  },
+  {
+   "w": "y",
+   "start": 8.004,
+   "end": 8.171
+  },
+  {
+   "w": "sienten",
+   "start": 8.171,
+   "end": 8.462
+  },
+  {
+   "w": "que",
+   "start": 8.462,
+   "end": 8.629
+  },
+  {
+   "w": "están",
+   "start": 8.629,
+   "end": 8.919
+  },
+  {
+   "w": "trabajando",
+   "start": 8.919,
+   "end": 9.457
+  },
+  {
+   "w": "dentro",
+   "start": 9.457,
+   "end": 9.748
+  },
+  {
+   "w": "de",
+   "start": 9.748,
+   "end": 9.915
+  },
+  {
+   "w": "un",
+   "start": 9.915,
+   "end": 10.082
+  },
+  {
+   "w": "congelador?",
+   "start": 10.082,
+   "end": 10.62
+  },
+  {
+   "w": "¡No",
+   "start": 11.13,
+   "end": 11.328
+  },
+  {
+   "w": "estás",
+   "start": 11.328,
+   "end": 11.674
+  },
+  {
+   "w": "exagerando!",
+   "start": 11.674,
+   "end": 12.46
+  },
+  {
+   "w": "Hay",
+   "start": 12.76,
+   "end": 13.023
+  },
+  {
+   "w": "ciencia",
+   "start": 13.023,
+   "end": 13.482
+  },
+  {
+   "w": "detrás.",
+   "start": 13.482,
+   "end": 13.94
+  },
+  {
+   "w": "En",
+   "start": 14.46,
+   "end": 14.656
+  },
+  {
+   "w": "promedio,",
+   "start": 14.656,
+   "end": 15.141
+  },
+  {
+   "w": "las",
+   "start": 15.141,
+   "end": 15.336
+  },
+  {
+   "w": "mujeres",
+   "start": 15.336,
+   "end": 15.822
+  },
+  {
+   "w": "tienen",
+   "start": 15.822,
+   "end": 16.162
+  },
+  {
+   "w": "menos",
+   "start": 16.162,
+   "end": 16.503
+  },
+  {
+   "w": "masa",
+   "start": 16.503,
+   "end": 16.843
+  },
+  {
+   "w": "muscular",
+   "start": 16.843,
+   "end": 17.328
+  },
+  {
+   "w": "que",
+   "start": 17.328,
+   "end": 17.524
+  },
+  {
+   "w": "los",
+   "start": 17.524,
+   "end": 17.72
+  },
+  {
+   "w": "hombres,",
+   "start": 17.72,
+   "end": 18.06
+  },
+  {
+   "w": "y",
+   "start": 18.35,
+   "end": 18.527
+  },
+  {
+   "w": "eso",
+   "start": 18.527,
+   "end": 18.835
+  },
+  {
+   "w": "puede",
+   "start": 18.835,
+   "end": 19.144
+  },
+  {
+   "w": "significar",
+   "start": 19.144,
+   "end": 19.714
+  },
+  {
+   "w": "que",
+   "start": 19.714,
+   "end": 19.891
+  },
+  {
+   "w": "producen",
+   "start": 19.891,
+   "end": 20.331
+  },
+  {
+   "w": "menos",
+   "start": 20.331,
+   "end": 20.639
+  },
+  {
+   "w": "calor",
+   "start": 20.639,
+   "end": 20.947
+  },
+  {
+   "w": "cuando",
+   "start": 20.947,
+   "end": 21.255
+  },
+  {
+   "w": "están",
+   "start": 21.255,
+   "end": 21.564
+  },
+  {
+   "w": "en",
+   "start": 21.564,
+   "end": 21.741
+  },
+  {
+   "w": "reposo.",
+   "start": 21.741,
+   "end": 22.18
+  },
+  {
+   "w": "Además,",
+   "start": 22.71,
+   "end": 23.24
+  },
+  {
+   "w": "los",
+   "start": 23.5,
+   "end": 23.683
+  },
+  {
+   "w": "estrógenos",
+   "start": 23.683,
+   "end": 24.275
+  },
+  {
+   "w": "influyen",
+   "start": 24.275,
+   "end": 24.73
+  },
+  {
+   "w": "en",
+   "start": 24.73,
+   "end": 24.914
+  },
+  {
+   "w": "la",
+   "start": 24.914,
+   "end": 25.097
+  },
+  {
+   "w": "regulación",
+   "start": 25.097,
+   "end": 25.688
+  },
+  {
+   "w": "de",
+   "start": 25.688,
+   "end": 25.872
+  },
+  {
+   "w": "los",
+   "start": 25.872,
+   "end": 26.055
+  },
+  {
+   "w": "vasos",
+   "start": 26.055,
+   "end": 26.375
+  },
+  {
+   "w": "sanguíneos,",
+   "start": 26.375,
+   "end": 26.83
+  },
+  {
+   "w": "haciendo",
+   "start": 27.08,
+   "end": 27.617
+  },
+  {
+   "w": "que",
+   "start": 27.617,
+   "end": 27.833
+  },
+  {
+   "w": "las",
+   "start": 27.833,
+   "end": 28.049
+  },
+  {
+   "w": "manos",
+   "start": 28.049,
+   "end": 28.426
+  },
+  {
+   "w": "y",
+   "start": 28.426,
+   "end": 28.642
+  },
+  {
+   "w": "los",
+   "start": 28.642,
+   "end": 28.858
+  },
+  {
+   "w": "pies",
+   "start": 28.858,
+   "end": 29.074
+  },
+  {
+   "w": "puedan",
+   "start": 29.074,
+   "end": 29.451
+  },
+  {
+   "w": "sentirse",
+   "start": 29.451,
+   "end": 29.987
+  },
+  {
+   "w": "más",
+   "start": 29.987,
+   "end": 30.204
+  },
+  {
+   "w": "fríos.",
+   "start": 30.204,
+   "end": 30.42
+  },
+  {
+   "w": "Y",
+   "start": 30.83,
+   "end": 31.001
+  },
+  {
+   "w": "durante",
+   "start": 31.001,
+   "end": 31.425
+  },
+  {
+   "w": "el",
+   "start": 31.425,
+   "end": 31.595
+  },
+  {
+   "w": "ciclo",
+   "start": 31.595,
+   "end": 31.893
+  },
+  {
+   "w": "menstrual,",
+   "start": 31.893,
+   "end": 32.19
+  },
+  {
+   "w": "las",
+   "start": 32.38,
+   "end": 32.556
+  },
+  {
+   "w": "hormonas",
+   "start": 32.556,
+   "end": 32.994
+  },
+  {
+   "w": "también",
+   "start": 32.994,
+   "end": 33.3
+  },
+  {
+   "w": "modifican",
+   "start": 33.3,
+   "end": 33.868
+  },
+  {
+   "w": "la",
+   "start": 33.868,
+   "end": 34.044
+  },
+  {
+   "w": "temperatura",
+   "start": 34.044,
+   "end": 34.743
+  },
+  {
+   "w": "corporal.",
+   "start": 34.743,
+   "end": 35.18
+  },
+  {
+   "w": "Así",
+   "start": 35.67,
+   "end": 36.006
+  },
+  {
+   "w": "que",
+   "start": 36.006,
+   "end": 36.199
+  },
+  {
+   "w": "la",
+   "start": 36.199,
+   "end": 36.392
+  },
+  {
+   "w": "próxima",
+   "start": 36.392,
+   "end": 36.871
+  },
+  {
+   "w": "vez",
+   "start": 36.871,
+   "end": 37.064
+  },
+  {
+   "w": "que",
+   "start": 37.064,
+   "end": 37.257
+  },
+  {
+   "w": "necesites",
+   "start": 37.257,
+   "end": 37.88
+  },
+  {
+   "w": "tres",
+   "start": 37.88,
+   "end": 38.073
+  },
+  {
+   "w": "cobijas",
+   "start": 38.073,
+   "end": 38.552
+  },
+  {
+   "w": "en",
+   "start": 38.552,
+   "end": 38.745
+  },
+  {
+   "w": "pleno",
+   "start": 38.745,
+   "end": 39.081
+  },
+  {
+   "w": "verano,",
+   "start": 39.081,
+   "end": 39.56
+  },
+  {
+   "w": "recuerda:",
+   "start": 39.79,
+   "end": 40.34
+  },
+  {
+   "w": "tu",
+   "start": 40.81,
+   "end": 41.013
+  },
+  {
+   "w": "cuerpo",
+   "start": 41.013,
+   "end": 41.368
+  },
+  {
+   "w": "no",
+   "start": 41.368,
+   "end": 41.571
+  },
+  {
+   "w": "está",
+   "start": 41.571,
+   "end": 41.925
+  },
+  {
+   "w": "fallando…",
+   "start": 41.925,
+   "end": 42.43
+  },
+  {
+   "w": "¡Simplemente",
+   "start": 42.83,
+   "end": 43.365
+  },
+  {
+   "w": "parece",
+   "start": 43.365,
+   "end": 43.777
+  },
+  {
+   "w": "que",
+   "start": 43.777,
+   "end": 43.943
+  },
+  {
+   "w": "tiene",
+   "start": 43.943,
+   "end": 44.232
+  },
+  {
+   "w": "el",
+   "start": 44.232,
+   "end": 44.398
+  },
+  {
+   "w": "termostato",
+   "start": 44.398,
+   "end": 44.932
+  },
+  {
+   "w": "configurado",
+   "start": 44.932,
+   "end": 45.59
+  },
+  {
+   "w": "en",
+   "start": 45.59,
+   "end": 45.756
+  },
+  {
+   "w": "modo",
+   "start": 45.756,
+   "end": 46.045
+  },
+  {
+   "w": "Antártida!",
+   "start": 46.045,
+   "end": 46.58
+  }
+ ]
+}
