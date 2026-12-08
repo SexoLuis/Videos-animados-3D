@@ -231,11 +231,11 @@ const HORMONAS = (ctx, t, u, S) => { bgDark(ctx, 1050); const X0 = 150, X1 = 950
   readout(ctx, 90, 1560, "EMBARAZO → POSPARTO", "en pocos días", "", ss(3.5, 4.0, u), AMB); };
 const FACTORES = (ctx, t, u, S) => { bgDark(ctx, 1050); const cx = 540, cy = 1060, bs = .62, dim = ss(5.6, 6.6, u);
   brainAt(ctx, S, cx, cy, bs, { grey: dim * .6, dark: dim * .45 });
-  const F = [["hormonas", 0, "#ffb0dc", [200, 650]], ["sueño", .9, "#9fc3ff", [880, 650]], ["estrés", 2.7, "#ffd35a", [200, 1480]], ["recuperación física", 3.5, "#ff9a9a", [880, 1480]]];
+  const F = [["hormonas", 0, "#ffb0dc", [200, 650]], ["sueño", .9, "#9fc3ff", [880, 650]], ["estrés", 2.7, "#ffd35a", [200, 1390]], ["recuperación física", 3.5, "#ff9a9a", [880, 1390]]];
   for (const [lab, w, col, [x, y]] of F) { const a = ss(w, w + .4, u); if (a <= 0) continue; const P = spline([[x, y], [lerp(x, cx, .5), lerp(y, cy, .3)], [cx + (x - cx) * .25, cy + (y - cy) * .2]], 10); line(ctx, P, 4, col.replace("#", "#") , [12, 10]); impulses(ctx, P, u, 3, .6, a, col);
     ctx.save(); ctx.globalAlpha = a; ctx.globalCompositeOperation = "lighter"; glowDot(ctx, x, y, 22, col, .8); ctx.restore();
     ctx.save(); ctx.globalAlpha = a; ctx.font = "36px PopX"; ctx.fillStyle = col; ctx.textAlign = x < cx ? "left" : "right"; ctx.fillText(lab, x < cx ? 90 : 990, y + (y < cy ? -50 : 70)); ctx.restore(); }
-  readout(ctx, 90, 1620, "DEPRESIÓN POSPARTO", "1 de cada 7", "mujeres", ss(6.2, 6.7, u), "#c9a0ff"); };
+  readout(ctx, 90, 1545, "DEPRESIÓN POSPARTO", "1 de cada 7", "mujeres", ss(6.2, 6.7, u), "#c9a0ff"); };
 const NOSIEMPRE = (ctx, t, u, S) => { bgToon(ctx, "#3d2c40", "#110b14", 540, 1100); bokeh(ctx, t, 14, 11);
   ELLA(ctx, 540, 1080, 1.05, { t: u, look: [0, 0], brows: [6, 6], tilt: [.05, .05], mouth: "flat" }); ojeras(ctx, 540, 1080, 1.05, .5);
   const p = eBack(clamp((u - 1.5) / .4)); if (p > 0) { ctx.save(); ctx.translate(880, 720); ctx.scale(p, p); sweatDrop(ctx, 0, 0, 2.6, 1); line(ctx, [[-80, -80], [80, 80]], 18, "#ff4a4a"); line(ctx, [[80, -80], [-80, 80]], 18, "#ff4a4a"); ctx.restore(); } };
