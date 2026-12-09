@@ -22,7 +22,7 @@ export const shake = (f: number, amp: number, seed = 0) => [
   amp * (Math.sin(f * 2.3 + seed) * 0.6 + Math.sin(f * 5.1 + seed * 3) * 0.4),
   amp * 0.6 * (Math.cos(f * 2.9 + seed * 2) * 0.6 + Math.sin(f * 4.3 + seed) * 0.4),
 ];
-const hex = (c: string) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+const hex = (c: string) => { const h = c.length === 4 ? '#' + c[1] + c[1] + c[2] + c[2] + c[3] + c[3] : c; return [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)); }; // acepta #rgb y #rrggbb
 export const mix = (a: string, b: string, t: number) => {
   const A = hex(a), B = hex(b), k = Math.max(0, Math.min(1, t));
   return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * k).toString(16).padStart(2, '0')).join('');
