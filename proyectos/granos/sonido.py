@@ -3,7 +3,7 @@
 # "blips" al aparecer cada nivel, rugido del jefe final, calambre grave, pop del maletín, palmada en la boca,
 # pops de la bolsa y el chocolate y un "ding" en el guiño.
 import numpy as np, scipy.io.wavfile as w, scipy.signal as sg, subprocess, sys
-SR = 48000; DUR = 62.4; N = int(SR * DUR); rng = np.random.default_rng(5)
+SR = 48000; DUR = 60.4; N = int(SR * DUR); rng = np.random.default_rng(5)
 raw = subprocess.run(["ffmpeg", "-v", "error", "-i", sys.argv[1], "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True).stdout
 voz = np.frombuffer(raw, np.float32).astype(float); voz = np.pad(voz, (0, max(0, N - len(voz))))[:N]
 fx = np.zeros(N); t_all = np.arange(N) / SR
@@ -33,25 +33,27 @@ def latido():
     n = int(.5 * SR); t = np.arange(n) / SR; b = lambda t0: np.sin(2 * np.pi * 55 * (t - t0)) * np.exp(-np.maximum(0, t - t0) * 30) * (t >= t0); return b(0) + .7 * b(.18)
 def pff(d=.5):
     n = int(d * SR); t = np.arange(n) / SR; x = sg.lfilter(*sg.butter(2, [90 / (SR / 2), 700 / (SR / 2)], "band"), rng.standard_normal(n)) * (1 + .6 * np.sin(2 * np.pi * 28 * t)); return x / np.abs(x).max() * np.minimum(1, t / .03) * np.exp(-t * 4)
-START = [0, 10.5, 14.45, 19.5, 27.3, 30.35, 39.2, 46.05, 49.75, 52.6]
+START = [0, 6.4, 12.0, 17.5, 22.0, 28.1, 32.3, 35.1, 42.7, 49.4]
 for c in START[1:]: put(whoosh(), c - .3, .2)
-for c in [2.0, 3.4, 5.6, 6.86, 8.5]: put(whoosh(.35), c - .1, .28)     # cortes rápidos del gancho
-for k in range(4): put(blip(1200 + 150 * k, .06), .4 + k * .35, .12)  # corazoncitos
-put(pop(300), 2.6, .3)                                               # "eso dicen"
-for k in range(6): put(blip(500, .12), 3.6 + k * .32, .1)             # llanto del bebé a las 3
-put(pop(1500), 7.55, .5); put(pop(1700), 7.7, .35); put(pop(1600), 7.85, .25)  # ¡clinc! de la cuchara
-put(pff(.6), 8.6, .35)                                               # sollozo
-put(calambre(2.0), 10.6, .3)                                         # tono serio
-for k in range(4): put(blip(900 - 120 * k, .08), 17.8 + k * .18, .2)  # caída hormonal
-for tt in [19.6, 21.4, 22.3, 23.1]: put(blip(800, .07), tt, .2)       # factores
-put(ding(), 26.0, .25)                                               # 1 de cada 7
-put(pop(250), 28.9, .35)
-for tt in [31.66, 33.12, 34.3, 35.0, 36.36]: put(pop(600), tt, .35)  # íconos de síntomas
-put(calambre(1.2), 44.9, .3); put(palmada(), 45.0, .4)              # corazón que se parte
-put(pop(200), 47.4, .4); put(pop(200), 48.5, .4)                    # tachones
-put(ding(), 50.0, .2)                                               # condición médica
-put(whoosh(.5), 56.2, .25); put(pop(400), 57.0, .4); put(pop(700), 58.4, .3)  # chal, manos, taza
-put(ding(), 61.0, .3)                                               # guiño
+for c in [1.8, 3.5, 4.6, 8.95, 41.4]: put(whoosh(.35), c - .1, .28)    # cortes rápidos
+put(pop(500), .65, .5)                                               # aparece el grano
+put(rugido(.5), 1.85, .25)                                           # grano gigante
+put(pop(900), 3.55, .35); put(pop(700), 3.9, .35)                    # calendario
+for k in range(8): put(blip(300 + 80 * (k % 4), .12), 4.7 + k * .22, .18)  # música de fiesta
+put(ding(), 6.6, .25)                                                # chocolate inocente
+for k in range(12): put(blip(250 + 60 * (k % 3), .1), 9.0 + k * .25, .15)  # fiesta hormonal
+for k in range(4): put(blip(600 + 100 * k, .07), 12.4 + k * .5, .15)
+put(rugido(.6), 19.4, .3); put(rugido(.5), 20.1, .3)               # ¡piel! ¡produce grasa!
+for k in range(10): put(pop(300 + 40 * (k % 3)), 21.2 + k * .07, .25)  # ¡y mucha!
+put(calambre(1.4), 24.2, .25); put(palmada(), 26.7, .5)             # se cierra el poro
+for k in range(8): put(pop(200 + 30 * (k % 2)), 29.0 + k * .3, .3)  # ñam ñam
+put(palmada(), 32.65, .8); put(pop(160), 32.65, .7)                 # ¡pum!
+for k in range(6): put(blip(900 + 60 * k, .06), 35.5 + k * .17, .18)
+put(ding(), 41.9, .25)
+put(whoosh(.8), 45.5, .2)
+for k in range(8): put(pop(400 + 50 * (k % 2)), 46.9 + k * .3, .25)  # pasitos del grano
+put(ding(), 50.7, .25); put(palmada(), 54.1, .5)                    # entrada sellada
+put(pop(800), 55.6, .35); put(ding(), 59.1, .3)                     # el grano saluda + guiño
 fx = sg.lfilter(*sg.butter(2, 7000 / (SR / 2)), fx); fx /= max(1e-9, np.abs(fx).max())
 # música: acordes suaves (la m - fa - do - sol) con pulso ligero
 chords = [[220, 261.6, 329.6], [174.6, 220, 261.6], [130.8, 164.8, 196], [196, 246.9, 293.7]]; mus = np.zeros(N)
