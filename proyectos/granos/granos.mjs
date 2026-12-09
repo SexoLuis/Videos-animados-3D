@@ -16,7 +16,7 @@ const FPS = 30, DUR = 60.4;
 const START = [0, 6.4, 12.0, 17.5, 22.0, 28.1, 32.3, 35.1, 42.7, 49.4], LEN = (k) => (START[k + 1] ?? DUR) - START[k];
 const AMB = "#FFD35A", ROSA = "#FF9A9A", AZUL = "#9FC3FF", CREMA = "#EDE6DA", GRIS = "#C9B79A";
 // ================================================================ utilidades
-const { barbudo, bgToon, bokeh, halo, maletin, ink, thick, sweatDrop, vol, shadeR } = T;
+const { barbudo, bgToon: bgToon0, bokeh, halo, maletin, ink, thick, sweatDrop, vol, shadeR } = T;
 const shake = (u, a) => [Math.sin(u * 53) * a, Math.cos(u * 47) * a];
 const AGUA = "#7cc8ff";
 function spline(P, n = 12) { // Catmull-Rom → polilínea densa
@@ -263,6 +263,50 @@ function pielCorte(g, S, u, { swell = 0, sebum = 0, bact = 0, t = 0, close = 0 }
   if (bact > 0) for (let i = 0; i < 10; i++) { const k = .15 + (i * .07) % .6, y = lerp(top, yB, k), x = X + Math.sin(i * 2.3 + t * 2) * 22; g.save(); g.globalAlpha = bact; g.translate(x, y); g.rotate(i + t); g.beginPath(); g.roundRect(-14, -6, 28, 12, 6); g.fillStyle = "#b07ad8"; g.fill(); stroke(g, 1.5, "rgba(60,20,80,.8)"); g.restore(); }
   return { top, ep, X, yB }; }
 
+// ================================================================ 3 versiones (VAR=1 cine cálido, 2 pop vibrante, 3 neón nocturno)
+const VAR = +(process.env.VAR || 1);
+const VL = { 1: { hair: "#3b2420", shirt: "#e86a9a", shirtS: "#c84e7e", rim: "rgba(255,200,160,.6)", acc: "" },
+             2: { hair: "#4a2418", shirt: "#ffc83a", shirtS: "#e0a020", rim: "rgba(255,240,200,.65)", acc: "diadema" },
+             3: { hair: "#1e1416", shirt: "#2fb5a8", shirtS: "#1f8a80", rim: "rgba(120,230,255,.75)", acc: "aretes" } }[VAR];
+let TNOW = 0;
+function bgToon(g, c0, c1, cx = 540, cy = 1000) { const t = TNOW;
+  if (VAR === 3) { c0 = "#1a1d3a"; c1 = "#05060f"; }
+  bgToon0(g, c0, c1, cx, cy);
+  if (VAR === 1) { const lg = g.createRadialGradient(120, 380, 20, 120, 380, 1100); lg.addColorStop(0, "rgba(255,200,130,.22)"); lg.addColorStop(1, "rgba(255,200,130,0)"); g.fillStyle = lg; g.fillRect(-600, -600, 2280, 3120); }
+  if (VAR === 2) { g.save(); g.globalCompositeOperation = "soft-light"; g.translate(cx, cy - 150); g.rotate(t * .12); for (let k = 0; k < 18; k++) { g.beginPath(); g.moveTo(0, 0); g.arc(0, 0, 2200, k * Math.PI / 9, k * Math.PI / 9 + Math.PI / 18); g.closePath(); g.fillStyle = "rgba(255,255,255,.28)"; g.fill(); } g.restore();
+    g.save(); g.globalAlpha = .07; g.fillStyle = "#fff"; for (let y = 440; y < 1920; y += 26) for (let x = (y / 26 % 2) * 13; x < 1080; x += 26) { const r = 2.6 * (1 - Math.abs(y - cy) / 1500); if (r > .3) { g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); } } g.restore(); }
+  if (VAR === 3) { g.save(); g.globalCompositeOperation = "screen"; const hz = 1480;
+    for (let k = -12; k <= 12; k++) { g.beginPath(); g.moveTo(540 + k * 40, hz); g.lineTo(540 + k * 260, 2000); g.lineWidth = 2; g.strokeStyle = "rgba(80,220,255,.22)"; g.stroke(); }
+    for (let j = 0; j < 9; j++) { const y = hz + Math.pow(((j + (t * .6) % 1) / 9), 1.8) * 520; g.beginPath(); g.moveTo(-600, y); g.lineTo(1700, y); g.lineWidth = 2; g.strokeStyle = `rgba(255,70,200,${.08 + .22 * (j / 9)})`; g.stroke(); }
+    halo(g, 900, 520, 700, "rgba(255,60,200,.16)"); halo(g, 120, 1200, 700, "rgba(60,200,255,.14)"); g.restore(); } }
+function postVar(c, S) { // gradación de color y resplandor de cada versión
+  const b = S.bloom.getContext("2d"); b.save(); b.clearRect(0, 0, 270, 480); b.filter = "blur(5px) brightness(.85) contrast(2.2)"; b.drawImage(c.canvas, 0, 0, 270, 480); b.restore();
+  if (VAR === 1) { c.save(); c.globalCompositeOperation = "screen"; c.globalAlpha = .22; c.drawImage(S.bloom, 0, 0, W, H); c.globalAlpha = 1; c.globalCompositeOperation = "soft-light"; c.fillStyle = "rgba(255,165,80,.28)"; c.fillRect(0, 0, W, H); c.restore(); }
+  if (VAR === 2) { const p = S.post.getContext("2d"); p.save(); p.filter = "saturate(1.35) contrast(1.07)"; p.drawImage(c.canvas, 0, 0); p.restore(); c.drawImage(S.post, 0, 0); c.save(); c.globalCompositeOperation = "screen"; c.globalAlpha = .12; c.drawImage(S.bloom, 0, 0, W, H); c.restore(); }
+  if (VAR === 3) { const p = S.post.getContext("2d"); p.save(); p.filter = "saturate(1.2) contrast(1.12)"; p.drawImage(c.canvas, 0, 0); p.restore(); c.drawImage(S.post, 0, 0);
+    c.save(); c.globalCompositeOperation = "soft-light"; const tg = c.createLinearGradient(0, H, 0, 0); tg.addColorStop(0, "rgba(0,150,180,.45)"); tg.addColorStop(1, "rgba(255,120,60,.25)"); c.fillStyle = tg; c.fillRect(0, 0, W, H);
+    c.globalCompositeOperation = "screen"; c.globalAlpha = .32; c.drawImage(S.bloom, 0, 0, W, H); c.restore(); } }
+function accesorio(g, o) { // dibujado en coordenadas locales de "ella"
+  if (VL.acc === "diadema") { g.save(); g.beginPath(); g.ellipse(0, -30, 250, 262, 0, -2.75, -.39); g.lineWidth = 30; g.strokeStyle = "#2a1a18"; g.lineCap = "round"; g.stroke(); g.lineWidth = 22; g.strokeStyle = "#ff4f7a"; g.stroke(); g.lineWidth = 6; g.strokeStyle = "rgba(255,255,255,.45)"; g.beginPath(); g.ellipse(-4, -36, 246, 258, 0, -2.6, -1.2); g.stroke();
+    for (let k = 0; k < 7; k++) { const a = -2.6 + k * .3; g.beginPath(); g.arc(Math.cos(a) * 250, -30 + Math.sin(a) * 262, 5, 0, 7); g.fillStyle = "#fff4c0"; g.fill(); } g.restore(); }
+  if (VL.acc === "aretes") for (const sd of [-1, 1]) { const x = sd * 214, y = 82 + 4 * Math.sin((o.t || 0) * 4 + sd); g.save(); g.beginPath(); g.arc(x, y + 22, 22, 0, 7); g.lineWidth = 9; g.strokeStyle = "#2a1a18"; g.stroke(); g.lineWidth = 5; const gg = g.createLinearGradient(x - 22, y, x + 22, y + 44); gg.addColorStop(0, "#fff3b0"); gg.addColorStop(1, "#c8901e"); g.strokeStyle = gg; g.stroke(); g.restore(); } }
+// transiciones por versión
+const TRANS_V = { 1: [null, "whip", "zoom", "whip", "zoom", "leak", "whip", "zoom", "leak", "whip"],
+                  2: [null, "iris", "wipe", "whip", "iris", "wipe", "iris", "wipe", "whip", "iris"],
+                  3: [null, "glitch", "streak", "glitch", "zoom", "streak", "glitch", "streak", "zoom", "glitch"] }[VAR];
+function transExtra(ctx, TT, p, S, u) { // transiciones nuevas (v2 y v3); devuelve false si no la maneja
+  if (TT === "iris") { ctx.drawImage(S.off, 0, 0); const r = eIO(p) * 1300; ctx.save(); ctx.beginPath(); ctx.arc(540, 1100, Math.max(1, r), 0, 7); ctx.clip(); ctx.drawImage(S.off2, 0, 0); ctx.restore();
+    ctx.save(); ctx.beginPath(); ctx.arc(540, 1100, Math.max(1, r), 0, 7); ctx.lineWidth = 26; ctx.strokeStyle = "#ffc83a"; ctx.stroke(); ctx.lineWidth = 10; ctx.strokeStyle = "#ff4f7a"; ctx.stroke(); ctx.restore(); return true; }
+  if (TT === "wipe") { const x = lerp(-700, 1800, eIO(p)); ctx.drawImage(S.off, 0, 0); ctx.save(); ctx.beginPath(); ctx.moveTo(-800, 0); ctx.lineTo(x, 0); ctx.lineTo(x - 600, H); ctx.lineTo(-800, H); ctx.closePath(); ctx.clip(); ctx.drawImage(S.off2, 0, 0); ctx.restore();
+    for (const [dx, col] of [[0, "#ffc83a"], [40, "#ff4f7a"], [80, "#5dd6ff"]]) { ctx.beginPath(); ctx.moveTo(x + dx, 0); ctx.lineTo(x + dx + 30, 0); ctx.lineTo(x + dx - 570, H); ctx.lineTo(x + dx - 600, H); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); } return true; }
+  if (TT === "glitch") { const R = rng(Math.floor(u * 60) + 1), src = p < .5 ? S.off : S.off2, k = Math.sin(p * Math.PI); ctx.drawImage(src, 0, 0);
+    for (let i = 0; i < 14; i++) { const y = R() * H, h = 20 + R() * 120, dx = (R() - .5) * 260 * k; ctx.drawImage(R() < .5 ? S.off : S.off2, 0, y, W, h, dx, y, W, h); }
+    ctx.save(); ctx.globalCompositeOperation = "screen"; ctx.globalAlpha = .45 * k; ctx.filter = "sepia(1) saturate(6) hue-rotate(150deg)"; ctx.drawImage(src, 14 * k, 0); ctx.filter = "sepia(1) saturate(6) hue-rotate(270deg)"; ctx.drawImage(src, -14 * k, 0); ctx.restore(); return true; }
+  if (TT === "streak") { ctx.drawImage(S.off, 0, 0); ctx.save(); ctx.globalAlpha = eIO(p); ctx.drawImage(S.off2, 0, 0); ctx.restore(); const k = Math.sin(p * Math.PI);
+    ctx.save(); ctx.globalCompositeOperation = "screen"; const y = 1100; const lg = ctx.createLinearGradient(0, y - 300 * k, 0, y + 300 * k); lg.addColorStop(0, "rgba(80,220,255,0)"); lg.addColorStop(.5, `rgba(200,250,255,${.95 * k})`); lg.addColorStop(1, "rgba(255,70,200,0)"); ctx.fillStyle = lg; ctx.fillRect(0, y - 300, W, 600);
+    ctx.fillStyle = `rgba(255,255,255,${k})`; ctx.fillRect(0, y - 3, W, 6); ctx.restore(); return true; }
+  return false; }
+
 // ================================================================ realismo: piel, luz, sombras y ambientes
 const INK = "#2a1a18";
 let _PORO = null;
@@ -325,7 +369,7 @@ function ellaReal(g, x, y, s, o = {}) {
   g.beginPath(); g.ellipse(-3, 80, 4, 2.5, 0, 0, 7); g.ellipse(18, 82, 4, 2.5, 0, 0, 7); g.fillStyle = "rgba(90,30,25,.35)"; g.fill();
   g.save(); g.filter = blurPx(g, 16); face(); g.lineWidth = 46; const fr = g.createLinearGradient(90, 0, 215, 0); fr.addColorStop(0, "rgba(255,190,160,0)"); fr.addColorStop(1, rim); g.strokeStyle = fr; g.stroke();
   face(); g.lineWidth = 40; const fs2 = g.createLinearGradient(-215, 0, -100, 0); fs2.addColorStop(0, "rgba(120,40,40,.35)"); fs2.addColorStop(1, "rgba(120,40,40,0)"); g.strokeStyle = fs2; g.stroke(); g.restore();
-  g.restore(); g.restore(); }
+  g.restore(); accesorio(g, o); g.restore(); }
 // ---------------------------------------------------------------- piezas realistas
 function granoEn(g, x, y, s, a = 1) { if (a <= 0) return; g.save(); g.translate(x, y); g.scale(s * a, s * a); // grano sobre la piel (pápula + pústula)
   { const R = rng(3); for (let k = 0; k < 5; k++) { const ox = (R() - .5) * 30, oy = (R() - .5) * 24, rr = 50 + R() * 30, gr = g.createRadialGradient(ox, oy, 2, ox, oy, rr); gr.addColorStop(0, "rgba(215,55,55,.28)"); gr.addColorStop(1, "rgba(215,55,55,0)"); g.fillStyle = gr; g.fillRect(-90, -90, 180, 180); }
@@ -487,7 +531,7 @@ const BUFE = (ctx, t, u, S) => { bgToon(ctx, "#4a2a1a", "#120804", 540, 1100); b
   ctx.restore(); luz(ctx, 360, 1200, 700, "rgba(255,180,100,.18)"); polvo(ctx, u, 30, 13, "255,220,170"); };
 
 // ================================================================ escenas
-const ELLA = (ctx, x, y, s, o = {}) => ellaReal(ctx, x, y, s, { hair: "#3b2420", shirt: "#e86a9a", shirtS: "#c84e7e", ...o });
+const ELLA = (ctx, x, y, s, o = {}) => { const t = o.t || 0, blink = !o.wink && !o.lid && ((t + x * .001) % 3.3) < .11; ellaReal(ctx, x, y + Math.sin(t * 2.2) * 5 * s, s, { hair: VL.hair, shirt: VL.shirt, shirtS: VL.shirtS, rim: VL.rim, ...o, lid: blink ? .92 : o.lid }); };
 const CHIN = (x, y, s) => [x + 95 * s, y + 214 * s];
 const HOOK = (ctx, t, u, S) => { // 4 planos: espejo → grano gigante → calendario → fiesta
   const cuts = [1.8, 3.5, 4.6], shot = cuts.filter((c) => u >= c).length, v = u - [0, ...cuts][shot];
@@ -498,7 +542,7 @@ const HOOK = (ctx, t, u, S) => { // 4 planos: espejo → grano gigante → calen
   else if (shot === 2) { bgToon(ctx, "#5e2150", "#140812", 540, 1100); rayos(ctx, u, -100, 200, "255,220,200", .14, 6, .95, .5); ctx.save(); ctx.filter = "blur(26px)"; ctx.fillStyle = "rgba(0,0,0,.5)"; ctx.beginPath(); ctx.roundRect(540 - 330 + 40, 1150 - 360 + 50, 690, 740, 30); ctx.fill(); ctx.restore(); calendario(ctx, 540, 1150, 1.15, u, eBack(clamp(v / .35)), eBack(clamp((v - .4) / .3))); }
   else { bgToon(ctx, "#3a1a5a", "#0a0614", 540, 1000); fiestaPiso(ctx, u); discoBola(ctx, 540, 560, .9, u); confeti(ctx, u, .8, 4); const [sx] = shake(u, 3);
     ELLA(ctx, 540 + sx, 1080, .95, { t: u, look: [0, 0], wide: true, brows: [30, 30], tilt: [.35, .35], mouth: "O" }); const [cx, cy] = CHIN(540 + sx, 1080, .95); granoEn(ctx, cx, cy, .95, 1);
-    brazo(ctx, 540 + sx + 250 * .95, 1080 + 440 * .95, cx + 70, cy + 30, "#e86a9a"); }
+    brazo(ctx, 540 + sx + 250 * .95, 1080 + 440 * .95, cx + 70, cy + 30, VL.shirt); }
   flash(ctx, u, cuts); };
 const NOCHOCO = (ctx, t, u, S) => { const cut = 2.55; // el chocolate es inocente → la fiesta de las hormonas
   if (u < cut) { bgToon(ctx, "#5a3a22", "#140a06", 540, 1100); bokeh(ctx, t, 14, 5); foco(ctx, 540, 1500, 380, "255,235,200", .2); polvo(ctx, u, 50, 5); const sh = Math.sin(u * 10) * .15 * ss(.4, .8, u);
@@ -508,7 +552,7 @@ const NOCHOCO = (ctx, t, u, S) => { const cut = 2.55; // el chocolate es inocent
     hormonaToon(ctx, 300, 1250, 1.15, u, "e", { mood: "grin", hat: 1, dance: 1 }); hormonaToon(ctx, 720, 1250, 1.15, u + .3, "p", { mood: "grin", hat: 1, dance: 1 });
     const pk = eOut(clamp((v - .6) / .5)); ctx.save(); ctx.beginPath(); ctx.rect(900, 300, 400, 1700); ctx.clip(); ELLA(ctx, lerp(1300, 1060, pk), 1000, .7, { t: u, look: [-.9, .2], brows: [24, 24], tilt: [-.2, -.2], mouth: "flat" }); ctx.restore(); }
   flash(ctx, u, [cut]); };
-const CICLO = (ctx, t, u, S) => { bgDark(ctx, 1050); const X0 = 150, X1 = 950, Y0 = 1330, Y1 = 700, dx = (d) => X0 + (d - 1) / 27 * (X1 - X0), ty = (v) => lerp(Y0 - 10, Y1, v);
+const CICLO = (ctx, t, u, S) => { bgDark(ctx, 1050); polvo(ctx, u, 36, 7, "170,200,255"); const X0 = 150, X1 = 950, Y0 = 1330, Y1 = 700, dx = (d) => X0 + (d - 1) / 27 * (X1 - X0), ty = (v) => lerp(Y0 - 10, Y1, v);
   const E = (d) => .15 + .7 * Math.exp(-(((d - 13) / 2.4) ** 2)) + .3 * Math.exp(-(((d - 21) / 3.5) ** 2)), P = (d) => .08 + .82 * Math.exp(-(((d - 21.5) / 3.6) ** 2));
   ctx.save(); ctx.globalAlpha = ss(0, .4, u); line(ctx, [[X0, Y1 - 20], [X0, Y0], [X1 + 20, Y0]], 3, "rgba(237,230,218,.7)"); ctx.fillStyle = "rgba(255,200,90,.10)"; ctx.fillRect(dx(21), Y1 - 20, dx(28) - dx(21), Y0 - Y1 + 20);
   ctx.font = "34px PopX"; ctx.fillStyle = "#EDE6DA"; ctx.textAlign = "center"; for (const d of [1, 14, 21, 28]) { ctx.fillText(String(d), dx(d), Y0 + 50); line(ctx, [[dx(d), Y0], [dx(d), Y0 + 12]], 3, "rgba(237,230,218,.7)"); }
@@ -532,7 +576,7 @@ const PORO = (ctx, t, u, S) => { bgDark(ctx, 1050); const swell = ss(1.0, 2.4, u
 const PUM = (ctx, t, u, S) => { bgToon(ctx, "#7a2432", "#1a0810", 540, 1100); rayos(ctx, u, 540, 1300, "255,200,120", .16 * ss(.3, .5, u) * (1 - ss(.8, 2, u)), 14, -1.57, 6.2); const pop = eBack(clamp((u - .3) / .25)), [sx, sy] = shake(u, 10 * (1 - ss(.3, .9, u)) * (u > .3));
   ELLA(ctx, 540 + sx, 1000 + sy, 1.25, { t: u, look: [0, .9], wide: true, brows: [34, 34], tilt: [.4, .4], mouth: pop ? "O" : "flat" }); const [cx, cy] = CHIN(540 + sx, 1000 + sy, 1.25); granoEn(ctx, cx, cy, 1.6, pop);
   if (u > .3 && u < 1.2) { ctx.save(); ctx.globalAlpha = 1 - ss(.6, 1.2, u); ctx.translate(cx, cy); ink(ctx, () => { ctx.beginPath(); for (let k = 0; k < 16; k++) { const r = k % 2 ? 70 : 170, a = k * Math.PI / 8; ctx.lineTo(Math.cos(a) * r, Math.sin(a) * r); } ctx.closePath(); }, "#ffe14a", 6); ctx.restore(); } };
-const DATO = (ctx, t, u, S) => { bgDark(ctx, 1050); const bs = .2, on = ss(.3, 1.3, u), ring = ss(5.1, 5.6, u);
+const DATO = (ctx, t, u, S) => { bgDark(ctx, 1050); polvo(ctx, u, 36, 8, "170,200,255"); const bs = .2, on = ss(.3, 1.3, u), ring = ss(5.1, 5.6, u);
   for (let i = 0; i < 10; i++) { const c = i % 5, r = Math.floor(i / 5), x = 160 + c * 190, y = 540 + r * 320, lit = i < 6 && on > i / 6; const a = ss(i * .05, .3 + i * .05, u) * (1 - .6 * ring);
     ctx.save(); ctx.globalAlpha = a; ctx.translate(x - 260 * bs, y); ctx.scale(bs, bs); ctx.drawImage(lit ? S.bodyLit : S.body, 0, 0); ctx.restore(); if (lit) { ctx.save(); ctx.globalAlpha = a; granoEn(ctx, x + 6, y + 60 * bs * 6.3, .5, 1); ctx.restore(); } }
   readout(ctx, 90, 1210, "BROTE ANTES DE LA REGLA", "6 de cada 10", "mujeres con acné", ss(1.0, 1.5, u) * (1 - ring), AMB);
@@ -578,10 +622,11 @@ const CAM = [
   (u) => mix([500, 1120, 1.08], [700, 1250, 1.04], eIO(clamp((u - 4.2) / 2.4))),
   (u) => { const c = mix([540, 1150, 1.0], [520, 1120, 1.06], eIO(clamp(u / 9))); return mix(c, [540, 1060, 1.18], eIO(clamp((u - 9.0) / .7))); },
 ];
-const TRANS = [null, "whip", "zoom", "whip", "zoom", "leak", "whip", "zoom", "leak", "whip"];
+const TRANS = TRANS_V;
 function subtitulos(ctx, t) { // estilo barbudo: arriba, mayúsculas, palabra a palabra, palabra clave en verde lima
   let c = null; for (const ch of SUBS) if (t >= ch.s - .05) c = ch; if (!c || t > DUR - .5) return;
   const g = ctx.createLinearGradient(0, 0, 0, 470); g.addColorStop(0, "rgba(0,0,0,.6)"); g.addColorStop(1, "rgba(0,0,0,0)"); ctx.fillStyle = g; ctx.fillRect(0, 0, W, 470);
+  ctx.save(); { const pp = eBack(clamp((t - c.s + .05) / .18)), sc = lerp(.86, 1, pp); ctx.translate(540, 250); ctx.scale(sc, sc); ctx.translate(-540, -250); ctx.globalAlpha = clamp(pp * 1.5); }
   ctx.font = "64px PopX"; const sp = 18, lines = [[]]; let lw = 0;
   for (const w of c.words) { const ww = ctx.measureText(w.w).width + (w.k ? 24 : 0); if (lw + ww > 920 && lines[lines.length - 1].length) { lines.push([]); lw = 0; } lines[lines.length - 1].push({ ...w, ww }); lw += ww + sp; }
   lines.forEach((L2, li) => { const tot = L2.reduce((a, w) => a + w.ww, 0) + sp * (L2.length - 1); let x = 540 - tot / 2; const y = 210 + li * 88;
@@ -589,27 +634,29 @@ function subtitulos(ctx, t) { // estilo barbudo: arriba, mayúsculas, palabra a 
       if (w.k) { ctx.beginPath(); ctx.roundRect(x, y - 4, w.ww, 80, 10); ctx.fillStyle = said ? "#aef04e" : "rgba(174,240,78,.45)"; ctx.fill(); }
       ctx.textAlign = "left"; ctx.textBaseline = "top"; ctx.shadowColor = w.k ? "transparent" : "rgba(0,0,0,.6)"; ctx.shadowBlur = 8;
       ctx.fillStyle = w.k ? "#14210a" : (said ? "#ffffff" : "rgba(255,255,255,.45)"); ctx.fillText(w.w, x + (w.k ? 12 : 0), y + 2); ctx.shadowBlur = 0; x += w.ww + sp; } });
+  ctx.restore();
 }
 const SPEC = {
-  name: "granos", W, H, fps: FPS, dur: DUR, out: path.join(HERE, "out"),
+  name: "granos" + (VAR > 1 ? VAR : ""), W, H, fps: FPS, dur: DUR, out: path.join(HERE, "out"),
   setup(ctx) {
     const off = C.createCanvas(W, H), grain = C.createCanvas(W + 256, H + 256), gc = grain.getContext("2d"), img = gc.createImageData(W + 256, H + 256), R = rng(3);
     for (let q = 0; q < img.data.length; q += 4) { const v = R() * 255; img.data[q] = img.data[q + 1] = img.data[q + 2] = v; img.data[q + 3] = 255; } gc.putImageData(img, 0, 0);
     const body = makeBody(), bodyLit = C.createCanvas(body.width, body.height), bl = bodyLit.getContext("2d"); bl.drawImage(body, 0, 0); bl.globalCompositeOperation = "source-atop"; bl.fillStyle = "rgba(255,170,60,.55)"; bl.fillRect(0, 0, body.width, body.height);
     const brain = makeBrain(), brainGrey = C.createCanvas(brain.width, brain.height), bgc = brainGrey.getContext("2d"); bgc.filter = "grayscale(1) brightness(.8)"; bgc.drawImage(brain, 0, 0);
-    return { off, off2: C.createCanvas(W, H), grain, brain, brainGrey, body, bodyLit };
+    return { off, off2: C.createCanvas(W, H), post: C.createCanvas(W, H), bloom: C.createCanvas(270, 480), grain, brain, brainGrey, body, bodyLit };
   },
   frame(ctx, t, i, S) {
     let k = 0; for (let j = 0; j < START.length; j++) if (t >= START[j]) k = j; const u = t - START[k];
     const toon = (kk) => [0, 1, 3, 5, 6, 8, 9].includes(kk);
-    const draw = (c, kk, uu) => { const cam = CAM[kk](uu), z = cam[2], F = [cam[0], cam[1]]; c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = "#111113"; c.fillRect(0, 0, W, H); c.translate(540, 1100); c.scale(z, z); c.translate(-F[0], -F[1]); SCN[kk](c, START[kk] + uu, uu, S); c.restore();
+    const draw = (c, kk, uu) => { TNOW = uu; const cam = CAM[kk](uu), z = cam[2], F = [cam[0], cam[1]]; c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = "#111113"; c.fillRect(0, 0, W, H); c.translate(540, 1100); c.scale(z, z); c.translate(-F[0], -F[1]); SCN[kk](c, START[kk] + uu, uu, S); c.restore();
       { // pase de luz y grano en todas las escenas (cartoon realista + lámina)
         c.save(); c.globalCompositeOperation = "soft-light"; const lg = c.createLinearGradient(0, 0, W, H); lg.addColorStop(0, "rgba(255,255,255,.35)"); lg.addColorStop(.5, "rgba(128,128,128,0)"); lg.addColorStop(1, "rgba(0,0,0,.5)"); c.fillStyle = lg; c.fillRect(0, 0, W, H); c.restore();
-        c.save(); c.globalAlpha = .07; c.globalCompositeOperation = "overlay"; c.drawImage(S.grain, -((i * 37) % 256), -((i * 91) % 256)); c.restore(); } };
-    const TT = TRANS[k], TD = TT === "whip" ? .42 : TT === "zoom" ? .55 : .7;
+        c.save(); c.globalAlpha = .07; c.globalCompositeOperation = "overlay"; c.drawImage(S.grain, -((i * 37) % 256), -((i * 91) % 256)); c.restore(); } postVar(c, S); };
+    const TT = TRANS[k], TD = TT === "whip" ? .42 : TT === "zoom" || TT === "glitch" ? .55 : .7;
     if (k > 0 && u < TD) { const p = eIO(u / TD), oa = S.off.getContext("2d"), ob = S.off2.getContext("2d"); draw(oa, k - 1, LEN(k - 1) + u); draw(ob, k, u);
       ctx.fillStyle = "#000"; ctx.fillRect(0, 0, W, H);
-      if (TT === "whip") { const off = p * W, bl = Math.sin(p * Math.PI) * 90; // barrido con desenfoque de movimiento
+      if (transExtra(ctx, TT, p, S, u)) {}
+      else       if (TT === "whip") { const off = p * W, bl = Math.sin(p * Math.PI) * 90; // barrido con desenfoque de movimiento
         for (const [img, x0] of [[S.off, -off], [S.off2, W - off]]) { ctx.drawImage(img, x0, 0); for (let j = 1; j <= 5; j++) { ctx.save(); ctx.globalAlpha = .22; ctx.drawImage(img, x0 + j * bl / 5, 0); ctx.drawImage(img, x0 - j * bl / 5, 0); ctx.restore(); } } }
       else if (TT === "zoom") { // la escena anterior atraviesa la cámara y la nueva llega desde atrás, con desenfoque radial
         for (let j = 0; j < 5; j++) { const sc = 1 + p * (.5 + j * .08); ctx.save(); ctx.globalAlpha = (1 - p) * (j ? .2 : 1); ctx.translate(540, 1100); ctx.scale(sc, sc); ctx.translate(-540, -1100); ctx.drawImage(S.off, 0, 0); ctx.restore(); }
@@ -626,8 +673,8 @@ const SPEC = {
 
 if (process.argv[2] === "jpg") {
   const fs = await import("node:fs"); const a = +process.argv[3], b = +process.argv[4];
-  fs.mkdirSync(path.join(HERE, "out/f"), { recursive: true });
+  fs.mkdirSync(path.join(HERE, `out/f${VAR}`), { recursive: true });
   const c = C.createCanvas(W, H), ctx = c.getContext("2d"), S = await SPEC.setup(ctx);
   for (let i = a; i < b; i++) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = "#111113"; ctx.fillRect(0, 0, W, H); SPEC.frame(ctx, i / FPS, i, S);
-    fs.writeFileSync(path.join(HERE, `out/f/${String(i).padStart(4, "0")}.jpg`), c.toBuffer("image/jpeg", 93)); }
+    fs.writeFileSync(path.join(HERE, `out/f${VAR}/${String(i).padStart(4, "0")}.jpg`), c.toBuffer("image/jpeg", 93)); }
 } else run(SPEC);
