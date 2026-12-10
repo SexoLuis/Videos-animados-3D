@@ -1,0 +1,15 @@
+  0.00-  3.68  Tu intestino perdió bacterias que viajaron con tus ancestros.
+  3.73-  7.16  Pero lo raro es que hay pueblos que todavía las tienen.
+  7.44- 11.44  Científicos de Stanford compararon la flora de dos pueblos lejanos:
+ 11.52- 15.60  los tsimane, en la Amazonía de Bolivia, y los hadza, en Tanzania.
+ 15.84- 18.76  Encontraron las mismas bacterias en los dos.
+ 19.04- 22.24  Eso sugiere que llegaron con los humanos que migraron por el planeta.
+ 22.72- 27.36  Pero en las ciudades, cientos de esas especies ya son raras o desaparecieron.
+ 27.84- 29.12  Los sospechosos:
+ 29.16- 32.68  la comida procesada, poca fibra y los antibióticos.
+ 32.96- 33.76  ¿Nos hace daño?
+ 34.24- 35.52  Todavía no se sabe;
+ 35.60- 38.04  algunas quizá entrenaban las defensas.
+ 38.32- 43.08  Mientras, la fibra de frutas, verduras y frijoles alimenta a las que te quedan.
+ 43.28- 48.00  O sea, tu intestino es un museo… con varias salas vacías.
+(tiempos exactos de ElevenLabs)
