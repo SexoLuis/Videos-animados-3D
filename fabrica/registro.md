@@ -60,3 +60,5 @@
 | 2026-12-10 | 2026-12-10-microbios-perdidos | Tu intestino perdió bacterias de tus ancestros | «Tu intestino perdió bacterias que viajaron con tus ancestros.» | Don Chema (con Tito y la Dra. Lupe) |
 | 2026-12-11 | 2026-12-11-aviso-corazon | Tu erección puede avisar un infarto años antes | «Tu erección puede avisar un infarto años antes.» | el barbudo (con Sofi, la Dra. Lupe y Don Chema) |
 | 2026-12-11 | 2026-12-11-luna-sueno | La Luna podría retrasar tu hora de dormir | «La Luna podría retrasar tu hora de dormir.» | Sofi (con el barbudo y la Dra. Lupe) |
+| 2026-12-11 | 2026-12-11-flora-escudo-its | Tus bacterias íntimas pueden frenar la clamidia y la gonorrea (extra; guion de la cola del 05-dic) | «Tus bacterias íntimas pueden frenar la clamidia y la gonorrea.» | Vale (con la Dra. Lupe y El Godín) |
+| 2026-12-11 | 2026-12-11-pulmones-memoria | Tus pulmones tienen su propia alarma y memoria (extra; guion de la cola del 07-dic) | «Tus pulmones tienen su propia alarma, y además tienen memoria.» | El Godín (con la Dra. Lupe) |
