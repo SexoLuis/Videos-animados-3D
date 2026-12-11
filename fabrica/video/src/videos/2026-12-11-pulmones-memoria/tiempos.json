@@ -1,0 +1,620 @@
+{
+ "duracion": 46.680816,
+ "palabras": [
+  {
+   "w": "Tus",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "w": "pulmones",
+   "start": 0.293,
+   "end": 0.72
+  },
+  {
+   "w": "tienen",
+   "start": 0.76,
+   "end": 1.04
+  },
+  {
+   "w": "su",
+   "start": 1.12,
+   "end": 1.28
+  },
+  {
+   "w": "propia",
+   "start": 1.4,
+   "end": 1.6
+  },
+  {
+   "w": "alarma,",
+   "start": 1.76,
+   "end": 2.32
+  },
+  {
+   "w": "y",
+   "start": 2.4,
+   "end": 2.44
+  },
+  {
+   "w": "además",
+   "start": 2.48,
+   "end": 2.96
+  },
+  {
+   "w": "tienen",
+   "start": 3.12,
+   "end": 3.36
+  },
+  {
+   "w": "memoria.",
+   "start": 3.44,
+   "end": 4.2
+  },
+  {
+   "w": "Pero",
+   "start": 4.48,
+   "end": 4.64
+  },
+  {
+   "w": "lo",
+   "start": 4.8,
+   "end": 4.88
+  },
+  {
+   "w": "raro",
+   "start": 4.96,
+   "end": 5.28
+  },
+  {
+   "w": "es",
+   "start": 5.44,
+   "end": 5.6
+  },
+  {
+   "w": "que",
+   "start": 5.72,
+   "end": 5.84
+  },
+  {
+   "w": "esa",
+   "start": 5.96,
+   "end": 6.08
+  },
+  {
+   "w": "memoria",
+   "start": 6.16,
+   "end": 6.64
+  },
+  {
+   "w": "no",
+   "start": 6.8,
+   "end": 6.96
+  },
+  {
+   "w": "está",
+   "start": 7.08,
+   "end": 7.28
+  },
+  {
+   "w": "en",
+   "start": 7.32,
+   "end": 7.36
+  },
+  {
+   "w": "los",
+   "start": 7.44,
+   "end": 7.52
+  },
+  {
+   "w": "anticuerpos.",
+   "start": 7.68,
+   "end": 8.52
+  },
+  {
+   "w": "Cuando",
+   "start": 8.8,
+   "end": 8.96
+  },
+  {
+   "w": "respiras",
+   "start": 9.04,
+   "end": 9.44
+  },
+  {
+   "w": "un",
+   "start": 9.48,
+   "end": 9.52
+  },
+  {
+   "w": "microbio,",
+   "start": 9.6,
+   "end": 10.32
+  },
+  {
+   "w": "en",
+   "start": 10.36,
+   "end": 10.4
+  },
+  {
+   "w": "unas",
+   "start": 10.48,
+   "end": 10.64
+  },
+  {
+   "w": "cuatro",
+   "start": 10.8,
+   "end": 11.12
+  },
+  {
+   "w": "horas",
+   "start": 11.2,
+   "end": 11.52
+  },
+  {
+   "w": "el",
+   "start": 11.6,
+   "end": 11.68
+  },
+  {
+   "w": "pulmón",
+   "start": 11.76,
+   "end": 12.08
+  },
+  {
+   "w": "fabrica",
+   "start": 12.16,
+   "end": 12.52
+  },
+  {
+   "w": "una",
+   "start": 12.56,
+   "end": 12.64
+  },
+  {
+   "w": "proteína",
+   "start": 12.72,
+   "end": 13.2
+  },
+  {
+   "w": "llamada",
+   "start": 13.28,
+   "end": 13.6
+  },
+  {
+   "w": "C3.",
+   "start": 13.84,
+   "end": 14.48
+  },
+  {
+   "w": "Es",
+   "start": 14.88,
+   "end": 15.04
+  },
+  {
+   "w": "la",
+   "start": 15.2,
+   "end": 15.28
+  },
+  {
+   "w": "sirena.",
+   "start": 15.44,
+   "end": 15.92
+  },
+  {
+   "w": "Esa",
+   "start": 16.48,
+   "end": 16.72
+  },
+  {
+   "w": "sirena",
+   "start": 16.8,
+   "end": 17.12
+  },
+  {
+   "w": "despierta",
+   "start": 17.24,
+   "end": 17.68
+  },
+  {
+   "w": "a",
+   "start": 17.707,
+   "end": 17.733
+  },
+  {
+   "w": "los",
+   "start": 17.76,
+   "end": 17.84
+  },
+  {
+   "w": "macrófagos,",
+   "start": 17.92,
+   "end": 18.72
+  },
+  {
+   "w": "las",
+   "start": 18.8,
+   "end": 18.88
+  },
+  {
+   "w": "aspiradoras",
+   "start": 18.96,
+   "end": 19.52
+  },
+  {
+   "w": "que",
+   "start": 19.6,
+   "end": 19.68
+  },
+  {
+   "w": "viven",
+   "start": 19.76,
+   "end": 20
+  },
+  {
+   "w": "dentro",
+   "start": 20.08,
+   "end": 20.4
+  },
+  {
+   "w": "de",
+   "start": 20.44,
+   "end": 20.48
+  },
+  {
+   "w": "tus",
+   "start": 20.56,
+   "end": 20.72
+  },
+  {
+   "w": "alvéolos.",
+   "start": 20.8,
+   "end": 21.36
+  },
+  {
+   "w": "Y",
+   "start": 21.76,
+   "end": 21.84
+  },
+  {
+   "w": "aquí",
+   "start": 21.96,
+   "end": 22.16
+  },
+  {
+   "w": "viene",
+   "start": 22.24,
+   "end": 22.4
+  },
+  {
+   "w": "lo",
+   "start": 22.48,
+   "end": 22.56
+  },
+  {
+   "w": "bueno:",
+   "start": 22.64,
+   "end": 23.28
+  },
+  {
+   "w": "el",
+   "start": 23.36,
+   "end": 23.44
+  },
+  {
+   "w": "C3",
+   "start": 23.6,
+   "end": 24.08
+  },
+  {
+   "w": "los",
+   "start": 24.24,
+   "end": 24.4
+  },
+  {
+   "w": "entrena.",
+   "start": 24.52,
+   "end": 25.04
+  },
+  {
+   "w": "Pasada",
+   "start": 25.52,
+   "end": 25.84
+  },
+  {
+   "w": "la",
+   "start": 25.88,
+   "end": 25.92
+  },
+  {
+   "w": "amenaza,",
+   "start": 26,
+   "end": 26.64
+  },
+  {
+   "w": "los",
+   "start": 26.72,
+   "end": 26.8
+  },
+  {
+   "w": "macrófagos",
+   "start": 26.88,
+   "end": 27.36
+  },
+  {
+   "w": "se",
+   "start": 27.44,
+   "end": 27.52
+  },
+  {
+   "w": "quedan",
+   "start": 27.56,
+   "end": 27.76
+  },
+  {
+   "w": "más",
+   "start": 27.92,
+   "end": 28.08
+  },
+  {
+   "w": "alertas,",
+   "start": 28.24,
+   "end": 28.8
+  },
+  {
+   "w": "como",
+   "start": 28.88,
+   "end": 28.96
+  },
+  {
+   "w": "un",
+   "start": 29.04,
+   "end": 29.12
+  },
+  {
+   "w": "guardia",
+   "start": 29.24,
+   "end": 29.52
+  },
+  {
+   "w": "que",
+   "start": 29.6,
+   "end": 29.68
+  },
+  {
+   "w": "ya",
+   "start": 29.76,
+   "end": 29.92
+  },
+  {
+   "w": "conoce",
+   "start": 30,
+   "end": 30.32
+  },
+  {
+   "w": "al",
+   "start": 30.36,
+   "end": 30.4
+  },
+  {
+   "w": "ladrón.",
+   "start": 30.44,
+   "end": 30.88
+  },
+  {
+   "w": "En",
+   "start": 31.44,
+   "end": 31.52
+  },
+  {
+   "w": "ratones",
+   "start": 31.6,
+   "end": 32.08
+  },
+  {
+   "w": "sin",
+   "start": 32.16,
+   "end": 32.4
+  },
+  {
+   "w": "C3,",
+   "start": 32.48,
+   "end": 33.12
+  },
+  {
+   "w": "el",
+   "start": 33.16,
+   "end": 33.2
+  },
+  {
+   "w": "entrenamiento",
+   "start": 33.28,
+   "end": 33.84
+  },
+  {
+   "w": "falló",
+   "start": 33.92,
+   "end": 34.24
+  },
+  {
+   "w": "y",
+   "start": 34.48,
+   "end": 34.52
+  },
+  {
+   "w": "el",
+   "start": 34.56,
+   "end": 34.6
+  },
+  {
+   "w": "pulmón",
+   "start": 34.64,
+   "end": 35.04
+  },
+  {
+   "w": "se",
+   "start": 35.12,
+   "end": 35.2
+  },
+  {
+   "w": "dañó",
+   "start": 35.28,
+   "end": 35.52
+  },
+  {
+   "w": "más.",
+   "start": 35.6,
+   "end": 36.24
+  },
+  {
+   "w": "Falta",
+   "start": 36.56,
+   "end": 36.8
+  },
+  {
+   "w": "comprobarlo",
+   "start": 36.88,
+   "end": 37.333
+  },
+  {
+   "w": "en",
+   "start": 37.387,
+   "end": 37.44
+  },
+  {
+   "w": "personas,",
+   "start": 37.6,
+   "end": 38.16
+  },
+  {
+   "w": "pero",
+   "start": 38.2,
+   "end": 38.4
+  },
+  {
+   "w": "cambia",
+   "start": 38.44,
+   "end": 38.72
+  },
+  {
+   "w": "la",
+   "start": 38.8,
+   "end": 38.88
+  },
+  {
+   "w": "idea",
+   "start": 39.04,
+   "end": 39.2
+  },
+  {
+   "w": "de",
+   "start": 39.24,
+   "end": 39.28
+  },
+  {
+   "w": "que",
+   "start": 39.36,
+   "end": 39.44
+  },
+  {
+   "w": "solo",
+   "start": 39.6,
+   "end": 39.84
+  },
+  {
+   "w": "la",
+   "start": 39.88,
+   "end": 39.92
+  },
+  {
+   "w": "sangre",
+   "start": 40.08,
+   "end": 40.4
+  },
+  {
+   "w": "defiende",
+   "start": 40.52,
+   "end": 40.88
+  },
+  {
+   "w": "tus",
+   "start": 40.92,
+   "end": 41.04
+  },
+  {
+   "w": "pulmones.",
+   "start": 41.12,
+   "end": 42.08
+  },
+  {
+   "w": "Así",
+   "start": 42.16,
+   "end": 42.28
+  },
+  {
+   "w": "que",
+   "start": 42.32,
+   "end": 42.56
+  },
+  {
+   "w": "cada",
+   "start": 42.6,
+   "end": 42.8
+  },
+  {
+   "w": "gripe",
+   "start": 42.88,
+   "end": 43.12
+  },
+  {
+   "w": "que",
+   "start": 43.2,
+   "end": 43.28
+  },
+  {
+   "w": "superas",
+   "start": 43.44,
+   "end": 43.84
+  },
+  {
+   "w": "deja",
+   "start": 43.92,
+   "end": 44.16
+  },
+  {
+   "w": "a",
+   "start": 44.187,
+   "end": 44.213
+  },
+  {
+   "w": "tus",
+   "start": 44.24,
+   "end": 44.4
+  },
+  {
+   "w": "pulmones",
+   "start": 44.48,
+   "end": 44.96
+  },
+  {
+   "w": "un",
+   "start": 45.12,
+   "end": 45.28
+  },
+  {
+   "w": "poco",
+   "start": 45.32,
+   "end": 45.52
+  },
+  {
+   "w": "más",
+   "start": 45.6,
+   "end": 45.76
+  },
+  {
+   "w": "mañosos.",
+   "start": 45.84,
+   "end": 46.72
+  }
+ ]
+}

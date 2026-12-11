@@ -1,0 +1,4 @@
+[{"desde": 0, "hasta": 8.7, "tipo": "cuerpo", "g": 0.4}, {"desde": 8.7, "hasta": 12.1, "tipo": "calle", "g": 0.3},
+ {"desde": 12.1, "hasta": 21.7, "tipo": "cuerpo", "g": 0.45}, {"desde": 21.7, "hasta": 25.4, "tipo": "gimnasio", "g": 0.3},
+ {"desde": 25.4, "hasta": 31.4, "tipo": "cuerpo", "g": 0.4}, {"desde": 31.4, "hasta": 36.5, "tipo": "control", "g": 0.2},
+ {"desde": 36.5, "hasta": 42.1, "tipo": "oficina", "g": 0.2}, {"desde": 42.1, "hasta": 48.6, "tipo": "calle", "g": 0.3}]

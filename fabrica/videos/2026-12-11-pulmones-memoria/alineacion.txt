@@ -1,0 +1,12 @@
+  0.00-  4.20  Tus pulmones tienen su propia alarma, y además tienen memoria.
+  4.48-  8.52  Pero lo raro es que esa memoria no está en los anticuerpos.
+  8.80- 14.48  Cuando respiras un microbio, en unas cuatro horas el pulmón fabrica una proteína llamada C3.
+ 14.88- 15.92  Es la sirena.
+ 16.48- 21.36  Esa sirena despierta a los macrófagos, las aspiradoras que viven dentro de tus alvéolos.
+ 21.76- 23.28  Y aquí viene lo bueno:
+ 23.36- 25.04  el C3 los entrena.
+ 25.52- 30.88  Pasada la amenaza, los macrófagos se quedan más alertas, como un guardia que ya conoce al ladrón.
+ 31.44- 36.24  En ratones sin C3, el entrenamiento falló y el pulmón se dañó más.
+ 36.56- 42.08  Falta comprobarlo en personas, pero cambia la idea de que solo la sangre defiende tus pulmones.
+ 42.16- 46.72  Así que cada gripe que superas deja a tus pulmones un poco más mañosos.
+(tiempos exactos de ElevenLabs)
