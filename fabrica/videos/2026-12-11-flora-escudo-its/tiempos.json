@@ -1,0 +1,610 @@
+{
+ "duracion": 45.714286,
+ "palabras": [
+  {
+   "w": "Tus",
+   "start": 0,
+   "end": 0.12
+  },
+  {
+   "w": "bacterias",
+   "start": 0.16,
+   "end": 0.667
+  },
+  {
+   "w": "íntimas",
+   "start": 0.72,
+   "end": 1.28
+  },
+  {
+   "w": "pueden",
+   "start": 1.333,
+   "end": 1.52
+  },
+  {
+   "w": "frenar",
+   "start": 1.6,
+   "end": 1.92
+  },
+  {
+   "w": "la",
+   "start": 1.96,
+   "end": 2
+  },
+  {
+   "w": "clamidia",
+   "start": 2.08,
+   "end": 2.64
+  },
+  {
+   "w": "y",
+   "start": 2.72,
+   "end": 2.76
+  },
+  {
+   "w": "la",
+   "start": 2.8,
+   "end": 2.88
+  },
+  {
+   "w": "gonorrea.",
+   "start": 2.96,
+   "end": 3.52
+  },
+  {
+   "w": "Pero",
+   "start": 3.92,
+   "end": 4.08
+  },
+  {
+   "w": "lo",
+   "start": 4.16,
+   "end": 4.24
+  },
+  {
+   "w": "raro",
+   "start": 4.32,
+   "end": 4.64
+  },
+  {
+   "w": "es",
+   "start": 4.72,
+   "end": 4.88
+  },
+  {
+   "w": "que",
+   "start": 4.96,
+   "end": 5.04
+  },
+  {
+   "w": "no",
+   "start": 5.2,
+   "end": 5.28
+  },
+  {
+   "w": "todas",
+   "start": 5.44,
+   "end": 5.68
+  },
+  {
+   "w": "las",
+   "start": 5.76,
+   "end": 5.84
+  },
+  {
+   "w": "bacterias",
+   "start": 5.92,
+   "end": 6.4
+  },
+  {
+   "w": "sirven",
+   "start": 6.453,
+   "end": 6.72
+  },
+  {
+   "w": "igual.",
+   "start": 6.76,
+   "end": 7.12
+  },
+  {
+   "w": "Científicos",
+   "start": 7.6,
+   "end": 8.16
+  },
+  {
+   "w": "de",
+   "start": 8.2,
+   "end": 8.24
+  },
+  {
+   "w": "Maryland",
+   "start": 8.32,
+   "end": 8.8
+  },
+  {
+   "w": "fabricaron",
+   "start": 8.96,
+   "end": 9.36
+  },
+  {
+   "w": "un",
+   "start": 9.44,
+   "end": 9.52
+  },
+  {
+   "w": "cuello",
+   "start": 9.56,
+   "end": 9.84
+  },
+  {
+   "w": "uterino",
+   "start": 10,
+   "end": 10.32
+  },
+  {
+   "w": "en",
+   "start": 10.36,
+   "end": 10.4
+  },
+  {
+   "w": "miniatura,",
+   "start": 10.48,
+   "end": 11.28
+  },
+  {
+   "w": "dentro",
+   "start": 11.4,
+   "end": 11.6
+  },
+  {
+   "w": "de",
+   "start": 11.68,
+   "end": 11.76
+  },
+  {
+   "w": "un",
+   "start": 11.8,
+   "end": 11.84
+  },
+  {
+   "w": "chip,",
+   "start": 12,
+   "end": 12.48
+  },
+  {
+   "w": "con",
+   "start": 12.56,
+   "end": 12.64
+  },
+  {
+   "w": "células",
+   "start": 12.72,
+   "end": 13.2
+  },
+  {
+   "w": "y",
+   "start": 13.24,
+   "end": 13.28
+  },
+  {
+   "w": "defensas",
+   "start": 13.4,
+   "end": 13.84
+  },
+  {
+   "w": "reales.",
+   "start": 13.92,
+   "end": 14.68
+  },
+  {
+   "w": "Luego",
+   "start": 14.88,
+   "end": 15.2
+  },
+  {
+   "w": "le",
+   "start": 15.28,
+   "end": 15.36
+  },
+  {
+   "w": "pusieron",
+   "start": 15.44,
+   "end": 15.68
+  },
+  {
+   "w": "distintas",
+   "start": 15.76,
+   "end": 16.32
+  },
+  {
+   "w": "floras",
+   "start": 16.4,
+   "end": 16.8
+  },
+  {
+   "w": "y",
+   "start": 16.84,
+   "end": 16.88
+  },
+  {
+   "w": "le",
+   "start": 16.92,
+   "end": 16.96
+  },
+  {
+   "w": "soltaron",
+   "start": 17.04,
+   "end": 17.44
+  },
+  {
+   "w": "las",
+   "start": 17.52,
+   "end": 17.6
+  },
+  {
+   "w": "infecciones.",
+   "start": 17.68,
+   "end": 18.52
+  },
+  {
+   "w": "Cuando",
+   "start": 18.72,
+   "end": 18.96
+  },
+  {
+   "w": "mandaba",
+   "start": 19.04,
+   "end": 19.28
+  },
+  {
+   "w": "una",
+   "start": 19.36,
+   "end": 19.44
+  },
+  {
+   "w": "bacteria",
+   "start": 19.48,
+   "end": 19.92
+  },
+  {
+   "w": "llamada",
+   "start": 19.96,
+   "end": 20.32
+  },
+  {
+   "w": "Lactobacillus",
+   "start": 20.4,
+   "end": 21.2
+  },
+  {
+   "w": "crispatus,",
+   "start": 21.24,
+   "end": 22.08
+  },
+  {
+   "w": "la",
+   "start": 22.12,
+   "end": 22.16
+  },
+  {
+   "w": "infección",
+   "start": 22.2,
+   "end": 22.64
+  },
+  {
+   "w": "casi",
+   "start": 22.8,
+   "end": 23.12
+  },
+  {
+   "w": "no",
+   "start": 23.2,
+   "end": 23.28
+  },
+  {
+   "w": "avanzaba.",
+   "start": 23.36,
+   "end": 24.12
+  },
+  {
+   "w": "Con",
+   "start": 24.32,
+   "end": 24.4
+  },
+  {
+   "w": "floras",
+   "start": 24.48,
+   "end": 24.88
+  },
+  {
+   "w": "menos",
+   "start": 24.96,
+   "end": 25.12
+  },
+  {
+   "w": "protectoras,",
+   "start": 25.2,
+   "end": 25.92
+  },
+  {
+   "w": "la",
+   "start": 25.96,
+   "end": 26
+  },
+  {
+   "w": "infección",
+   "start": 26.08,
+   "end": 26.48
+  },
+  {
+   "w": "se",
+   "start": 26.56,
+   "end": 26.72
+  },
+  {
+   "w": "ponía",
+   "start": 26.8,
+   "end": 27.12
+  },
+  {
+   "w": "mucho",
+   "start": 27.2,
+   "end": 27.44
+  },
+  {
+   "w": "peor.",
+   "start": 27.52,
+   "end": 27.92
+  },
+  {
+   "w": "Ojo:",
+   "start": 28.4,
+   "end": 28.96
+  },
+  {
+   "w": "esto",
+   "start": 29.08,
+   "end": 29.2
+  },
+  {
+   "w": "es",
+   "start": 29.24,
+   "end": 29.28
+  },
+  {
+   "w": "un",
+   "start": 29.32,
+   "end": 29.36
+  },
+  {
+   "w": "modelo",
+   "start": 29.44,
+   "end": 29.76
+  },
+  {
+   "w": "de",
+   "start": 29.84,
+   "end": 29.88
+  },
+  {
+   "w": "laboratorio,",
+   "start": 29.92,
+   "end": 30.88
+  },
+  {
+   "w": "no",
+   "start": 30.96,
+   "end": 31.12
+  },
+  {
+   "w": "una",
+   "start": 31.2,
+   "end": 31.36
+  },
+  {
+   "w": "vacuna.",
+   "start": 31.48,
+   "end": 32
+  },
+  {
+   "w": "El",
+   "start": 32.16,
+   "end": 32.24
+  },
+  {
+   "w": "condón",
+   "start": 32.32,
+   "end": 32.72
+  },
+  {
+   "w": "y",
+   "start": 32.76,
+   "end": 32.8
+  },
+  {
+   "w": "las",
+   "start": 32.84,
+   "end": 32.88
+  },
+  {
+   "w": "pruebas",
+   "start": 33.04,
+   "end": 33.44
+  },
+  {
+   "w": "siguen",
+   "start": 33.52,
+   "end": 33.84
+  },
+  {
+   "w": "siendo",
+   "start": 33.92,
+   "end": 34.16
+  },
+  {
+   "w": "tu",
+   "start": 34.24,
+   "end": 34.32
+  },
+  {
+   "w": "mejor",
+   "start": 34.4,
+   "end": 34.64
+  },
+  {
+   "w": "defensa.",
+   "start": 34.72,
+   "end": 35.36
+  },
+  {
+   "w": "Y",
+   "start": 35.52,
+   "end": 35.6
+  },
+  {
+   "w": "si",
+   "start": 35.64,
+   "end": 35.68
+  },
+  {
+   "w": "notas",
+   "start": 35.76,
+   "end": 36
+  },
+  {
+   "w": "olor",
+   "start": 36.12,
+   "end": 36.24
+  },
+  {
+   "w": "fuerte,",
+   "start": 36.32,
+   "end": 36.96
+  },
+  {
+   "w": "ardor",
+   "start": 37.12,
+   "end": 37.52
+  },
+  {
+   "w": "o",
+   "start": 37.56,
+   "end": 37.6
+  },
+  {
+   "w": "flujo",
+   "start": 37.68,
+   "end": 37.92
+  },
+  {
+   "w": "raro,",
+   "start": 38,
+   "end": 38.56
+  },
+  {
+   "w": "ve",
+   "start": 38.64,
+   "end": 38.8
+  },
+  {
+   "w": "al",
+   "start": 38.88,
+   "end": 38.96
+  },
+  {
+   "w": "médico.",
+   "start": 39.08,
+   "end": 39.64
+  },
+  {
+   "w": "Así",
+   "start": 39.84,
+   "end": 40.04
+  },
+  {
+   "w": "que",
+   "start": 40.08,
+   "end": 40.16
+  },
+  {
+   "w": "la",
+   "start": 40.24,
+   "end": 40.4
+  },
+  {
+   "w": "próxima",
+   "start": 40.48,
+   "end": 40.88
+  },
+  {
+   "w": "vez",
+   "start": 40.96,
+   "end": 41.04
+  },
+  {
+   "w": "que",
+   "start": 41.12,
+   "end": 41.2
+  },
+  {
+   "w": "alguien",
+   "start": 41.24,
+   "end": 41.44
+  },
+  {
+   "w": "diga",
+   "start": 41.52,
+   "end": 41.68
+  },
+  {
+   "w": "que",
+   "start": 41.76,
+   "end": 41.84
+  },
+  {
+   "w": "las",
+   "start": 41.88,
+   "end": 41.92
+  },
+  {
+   "w": "bacterias",
+   "start": 42,
+   "end": 42.48
+  },
+  {
+   "w": "son",
+   "start": 42.56,
+   "end": 42.64
+  },
+  {
+   "w": "sucias,",
+   "start": 42.8,
+   "end": 43.52
+  },
+  {
+   "w": "dile",
+   "start": 43.56,
+   "end": 43.76
+  },
+  {
+   "w": "que",
+   "start": 43.84,
+   "end": 43.92
+  },
+  {
+   "w": "algunas",
+   "start": 44,
+   "end": 44.4
+  },
+  {
+   "w": "son",
+   "start": 44.56,
+   "end": 44.64
+  },
+  {
+   "w": "guardaespaldas.",
+   "start": 44.72,
+   "end": 45.76
+  }
+ ]
+}
