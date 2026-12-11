@@ -1,0 +1,4 @@
+[{"desde": 0, "hasta": 3.4, "tipo": "noche", "g": 0.25}, {"desde": 3.4, "hasta": 6.4, "tipo": "cuerpo", "g": 0.4},
+ {"desde": 6.4, "hasta": 8.1, "tipo": "noche", "g": 0.25}, {"desde": 8.1, "hasta": 23.1, "tipo": "cuerpo", "g": 0.45},
+ {"desde": 23.1, "hasta": 26.0, "tipo": "noche", "g": 0.3}, {"desde": 26.0, "hasta": 30.3, "tipo": "control", "g": 0.2},
+ {"desde": 30.3, "hasta": 42.0, "tipo": "oficina", "g": 0.2}, {"desde": 42.0, "hasta": 48.1, "tipo": "noche", "g": 0.3}]

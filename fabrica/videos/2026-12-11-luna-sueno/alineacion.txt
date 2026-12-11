@@ -1,0 +1,13 @@
+  0.00-  2.56  La Luna podría retrasar tu hora de dormir.
+  2.96-  6.40  Y lo raro es que pasa hasta en luna nueva, cuando ni se ve.
+  7.04- 14.84  Un estudio reciente revisó más de doce mil noches de sueño en Seattle, en comunidades indígenas de Argentina y hasta en monos.
+ 15.12- 21.20  Cada quince días, el Sol, la Tierra y la Luna se alinean y la gravedad jala más fuerte:
+ 21.28- 22.56  son las mareas vivas.
+ 22.96- 28.16  Y justo esas noches, la gente se dormía de veinte a treinta minutos más tarde.
+ 28.24- 29.20  No era la luz:
+ 29.28- 30.92  con luna nueva pasaba igual.
+ 31.20- 31.76  Ojo:
+ 31.84- 35.04  los autores no prueban que la gravedad sea la causa;
+ 35.12- 38.00  quizá sea otra cosa que sube y baja con las mareas.
+ 38.40- 43.60  Así que si no te puedes dormir, échale la culpa a la Luna… pero apaga el celular.
+(tiempos exactos de ElevenLabs)

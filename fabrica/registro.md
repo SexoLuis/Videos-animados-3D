@@ -58,3 +58,5 @@
 | 2026-12-09 | 2026-12-09-grano-regla | ¿Por qué sale el grano justo antes de la regla? (pedido; voz y guion del usuario, ElevenLabs «Dan») | «¿Por qué el grano más grande de tu vida siempre sale justo antes de la regla… y justo antes de la fiesta?» | Sofi (con la Dra. Lupe) |
 | 2026-12-10 | 2026-12-10-esperma-invierno | ¿Por qué en diciembre tus espermatozoides nadan más lento? | «En diciembre, tus espermatozoides nadan más lento.» | El Godín (con la Dra. Lupe) |
 | 2026-12-10 | 2026-12-10-microbios-perdidos | Tu intestino perdió bacterias de tus ancestros | «Tu intestino perdió bacterias que viajaron con tus ancestros.» | Don Chema (con Tito y la Dra. Lupe) |
+| 2026-12-11 | 2026-12-11-aviso-corazon | Tu erección puede avisar un infarto años antes | «Tu erección puede avisar un infarto años antes.» | el barbudo (con Sofi, la Dra. Lupe y Don Chema) |
+| 2026-12-11 | 2026-12-11-luna-sueno | La Luna podría retrasar tu hora de dormir | «La Luna podría retrasar tu hora de dormir.» | Sofi (con el barbudo y la Dra. Lupe) |
