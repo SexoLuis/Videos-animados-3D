@@ -62,3 +62,6 @@
 | 2026-12-11 | 2026-12-11-luna-sueno | La Luna podría retrasar tu hora de dormir | «La Luna podría retrasar tu hora de dormir.» | Sofi (con el barbudo y la Dra. Lupe) |
 | 2026-12-11 | 2026-12-11-flora-escudo-its | Tus bacterias íntimas pueden frenar la clamidia y la gonorrea (extra; guion de la cola del 05-dic) | «Tus bacterias íntimas pueden frenar la clamidia y la gonorrea.» | Vale (con la Dra. Lupe y El Godín) |
 | 2026-12-11 | 2026-12-11-pulmones-memoria | Tus pulmones tienen su propia alarma y memoria (extra; guion de la cola del 07-dic) | «Tus pulmones tienen su propia alarma, y además tienen memoria.» | El Godín (con la Dra. Lupe) |
+| 2026-12-12 | 2026-12-12-sangre-ciclo | Tu sangre cambia de química según el día de tu ciclo (pedido: mujeres, más detalle; guion de la cola del 08-dic) | «Tu sangre cambia de química según el día de tu ciclo.» | Sofi (con la Dra. Lupe) |
+| 2026-12-12 | 2026-12-12-menopausia-escalon | La menopausia no llega poco a poco: llega de golpe (pedido: mujeres; guion de la cola del 09-dic) | «La menopausia no llega poco a poco: llega de golpe.» | Doña Rosa (con la Dra. Lupe y Don Chema) |
+| 2026-12-12 | 2026-12-12-mamografia-corazon | Tu mamografía también puede ver tu corazón (pedido: mujeres) | «Tu mamografía también puede ver tu corazón.» | Tere (nueva, 48 años; con la Dra. Lupe) |

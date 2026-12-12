@@ -1,5 +1,6 @@
-# Pendiente 2026-12-11
-Hoy se hicieron 4 videos: aviso-corazon y luna-sueno (temas nuevos) más flora-escudo-its y pulmones-memoria
-(guiones de la cola, movidos a slugs del 11-dic). ElevenLabs: 677 + 713 = 1390 créditos; quedan ≈37 900.
-Cola restante sin voz (8 guiones): 05-ejercicio-nervio-vago, 06-centenarios-bilis, 06-pastilla-azul-cancer,
-07-musculo-piramidal, 08-espermograma-mitocondrias, 08-sangre-ciclo, 09-leche-vegetal-yodo, 09-menopausia-escalon.
+# Pendiente (actualizado 2026-12-12)
+11-dic: aviso-corazon, luna-sueno, flora-escudo-its, pulmones-memoria. 12-dic: sangre-ciclo, menopausia-escalon, mamografia-corazon.
+ElevenLabs: 677 + 713 + 1051 = 2441 créditos en dos días.
+Cola restante sin voz (6 guiones): 05-ejercicio-nervio-vago, 06-centenarios-bilis, 06-pastilla-azul-cancer,
+07-musculo-piramidal, 08-espermograma-mitocondrias, 09-leche-vegetal-yodo.
+Nuevo en la biblioteca: lib/Mujeres.tsx (Tere, RuedaCiclo, Proteina, Escalera, Mamografo, Radiografia, Carta, Hospital, Higado, Rinon, Hueso, BolaCristal, RelojChecador, Lazo, Arteria, CorazonX, FilaMujeres).
