@@ -1,0 +1,8 @@
+# Fuentes — comezón íntima por jabón perfumado (guion del usuario)
+- https://www.dorsethealthcare.nhs.uk/index.php?cID=1585 (NHS: evitar productos perfumados, toallitas y desodorantes íntimos; basta con agua)
+- https://www.sexualhealth.cnwl.nhs.uk/media/1100/serv_sh_2967_vulvaskincare_leaflet_6pp_a5_web.pdf (NHS: cuidado de la piel vulvar)
+- https://uihc.org/health-topics/contact-dermatitis-vulva (dermatitis de contacto de la vulva)
+- https://www.skinhealthinfo.org.uk/wp-content/uploads/2018/11/Care-of-Vulval-Skin-Update-February-2020-lay-reviewed-November-2019.pdf (Asociación Británica de Dermatólogos)
+- https://www.frontiersin.org/articles/10.3389/fmed.2021.649402/full (fragancias y conservadores como alérgenos; ciclo comezón-rascado)
+- https://www.aafp.org/pubs/afp/issues/2020/1101/p550.html (romper el ciclo comezón-rascado)
+- https://www.menopause.org.au/images/stories/education/docs/nams/practice-pearl-mitchell-evaluation-of-vulvovaginal-itching.pdf (NAMS: evitar fragancias, ropa interior de algodón)
