@@ -1,0 +1,640 @@
+{
+ "duracion": 44.434286,
+ "palabras": [
+  {
+   "w": "Tus",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "w": "defensas",
+   "start": 0.32,
+   "end": 0.64
+  },
+  {
+   "w": "se",
+   "start": 0.72,
+   "end": 0.8
+  },
+  {
+   "w": "comen",
+   "start": 0.88,
+   "end": 1.04
+  },
+  {
+   "w": "tu",
+   "start": 1.12,
+   "end": 1.2
+  },
+  {
+   "w": "tatuaje",
+   "start": 1.24,
+   "end": 1.68
+  },
+  {
+   "w": "todos",
+   "start": 1.84,
+   "end": 2.24
+  },
+  {
+   "w": "los",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "w": "días.",
+   "start": 2.48,
+   "end": 3.08
+  },
+  {
+   "w": "Pero",
+   "start": 3.28,
+   "end": 3.44
+  },
+  {
+   "w": "lo",
+   "start": 3.52,
+   "end": 3.6
+  },
+  {
+   "w": "raro",
+   "start": 3.68,
+   "end": 4.0
+  },
+  {
+   "w": "es",
+   "start": 4.08,
+   "end": 4.16
+  },
+  {
+   "w": "que",
+   "start": 4.24,
+   "end": 4.4
+  },
+  {
+   "w": "justo",
+   "start": 4.56,
+   "end": 4.8
+  },
+  {
+   "w": "por",
+   "start": 4.88,
+   "end": 4.96
+  },
+  {
+   "w": "eso",
+   "start": 5.12,
+   "end": 5.28
+  },
+  {
+   "w": "nunca",
+   "start": 5.44,
+   "end": 5.68
+  },
+  {
+   "w": "se",
+   "start": 5.76,
+   "end": 5.92
+  },
+  {
+   "w": "borra.",
+   "start": 6.0,
+   "end": 6.32
+  },
+  {
+   "w": "Cuando",
+   "start": 6.8,
+   "end": 6.96
+  },
+  {
+   "w": "te",
+   "start": 7.04,
+   "end": 7.12
+  },
+  {
+   "w": "tatúan,",
+   "start": 7.2,
+   "end": 7.84
+  },
+  {
+   "w": "tu",
+   "start": 7.92,
+   "end": 8.0
+  },
+  {
+   "w": "cuerpo",
+   "start": 8.04,
+   "end": 8.32
+  },
+  {
+   "w": "trata",
+   "start": 8.36,
+   "end": 8.64
+  },
+  {
+   "w": "la",
+   "start": 8.68,
+   "end": 8.72
+  },
+  {
+   "w": "tinta",
+   "start": 8.8,
+   "end": 9.12
+  },
+  {
+   "w": "como",
+   "start": 9.2,
+   "end": 9.36
+  },
+  {
+   "w": "un",
+   "start": 9.4,
+   "end": 9.44
+  },
+  {
+   "w": "invasor.",
+   "start": 9.52,
+   "end": 10.4
+  },
+  {
+   "w": "Unas",
+   "start": 10.64,
+   "end": 10.88
+  },
+  {
+   "w": "células",
+   "start": 10.92,
+   "end": 11.28
+  },
+  {
+   "w": "llamadas",
+   "start": 11.32,
+   "end": 11.68
+  },
+  {
+   "w": "macrófagos",
+   "start": 11.76,
+   "end": 12.48
+  },
+  {
+   "w": "corren",
+   "start": 12.64,
+   "end": 12.96
+  },
+  {
+   "w": "a",
+   "start": 13.0,
+   "end": 13.04
+  },
+  {
+   "w": "tragársela…",
+   "start": 13.16,
+   "end": 14.0
+  },
+  {
+   "w": "pero",
+   "start": 14.04,
+   "end": 14.16
+  },
+  {
+   "w": "las",
+   "start": 14.2,
+   "end": 14.24
+  },
+  {
+   "w": "partículas",
+   "start": 14.32,
+   "end": 14.8
+  },
+  {
+   "w": "son",
+   "start": 14.96,
+   "end": 15.12
+  },
+  {
+   "w": "tan",
+   "start": 15.24,
+   "end": 15.36
+  },
+  {
+   "w": "grandes",
+   "start": 15.44,
+   "end": 15.84
+  },
+  {
+   "w": "que",
+   "start": 15.92,
+   "end": 16.0
+  },
+  {
+   "w": "no",
+   "start": 16.08,
+   "end": 16.24
+  },
+  {
+   "w": "las",
+   "start": 16.32,
+   "end": 16.4
+  },
+  {
+   "w": "pueden",
+   "start": 16.48,
+   "end": 16.64
+  },
+  {
+   "w": "digerir.",
+   "start": 16.72,
+   "end": 17.6
+  },
+  {
+   "w": "Un",
+   "start": 17.68,
+   "end": 17.76
+  },
+  {
+   "w": "estudio",
+   "start": 17.84,
+   "end": 18.16
+  },
+  {
+   "w": "en",
+   "start": 18.2,
+   "end": 18.24
+  },
+  {
+   "w": "ratones",
+   "start": 18.32,
+   "end": 18.8
+  },
+  {
+   "w": "descubrió",
+   "start": 18.92,
+   "end": 19.36
+  },
+  {
+   "w": "que,",
+   "start": 19.44,
+   "end": 19.68
+  },
+  {
+   "w": "cuando",
+   "start": 19.72,
+   "end": 20.0
+  },
+  {
+   "w": "uno",
+   "start": 20.08,
+   "end": 20.24
+  },
+  {
+   "w": "de",
+   "start": 20.28,
+   "end": 20.32
+  },
+  {
+   "w": "esos",
+   "start": 20.4,
+   "end": 20.56
+  },
+  {
+   "w": "macrófagos",
+   "start": 20.64,
+   "end": 21.2
+  },
+  {
+   "w": "muere,",
+   "start": 21.28,
+   "end": 21.84
+  },
+  {
+   "w": "suelta",
+   "start": 21.92,
+   "end": 22.24
+  },
+  {
+   "w": "la",
+   "start": 22.32,
+   "end": 22.4
+  },
+  {
+   "w": "tinta,",
+   "start": 22.48,
+   "end": 23.12
+  },
+  {
+   "w": "y",
+   "start": 23.16,
+   "end": 23.2
+  },
+  {
+   "w": "otro",
+   "start": 23.28,
+   "end": 23.52
+  },
+  {
+   "w": "nuevo",
+   "start": 23.56,
+   "end": 23.84
+  },
+  {
+   "w": "llega",
+   "start": 24.0,
+   "end": 24.2
+  },
+  {
+   "w": "a",
+   "start": 24.24,
+   "end": 24.28
+  },
+  {
+   "w": "tragársela",
+   "start": 24.32,
+   "end": 24.8
+  },
+  {
+   "w": "de",
+   "start": 24.84,
+   "end": 24.88
+  },
+  {
+   "w": "vuelta.",
+   "start": 24.96,
+   "end": 25.36
+  },
+  {
+   "w": "Una",
+   "start": 25.76,
+   "end": 26.08
+  },
+  {
+   "w": "y",
+   "start": 26.16,
+   "end": 26.24
+  },
+  {
+   "w": "otra",
+   "start": 26.32,
+   "end": 26.56
+  },
+  {
+   "w": "vez,",
+   "start": 26.64,
+   "end": 27.12
+  },
+  {
+   "w": "como",
+   "start": 27.2,
+   "end": 27.28
+  },
+  {
+   "w": "un",
+   "start": 27.32,
+   "end": 27.36
+  },
+  {
+   "w": "relevo",
+   "start": 27.44,
+   "end": 27.84
+  },
+  {
+   "w": "que",
+   "start": 27.92,
+   "end": 28.0
+  },
+  {
+   "w": "nunca",
+   "start": 28.16,
+   "end": 28.4
+  },
+  {
+   "w": "termina.",
+   "start": 28.48,
+   "end": 28.96
+  },
+  {
+   "w": "Algo",
+   "start": 29.44,
+   "end": 29.6
+  },
+  {
+   "w": "de",
+   "start": 29.68,
+   "end": 29.76
+  },
+  {
+   "w": "tinta",
+   "start": 29.84,
+   "end": 30.16
+  },
+  {
+   "w": "escapa",
+   "start": 30.28,
+   "end": 30.56
+  },
+  {
+   "w": "a",
+   "start": 30.64,
+   "end": 30.68
+  },
+  {
+   "w": "los",
+   "start": 30.72,
+   "end": 30.8
+  },
+  {
+   "w": "ganglios:",
+   "start": 30.88,
+   "end": 31.6
+  },
+  {
+   "w": "por",
+   "start": 31.68,
+   "end": 31.76
+  },
+  {
+   "w": "eso",
+   "start": 31.84,
+   "end": 32.0
+  },
+  {
+   "w": "los",
+   "start": 32.08,
+   "end": 32.16
+  },
+  {
+   "w": "tatuajes",
+   "start": 32.2,
+   "end": 32.56
+  },
+  {
+   "w": "se",
+   "start": 32.64,
+   "end": 32.72
+  },
+  {
+   "w": "destiñen.",
+   "start": 32.84,
+   "end": 33.36
+  },
+  {
+   "w": "Y",
+   "start": 33.68,
+   "end": 33.72
+  },
+  {
+   "w": "el",
+   "start": 33.76,
+   "end": 33.84
+  },
+  {
+   "w": "láser",
+   "start": 33.96,
+   "end": 34.24
+  },
+  {
+   "w": "no",
+   "start": 34.4,
+   "end": 34.48
+  },
+  {
+   "w": "la",
+   "start": 34.56,
+   "end": 34.64
+  },
+  {
+   "w": "borra:",
+   "start": 34.72,
+   "end": 35.28
+  },
+  {
+   "w": "la",
+   "start": 35.36,
+   "end": 35.44
+  },
+  {
+   "w": "rompe",
+   "start": 35.6,
+   "end": 35.92
+  },
+  {
+   "w": "en",
+   "start": 35.96,
+   "end": 36.0
+  },
+  {
+   "w": "pedacitos",
+   "start": 36.08,
+   "end": 36.56
+  },
+  {
+   "w": "que",
+   "start": 36.64,
+   "end": 36.72
+  },
+  {
+   "w": "tus",
+   "start": 36.76,
+   "end": 36.88
+  },
+  {
+   "w": "defensas",
+   "start": 36.96,
+   "end": 37.36
+  },
+  {
+   "w": "por",
+   "start": 37.44,
+   "end": 37.6
+  },
+  {
+   "w": "fin",
+   "start": 37.76,
+   "end": 38.0
+  },
+  {
+   "w": "pueden",
+   "start": 38.08,
+   "end": 38.32
+  },
+  {
+   "w": "llevarse.",
+   "start": 38.4,
+   "end": 38.88
+  },
+  {
+   "w": "O",
+   "start": 39.28,
+   "end": 39.32
+  },
+  {
+   "w": "sea:",
+   "start": 39.36,
+   "end": 39.68
+  },
+  {
+   "w": "tu",
+   "start": 40.0,
+   "end": 40.08
+  },
+  {
+   "w": "tatuaje",
+   "start": 40.12,
+   "end": 40.64
+  },
+  {
+   "w": "no",
+   "start": 40.72,
+   "end": 40.8
+  },
+  {
+   "w": "vive",
+   "start": 40.88,
+   "end": 41.12
+  },
+  {
+   "w": "en",
+   "start": 41.16,
+   "end": 41.2
+  },
+  {
+   "w": "tu",
+   "start": 41.28,
+   "end": 41.36
+  },
+  {
+   "w": "piel…",
+   "start": 41.44,
+   "end": 42.08
+  },
+  {
+   "w": "vive",
+   "start": 42.16,
+   "end": 42.4
+  },
+  {
+   "w": "dentro",
+   "start": 42.56,
+   "end": 42.96
+  },
+  {
+   "w": "de",
+   "start": 43.04,
+   "end": 43.12
+  },
+  {
+   "w": "tu",
+   "start": 43.2,
+   "end": 43.28
+  },
+  {
+   "w": "sistema",
+   "start": 43.32,
+   "end": 43.68
+  },
+  {
+   "w": "inmune.",
+   "start": 43.76,
+   "end": 44.48
+  }
+ ]
+}
