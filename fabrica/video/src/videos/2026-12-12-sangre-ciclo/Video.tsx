@@ -287,7 +287,7 @@ const P12: React.FC = () => { // Tu cuerpo no está loco:
             brazoI={abajoI} brazoD={abajoD} />
           {[0, 1, 2, 3].map((i) => {
             const a = f / 6 + i * 1.6;
-            return <Hormona key={i} x={540 + Math.cos(a) * 330} y={1050 + Math.sin(a) * 160} s={0.4} c={FASES[i]} acc={i % 2 ? 'moño' : 'corona'} baila={0.5} seed={i} />;
+            return <Hormona key={i} x={540 + Math.cos(a) * 360} y={(Math.sin(a) < 0 ? 1180 : 1260) + Math.sin(a) * 120} s={0.4} c={FASES[i]} acc={i % 2 ? 'moño' : 'corona'} baila={0.5} seed={i} />;
           })}
         </Sala>
       </Cam>
