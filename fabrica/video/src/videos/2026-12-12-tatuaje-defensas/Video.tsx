@@ -9,7 +9,7 @@
 import React from 'react';
 import { useCurrentFrame } from 'remotion';
 import { Stage, Cam, ip, lin, pop, shake, Video, PlanoDef } from '../../lib/base';
-import { Persona, REPARTO } from '../../lib/Reparto';
+import { Persona, REPARTO, Realce } from '../../lib/Reparto';
 import type { Rasgos } from '../../lib/Reparto';
 import { Sala } from '../../lib/Invierno';
 import { Laboratorio, Microscopio } from '../../lib/Lugares';
@@ -285,4 +285,9 @@ const PLANOS: PlanoDef[] = [
 ];
 const CLAVES = ['tatuaje', 'borra', 'invasor', 'macrófagos', 'ratones', 'relevo', 'ganglios', 'destiñen', 'láser', 'inmune'];
 
-export const Componente: React.FC = () => <Video planos={PLANOS} total={TOTAL} palabras={tiempos.palabras} claves={CLAVES} />;
+// v5 (pedido del usuario): personajes con más brillo, sombra y contorno (Realce).
+export const Componente: React.FC = () => (
+  <Realce>
+    <Video planos={PLANOS} total={TOTAL} palabras={tiempos.palabras} claves={CLAVES} />
+  </Realce>
+);

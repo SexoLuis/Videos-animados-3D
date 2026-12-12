@@ -3,7 +3,7 @@
  * <Persona rasgos={REPARTO.doctora} .../> funciona igual que <Barbudo>: (x,y) = hombros; la cabeza queda ~200 px arriba.
  * Las expresiones (boca, cejas, mira, parpado, sudor, dormido…) son las mismas que las del barbudo. Nunca hablan.
  */
-import React, { useId } from 'react';
+import React, { useId, createContext, useContext } from 'react';
 import { useCurrentFrame } from 'remotion';
 import { INK, SW, Gota } from './base';
 import type { CabezaProps } from './Barbudo';
@@ -48,6 +48,11 @@ const CEJAS: Record<string, [number, number, number, number]> = {
 };
 
 const tiene = (r: Rasgos, e: Extra) => !!r.extras?.includes(e);
+
+/** Realce (pedido del usuario, 12-dic-2026): más brillo, sombra y contorno en el reparto. Se activa por video con <Realce>. */
+const RealceCtx = createContext(false);
+export const Realce: React.FC<{ on?: boolean; children: React.ReactNode }> = ({ on = true, children }) => <RealceCtx.Provider value={on}>{children}</RealceCtx.Provider>;
+export const useRealce = () => useContext(RealceCtx);
 /** Ceja afilada: gruesa por dentro, fina por fuera. sg = -1 izquierda, 1 derecha */
 export const cejaPath = (sg: number, dy: number) =>
   `M${sg * 18},${-102 + dy} Q${sg * 55},${-116 + dy} ${sg * 94},${-96 + dy} Q${sg * 96},${-90 + dy} ${sg * 90},${-89 + dy} Q${sg * 55},${-100 + dy} ${sg * 20},${-84 + dy} Q${sg * 12},${-92 + dy} ${sg * 18},${-102 + dy} Z`;
@@ -57,6 +62,7 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos }> = ({ r, boca =
   parpadea = true, sudor = 0, rubor = 0, dormido = false }) => {
   const f = useCurrentFrame();
   const uid = 'p' + useId().replace(/[^a-zA-Z0-9]/g, '');
+  const realce = useRealce();
   const [rx, ry] = r.cara ?? [146, 166];
   const ph = (f + 41) % 110;
   const bl = parpadea && !dormido && ph < 6 ? Math.abs(ph - 3) / 3 : 1;
@@ -200,8 +206,18 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos }> = ({ r, boca =
         <ellipse cx={rx + 55} cy={20} rx={120} ry={220} fill={r.pielS} opacity={0.55} />
         <ellipse cx={-55} cy={-108} rx={58} ry={26} fill="#fff" opacity={r.peinado === 'calvo' ? 0.4 : 0.2} />
         <ellipse cx={0} cy={ry + 10} rx={rx + 20} ry={50} fill={r.pielS} opacity={0.5} />
+        {realce && <g>
+          <path d={`M${rx * 0.34},${-ry - 10} C${rx * 0.72},${-ry * 0.35} ${rx * 0.66},${ry * 0.45} ${rx * 0.12},${ry + 10} L${rx + 20},${ry + 10} L${rx + 20},${-ry - 10} Z`} fill={r.pielS} opacity={0.85} />
+          {r.peinado !== 'calvo' && <ellipse cx={0} cy={-ry * 0.62} rx={rx * 1.05} ry={42} fill={r.pielS} opacity={0.5} />}
+          <path d={`M${-rx * 0.9},${ry * 0.55} Q0,${ry * 1.05} ${rx * 0.9},${ry * 0.55} L${rx},${ry + 20} L${-rx},${ry + 20} Z`} fill={r.pielS} opacity={0.55} />
+          <ellipse cx={-rx + 6} cy={10} rx={16} ry={ry * 0.75} fill="none" stroke="#fff" strokeWidth={12} opacity={0.45} />
+        </g>}
       </g>
-      <ellipse cx={0} cy={0} rx={rx} ry={ry} fill="none" stroke={INK} strokeWidth={SW} />
+      <ellipse cx={0} cy={0} rx={rx} ry={ry} fill="none" stroke={INK} strokeWidth={realce ? SW + 3 : SW} />
+      {realce && <g fill="#fff">
+        <ellipse cx={-42} cy={-96} rx={34} ry={13} opacity={0.6} transform="rotate(-12,-42,-96)" />
+        <ellipse cx={-96} cy={18} rx={14} ry={7} opacity={0.5} />
+      </g>}
       {r.arrugas && (
         <g fill="none" stroke={r.pielS} strokeWidth={6} strokeLinecap="round">
           <path d="M-60,-132 Q0,-144 60,-132" /><path d="M-44,-114 Q0,-124 44,-114" />
@@ -210,6 +226,11 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos }> = ({ r, boca =
         </g>
       )}
       {peloFrente}
+      {realce && r.peinado !== 'calvo' && r.peinado !== 'gorra' && <g fill="none" strokeLinecap="round">
+        <path d={`M${-rx * 0.62},${-ry * 0.8} Q${-rx * 0.1},${-ry - 34} ${rx * 0.45},${-ry * 0.92}`} stroke="#fff" strokeWidth={11} opacity={0.5} />
+        <path d={`M${-rx * 0.42},${-ry * 0.62} Q${-rx * 0.1},${-ry * 0.82} ${rx * 0.1},${-ry * 0.78}`} stroke="#fff" strokeWidth={6} opacity={0.4} />
+      </g>}
+      {realce && r.peinado === 'calvo' && <ellipse cx={-40} cy={-130} rx={40} ry={16} fill="#fff" opacity={0.6} />}
       <g fill="none" stroke={r.peloBrillo} strokeWidth={5} strokeLinecap="round" opacity={0.9}>
         {r.peinado === 'afro' && [[-120, -150], [-50, -205], [40, -210], [120, -160], [-170, -90], [170, -100], [-100, -230], [100, -235]].map(([x, y], k) => <path key={k} d={`M${x},${y} q10,-14 22,-4 q8,8 -2,16`} />)}
         {r.peinado === 'coleta' && [-110, -70, -30, 20, 70, 110].map((x, k) => <path key={k} d={`M${x * 0.3},${-ry - 10} Q${x * 0.8},${-150} ${x},${-110 + Math.abs(x) * 0.3}`} />)}
@@ -249,7 +270,8 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos }> = ({ r, boca =
       <path d={cejaPath(1, hd)} fill={r.peinado === 'calvo' ? '#d8d8d8' : r.pelo} stroke={INK} strokeWidth={3} strokeLinejoin="round" transform={`rotate(${ad},55,${-94 + hd})`} />
       <path d="M-18,16 Q-24,44 0,48 Q24,44 18,16" fill={r.pielS} stroke={INK} strokeWidth={5} strokeLinecap="round" />
       <path d="M-12,38 q4,4 8,2 M12,38 q-4,4 -8,2" fill="none" stroke={INK} strokeWidth={3} strokeLinecap="round" />
-      <ellipse cx={-6} cy={24} rx={4} ry={6} fill="#fff" opacity={0.45} />
+      <ellipse cx={-6} cy={24} rx={4} ry={6} fill="#fff" opacity={realce ? 0.85 : 0.45} />
+      {realce && <ellipse cx={-4} cy={40} rx={6} ry={4} fill="#fff" opacity={0.7} />}
       {tiene(r, 'curita') && <g transform="translate(-92,8) rotate(-20)"><rect x={-26} y={-11} width={52} height={22} rx={10} fill="#f8d0a8" stroke={INK} strokeWidth={4} /><rect x={-9} y={-7} width={18} height={14} rx={3} fill="#e8b088" />{[-18, 18].map((dx) => <circle key={dx} cx={dx} cy={0} r={2} fill="#c89070" />)}</g>}
       {r.bigote && <path d="M-74,74 Q-36,52 0,68 Q36,52 74,74 Q50,96 0,84 Q-50,96 -74,74 Z" fill={r.bigote} {...P} />}
       <g transform={`translate(0,${by})`}>
@@ -282,11 +304,14 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos }> = ({ r, boca =
 
 /** Brazo con manga configurable */
 export const BrazoPersona: React.FC<{ r: Rasgos; s: [number, number]; e: [number, number]; m: [number, number]; mano?: 'abierta' | 'puño' | 'señala'; rot?: number }> = ({ r, s, e, m, mano = 'abierta', rot = 0 }) => {
+  const realce = useRealce();
   const mangaHasta: [number, number] = r.manga === 'larga' ? [(e[0] * 0.2 + m[0] * 0.8), (e[1] * 0.2 + m[1] * 0.8)] : [(s[0] + e[0] * 2) / 3, (s[1] + e[1] * 2) / 3];
   return (
     <g strokeLinecap="round" strokeLinejoin="round" fill="none">
       <path d={`M${s[0]},${s[1]} L${e[0]},${e[1]} L${m[0]},${m[1]}`} stroke={INK} strokeWidth={60 + SW * 2} />
       <path d={`M${s[0]},${s[1]} L${e[0]},${e[1]} L${m[0]},${m[1]}`} stroke={r.piel} strokeWidth={48} />
+      {realce && <path d={`M${s[0]},${s[1]} L${e[0]},${e[1]} L${m[0]},${m[1]}`} stroke={r.pielS} strokeWidth={18} transform="translate(10,8)" opacity={0.75} />}
+      {realce && <path d={`M${s[0]},${s[1]} L${e[0]},${e[1]} L${m[0]},${m[1]}`} stroke="#fff" strokeWidth={8} transform="translate(-11,-9)" opacity={0.4} />}
       {r.manga !== 'ninguna' && (
         <>
           <path d={r.manga === 'larga' ? `M${s[0]},${s[1]} L${e[0]},${e[1]} L${mangaHasta[0]},${mangaHasta[1]}` : `M${s[0]},${s[1]} L${mangaHasta[0]},${mangaHasta[1]}`} stroke={r.color} strokeWidth={60} />
@@ -316,6 +341,7 @@ export const BrazoPersona: React.FC<{ r: Rasgos; s: [number, number]; e: [number
 
 /** Torso según el tipo de ropa (hombros en y=0) */
 export const TorsoPersona: React.FC<{ r: Rasgos; panza?: number; alto?: number }> = ({ r, panza = 0, alto = 430 }) => {
+  const realce = useRealce();
   const p = panza * 90;
   const P = { stroke: INK, strokeWidth: SW, strokeLinejoin: 'round' as const };
   const cuerpo = `M-170,40 Q-168,-6 -108,-10 L108,-10 Q168,-6 170,40 Q${186 + p},${alto * 0.6} 186,${alto} L-186,${alto} Q${-186 - p},${alto * 0.6} -170,40 Z`;
@@ -402,7 +428,13 @@ export const TorsoPersona: React.FC<{ r: Rasgos; panza?: number; alto?: number }
           <path d={`M-120,${alto * 0.62} q30,14 60,4 M70,${alto * 0.78} q30,-12 56,2 M-60,${alto * 0.9} q20,-10 40,0`} fill="none" stroke={r.colorS} strokeWidth={5} strokeLinecap="round" />
           <path d="M-150,30 Q-128,8 -104,-4 M150,30 Q128,8 104,-4" fill="none" stroke={r.colorS} strokeWidth={4} strokeDasharray="7 7" />
           <path d={`M-182,${alto - 14} L182,${alto - 14}`} stroke={r.colorS} strokeWidth={4} strokeDasharray="10 8" />
-          <path d={cuerpo} fill="none" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+          {realce && <g>
+            <path d={sombra} fill="#000" opacity={0.14} />
+            <ellipse cx={0} cy={4} rx={120} ry={36} fill="#000" opacity={0.2} />
+            <path d={`M-156,70 Q-166,${alto * 0.5} -156,${alto - 30}`} fill="none" stroke="#fff" strokeWidth={22} strokeLinecap="round" opacity={0.3} />
+            <ellipse cx={-118} cy={22} rx={34} ry={14} fill="#fff" opacity={0.35} transform="rotate(-20,-118,22)" />
+          </g>}
+          <path d={cuerpo} fill="none" stroke={INK} strokeWidth={realce ? SW + 3 : SW} strokeLinejoin="round" />
         </g>
       )}
       {/* accesorios de detalle */}
@@ -433,8 +465,17 @@ export const Persona: React.FC<{
       <BrazoPersona r={r} s={[148, 40]} e={bd.e} m={bd.m} mano={bd.mano} rot={bd.rot} />
     </>
   );
+  const realce = useRealce();
+  const fid = 'rc' + useId().replace(/[^a-zA-Z0-9]/g, '');
   return (
-    <g transform={`translate(${x},${y}) scale(${s})`}>
+    <g transform={`translate(${x},${y}) scale(${s})`} filter={realce ? `url(#${fid})` : undefined}>
+      {realce && <defs><filter id={fid} x="-30%" y="-30%" width="160%" height="160%">
+        <feMorphology in="SourceAlpha" operator="dilate" radius={5} result="g" />
+        <feFlood floodColor={INK} /><feComposite in2="g" operator="in" result="borde" />
+        <feGaussianBlur in="g" stdDeviation={12} result="b" /><feOffset in="b" dx={10} dy={14} result="bo" />
+        <feFlood floodColor="#000" floodOpacity={0.35} /><feComposite in2="bo" operator="in" result="sombra" />
+        <feMerge><feMergeNode in="sombra" /><feMergeNode in="borde" /><feMergeNode in="SourceGraphic" /></feMerge>
+      </filter></defs>}
       {!brazosDelante && brazos}
       <TorsoPersona r={r} panza={panza} alto={alto} />
       <g transform={`translate(${cabezaDx},${-200 + cabezaDy}) rotate(${inclina},0,160)`}><CabezaPersona r={r} {...cabeza} /></g>
