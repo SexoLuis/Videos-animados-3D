@@ -5,46 +5,7 @@ function cubierto(g, x, y, ang, kind, drop = 0) { g.save(); g.translate(x, y); g
     if (drop > 0) { g.save(); g.translate(84, 0); g.rotate(-ang); gotaGrasa(g, 0, -4, .55 * drop); g.restore(); } }
   else { line(g, [[0, 0], [40, 0]], 11, "#6b4a32"); g.beginPath(); g.moveTo(40, -7); g.lineTo(96, -5); g.quadraticCurveTo(104, 2, 96, 7); g.lineTo(40, 7); g.closePath(); const kg = g.createLinearGradient(0, -7, 0, 7); kg.addColorStop(0, "#f4f7fb"); kg.addColorStop(1, "#8a929e"); g.fillStyle = kg; g.fill(); g.lineWidth = 2; g.strokeStyle = INK; g.stroke(); }
   g.restore(); }
-function brazoB(g, sx, sy, hx, hy, col, side) { const mx = (sx + hx) / 2 + side * 26, my = (sy + hy) / 2 + 18; thick(g, [[sx, sy], [mx, my], [hx, hy]], 13, col); ink(g, () => { g.beginPath(); g.arc(hx, hy, 14, 0, 7); }, col, 3); }
 // o: {sq, look:[x,y], bib, rub, eat (fase 0-1 o -1), heart, drool, stretch, blink, brow, chew}
-function bacteriaChef(g, x, y, s, t, k, o = {}) {
-  const col = [["#c49af0", "#7a40b8"], ["#a6dc8e", "#4f9a3a"], ["#8ee0e6", "#2f9aa6"], ["#ffb38a", "#c8602a"]][k % 4], sq = o.sq || 0, st = o.stretch || 0, W2 = 110 * (1 + st);
-  g.save(); g.translate(x, y); g.scale(s * (1 + sq * .25), s * (1 - sq * .25)); g.translate(0, sq * 30); g.rotate(.06 * Math.sin(t * 5 + k));
-  const B = () => { g.beginPath(); g.roundRect(-W2, -60, W2 * 2, 120, 60); };
-  // flagelo y pili
-  g.beginPath(); for (let i = 0; i <= 40; i++) { const px = -W2 - i * 6, py = 10 + Math.sin(i * .4 - t * 16 + k) * 14 * (i / 40); i ? g.lineTo(px, py) : g.moveTo(px, py); } g.lineWidth = 3; g.strokeStyle = "rgba(42,26,24,.8)"; g.stroke();
-  for (let i = 0; i < 30; i++) { const a = i / 30 * Math.PI * 2; g.beginPath(); g.moveTo(Math.cos(a) * (W2 - 2), Math.sin(a) * 58); g.lineTo(Math.cos(a) * (W2 + 18), Math.sin(a) * 74 + 3 * Math.sin(t * 10 + i)); g.lineWidth = 1.2; g.strokeStyle = "rgba(42,26,24,.5)"; g.stroke(); }
-  { const gr = g.createRadialGradient(-40, -30, 6, 0, 0, 130 * (1 + st)); gr.addColorStop(0, col[0]); gr.addColorStop(1, col[1]); B(); g.fillStyle = gr; g.fill(); }
-  g.save(); B(); g.clip(); { const R = rng(31 + k); for (let i = 0; i < 80; i++) { g.beginPath(); g.arc((-95 + R() * 190) * (1 + st), -48 + R() * 96, 1.5 + R() * 2.5, 0, 7); g.fillStyle = `rgba(40,10,50,${.1 + R() * .15})`; g.fill(); } } g.restore();
-  brillo(g, B, 110, { spec: .6, sh: .4 }); B(); g.lineWidth = 3; g.strokeStyle = INK; g.stroke();
-  if (st > 0) for (const sd of [-1, 1]) { g.beginPath(); g.moveTo(-14 * st * 3, sd * 60); g.quadraticCurveTo(0, sd * (60 - 40 * st * 2), 14 * st * 3, sd * 60); g.lineWidth = 4; g.strokeStyle = INK; g.stroke(); } // se estrangula para dividirse
-  // babero
-  if (o.bib > 0) { g.save(); g.translate(0, 34 - 40 * (1 - o.bib)); g.globalAlpha = Math.min(1, o.bib * 2); const P = () => { g.beginPath(); g.moveTo(-56, 6); g.lineTo(56, 6); g.lineTo(44, 96); g.quadraticCurveTo(0, 108, -44, 96); g.closePath(); }; P(); g.fillStyle = "#fbf8f2"; g.fill(); g.save(); P(); g.clip(); for (let i = 0; i < 6; i++) { g.fillStyle = "rgba(210,50,60,.35)"; g.fillRect(-60 + i * 22, 0, 11, 120); g.fillRect(-60, 14 + i * 22, 130, 11); } pat(g, texTela(), 1); shadeR(g, -10, 40, 80, .35, .2); g.restore(); P(); g.lineWidth = 2.5; g.strokeStyle = INK; g.stroke();
-    for (const sd of [-1, 1]) ink(g, () => { g.beginPath(); g.ellipse(sd * 60, 4, 12, 8, sd * .5, 0, 7); }, "#fbf8f2", 3); g.restore(); }
-  // ojos
-  const lk = o.look || [0, 0], bl = o.blink ? 1 : 0;
-  for (const ex of [-36, 36]) { ink(g, () => { g.beginPath(); g.ellipse(ex, -16, 23, 26, 0, 0, 7); }, "#fff", 3);
-    if (bl) { g.save(); g.beginPath(); g.ellipse(ex, -16, 23, 26, 0, 0, 7); g.clip(); g.fillStyle = col[1]; g.fillRect(ex - 30, -46, 60, 56); g.restore(); line(g, [[ex - 20, -8], [ex + 20, -8]], 3, INK); }
-    else if (o.heart > 0) corazonB(g, ex, -14, 20 * (o.heart + .12 * Math.sin(t * 18)));
-    else { const ix = ex + lk[0] * 9, iy = -12 + lk[1] * 10; g.beginPath(); g.arc(ix, iy, 11, 0, 7); g.fillStyle = "#3a1a10"; g.fill(); g.beginPath(); g.arc(ix, iy, 6, 0, 7); g.fillStyle = "#050303"; g.fill(); g.beginPath(); g.arc(ix - 4, iy - 5, 3.5, 0, 7); g.fillStyle = "#fff"; g.fill(); } }
-  for (const sd of [-1, 1]) { g.save(); g.translate(sd * 36, -50 - (o.brow || 0) * 8); g.rotate(sd * (o.brow > 0 ? -.25 : .2)); g.beginPath(); g.roundRect(-18, -4, 36, 8, 4); g.fillStyle = INK2; g.fill(); g.restore(); }
-  // boca
-  const eat = o.eat ?? -1, open = eat >= 0 ? ss(.4, .5, eat) * (1 - ss(.58, .64, eat)) : (o.open || 0), chew = eat >= 0 ? ss(.62, .66, eat) * Math.abs(Math.sin(t * 14 + k)) : (o.chew || 0);
-  if (open > .05) { ink(g, () => { g.beginPath(); g.ellipse(4, 26, 26, 6 + 22 * open, 0, 0, 7); }, "#4a1020", 3); g.beginPath(); g.ellipse(4, 26 + 14 * open, 14, 6 * open, 0, 0, 7); g.fillStyle = "#e86a7a"; g.fill(); }
-  else { g.beginPath(); g.moveTo(-18, 24); g.quadraticCurveTo(4, 30 + 8 * chew, 26, 22); g.lineWidth = 4; g.strokeStyle = INK; g.lineCap = "round"; g.stroke(); if (o.grin) { ink(g, () => { g.beginPath(); g.moveTo(-26, 18); g.quadraticCurveTo(4, 56, 34, 18); g.closePath(); }, "#4a1020", 3); g.beginPath(); g.ellipse(4, 36, 12, 6, 0, 0, 7); g.fillStyle = "#e86a7a"; g.fill(); } }
-  if (eat >= .6) for (const sd of [-1, 1]) { const cr = 12 + 8 * chew * (1 - ss(.9, 1, eat)); g.beginPath(); g.arc(4 + sd * 34, 26, cr, 0, 7); g.fillStyle = col[0]; g.fill(); g.lineWidth = 2; g.strokeStyle = "rgba(42,26,24,.6)"; g.stroke(); } // cachetes llenos
-  if (o.drool > 0) { const dl = 10 + 40 * o.drool; g.beginPath(); g.moveTo(18, 30); g.quadraticCurveTo(22, 30 + dl * .6, 20, 30 + dl); g.lineWidth = 4; g.strokeStyle = "rgba(190,230,255,.85)"; g.stroke(); g.beginPath(); g.arc(20, 32 + dl, 6, 0, 7); g.fillStyle = "rgba(190,230,255,.9)"; g.fill(); }
-  // brazos y cubiertos
-  let HR = [120, 60], aR = -1.3, HL = [-122, 60], aL = -1.85, drop = 0;
-  if (o.rub > 0) { const w = Math.sin(t * 22) * 10; HR = [22 + w, 74]; HL = [-22 + w, 74]; aR = -1.2; aL = -1.95; }
-  if (eat >= 0) { const P0 = [120, 60], P1 = [25, 91], P2 = [95, 24]; const e = eIO;
-    if (eat < .3) { const q = e(eat / .3); HR = mix(P0, P1, q); aR = lerp(-1.3, 1.75, q); }
-    else if (eat < .55) { const q = e((eat - .3) / .25); HR = mix(P1, P2, q); aR = lerp(1.75, Math.PI, q); drop = 1; }
-    else { const q = e(clamp((eat - .55) / .3)); HR = mix(P2, P0, q); aR = lerp(Math.PI, -1.3 + Math.PI * 2 * 0, q); drop = eat < .6 ? 1 : 0; }
-    HL = [-122, 66 + 10 * Math.sin(eat * 6.28)]; }
-  cubierto(g, HL[0], HL[1], aL, "knife"); brazoB(g, -W2 + 14, 18, HL[0], HL[1], col[1], -1);
-  cubierto(g, HR[0], HR[1], aR, "fork", drop); brazoB(g, W2 - 14, 18, HR[0], HR[1], col[1], 1);
-  g.restore(); }
 function aroma(g, x, y, t, a) { if (a <= 0) return; g.save(); g.globalAlpha = a; for (let j = 0; j < 3; j++) { const ph = (t * .5 + j / 3) % 1; g.beginPath(); for (let i = 0; i <= 20; i++) { const yy = y - i * 9 - ph * 40, xx = x + (j - 1) * 22 + Math.sin(i * .5 + t * 3 + j) * 12; i ? g.lineTo(xx, yy) : g.moveTo(xx, yy); } g.lineWidth = 5; g.strokeStyle = `rgba(255,220,120,${.5 * (1 - ph)})`; g.lineCap = "round"; g.stroke(); } g.restore(); }
 const BUFE = (ctx, t, u, S) => { bgToon(ctx, "#4a2a1a", "#120804", 540, 1100); bokeh(ctx, t, 14, 13); rayos(ctx, u, 1180, 300, "255,200,140", .1, 5, 2.1, .4); // las bacterias encuentran bufé libre
   const XS = [330, 540, 750], SEAT = [1226, 1214, 1226], PEEK = 1352, KC = [0, 1, 3]; ctx.save(); ctx.translate(540, 1480); ctx.scale(1.8, 1.8); ctx.translate(-540, -1370);
