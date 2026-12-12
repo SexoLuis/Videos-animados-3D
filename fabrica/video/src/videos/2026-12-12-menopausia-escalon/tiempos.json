@@ -1,0 +1,645 @@
+{
+ "duracion": 45.400816,
+ "palabras": [
+  {
+   "w": "La",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "w": "menopausia",
+   "start": 0.24,
+   "end": 0.88
+  },
+  {
+   "w": "no",
+   "start": 1.04,
+   "end": 1.2
+  },
+  {
+   "w": "llega",
+   "start": 1.28,
+   "end": 1.52
+  },
+  {
+   "w": "poco",
+   "start": 1.6,
+   "end": 1.84
+  },
+  {
+   "w": "a",
+   "start": 1.88,
+   "end": 1.92
+  },
+  {
+   "w": "poco:",
+   "start": 2,
+   "end": 2.64
+  },
+  {
+   "w": "llega",
+   "start": 2.72,
+   "end": 3.04
+  },
+  {
+   "w": "de",
+   "start": 3.2,
+   "end": 3.28
+  },
+  {
+   "w": "golpe.",
+   "start": 3.36,
+   "end": 4.08
+  },
+  {
+   "w": "Pero",
+   "start": 4.32,
+   "end": 4.48
+  },
+  {
+   "w": "lo",
+   "start": 4.56,
+   "end": 4.64
+  },
+  {
+   "w": "raro",
+   "start": 4.72,
+   "end": 5.04
+  },
+  {
+   "w": "es",
+   "start": 5.2,
+   "end": 5.28
+  },
+  {
+   "w": "que",
+   "start": 5.36,
+   "end": 5.44
+  },
+  {
+   "w": "tu",
+   "start": 5.52,
+   "end": 5.6
+  },
+  {
+   "w": "cuerpo",
+   "start": 5.64,
+   "end": 5.92
+  },
+  {
+   "w": "empieza",
+   "start": 6,
+   "end": 6.24
+  },
+  {
+   "w": "a",
+   "start": 6.28,
+   "end": 6.32
+  },
+  {
+   "w": "prepararla",
+   "start": 6.4,
+   "end": 7.04
+  },
+  {
+   "w": "quince",
+   "start": 7.12,
+   "end": 7.44
+  },
+  {
+   "w": "años",
+   "start": 7.6,
+   "end": 7.84
+  },
+  {
+   "w": "antes.",
+   "start": 7.92,
+   "end": 8.8
+  },
+  {
+   "w": "Un",
+   "start": 8.88,
+   "end": 8.96
+  },
+  {
+   "w": "equipo",
+   "start": 9.04,
+   "end": 9.28
+  },
+  {
+   "w": "del",
+   "start": 9.36,
+   "end": 9.44
+  },
+  {
+   "w": "Instituto",
+   "start": 9.48,
+   "end": 9.92
+  },
+  {
+   "w": "Weizmann",
+   "start": 10,
+   "end": 10.48
+  },
+  {
+   "w": "revisó",
+   "start": 10.56,
+   "end": 10.96
+  },
+  {
+   "w": "más",
+   "start": 11,
+   "end": 11.12
+  },
+  {
+   "w": "de",
+   "start": 11.2,
+   "end": 11.36
+  },
+  {
+   "w": "trescientos",
+   "start": 11.52,
+   "end": 12.08
+  },
+  {
+   "w": "millones",
+   "start": 12.16,
+   "end": 12.56
+  },
+  {
+   "w": "de",
+   "start": 12.64,
+   "end": 12.68
+  },
+  {
+   "w": "análisis",
+   "start": 12.72,
+   "end": 13.12
+  },
+  {
+   "w": "de",
+   "start": 13.2,
+   "end": 13.28
+  },
+  {
+   "w": "sangre",
+   "start": 13.36,
+   "end": 13.76
+  },
+  {
+   "w": "de",
+   "start": 13.84,
+   "end": 14
+  },
+  {
+   "w": "un",
+   "start": 14.08,
+   "end": 14.16
+  },
+  {
+   "w": "millón",
+   "start": 14.32,
+   "end": 14.64
+  },
+  {
+   "w": "de",
+   "start": 14.68,
+   "end": 14.72
+  },
+  {
+   "w": "mujeres.",
+   "start": 14.8,
+   "end": 15.68
+  },
+  {
+   "w": "Primero,",
+   "start": 15.76,
+   "end": 16.4
+  },
+  {
+   "w": "las",
+   "start": 16.48,
+   "end": 16.56
+  },
+  {
+   "w": "hormonas",
+   "start": 16.6,
+   "end": 16.96
+  },
+  {
+   "w": "de",
+   "start": 17,
+   "end": 17.04
+  },
+  {
+   "w": "la",
+   "start": 17.08,
+   "end": 17.12
+  },
+  {
+   "w": "fertilidad",
+   "start": 17.2,
+   "end": 17.76
+  },
+  {
+   "w": "empiezan",
+   "start": 17.84,
+   "end": 18.24
+  },
+  {
+   "w": "a",
+   "start": 18.28,
+   "end": 18.32
+  },
+  {
+   "w": "bajar",
+   "start": 18.36,
+   "end": 18.64
+  },
+  {
+   "w": "en",
+   "start": 18.72,
+   "end": 18.8
+  },
+  {
+   "w": "silencio,",
+   "start": 18.88,
+   "end": 19.68
+  },
+  {
+   "w": "años",
+   "start": 19.76,
+   "end": 20.16
+  },
+  {
+   "w": "antes.",
+   "start": 20.36,
+   "end": 21.04
+  },
+  {
+   "w": "Luego,",
+   "start": 21.08,
+   "end": 21.68
+  },
+  {
+   "w": "justo",
+   "start": 21.84,
+   "end": 22.08
+  },
+  {
+   "w": "en",
+   "start": 22.12,
+   "end": 22.16
+  },
+  {
+   "w": "la",
+   "start": 22.2,
+   "end": 22.24
+  },
+  {
+   "w": "última",
+   "start": 22.32,
+   "end": 22.64
+  },
+  {
+   "w": "regla,",
+   "start": 22.72,
+   "end": 23.28
+  },
+  {
+   "w": "cincuenta",
+   "start": 23.36,
+   "end": 23.84
+  },
+  {
+   "w": "y",
+   "start": 23.92,
+   "end": 24.08
+  },
+  {
+   "w": "dos",
+   "start": 24.16,
+   "end": 24.24
+  },
+  {
+   "w": "de",
+   "start": 24.32,
+   "end": 24.4
+  },
+  {
+   "w": "noventa",
+   "start": 24.48,
+   "end": 24.88
+  },
+  {
+   "w": "análisis",
+   "start": 24.96,
+   "end": 25.6
+  },
+  {
+   "w": "dan",
+   "start": 25.68,
+   "end": 25.84
+  },
+  {
+   "w": "un",
+   "start": 25.96,
+   "end": 26.08
+  },
+  {
+   "w": "salto",
+   "start": 26.16,
+   "end": 26.4
+  },
+  {
+   "w": "de",
+   "start": 26.48,
+   "end": 26.52
+  },
+  {
+   "w": "escalón.",
+   "start": 26.56,
+   "end": 27.36
+  },
+  {
+   "w": "Cambian",
+   "start": 27.44,
+   "end": 27.68
+  },
+  {
+   "w": "los",
+   "start": 27.76,
+   "end": 27.84
+  },
+  {
+   "w": "huesos,",
+   "start": 27.92,
+   "end": 28.56
+  },
+  {
+   "w": "el",
+   "start": 28.64,
+   "end": 28.72
+  },
+  {
+   "w": "hígado,",
+   "start": 28.76,
+   "end": 29.28
+  },
+  {
+   "w": "los",
+   "start": 29.36,
+   "end": 29.44
+  },
+  {
+   "w": "riñones",
+   "start": 29.56,
+   "end": 30.08
+  },
+  {
+   "w": "y",
+   "start": 30.12,
+   "end": 30.16
+  },
+  {
+   "w": "las",
+   "start": 30.24,
+   "end": 30.4
+  },
+  {
+   "w": "grasas",
+   "start": 30.48,
+   "end": 30.8
+  },
+  {
+   "w": "de",
+   "start": 30.84,
+   "end": 30.88
+  },
+  {
+   "w": "la",
+   "start": 30.92,
+   "end": 30.96
+  },
+  {
+   "w": "sangre.",
+   "start": 31.04,
+   "end": 31.84
+  },
+  {
+   "w": "En",
+   "start": 31.88,
+   "end": 31.92
+  },
+  {
+   "w": "los",
+   "start": 32,
+   "end": 32.08
+  },
+  {
+   "w": "hombres",
+   "start": 32.16,
+   "end": 32.4
+  },
+  {
+   "w": "de",
+   "start": 32.44,
+   "end": 32.48
+  },
+  {
+   "w": "la",
+   "start": 32.52,
+   "end": 32.56
+  },
+  {
+   "w": "misma",
+   "start": 32.64,
+   "end": 32.88
+  },
+  {
+   "w": "edad",
+   "start": 33.08,
+   "end": 33.28
+  },
+  {
+   "w": "no",
+   "start": 33.44,
+   "end": 33.6
+  },
+  {
+   "w": "aparece",
+   "start": 33.68,
+   "end": 34.08
+  },
+  {
+   "w": "ese",
+   "start": 34.16,
+   "end": 34.24
+  },
+  {
+   "w": "escalón.",
+   "start": 34.4,
+   "end": 35.04
+  },
+  {
+   "w": "Y",
+   "start": 35.08,
+   "end": 35.12
+  },
+  {
+   "w": "en",
+   "start": 35.2,
+   "end": 35.24
+  },
+  {
+   "w": "las",
+   "start": 35.28,
+   "end": 35.36
+  },
+  {
+   "w": "mujeres",
+   "start": 35.44,
+   "end": 35.76
+  },
+  {
+   "w": "con",
+   "start": 35.84,
+   "end": 35.92
+  },
+  {
+   "w": "terapia",
+   "start": 36,
+   "end": 36.24
+  },
+  {
+   "w": "hormonal,",
+   "start": 36.293,
+   "end": 36.88
+  },
+  {
+   "w": "el",
+   "start": 36.92,
+   "end": 36.96
+  },
+  {
+   "w": "salto",
+   "start": 37.04,
+   "end": 37.36
+  },
+  {
+   "w": "fue",
+   "start": 37.44,
+   "end": 37.6
+  },
+  {
+   "w": "más",
+   "start": 37.68,
+   "end": 37.84
+  },
+  {
+   "w": "pequeño,",
+   "start": 37.92,
+   "end": 38.56
+  },
+  {
+   "w": "aunque",
+   "start": 38.6,
+   "end": 38.88
+  },
+  {
+   "w": "eso",
+   "start": 39,
+   "end": 39.12
+  },
+  {
+   "w": "aún",
+   "start": 39.16,
+   "end": 39.36
+  },
+  {
+   "w": "falta",
+   "start": 39.44,
+   "end": 39.6
+  },
+  {
+   "w": "confirmarlo.",
+   "start": 39.8,
+   "end": 40.64
+  },
+  {
+   "w": "Así",
+   "start": 40.72,
+   "end": 40.88
+  },
+  {
+   "w": "que",
+   "start": 40.96,
+   "end": 41.04
+  },
+  {
+   "w": "no",
+   "start": 41.28,
+   "end": 41.44
+  },
+  {
+   "w": "es",
+   "start": 41.52,
+   "end": 41.6
+  },
+  {
+   "w": "la",
+   "start": 41.68,
+   "end": 41.76
+  },
+  {
+   "w": "edad:",
+   "start": 41.92,
+   "end": 42.4
+  },
+  {
+   "w": "es",
+   "start": 42.48,
+   "end": 42.56
+  },
+  {
+   "w": "un",
+   "start": 42.64,
+   "end": 42.8
+  },
+  {
+   "w": "cambio",
+   "start": 42.84,
+   "end": 43.12
+  },
+  {
+   "w": "de",
+   "start": 43.2,
+   "end": 43.28
+  },
+  {
+   "w": "etapa,",
+   "start": 43.4,
+   "end": 44.08
+  },
+  {
+   "w": "y",
+   "start": 44.16,
+   "end": 44.2
+  },
+  {
+   "w": "se",
+   "start": 44.24,
+   "end": 44.4
+  },
+  {
+   "w": "puede",
+   "start": 44.453,
+   "end": 44.56
+  },
+  {
+   "w": "acompañar.",
+   "start": 44.68,
+   "end": 45.44
+  }
+ ]
+}

@@ -1,0 +1,630 @@
+{
+ "duracion": 46.106122,
+ "palabras": [
+  {
+   "w": "Tu",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "w": "mamografía",
+   "start": 0.213,
+   "end": 0.88
+  },
+  {
+   "w": "también",
+   "start": 0.96,
+   "end": 1.36
+  },
+  {
+   "w": "puede",
+   "start": 1.44,
+   "end": 1.68
+  },
+  {
+   "w": "ver",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "w": "tu",
+   "start": 1.92,
+   "end": 2
+  },
+  {
+   "w": "corazón.",
+   "start": 2.08,
+   "end": 2.8
+  },
+  {
+   "w": "Pero",
+   "start": 3.04,
+   "end": 3.2
+  },
+  {
+   "w": "lo",
+   "start": 3.28,
+   "end": 3.36
+  },
+  {
+   "w": "raro",
+   "start": 3.44,
+   "end": 3.76
+  },
+  {
+   "w": "es",
+   "start": 3.84,
+   "end": 3.92
+  },
+  {
+   "w": "que",
+   "start": 4,
+   "end": 4.16
+  },
+  {
+   "w": "casi",
+   "start": 4.2,
+   "end": 4.48
+  },
+  {
+   "w": "nunca",
+   "start": 4.64,
+   "end": 4.88
+  },
+  {
+   "w": "te",
+   "start": 4.96,
+   "end": 5.04
+  },
+  {
+   "w": "lo",
+   "start": 5.12,
+   "end": 5.2
+  },
+  {
+   "w": "dicen.",
+   "start": 5.32,
+   "end": 5.88
+  },
+  {
+   "w": "En",
+   "start": 6.16,
+   "end": 6.24
+  },
+  {
+   "w": "la",
+   "start": 6.28,
+   "end": 6.32
+  },
+  {
+   "w": "imagen,",
+   "start": 6.56,
+   "end": 6.96
+  },
+  {
+   "w": "a",
+   "start": 7,
+   "end": 7.04
+  },
+  {
+   "w": "veces",
+   "start": 7.08,
+   "end": 7.28
+  },
+  {
+   "w": "aparecen",
+   "start": 7.36,
+   "end": 7.76
+  },
+  {
+   "w": "puntitos",
+   "start": 7.84,
+   "end": 8.32
+  },
+  {
+   "w": "blancos",
+   "start": 8.4,
+   "end": 8.8
+  },
+  {
+   "w": "en",
+   "start": 8.84,
+   "end": 8.88
+  },
+  {
+   "w": "las",
+   "start": 8.96,
+   "end": 9.04
+  },
+  {
+   "w": "arterias",
+   "start": 9.12,
+   "end": 9.52
+  },
+  {
+   "w": "del",
+   "start": 9.56,
+   "end": 9.6
+  },
+  {
+   "w": "pecho:",
+   "start": 9.76,
+   "end": 10.48
+  },
+  {
+   "w": "es",
+   "start": 10.6,
+   "end": 10.72
+  },
+  {
+   "w": "calcio",
+   "start": 10.8,
+   "end": 11.28
+  },
+  {
+   "w": "pegado",
+   "start": 11.36,
+   "end": 11.76
+  },
+  {
+   "w": "a",
+   "start": 11.8,
+   "end": 11.84
+  },
+  {
+   "w": "sus",
+   "start": 11.92,
+   "end": 12
+  },
+  {
+   "w": "paredes.",
+   "start": 12.08,
+   "end": 12.76
+  },
+  {
+   "w": "Se",
+   "start": 12.96,
+   "end": 13.04
+  },
+  {
+   "w": "llama",
+   "start": 13.12,
+   "end": 13.36
+  },
+  {
+   "w": "calcificación",
+   "start": 13.52,
+   "end": 14.4
+  },
+  {
+   "w": "arterial",
+   "start": 14.56,
+   "end": 15.04
+  },
+  {
+   "w": "mamaria,",
+   "start": 15.12,
+   "end": 15.84
+  },
+  {
+   "w": "y",
+   "start": 15.88,
+   "end": 15.92
+  },
+  {
+   "w": "se",
+   "start": 16,
+   "end": 16.08
+  },
+  {
+   "w": "ha",
+   "start": 16.107,
+   "end": 16.133
+  },
+  {
+   "w": "relacionado",
+   "start": 16.16,
+   "end": 16.72
+  },
+  {
+   "w": "con",
+   "start": 16.8,
+   "end": 16.96
+  },
+  {
+   "w": "más",
+   "start": 17.04,
+   "end": 17.28
+  },
+  {
+   "w": "riesgo",
+   "start": 17.36,
+   "end": 17.6
+  },
+  {
+   "w": "de",
+   "start": 17.68,
+   "end": 17.72
+  },
+  {
+   "w": "infarto",
+   "start": 17.76,
+   "end": 18.24
+  },
+  {
+   "w": "y",
+   "start": 18.32,
+   "end": 18.4
+  },
+  {
+   "w": "de",
+   "start": 18.44,
+   "end": 18.48
+  },
+  {
+   "w": "derrame.",
+   "start": 18.56,
+   "end": 19.04
+  },
+  {
+   "w": "En",
+   "start": 19.52,
+   "end": 19.6
+  },
+  {
+   "w": "un",
+   "start": 19.68,
+   "end": 19.72
+  },
+  {
+   "w": "estudio",
+   "start": 19.76,
+   "end": 20.16
+  },
+  {
+   "w": "del",
+   "start": 20.24,
+   "end": 20.32
+  },
+  {
+   "w": "hospital",
+   "start": 20.52,
+   "end": 20.72
+  },
+  {
+   "w": "Mount",
+   "start": 20.8,
+   "end": 21.04
+  },
+  {
+   "w": "Sinai,",
+   "start": 21.12,
+   "end": 21.76
+  },
+  {
+   "w": "doscientas",
+   "start": 21.84,
+   "end": 22.4
+  },
+  {
+   "w": "setenta",
+   "start": 22.48,
+   "end": 22.8
+  },
+  {
+   "w": "y",
+   "start": 22.88,
+   "end": 22.96
+  },
+  {
+   "w": "siete",
+   "start": 23.013,
+   "end": 23.12
+  },
+  {
+   "w": "mujeres",
+   "start": 23.28,
+   "end": 23.68
+  },
+  {
+   "w": "con",
+   "start": 23.76,
+   "end": 23.84
+  },
+  {
+   "w": "esos",
+   "start": 23.88,
+   "end": 24.08
+  },
+  {
+   "w": "puntitos",
+   "start": 24.12,
+   "end": 24.64
+  },
+  {
+   "w": "recibieron",
+   "start": 24.8,
+   "end": 25.28
+  },
+  {
+   "w": "una",
+   "start": 25.36,
+   "end": 25.44
+  },
+  {
+   "w": "carta.",
+   "start": 25.52,
+   "end": 26.32
+  },
+  {
+   "w": "A",
+   "start": 26.36,
+   "end": 26.4
+  },
+  {
+   "w": "la",
+   "start": 26.44,
+   "end": 26.48
+  },
+  {
+   "w": "mitad",
+   "start": 26.56,
+   "end": 26.96
+  },
+  {
+   "w": "les",
+   "start": 27.04,
+   "end": 27.2
+  },
+  {
+   "w": "explicaron",
+   "start": 27.28,
+   "end": 27.76
+  },
+  {
+   "w": "qué",
+   "start": 27.84,
+   "end": 27.92
+  },
+  {
+   "w": "significaban.",
+   "start": 28,
+   "end": 29.12
+  },
+  {
+   "w": "Ellas",
+   "start": 29.24,
+   "end": 29.52
+  },
+  {
+   "w": "fueron",
+   "start": 29.56,
+   "end": 29.76
+  },
+  {
+   "w": "al",
+   "start": 29.84,
+   "end": 29.92
+  },
+  {
+   "w": "médico",
+   "start": 30,
+   "end": 30.4
+  },
+  {
+   "w": "dos",
+   "start": 30.52,
+   "end": 30.64
+  },
+  {
+   "w": "veces",
+   "start": 30.72,
+   "end": 31.04
+  },
+  {
+   "w": "y",
+   "start": 31.08,
+   "end": 31.12
+  },
+  {
+   "w": "media",
+   "start": 31.2,
+   "end": 31.44
+  },
+  {
+   "w": "más,",
+   "start": 31.52,
+   "end": 32
+  },
+  {
+   "w": "y",
+   "start": 32.04,
+   "end": 32.08
+  },
+  {
+   "w": "les",
+   "start": 32.16,
+   "end": 32.24
+  },
+  {
+   "w": "encontraron",
+   "start": 32.32,
+   "end": 32.96
+  },
+  {
+   "w": "once",
+   "start": 33.04,
+   "end": 33.36
+  },
+  {
+   "w": "casos",
+   "start": 33.44,
+   "end": 33.76
+  },
+  {
+   "w": "de",
+   "start": 33.8,
+   "end": 33.84
+  },
+  {
+   "w": "enfermedad",
+   "start": 33.88,
+   "end": 34.32
+  },
+  {
+   "w": "del",
+   "start": 34.4,
+   "end": 34.48
+  },
+  {
+   "w": "corazón",
+   "start": 34.56,
+   "end": 34.88
+  },
+  {
+   "w": "escondida.",
+   "start": 34.96,
+   "end": 36
+  },
+  {
+   "w": "Ojo:",
+   "start": 36.08,
+   "end": 36.64
+  },
+  {
+   "w": "el",
+   "start": 36.68,
+   "end": 36.72
+  },
+  {
+   "w": "estudio",
+   "start": 36.8,
+   "end": 37.28
+  },
+  {
+   "w": "es",
+   "start": 37.36,
+   "end": 37.44
+  },
+  {
+   "w": "preliminar,",
+   "start": 37.52,
+   "end": 38.24
+  },
+  {
+   "w": "y",
+   "start": 38.28,
+   "end": 38.32
+  },
+  {
+   "w": "no",
+   "start": 38.48,
+   "end": 38.56
+  },
+  {
+   "w": "tener",
+   "start": 38.64,
+   "end": 38.88
+  },
+  {
+   "w": "puntitos",
+   "start": 38.96,
+   "end": 39.44
+  },
+  {
+   "w": "no",
+   "start": 39.6,
+   "end": 39.68
+  },
+  {
+   "w": "garantiza",
+   "start": 39.76,
+   "end": 40.24
+  },
+  {
+   "w": "nada.",
+   "start": 40.32,
+   "end": 40.96
+  },
+  {
+   "w": "Así",
+   "start": 41.04,
+   "end": 41.16
+  },
+  {
+   "w": "que",
+   "start": 41.2,
+   "end": 41.44
+  },
+  {
+   "w": "en",
+   "start": 41.52,
+   "end": 41.6
+  },
+  {
+   "w": "tu",
+   "start": 41.68,
+   "end": 41.76
+  },
+  {
+   "w": "próxima",
+   "start": 41.8,
+   "end": 42.16
+  },
+  {
+   "w": "mamografía,",
+   "start": 42.2,
+   "end": 43.04
+  },
+  {
+   "w": "pregunta",
+   "start": 43.12,
+   "end": 43.44
+  },
+  {
+   "w": "también",
+   "start": 43.52,
+   "end": 43.84
+  },
+  {
+   "w": "por",
+   "start": 43.88,
+   "end": 43.92
+  },
+  {
+   "w": "tu",
+   "start": 44,
+   "end": 44.08
+  },
+  {
+   "w": "corazón:",
+   "start": 44.16,
+   "end": 44.96
+  },
+  {
+   "w": "es",
+   "start": 45.04,
+   "end": 45.12
+  },
+  {
+   "w": "un",
+   "start": 45.16,
+   "end": 45.2
+  },
+  {
+   "w": "dos",
+   "start": 45.28,
+   "end": 45.36
+  },
+  {
+   "w": "por",
+   "start": 45.44,
+   "end": 45.6
+  },
+  {
+   "w": "uno.",
+   "start": 45.68,
+   "end": 46.16
+  }
+ ]
+}

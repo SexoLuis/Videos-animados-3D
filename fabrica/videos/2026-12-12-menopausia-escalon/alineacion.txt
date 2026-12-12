@@ -1,0 +1,12 @@
+  0.00-  2.64  La menopausia no llega poco a poco:
+  2.72-  4.08  llega de golpe.
+  4.32-  8.80  Pero lo raro es que tu cuerpo empieza a prepararla quince años antes.
+  8.88- 15.68  Un equipo del Instituto Weizmann revisó más de trescientos millones de análisis de sangre de un millón de mujeres.
+ 15.76- 21.04  Primero, las hormonas de la fertilidad empiezan a bajar en silencio, años antes.
+ 21.08- 27.36  Luego, justo en la última regla, cincuenta y dos de noventa análisis dan un salto de escalón.
+ 27.44- 31.84  Cambian los huesos, el hígado, los riñones y las grasas de la sangre.
+ 31.88- 35.04  En los hombres de la misma edad no aparece ese escalón.
+ 35.08- 40.64  Y en las mujeres con terapia hormonal, el salto fue más pequeño, aunque eso aún falta confirmarlo.
+ 40.72- 42.40  Así que no es la edad:
+ 42.48- 45.44  es un cambio de etapa, y se puede acompañar.
+(tiempos exactos de ElevenLabs)

@@ -1,0 +1,12 @@
+  0.00-  3.28  Tu sangre cambia de química según el día de tu ciclo.
+  3.32-  7.52  Y lo raro es que casi nadie lo toma en cuenta al leer tus análisis.
+  7.56- 15.36  Un equipo de la Universidad de Aarhus revisó casi tres mil proteínas en la sangre de dos mil setecientas sesenta mujeres.
+ 15.44- 19.88  Ciento noventa y ocho subían y bajaban siguiendo el ciclo, como una marea.
+ 20.16- 21.52  No son solo hormonas:
+ 21.56- 25.20  también hay mensajeros del sistema inmune y factores de crecimiento.
+ 25.44- 28.52  Varias se relacionan con la endometriosis y los miomas.
+ 28.72- 34.80  Con setenta y cinco de ellas, los científicos podían adivinar en qué fase del ciclo estaba cada mujer.
+ 34.88- 38.80  Por eso, si te sacan sangre, anota qué día de tu ciclo es.
+ 38.88- 40.40  Tu cuerpo no está loco:
+ 40.44- 41.92  solo trabaja por turnos.
+(tiempos exactos de ElevenLabs)

@@ -1,0 +1,620 @@
+{
+ "duracion": 41.874286,
+ "palabras": [
+  {
+   "w": "Tu",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "w": "sangre",
+   "start": 0.2,
+   "end": 0.56
+  },
+  {
+   "w": "cambia",
+   "start": 0.64,
+   "end": 0.96
+  },
+  {
+   "w": "de",
+   "start": 1.04,
+   "end": 1.12
+  },
+  {
+   "w": "química",
+   "start": 1.16,
+   "end": 1.52
+  },
+  {
+   "w": "según",
+   "start": 1.6,
+   "end": 1.84
+  },
+  {
+   "w": "el",
+   "start": 1.92,
+   "end": 2
+  },
+  {
+   "w": "día",
+   "start": 2.08,
+   "end": 2.24
+  },
+  {
+   "w": "de",
+   "start": 2.28,
+   "end": 2.32
+  },
+  {
+   "w": "tu",
+   "start": 2.4,
+   "end": 2.48
+  },
+  {
+   "w": "ciclo.",
+   "start": 2.56,
+   "end": 3.28
+  },
+  {
+   "w": "Y",
+   "start": 3.32,
+   "end": 3.36
+  },
+  {
+   "w": "lo",
+   "start": 3.4,
+   "end": 3.44
+  },
+  {
+   "w": "raro",
+   "start": 3.52,
+   "end": 3.84
+  },
+  {
+   "w": "es",
+   "start": 4,
+   "end": 4.08
+  },
+  {
+   "w": "que",
+   "start": 4.16,
+   "end": 4.32
+  },
+  {
+   "w": "casi",
+   "start": 4.427,
+   "end": 4.64
+  },
+  {
+   "w": "nadie",
+   "start": 4.8,
+   "end": 5.04
+  },
+  {
+   "w": "lo",
+   "start": 5.12,
+   "end": 5.2
+  },
+  {
+   "w": "toma",
+   "start": 5.28,
+   "end": 5.44
+  },
+  {
+   "w": "en",
+   "start": 5.48,
+   "end": 5.52
+  },
+  {
+   "w": "cuenta",
+   "start": 5.6,
+   "end": 5.84
+  },
+  {
+   "w": "al",
+   "start": 5.92,
+   "end": 6
+  },
+  {
+   "w": "leer",
+   "start": 6.04,
+   "end": 6.24
+  },
+  {
+   "w": "tus",
+   "start": 6.28,
+   "end": 6.4
+  },
+  {
+   "w": "análisis.",
+   "start": 6.48,
+   "end": 7.52
+  },
+  {
+   "w": "Un",
+   "start": 7.56,
+   "end": 7.6
+  },
+  {
+   "w": "equipo",
+   "start": 7.68,
+   "end": 8
+  },
+  {
+   "w": "de",
+   "start": 8.04,
+   "end": 8.08
+  },
+  {
+   "w": "la",
+   "start": 8.12,
+   "end": 8.16
+  },
+  {
+   "w": "Universidad",
+   "start": 8.24,
+   "end": 8.8
+  },
+  {
+   "w": "de",
+   "start": 8.88,
+   "end": 8.96
+  },
+  {
+   "w": "Aarhus",
+   "start": 9.04,
+   "end": 9.52
+  },
+  {
+   "w": "revisó",
+   "start": 9.6,
+   "end": 10
+  },
+  {
+   "w": "casi",
+   "start": 10.04,
+   "end": 10.32
+  },
+  {
+   "w": "tres",
+   "start": 10.4,
+   "end": 10.64
+  },
+  {
+   "w": "mil",
+   "start": 10.8,
+   "end": 10.96
+  },
+  {
+   "w": "proteínas",
+   "start": 11.04,
+   "end": 11.68
+  },
+  {
+   "w": "en",
+   "start": 11.72,
+   "end": 11.76
+  },
+  {
+   "w": "la",
+   "start": 11.84,
+   "end": 11.92
+  },
+  {
+   "w": "sangre",
+   "start": 12,
+   "end": 12.24
+  },
+  {
+   "w": "de",
+   "start": 12.32,
+   "end": 12.4
+  },
+  {
+   "w": "dos",
+   "start": 12.48,
+   "end": 12.64
+  },
+  {
+   "w": "mil",
+   "start": 12.8,
+   "end": 12.88
+  },
+  {
+   "w": "setecientas",
+   "start": 13.04,
+   "end": 13.76
+  },
+  {
+   "w": "sesenta",
+   "start": 13.88,
+   "end": 14.24
+  },
+  {
+   "w": "mujeres.",
+   "start": 14.32,
+   "end": 15.36
+  },
+  {
+   "w": "Ciento",
+   "start": 15.44,
+   "end": 15.68
+  },
+  {
+   "w": "noventa",
+   "start": 15.76,
+   "end": 16.08
+  },
+  {
+   "w": "y",
+   "start": 16.12,
+   "end": 16.16
+  },
+  {
+   "w": "ocho",
+   "start": 16.24,
+   "end": 16.4
+  },
+  {
+   "w": "subían",
+   "start": 16.56,
+   "end": 17.04
+  },
+  {
+   "w": "y",
+   "start": 17.08,
+   "end": 17.12
+  },
+  {
+   "w": "bajaban",
+   "start": 17.16,
+   "end": 17.6
+  },
+  {
+   "w": "siguiendo",
+   "start": 17.68,
+   "end": 18.08
+  },
+  {
+   "w": "el",
+   "start": 18.12,
+   "end": 18.16
+  },
+  {
+   "w": "ciclo,",
+   "start": 18.24,
+   "end": 18.8
+  },
+  {
+   "w": "como",
+   "start": 18.88,
+   "end": 18.96
+  },
+  {
+   "w": "una",
+   "start": 19.04,
+   "end": 19.12
+  },
+  {
+   "w": "marea.",
+   "start": 19.2,
+   "end": 19.88
+  },
+  {
+   "w": "No",
+   "start": 20.16,
+   "end": 20.24
+  },
+  {
+   "w": "son",
+   "start": 20.32,
+   "end": 20.48
+  },
+  {
+   "w": "solo",
+   "start": 20.52,
+   "end": 20.72
+  },
+  {
+   "w": "hormonas:",
+   "start": 20.8,
+   "end": 21.52
+  },
+  {
+   "w": "también",
+   "start": 21.56,
+   "end": 21.76
+  },
+  {
+   "w": "hay",
+   "start": 21.84,
+   "end": 21.92
+  },
+  {
+   "w": "mensajeros",
+   "start": 22.04,
+   "end": 22.48
+  },
+  {
+   "w": "del",
+   "start": 22.56,
+   "end": 22.64
+  },
+  {
+   "w": "sistema",
+   "start": 22.68,
+   "end": 23.04
+  },
+  {
+   "w": "inmune",
+   "start": 23.12,
+   "end": 23.52
+  },
+  {
+   "w": "y",
+   "start": 23.56,
+   "end": 23.6
+  },
+  {
+   "w": "factores",
+   "start": 23.68,
+   "end": 24.16
+  },
+  {
+   "w": "de",
+   "start": 24.2,
+   "end": 24.24
+  },
+  {
+   "w": "crecimiento.",
+   "start": 24.32,
+   "end": 25.2
+  },
+  {
+   "w": "Varias",
+   "start": 25.44,
+   "end": 25.76
+  },
+  {
+   "w": "se",
+   "start": 25.84,
+   "end": 25.92
+  },
+  {
+   "w": "relacionan",
+   "start": 26,
+   "end": 26.48
+  },
+  {
+   "w": "con",
+   "start": 26.56,
+   "end": 26.64
+  },
+  {
+   "w": "la",
+   "start": 26.68,
+   "end": 26.72
+  },
+  {
+   "w": "endometriosis",
+   "start": 26.8,
+   "end": 27.52
+  },
+  {
+   "w": "y",
+   "start": 27.56,
+   "end": 27.6
+  },
+  {
+   "w": "los",
+   "start": 27.68,
+   "end": 27.76
+  },
+  {
+   "w": "miomas.",
+   "start": 27.84,
+   "end": 28.52
+  },
+  {
+   "w": "Con",
+   "start": 28.72,
+   "end": 28.8
+  },
+  {
+   "w": "setenta",
+   "start": 28.88,
+   "end": 29.2
+  },
+  {
+   "w": "y",
+   "start": 29.28,
+   "end": 29.36
+  },
+  {
+   "w": "cinco",
+   "start": 29.44,
+   "end": 29.6
+  },
+  {
+   "w": "de",
+   "start": 29.68,
+   "end": 29.76
+  },
+  {
+   "w": "ellas,",
+   "start": 29.84,
+   "end": 30.24
+  },
+  {
+   "w": "los",
+   "start": 30.32,
+   "end": 30.4
+  },
+  {
+   "w": "científicos",
+   "start": 30.52,
+   "end": 30.96
+  },
+  {
+   "w": "podían",
+   "start": 31.04,
+   "end": 31.36
+  },
+  {
+   "w": "adivinar",
+   "start": 31.4,
+   "end": 31.84
+  },
+  {
+   "w": "en",
+   "start": 31.92,
+   "end": 32.16
+  },
+  {
+   "w": "qué",
+   "start": 32.24,
+   "end": 32.32
+  },
+  {
+   "w": "fase",
+   "start": 32.48,
+   "end": 32.72
+  },
+  {
+   "w": "del",
+   "start": 32.8,
+   "end": 32.88
+  },
+  {
+   "w": "ciclo",
+   "start": 32.96,
+   "end": 33.28
+  },
+  {
+   "w": "estaba",
+   "start": 33.36,
+   "end": 33.6
+  },
+  {
+   "w": "cada",
+   "start": 33.76,
+   "end": 34
+  },
+  {
+   "w": "mujer.",
+   "start": 34.08,
+   "end": 34.8
+  },
+  {
+   "w": "Por",
+   "start": 34.88,
+   "end": 34.96
+  },
+  {
+   "w": "eso,",
+   "start": 35.08,
+   "end": 35.36
+  },
+  {
+   "w": "si",
+   "start": 35.4,
+   "end": 35.44
+  },
+  {
+   "w": "te",
+   "start": 35.52,
+   "end": 35.6
+  },
+  {
+   "w": "sacan",
+   "start": 35.68,
+   "end": 35.92
+  },
+  {
+   "w": "sangre,",
+   "start": 36,
+   "end": 36.56
+  },
+  {
+   "w": "anota",
+   "start": 36.68,
+   "end": 37.04
+  },
+  {
+   "w": "qué",
+   "start": 37.2,
+   "end": 37.36
+  },
+  {
+   "w": "día",
+   "start": 37.48,
+   "end": 37.6
+  },
+  {
+   "w": "de",
+   "start": 37.68,
+   "end": 37.76
+  },
+  {
+   "w": "tu",
+   "start": 37.84,
+   "end": 37.92
+  },
+  {
+   "w": "ciclo",
+   "start": 37.973,
+   "end": 38.24
+  },
+  {
+   "w": "es.",
+   "start": 38.36,
+   "end": 38.8
+  },
+  {
+   "w": "Tu",
+   "start": 38.88,
+   "end": 38.96
+  },
+  {
+   "w": "cuerpo",
+   "start": 39,
+   "end": 39.36
+  },
+  {
+   "w": "no",
+   "start": 39.4,
+   "end": 39.44
+  },
+  {
+   "w": "está",
+   "start": 39.52,
+   "end": 39.76
+  },
+  {
+   "w": "loco:",
+   "start": 39.84,
+   "end": 40.4
+  },
+  {
+   "w": "solo",
+   "start": 40.44,
+   "end": 40.64
+  },
+  {
+   "w": "trabaja",
+   "start": 40.68,
+   "end": 41.04
+  },
+  {
+   "w": "por",
+   "start": 41.12,
+   "end": 41.2
+  },
+  {
+   "w": "turnos.",
+   "start": 41.28,
+   "end": 41.92
+  }
+ ]
+}

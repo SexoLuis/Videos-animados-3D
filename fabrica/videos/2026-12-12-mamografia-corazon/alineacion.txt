@@ -1,0 +1,13 @@
+  0.00-  2.80  Tu mamografía también puede ver tu corazón.
+  3.04-  5.88  Pero lo raro es que casi nunca te lo dicen.
+  6.16- 10.48  En la imagen, a veces aparecen puntitos blancos en las arterias del pecho:
+ 10.60- 12.76  es calcio pegado a sus paredes.
+ 12.96- 19.04  Se llama calcificación arterial mamaria, y se ha relacionado con más riesgo de infarto y de derrame.
+ 19.52- 26.32  En un estudio del hospital Mount Sinai, doscientas setenta y siete mujeres con esos puntitos recibieron una carta.
+ 26.36- 29.12  A la mitad les explicaron qué significaban.
+ 29.24- 36.00  Ellas fueron al médico dos veces y media más, y les encontraron once casos de enfermedad del corazón escondida.
+ 36.08- 36.64  Ojo:
+ 36.68- 40.96  el estudio es preliminar, y no tener puntitos no garantiza nada.
+ 41.04- 44.96  Así que en tu próxima mamografía, pregunta también por tu corazón:
+ 45.04- 46.16  es un dos por uno.
+(tiempos exactos de ElevenLabs)
