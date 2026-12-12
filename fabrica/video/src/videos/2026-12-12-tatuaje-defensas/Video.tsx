@@ -14,6 +14,7 @@ import type { Rasgos } from '../../lib/Reparto';
 import { Sala } from '../../lib/Invierno';
 import { Laboratorio, Microscopio } from '../../lib/Lugares';
 import { Rejilla, Acabado, FigCap, Callout, ReglaCapas, CortePiel, TintaR, PolvoTinta, MacrofagoR, AgujaR, VasoLinfatico, GanglioR, PulsoLaser, FONDO_LAMINA } from '../../lib/Histologia';
+import { EstiloProvider } from '../../lib/Estilo';
 import tiempos from './tiempos.json';
 
 export const TOTAL = 1389;
@@ -31,8 +32,11 @@ const TatuajeBrazo: React.FC<{ x: number; y: number; s: number; e: [number, numb
   return (
     <g transform={`translate(${x},${y}) scale(${s}) translate(${px},${py}) rotate(${ang + 90})`} opacity={o}>
       {brillo > 0 && <circle r={50} fill="#fff6a0" opacity={0.35 * brillo * (0.6 + 0.4 * Math.sin(f / 4))} />}
-      <path d="M0,-22 L6,-7 L22,-7 L9,3 L14,19 L0,9 L-14,19 L-9,3 L-22,-7 L-6,-7 Z" fill="none" stroke="#2a3a8a" strokeWidth={4} strokeLinejoin="round" />
-      <path d="M0,4 C-6,-2 -4,-8 0,-5 C4,-8 6,-2 0,4 Z" fill="#c0304a" />
+      <g opacity={0.82} style={{ mixBlendMode: 'multiply' }}>
+        <path d="M0,-22 L6,-7 L22,-7 L9,3 L14,19 L0,9 L-14,19 L-9,3 L-22,-7 L-6,-7 Z" fill="none" stroke="#2a3a6a" strokeWidth={3} strokeLinejoin="round" />
+        <path d="M0,-14 L4,-5 L13,-5 L6,1 L9,11 L0,5 L-9,11 L-6,1 L-13,-5 L-4,-5 Z" fill="#3a4a8a" opacity={0.35} />
+        <path d="M0,4 C-6,-2 -4,-8 0,-5 C4,-8 6,-2 0,4 Z" fill="#a82a40" />
+      </g>
     </g>
   );
 };
@@ -285,4 +289,9 @@ const PLANOS: PlanoDef[] = [
 ];
 const CLAVES = ['tatuaje', 'borra', 'invasor', 'macrófagos', 'ratones', 'relevo', 'ganglios', 'destiñen', 'láser', 'inmune'];
 
-export const Componente: React.FC = () => <Video planos={PLANOS} total={TOTAL} palabras={tiempos.palabras} claves={CLAVES} />;
+// v4 (pedido del usuario): personajes semi-realistas en este video (rasgos realistas, manos nuevas, ropa con volumen).
+export const Componente: React.FC = () => (
+  <EstiloProvider e={{ realismo: 1, manos: 'guante' }}>
+    <Video planos={PLANOS} total={TOTAL} palabras={tiempos.palabras} claves={CLAVES} />
+  </EstiloProvider>
+);
