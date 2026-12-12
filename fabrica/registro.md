@@ -68,3 +68,5 @@
 | 2026-12-12 | 2026-12-12-espermograma-mitocondrias | Un espermograma perfecto no garantiza ser papá (tarea diaria; guion de la cola del 08-dic) | «Un espermograma perfecto no garantiza que vayas a ser papá.» | el barbudo (con Sofi y la Dra. Lupe) |
 | 2026-12-12 | 2026-12-12-musculo-piramidal | 1 de cada 5 personas nace sin el músculo piramidal (tarea diaria; guion de la cola del 07-dic) | «Una de cada cinco personas nace sin este músculo.» | Vale (con la Dra. Lupe) |
 | 2026-12-12 | 2026-12-12-comezon-jabon | ¿Por qué te pica… ahí? Y no es lo que crees (pedido; guion del usuario) | «¿Te pica ahí abajo y ya estás pensando lo peor?» | Sofi (con la Dra. Lupe y Doña Rosa) |
+| 2026-12-12 | 2026-12-12-pastilla-dia-despues | La pastilla que todos conocen y casi nadie entiende (pedido; guion del usuario) | «La pastilla del día después no hace lo que tú crees, y casi nadie lo sabe.» | Vale (con la Dra. Lupe y El Godín) |
+| 2026-12-12 | 2026-12-12-ombligo-selva | Tu ombligo esconde un ecosistema entero (pedido; guion del usuario; tema de la lista negra permitido por pedido) | «Llevas una selva en la panza y ni sabías.» | El Godín (con la Dra. Lupe y Doña Rosa) |

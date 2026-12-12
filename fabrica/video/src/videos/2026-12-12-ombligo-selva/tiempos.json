@@ -1,0 +1,725 @@
+{
+ "duracion": 50.12898,
+ "palabras": [
+  {
+   "w": "Llevas",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "una",
+   "start": 0.4,
+   "end": 0.56
+  },
+  {
+   "w": "selva",
+   "start": 0.64,
+   "end": 0.96
+  },
+  {
+   "w": "en",
+   "start": 1.0,
+   "end": 1.04
+  },
+  {
+   "w": "la",
+   "start": 1.12,
+   "end": 1.2
+  },
+  {
+   "w": "panza",
+   "start": 1.28,
+   "end": 1.6
+  },
+  {
+   "w": "y",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "w": "ni",
+   "start": 1.92,
+   "end": 2.08
+  },
+  {
+   "w": "sabías.",
+   "start": 2.12,
+   "end": 3.0
+  },
+  {
+   "w": "Tu",
+   "start": 3.2,
+   "end": 3.28
+  },
+  {
+   "w": "ombligo",
+   "start": 3.36,
+   "end": 3.68
+  },
+  {
+   "w": "es",
+   "start": 3.76,
+   "end": 3.84
+  },
+  {
+   "w": "el",
+   "start": 3.88,
+   "end": 3.92
+  },
+  {
+   "w": "hotel",
+   "start": 4.04,
+   "end": 4.16
+  },
+  {
+   "w": "favorito",
+   "start": 4.24,
+   "end": 4.64
+  },
+  {
+   "w": "de",
+   "start": 4.72,
+   "end": 4.8
+  },
+  {
+   "w": "miles",
+   "start": 5.04,
+   "end": 5.36
+  },
+  {
+   "w": "de",
+   "start": 5.4,
+   "end": 5.44
+  },
+  {
+   "w": "bacterias:",
+   "start": 5.52,
+   "end": 6.4
+  },
+  {
+   "w": "es",
+   "start": 6.52,
+   "end": 6.64
+  },
+  {
+   "w": "cálido,",
+   "start": 6.72,
+   "end": 7.44
+  },
+  {
+   "w": "húmedo",
+   "start": 7.48,
+   "end": 7.92
+  },
+  {
+   "w": "y,",
+   "start": 8.0,
+   "end": 8.48
+  },
+  {
+   "w": "seamos",
+   "start": 8.56,
+   "end": 8.88
+  },
+  {
+   "w": "honestos,",
+   "start": 8.987,
+   "end": 9.68
+  },
+  {
+   "w": "nadie",
+   "start": 9.76,
+   "end": 10.08
+  },
+  {
+   "w": "lo",
+   "start": 10.16,
+   "end": 10.24
+  },
+  {
+   "w": "lava",
+   "start": 10.28,
+   "end": 10.48
+  },
+  {
+   "w": "bien.",
+   "start": 10.56,
+   "end": 11.12
+  },
+  {
+   "w": "Científicos",
+   "start": 11.44,
+   "end": 12.0
+  },
+  {
+   "w": "revisaron",
+   "start": 12.08,
+   "end": 12.48
+  },
+  {
+   "w": "ombligos",
+   "start": 12.56,
+   "end": 12.96
+  },
+  {
+   "w": "de",
+   "start": 13.0,
+   "end": 13.04
+  },
+  {
+   "w": "voluntarios",
+   "start": 13.12,
+   "end": 13.84
+  },
+  {
+   "w": "y",
+   "start": 13.92,
+   "end": 14.0
+  },
+  {
+   "w": "encontraron",
+   "start": 14.08,
+   "end": 14.64
+  },
+  {
+   "w": "miles",
+   "start": 14.8,
+   "end": 15.12
+  },
+  {
+   "w": "de",
+   "start": 15.2,
+   "end": 15.28
+  },
+  {
+   "w": "tipos",
+   "start": 15.36,
+   "end": 15.6
+  },
+  {
+   "w": "de",
+   "start": 15.68,
+   "end": 15.72
+  },
+  {
+   "w": "bacterias",
+   "start": 15.76,
+   "end": 16.24
+  },
+  {
+   "w": "viviendo",
+   "start": 16.28,
+   "end": 16.64
+  },
+  {
+   "w": "ahí,",
+   "start": 16.72,
+   "end": 17.28
+  },
+  {
+   "w": "algunas",
+   "start": 17.36,
+   "end": 17.84
+  },
+  {
+   "w": "tan",
+   "start": 17.96,
+   "end": 18.08
+  },
+  {
+   "w": "raras",
+   "start": 18.16,
+   "end": 18.48
+  },
+  {
+   "w": "que",
+   "start": 18.72,
+   "end": 18.88
+  },
+  {
+   "w": "casi",
+   "start": 18.96,
+   "end": 19.2
+  },
+  {
+   "w": "no",
+   "start": 19.28,
+   "end": 19.36
+  },
+  {
+   "w": "se",
+   "start": 19.4,
+   "end": 19.44
+  },
+  {
+   "w": "ven",
+   "start": 19.52,
+   "end": 19.6
+  },
+  {
+   "w": "en",
+   "start": 19.68,
+   "end": 19.76
+  },
+  {
+   "w": "otra",
+   "start": 19.8,
+   "end": 20.0
+  },
+  {
+   "w": "parte",
+   "start": 20.08,
+   "end": 20.24
+  },
+  {
+   "w": "del",
+   "start": 20.32,
+   "end": 20.4
+  },
+  {
+   "w": "cuerpo.",
+   "start": 20.48,
+   "end": 21.08
+  },
+  {
+   "w": "La",
+   "start": 21.36,
+   "end": 21.44
+  },
+  {
+   "w": "buena",
+   "start": 21.52,
+   "end": 21.68
+  },
+  {
+   "w": "noticia:",
+   "start": 21.76,
+   "end": 22.56
+  },
+  {
+   "w": "la",
+   "start": 22.6,
+   "end": 22.64
+  },
+  {
+   "w": "mayoría",
+   "start": 22.72,
+   "end": 23.12
+  },
+  {
+   "w": "son",
+   "start": 23.2,
+   "end": 23.28
+  },
+  {
+   "w": "inofensivas",
+   "start": 23.36,
+   "end": 24.08
+  },
+  {
+   "w": "y",
+   "start": 24.16,
+   "end": 24.24
+  },
+  {
+   "w": "hasta",
+   "start": 24.32,
+   "end": 24.48
+  },
+  {
+   "w": "te",
+   "start": 24.52,
+   "end": 24.56
+  },
+  {
+   "w": "protegen,",
+   "start": 24.64,
+   "end": 25.36
+  },
+  {
+   "w": "ocupando",
+   "start": 25.44,
+   "end": 25.84
+  },
+  {
+   "w": "el",
+   "start": 25.88,
+   "end": 25.92
+  },
+  {
+   "w": "espacio",
+   "start": 26.0,
+   "end": 26.48
+  },
+  {
+   "w": "antes",
+   "start": 26.56,
+   "end": 26.88
+  },
+  {
+   "w": "de",
+   "start": 26.92,
+   "end": 26.96
+  },
+  {
+   "w": "que",
+   "start": 27.04,
+   "end": 27.12
+  },
+  {
+   "w": "lleguen",
+   "start": 27.173,
+   "end": 27.36
+  },
+  {
+   "w": "las",
+   "start": 27.44,
+   "end": 27.52
+  },
+  {
+   "w": "malas,",
+   "start": 27.6,
+   "end": 28.16
+  },
+  {
+   "w": "como",
+   "start": 28.28,
+   "end": 28.4
+  },
+  {
+   "w": "vecinos",
+   "start": 28.52,
+   "end": 28.88
+  },
+  {
+   "w": "que",
+   "start": 28.92,
+   "end": 28.96
+  },
+  {
+   "w": "cuidan",
+   "start": 29.04,
+   "end": 29.28
+  },
+  {
+   "w": "el",
+   "start": 29.32,
+   "end": 29.36
+  },
+  {
+   "w": "edificio.",
+   "start": 29.44,
+   "end": 30.0
+  },
+  {
+   "w": "La",
+   "start": 30.56,
+   "end": 30.72
+  },
+  {
+   "w": "mala:",
+   "start": 30.8,
+   "end": 31.36
+  },
+  {
+   "w": "si",
+   "start": 31.6,
+   "end": 31.68
+  },
+  {
+   "w": "tu",
+   "start": 31.76,
+   "end": 31.84
+  },
+  {
+   "w": "ombligo",
+   "start": 31.92,
+   "end": 32.24
+  },
+  {
+   "w": "huele",
+   "start": 32.32,
+   "end": 32.56
+  },
+  {
+   "w": "raro",
+   "start": 32.72,
+   "end": 33.04
+  },
+  {
+   "w": "o",
+   "start": 33.12,
+   "end": 33.2
+  },
+  {
+   "w": "se",
+   "start": 33.28,
+   "end": 33.36
+  },
+  {
+   "w": "pone",
+   "start": 33.44,
+   "end": 33.6
+  },
+  {
+   "w": "rojo,",
+   "start": 33.68,
+   "end": 34.24
+  },
+  {
+   "w": "la",
+   "start": 34.32,
+   "end": 34.4
+  },
+  {
+   "w": "fiesta",
+   "start": 34.56,
+   "end": 34.88
+  },
+  {
+   "w": "se",
+   "start": 34.96,
+   "end": 35.04
+  },
+  {
+   "w": "salió",
+   "start": 35.12,
+   "end": 35.44
+  },
+  {
+   "w": "de",
+   "start": 35.48,
+   "end": 35.52
+  },
+  {
+   "w": "control.",
+   "start": 35.6,
+   "end": 36.08
+  },
+  {
+   "w": "¿La",
+   "start": 36.56,
+   "end": 36.64
+  },
+  {
+   "w": "solución?",
+   "start": 36.72,
+   "end": 37.36
+  },
+  {
+   "w": "Agua",
+   "start": 37.6,
+   "end": 37.84
+  },
+  {
+   "w": "y",
+   "start": 37.88,
+   "end": 37.92
+  },
+  {
+   "w": "jabón",
+   "start": 38.04,
+   "end": 38.24
+  },
+  {
+   "w": "suave",
+   "start": 38.32,
+   "end": 38.56
+  },
+  {
+   "w": "en",
+   "start": 38.64,
+   "end": 38.72
+  },
+  {
+   "w": "la",
+   "start": 38.76,
+   "end": 38.8
+  },
+  {
+   "w": "ducha,",
+   "start": 38.88,
+   "end": 39.36
+  },
+  {
+   "w": "sin",
+   "start": 39.44,
+   "end": 39.68
+  },
+  {
+   "w": "tallar",
+   "start": 39.76,
+   "end": 40.08
+  },
+  {
+   "w": "como",
+   "start": 40.16,
+   "end": 40.24
+  },
+  {
+   "w": "si",
+   "start": 40.32,
+   "end": 40.4
+  },
+  {
+   "w": "fuera",
+   "start": 40.44,
+   "end": 40.64
+  },
+  {
+   "w": "una",
+   "start": 40.72,
+   "end": 40.8
+  },
+  {
+   "w": "olla",
+   "start": 40.92,
+   "end": 41.04
+  },
+  {
+   "w": "quemada.",
+   "start": 41.08,
+   "end": 41.52
+  },
+  {
+   "w": "Así",
+   "start": 41.92,
+   "end": 42.08
+  },
+  {
+   "w": "que",
+   "start": 42.16,
+   "end": 42.24
+  },
+  {
+   "w": "la",
+   "start": 42.4,
+   "end": 42.48
+  },
+  {
+   "w": "próxima",
+   "start": 42.56,
+   "end": 42.96
+  },
+  {
+   "w": "vez",
+   "start": 43.04,
+   "end": 43.12
+  },
+  {
+   "w": "que",
+   "start": 43.16,
+   "end": 43.2
+  },
+  {
+   "w": "te",
+   "start": 43.28,
+   "end": 43.36
+  },
+  {
+   "w": "veas",
+   "start": 43.4,
+   "end": 43.6
+  },
+  {
+   "w": "el",
+   "start": 43.64,
+   "end": 43.68
+  },
+  {
+   "w": "ombligo,",
+   "start": 43.76,
+   "end": 44.32
+  },
+  {
+   "w": "saluda:",
+   "start": 44.44,
+   "end": 45.12
+  },
+  {
+   "w": "hay",
+   "start": 45.28,
+   "end": 45.44
+  },
+  {
+   "w": "todo",
+   "start": 45.56,
+   "end": 45.68
+  },
+  {
+   "w": "un",
+   "start": 45.72,
+   "end": 45.76
+  },
+  {
+   "w": "vecindario",
+   "start": 45.88,
+   "end": 46.4
+  },
+  {
+   "w": "viviendo",
+   "start": 46.44,
+   "end": 46.8
+  },
+  {
+   "w": "ahí.",
+   "start": 46.84,
+   "end": 47.04
+  },
+  {
+   "w": "¿Cuándo",
+   "start": 47.52,
+   "end": 47.72
+  },
+  {
+   "w": "fue",
+   "start": 47.76,
+   "end": 47.84
+  },
+  {
+   "w": "la",
+   "start": 47.92,
+   "end": 48.0
+  },
+  {
+   "w": "última",
+   "start": 48.04,
+   "end": 48.32
+  },
+  {
+   "w": "vez",
+   "start": 48.4,
+   "end": 48.48
+  },
+  {
+   "w": "que",
+   "start": 48.56,
+   "end": 48.64
+  },
+  {
+   "w": "te",
+   "start": 48.68,
+   "end": 48.72
+  },
+  {
+   "w": "lo",
+   "start": 48.76,
+   "end": 48.8
+  },
+  {
+   "w": "lavaste",
+   "start": 48.88,
+   "end": 49.28
+  },
+  {
+   "w": "en",
+   "start": 49.32,
+   "end": 49.36
+  },
+  {
+   "w": "serio?",
+   "start": 49.52,
+   "end": 50.16
+  }
+ ]
+}
