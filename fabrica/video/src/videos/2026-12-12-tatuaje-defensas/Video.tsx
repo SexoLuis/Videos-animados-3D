@@ -13,7 +13,7 @@ import { Persona, REPARTO, Realce } from '../../lib/Reparto';
 import type { Rasgos } from '../../lib/Reparto';
 import { Sala } from '../../lib/Invierno';
 import { Laboratorio, Microscopio } from '../../lib/Lugares';
-import { Rejilla, Acabado, FigCap, Callout, ReglaCapas, CortePiel, TintaR, PolvoTinta, MacrofagoR, AgujaR, VasoLinfatico, GanglioR, PulsoLaser, FONDO_LAMINA } from '../../lib/Histologia';
+import { Caricatura, Impacto, Rejilla, Acabado, FigCap, Callout, ReglaCapas, CortePiel, TintaR, PolvoTinta, MacrofagoR, AgujaR, VasoLinfatico, GanglioR, PulsoLaser, FONDO_LAMINA } from '../../lib/Histologia';
 import tiempos from './tiempos.json';
 
 export const TOTAL = 1389;
@@ -67,10 +67,10 @@ const P1: React.FC = () => { // Tus defensas se comen tu tatuaje todos los días
   return (
     <Lamina cx={540} cy={ip(t, [0, 58], [1000, 1060])} s={ip(t, [0, 58], [1.25, 1.12])} fig={1} t="Corte de piel tatuada">
       <CortePiel y0={Y0} y1={1700} vaso={[880, 1450]} />
-      <MacrofagoR x={420} y={1000} s={1.15} seed={1} tinta={0.9} />
-      <MacrofagoR x={720} y={1160} s={1.0} seed={4} tinta={0.7} />
+      <MacrofagoR x={420} y={1000} s={1.15 * pop(t, 0)} seed={1} tinta={0.9} />
+      <MacrofagoR x={720} y={1160} s={1.0 * pop(t, 6)} seed={4} tinta={0.7} />
       <TintaR x={260} y={1240} s={1.1} seed={3} />
-      <Callout x={430} y={1030} tx={160} ty={800} t="Macrófago con tinta" o={pop(t, 12)} />
+      <Callout x={450} y={1000} tx={560} ty={800} t="Macrófago con tinta" o={pop(t, 12)} />
     </Lamina>
   );
 };
@@ -99,7 +99,7 @@ const P3: React.FC = () => { // Cuando te tatúan, tu cuerpo trata la tinta como
       <CortePiel y0={Y0} y1={1700} vaso={[860, 1420]} inflama={ip(f, [55, 95], [0, 1])} />
       {DEP.slice(0, 6).map(([x, y], i) => {
         const t = lin(f, [6 + i * 9, 30 + i * 9], [0, 1]);
-        return t > 0 ? <TintaR key={i} x={x} y={Y0 + 300 + (y - Y0 - 300) * t} s={1.0} seed={i} o={t} /> : null;
+        return t > 0 ? <g key={i}><TintaR x={x} y={Y0 + 300 + (y - Y0 - 300) * t} s={pop(f, 6 + i * 9, 7, 180)} seed={i} /><Impacto x={x} y={y} t={(f - 30 - i * 9) / 14} r={50} /></g> : null;
       })}
       <AgujaR x={480} y={Y0 - 300} prof={prof} />
       <ReglaCapas x={70} capas={[[Y0, Y0 + 200, 'Epidermis'], [Y0 + 200, 1560, 'Dermis']]} o={pop(f, 10)} />
@@ -117,7 +117,8 @@ const P4: React.FC = () => { // Unas células llamadas macrófagos corren a trag
     <Lamina cx={ip(f, [0, 120, 150], [540, 540, 430])} cy={ip(f, [0, 120, 150], [1080, 1080, 1010])} s={ip(f, [0, 120, 150, 211], [1.05, 1.05, 2.0, 2.1])} fig={3} t="Los macrófagos engullen la tinta, pero no la digieren">
       <CortePiel y0={Y0} y1={1700} vaso={[860, 1440]} />
       {/* tinta suelta que va desapareciendo dentro de las células */}
-      {DEP.slice(0, 5).map(([x, y], i) => <TintaR key={i} x={x} y={y} seed={i} o={1 - lin(f, [40 + i * 12, 60 + i * 12], [0, 1])} />)}
+      {DEP.slice(0, 5).map(([x, y], i) => <TintaR key={i} x={x} y={y} seed={i} s={1 - lin(f, [40 + i * 12, 60 + i * 12], [0, 1]) * 0.6} o={1 - lin(f, [40 + i * 12, 60 + i * 12], [0, 1])} />)}
+      {DEP.slice(0, 5).map(([x, y], i) => <Impacto key={'i' + i} x={x} y={y} t={(f - 58 - i * 12) / 14} r={60} />)}
       <MacrofagoR x={lin(f, [0, 60], [150, 430])} y={980} s={1.1} seed={2} tinta={come} pseudo={[10, f < 60 ? 0.9 : 0.3]} lis={z} />
       <MacrofagoR x={lin(f, [0, 60], [980, 690])} y={1130} s={1.0} seed={7} tinta={come * 0.8} pseudo={[190, f < 60 ? 0.9 : 0.3]} />
       <Callout x={lin(f, [0, 60], [150, 430])} y={960} tx={lin(f, [0, 60], [150, 430]) + 110} ty={780} t="Macrófago" o={pop(f, 15) * (1 - z)} />
@@ -162,6 +163,7 @@ const P6: React.FC = () => { // cuando uno de esos macrófagos muere, suelta la 
     <Lamina cx={600} cy={1150} s={ip(f, [0, 181], [1.2, 1.1])} fig={4} t="Muere, libera la tinta y otro macrófago la recaptura">
       <CortePiel y0={Y0 - 160} y1={1740} vaso={[VX, VY]} />
       {apo < 0.98 && <MacrofagoR x={500} y={1080} s={1.15} seed={3} tinta={1 - suelta} apo={apo} o={1 - lin(f, [90, 120], [0, 1])} />}
+      <Impacto x={500} y={1080} t={(f - 55) / 18} r={170} c="#ffe08a" />
       {suelta > 0 && come < 1 && [0, 1, 2].map((k) => <TintaR key={k} x={500 + (k - 1) * 70 * suelta} y={1080 + (k % 2 ? 40 : -30) * suelta} s={0.9} seed={k + 3} o={1 - come} />)}
       {f > 85 && <MacrofagoR x={mx} y={my} s={0.55 + 0.6 * sale} seed={9} tinta={come} pseudo={[200, sale > 0.9 && come < 1 ? 0.9 : 0.2]} />}
       <Callout x={500} y={1060} tx={600} ty={820} t="Macrófago que muere" o={pop(f, 8) * (1 - lin(f, [70, 85], [0, 1]))} />
@@ -243,6 +245,7 @@ const P10: React.FC = () => { // Y el láser no la borra: la rompe en pedacitos 
       {rota <= 0 && <TintaR x={540} y={1020} s={2.2} n={10} seed={4} />}
       {rota > 0 && <PolvoTinta x={540} y={1020} t={rota * (1 - come * 0.6)} n={60} seed={4} o={1 - come * 0.8} />}
       <PulsoLaser x={540} y={1020} i={pulso} />
+      <Impacto x={540} y={1020} t={(f - 32) / 20} r={200} c="#fff6a0" />
       {f > 80 && <MacrofagoR x={lin(f, [80, 168], [250, 640])} y={lin(f, [80, 168], [1180, 1240])} s={1.0} seed={6} tinta={come * 0.6} pseudo={[-20, come < 1 ? 0.7 : 0.2]} />}
       <Callout x={540} y={900} tx={720} ty={720} t="Pulso láser" o={lin(f, [22, 32], [0, 1]) * (1 - lin(f, [70, 80], [0, 1]))} />
       <Callout x={640} y={1060} tx={760} ty={760} t="Fragmentos" o={lin(f, [70, 82], [0, 1]) * (1 - lin(f, [110, 120], [0, 1]))} />
@@ -288,6 +291,8 @@ const CLAVES = ['tatuaje', 'borra', 'invasor', 'macrófagos', 'ratones', 'relevo
 // v5 (pedido del usuario): personajes con más brillo, sombra y contorno (Realce).
 export const Componente: React.FC = () => (
   <Realce>
-    <Video planos={PLANOS} total={TOTAL} palabras={tiempos.palabras} claves={CLAVES} />
+    <Caricatura>
+      <Video planos={PLANOS} total={TOTAL} palabras={tiempos.palabras} claves={CLAVES} />
+    </Caricatura>
   </Realce>
 );
