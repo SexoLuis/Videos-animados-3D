@@ -43,7 +43,6 @@ const Lamina: React.FC<{ cx: number; cy: number; s: number; fig: number; t: stri
     <Rejilla />
     <Cam cx={cx} cy={cy} s={s}><g transform={`translate(0,${dy})`}>{children}</g></Cam>
     <Acabado />
-    <FigCap n={fig} t={t} />
   </Stage>
 );
 

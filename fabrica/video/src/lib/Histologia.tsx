@@ -76,7 +76,7 @@ export const ReglaCapas: React.FC<{ x: number; capas: [number, number, string][]
 );
 
 /** Corte de piel tipo histología (H&E). Epidermis arriba en y0; la dermis llega hasta y1. vaso: capilar en (vx, vy). */
-export const CortePiel: React.FC<{ y0: number; y1: number; vaso?: [number, number]; inflama?: number }> = ({ y0, y1, vaso = [800, y0 + 760], inflama = 0 }) => {
+export const CortePiel: React.FC<{ y0: number; y1: number; vaso?: [number, number]; inflama?: number; dof?: number }> = ({ y0, y1, vaso = [800, y0 + 760], inflama = 0, dof = 2.4 }) => {
   const f = useCurrentFrame();
   const id = 'cp' + uid(useId());
   const yu = y0 + 190; // unión dermoepidérmica media
@@ -92,7 +92,17 @@ export const CortePiel: React.FC<{ y0: number; y1: number; vaso?: [number, numbe
         <linearGradient id={id + 'e'} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#e6a3bd" /><stop offset="1" stopColor="#c87da2" /></linearGradient>
         <clipPath id={id + 'c'}><path d={`${ondas} L1360,${y0 - 40} L-200,${y0 - 40} Z`} /></clipPath>
         <filter id={id + 's'} x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx={0} dy={6} stdDeviation={8} floodColor="#000" floodOpacity={0.45} /></filter>
+        <filter id={id + 'dof'} x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation={dof} /></filter>
+        <filter id={id + 'fib'} x="0" y="0" width="100%" height="100%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.0035 0.045" numOctaves={3} seed={7} />
+          <feColorMatrix values="0 0 0 0 0.55  0 0 0 0 0.22  0 0 0 0 0.38  0 0 0 1.6 -0.55" />
+        </filter>
+        <filter id={id + 'gr'} x="0" y="0" width="100%" height="100%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={1} seed={3} />
+          <feColorMatrix values="0 0 0 0 0.3  0 0 0 0 0.1  0 0 0 0 0.25  0 0 0 0.9 -0.35" />
+        </filter>
       </defs>
+      <g filter={`url(#${id}dof)`}>
       {/* dermis */}
       <rect x={-200} y={y0} width={1560} height={y1 - y0} fill={`url(#${id}d)`} />
       {Array.from({ length: 34 }).map((_, i) => {
@@ -136,6 +146,10 @@ export const CortePiel: React.FC<{ y0: number; y1: number; vaso?: [number, numbe
       </g>
       <path d={ondas} fill="none" stroke="#8a4a72" strokeWidth={2.5} opacity={0.8} />
       <rect x={-200} y={y0 - 4} width={1560} height={6} fill="#f8e6e0" opacity={0.6} />
+      {/* textura real: fibras de colágeno y grano del tejido */}
+      <rect x={-200} y={yu} width={1560} height={y1 - yu} filter={`url(#${id}fib)`} opacity={0.55} />
+      <rect x={-200} y={y0} width={1560} height={y1 - y0} filter={`url(#${id}gr)`} opacity={0.35} />
+      </g>
     </g>
   );
 };
@@ -144,10 +158,12 @@ export const CortePiel: React.FC<{ y0: number; y1: number; vaso?: [number, numbe
 export const TintaR: React.FC<{ x: number; y: number; s?: number; n?: number; seed?: number; o?: number }> = ({ x, y, s = 1, n = 7, seed = 0, o = 1 }) => (
   <g transform={`translate(${x},${y}) scale(${s})`} opacity={o}>
     <ellipse cx={4} cy={10} rx={26} ry={10} fill="#000" opacity={0.25} />
+    <circle r={30} fill="#1a2250" opacity={0.18} />
     {Array.from({ length: n }).map((_, k) => {
       const a = rnd(seed * 13 + k) * Math.PI * 2, r = rnd(seed * 7 + k + 1) * 16, rr = 6 + rnd(seed + k * 3) * 6;
       const cx = Math.cos(a) * r, cy = Math.sin(a) * r * 0.8;
-      return <g key={k}><circle cx={cx} cy={cy} r={rr} fill={k % 3 ? '#14162a' : '#1e2c66'} stroke="#05060c" strokeWidth={1} /><circle cx={cx - rr * 0.35} cy={cy - rr * 0.4} r={rr * 0.28} fill="#9fb0ff" opacity={0.35} /></g>;
+      const sq = 0.7 + rnd(seed + k * 5) * 0.5;
+      return <g key={k}><ellipse cx={cx} cy={cy} rx={rr} ry={rr * sq} transform={`rotate(${rnd(k + seed) * 180},${cx},${cy})`} fill={k % 3 ? '#14162a' : '#1e2c66'} stroke="#05060c" strokeWidth={0.8} /><circle cx={cx - rr * 0.35} cy={cy - rr * 0.4} r={rr * 0.22} fill="#b8c4ff" opacity={0.3} /></g>;
     })}
   </g>
 );
@@ -192,10 +208,29 @@ export const MacrofagoR: React.FC<{ x: number; y: number; s?: number; seed?: num
             <stop offset="0" stopColor={apo > 0.4 ? '#d8d0d6' : '#f4e9f2'} /><stop offset="0.6" stopColor={apo > 0.4 ? '#b8acb6' : '#dcc2dc'} /><stop offset="1" stopColor={apo > 0.4 ? '#8e838c' : '#ae8cb2'} />
           </radialGradient>
           <radialGradient id={id + 'n'} cx="35%" cy="30%" r="75%"><stop offset="0" stopColor="#9a6ab8" /><stop offset="1" stopColor="#40185e" /></radialGradient>
-          <filter id={id + 'f'} x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx={4} dy={10} stdDeviation={10} floodColor="#000" floodOpacity={0.5} /></filter>
+          <filter id={id + 'f'} x="-40%" y="-40%" width="180%" height="180%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves={2} seed={seed + 1} result="n" />
+            <feDisplacementMap in="SourceGraphic" in2="n" scale={16} xChannelSelector="R" yChannelSelector="G" result="d" />
+            <feDropShadow in="d" dx={4} dy={10} stdDeviation={10} floodColor="#000" floodOpacity={0.5} />
+          </filter>
+          <filter id={id + 'l'} x="-10%" y="-10%" width="120%" height="120%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves={3} seed={seed + 5} result="t" />
+            <feDiffuseLighting in="t" surfaceScale={4} lightingColor="#fff" result="luz"><feDistantLight azimuth={225} elevation={48} /></feDiffuseLighting>
+            <feComposite in="luz" in2="SourceAlpha" operator="in" />
+          </filter>
+          <clipPath id={id + 'c'}><path d={d} /></clipPath>
         </defs>
+        {/* filopodios */}
+        {Array.from({ length: 18 }).map((_, k) => {
+          const [px, py] = pts[k % N]; const a = Math.atan2(py, px) + (rnd(seed + k) - 0.5) * 0.5; const L = (18 + rnd(seed + k * 3) * 40) * (1 - apo);
+          return <path key={'fp' + k} d={`M${px * 0.96},${py * 0.96} q${Math.cos(a + 0.4) * L * 0.5},${Math.sin(a + 0.4) * L * 0.5} ${Math.cos(a) * L},${Math.sin(a) * L}`} fill="none" stroke="#c8a8c8" strokeWidth={3} strokeLinecap="round" opacity={0.8} />;
+        })}
         <g filter={`url(#${id}f)`}><path d={d} fill={`url(#${id}g)`} stroke={LINEA} strokeWidth={1.6} /></g>
-        <path d={d} fill="none" stroke="#fff" strokeOpacity={0.3} strokeWidth={3} transform="translate(-3,-4) scale(0.96)" />
+        {/* relieve de superficie */}
+        <path d={d} fill="#b090b0" filter={`url(#${id}l)`} opacity={0.32} style={{ mixBlendMode: 'multiply' }} />
+        {/* citoplasma granular */}
+        <g clipPath={`url(#${id}c)`}>{Array.from({ length: 70 }).map((_, k) => <circle key={'g' + k} cx={(rnd(seed * 3 + k) - 0.5) * 190} cy={(rnd(seed * 5 + k + 9) - 0.5) * 150} r={1.4 + rnd(k) * 1.8} fill="#7a5a80" opacity={0.35} />)}</g>
+        <path d={d} fill="none" stroke="#fff" strokeOpacity={0.35} strokeWidth={4} transform="translate(-4,-5) scale(0.95)" />
         {/* vacuolas */}
         {Array.from({ length: 7 }).map((_, k) => <circle key={k} cx={(rnd(seed + k * 5) - 0.5) * 120} cy={(rnd(seed + k * 7 + 2) - 0.5) * 90} r={5 + rnd(k + seed) * 6} fill="#fff" fillOpacity={0.25} stroke="#8a6a90" strokeOpacity={0.5} strokeWidth={1} />)}
         {/* núcleo */}
