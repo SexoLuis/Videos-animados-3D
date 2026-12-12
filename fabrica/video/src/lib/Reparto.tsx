@@ -8,6 +8,7 @@ import { useCurrentFrame } from 'remotion';
 import { INK, SW, Gota } from './base';
 import type { CabezaProps } from './Barbudo';
 import { useEstilo } from './Estilo';
+import { caraPath, PielRealista, RasgosRealistas } from './Realista';
 
 export type Peinado = 'afro' | 'calvo' | 'coleta' | 'gorra' | 'chongo' | 'raya' | 'copete';
 export type Ropa = 'playera' | 'bata' | 'tirantes' | 'sueter' | 'camisa' | 'mandil' | 'albornoz' | 'sudadera';
@@ -222,6 +223,11 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos }> = ({ r, boca =
           {tiene(r, 'audifonos') && <g><ellipse cx={s * (rx - 4)} cy={6} rx={14} ry={16} fill="#f4f6f8" stroke={E.ink} strokeWidth={4} /><rect x={s * (rx - 4) - 5} y={18} width={10} height={34} rx={5} fill="#f4f6f8" stroke={E.ink} strokeWidth={3} /></g>}
         </g>
       ))}
+      {E.realismo ? <>
+      <defs><clipPath id={uid}><path d={caraPath(rx, ry)} /></clipPath></defs>
+      <g clipPath={`url(#${uid})`}><PielRealista r={r} rx={rx} ry={ry} uid={uid} nivel={E.realismo} /></g>
+      <path d={caraPath(rx, ry)} fill="none" stroke={E.ink} strokeWidth={E.sw} strokeLinejoin="round" />
+      </> : <>
       <defs><clipPath id={uid}><ellipse cx={0} cy={0} rx={rx} ry={ry} /></clipPath></defs>
       <ellipse cx={0} cy={0} rx={rx} ry={ry} fill={r.piel} />
       <g clipPath={`url(#${uid})`}>
@@ -241,6 +247,7 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos }> = ({ r, boca =
           <path d="M-70,60 Q-80,90 -64,118 M70,60 Q80,90 64,118" />
         </g>
       )}
+      </>}
       {peloFrente}
       <g fill="none" stroke={r.peloBrillo} strokeWidth={5} strokeLinecap="round" opacity={0.9}>
         {r.peinado === 'afro' && [[-120, -150], [-50, -205], [40, -210], [120, -160], [-170, -90], [170, -100], [-100, -230], [100, -235]].map(([x, y], k) => <path key={k} d={`M${x},${y} q10,-14 22,-4 q8,8 -2,16`} />)}
@@ -249,6 +256,10 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos }> = ({ r, boca =
         {r.peinado === 'raya' && [[-120, -60], [-90, -120], [60, -160], [100, -110], [130, -60]].map(([x, y], k) => <path key={k} d={`M${x},${y} q${x > 0 ? -10 : 10},-30 ${x > 0 ? -30 : 30},-40`} />)}
         {r.peinado === 'calvo' && [-1, 1].map((sg) => <path key={sg} d={`M${sg * 150},-30 q${sg * 16},20 ${sg * 6},50`} />)}
       </g>
+      {E.realismo ? <>
+      <RasgosRealistas r={r} ink={E.ink} nivel={E.realismo} uid={uid} boca={boca} cejas={[ai, ad, hi, hd]} mira={mira} parpado={parpado} bl={bl}
+        guino={ojoGuino} dormido={dormido} rubor={rubor} sudor={sudor} />
+      </> : <>
       {[-1, 1].map((s) => (
         <g key={s}>
           <ellipse cx={s * 88} cy={38} rx={30} ry={20} fill={r.cachete} opacity={0.8 + rubor * 0.2} />
@@ -259,6 +270,7 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos }> = ({ r, boca =
       {r.pecas && [[-100, 14], [-84, 24], [-110, 30], [100, 14], [84, 24], [110, 30], [-20, 30], [20, 30]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={4} fill={r.pielS} />)}
       {ojo(-54, dormido)}
       {ojoGuino ? <path d="M22,-26 Q54,-42 86,-26" fill="none" stroke={E.ink} strokeWidth={8} strokeLinecap="round" /> : ojo(54, dormido)}
+      </>}
       {r.lentes && r.lentesPasta && (
         <g>
           <line x1={-112} y1={-40} x2={-rx + 2} y2={-48} stroke={r.lentesPasta} strokeWidth={12} strokeLinecap="round" />
@@ -277,12 +289,15 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos }> = ({ r, boca =
           <path d="M-80,-56 L-64,-66" stroke="#fff" strokeWidth={6} strokeLinecap="round" opacity={0.7} />
         </g>
       )}
+      {!E.realismo && <>
       <path d={cejaPath(-1, hi)} fill={r.peinado === 'calvo' ? '#d8d8d8' : r.pelo} stroke={E.ink} strokeWidth={3} strokeLinejoin="round" transform={`rotate(${ai},-55,${-94 + hi})`} />
       <path d={cejaPath(1, hd)} fill={r.peinado === 'calvo' ? '#d8d8d8' : r.pelo} stroke={E.ink} strokeWidth={3} strokeLinejoin="round" transform={`rotate(${ad},55,${-94 + hd})`} />
       <path d="M-18,16 Q-24,44 0,48 Q24,44 18,16" fill={r.pielS} stroke={E.ink} strokeWidth={5} strokeLinecap="round" />
       <path d="M-12,38 q4,4 8,2 M12,38 q-4,4 -8,2" fill="none" stroke={E.ink} strokeWidth={3} strokeLinecap="round" />
       <ellipse cx={-6} cy={24} rx={4} ry={6} fill="#fff" opacity={0.45} />
+      </>}
       {tiene(r, 'curita') && <g transform="translate(-92,8) rotate(-20)"><rect x={-26} y={-11} width={52} height={22} rx={10} fill="#f8d0a8" stroke={E.ink} strokeWidth={4} /><rect x={-9} y={-7} width={18} height={14} rx={3} fill="#e8b088" />{[-18, 18].map((dx) => <circle key={dx} cx={dx} cy={0} r={2} fill="#c89070" />)}</g>}
+      {!E.realismo && <>
       {r.bigote && <path d="M-74,74 Q-36,52 0,68 Q36,52 74,74 Q50,96 0,84 Q-50,96 -74,74 Z" fill={r.bigote} {...P} />}
       <g transform={`translate(0,${by})`}>
         {boca === 'sonrisa' && <g>
@@ -308,6 +323,7 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos }> = ({ r, boca =
         )}
       </g>
       {sudor > 0 && [[-118, -60], [126, -40], [-100, 40]].map(([x, y], i) => <Gota key={i} x={x} y={y + ((f * 1.4 + i * 30) % 60)} s={0.9} o={sudor} />)}
+      </>}
     </g>
   );
 };
@@ -443,6 +459,12 @@ export const TorsoPersona: React.FC<{ r: Rasgos; panza?: number; alto?: number }
               {[[-70, 0.4], [40, 0.7], [-20, 0.85], [90, 0.45]].map(([x, k], i) => <circle key={i} cx={x} cy={alto * k} r={9} fill="#e05a8a" opacity={0.6} />)}
             </g>
           )}
+          {E.realismo > 0 && <g>
+            <defs><linearGradient id={`tg${r.nombre.replace(/[^a-zA-Z]/g, '')}`} x1="0" x2="1" y1="0" y2="0.3"><stop offset="0" stopColor="#fff" stopOpacity={0.18} /><stop offset="0.45" stopColor="#fff" stopOpacity={0} /><stop offset="1" stopColor="#000" stopOpacity={0.28} /></linearGradient></defs>
+            <path d={cuerpo} fill={`url(#tg${r.nombre.replace(/[^a-zA-Z]/g, '')})`} />
+            <path d={`M-170,40 Q0,${alto * 0.12} 170,40 L170,70 Q0,${alto * 0.2} -170,70 Z`} fill="#000" opacity={0.12} />
+            {[[-90, 0.3, 0.7], [70, 0.4, 0.85], [-30, 0.55, 0.95]].map(([x, a, b], i) => <path key={i} d={`M${x},${alto * a} q${i % 2 ? -14 : 14},${alto * (b - a) * 0.5} ${i % 2 ? 6 : -6},${alto * (b - a)}`} fill="none" stroke="#000" strokeOpacity={0.12} strokeWidth={7} strokeLinecap="round" />)}
+          </g>}
           {/* tela: brillo lateral, pliegues, costuras de hombro y dobladillo */}
           <path d={`M-150,60 Q-160,${alto * 0.5} -150,${alto - 20}`} fill="none" stroke="#fff" strokeWidth={E.cel ? 18 : 12} strokeLinecap="round" opacity={E.cel ? 0.35 : 0.22} />
           <path d={`M-120,${alto * 0.62} q30,14 60,4 M70,${alto * 0.78} q30,-12 56,2 M-60,${alto * 0.9} q20,-10 40,0`} fill="none" stroke={r.colorS} strokeWidth={5} strokeLinecap="round" />
