@@ -1,0 +1,610 @@
+{
+ "duracion": 45.714286,
+ "palabras": [
+  {
+   "w": "Una",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "w": "de",
+   "start": 0.28,
+   "end": 0.32
+  },
+  {
+   "w": "cada",
+   "start": 0.4,
+   "end": 0.56
+  },
+  {
+   "w": "cinco",
+   "start": 0.72,
+   "end": 0.96
+  },
+  {
+   "w": "personas",
+   "start": 1.04,
+   "end": 1.68
+  },
+  {
+   "w": "nace",
+   "start": 1.76,
+   "end": 2.08
+  },
+  {
+   "w": "sin",
+   "start": 2.16,
+   "end": 2.32
+  },
+  {
+   "w": "este",
+   "start": 2.4,
+   "end": 2.64
+  },
+  {
+   "w": "músculo.",
+   "start": 2.72,
+   "end": 3.2
+  },
+  {
+   "w": "Se",
+   "start": 3.52,
+   "end": 3.6
+  },
+  {
+   "w": "llama",
+   "start": 3.68,
+   "end": 3.92
+  },
+  {
+   "w": "piramidal,",
+   "start": 4.08,
+   "end": 5.04
+  },
+  {
+   "w": "y",
+   "start": 5.08,
+   "end": 5.12
+  },
+  {
+   "w": "durante",
+   "start": 5.2,
+   "end": 5.52
+  },
+  {
+   "w": "siglos",
+   "start": 5.6,
+   "end": 6.08
+  },
+  {
+   "w": "lo",
+   "start": 6.16,
+   "end": 6.24
+  },
+  {
+   "w": "creímos",
+   "start": 6.32,
+   "end": 6.72
+  },
+  {
+   "w": "inútil.",
+   "start": 6.8,
+   "end": 7.68
+  },
+  {
+   "w": "Pero",
+   "start": 7.92,
+   "end": 8.08
+  },
+  {
+   "w": "lo",
+   "start": 8.16,
+   "end": 8.24
+  },
+  {
+   "w": "raro",
+   "start": 8.32,
+   "end": 8.64
+  },
+  {
+   "w": "es",
+   "start": 8.8,
+   "end": 8.88
+  },
+  {
+   "w": "que",
+   "start": 8.96,
+   "end": 9.0
+  },
+  {
+   "w": "es",
+   "start": 9.04,
+   "end": 9.12
+  },
+  {
+   "w": "más",
+   "start": 9.28,
+   "end": 9.44
+  },
+  {
+   "w": "común",
+   "start": 9.52,
+   "end": 9.76
+  },
+  {
+   "w": "en",
+   "start": 9.84,
+   "end": 9.92
+  },
+  {
+   "w": "las",
+   "start": 9.96,
+   "end": 10.0
+  },
+  {
+   "w": "mujeres.",
+   "start": 10.08,
+   "end": 10.88
+  },
+  {
+   "w": "Es",
+   "start": 11.12,
+   "end": 11.28
+  },
+  {
+   "w": "un",
+   "start": 11.32,
+   "end": 11.36
+  },
+  {
+   "w": "triangulito",
+   "start": 11.44,
+   "end": 11.92
+  },
+  {
+   "w": "chiquito,",
+   "start": 12.08,
+   "end": 12.8
+  },
+  {
+   "w": "abajo",
+   "start": 12.96,
+   "end": 13.12
+  },
+  {
+   "w": "del",
+   "start": 13.2,
+   "end": 13.28
+  },
+  {
+   "w": "ombligo,",
+   "start": 13.36,
+   "end": 13.92
+  },
+  {
+   "w": "pegado",
+   "start": 14.04,
+   "end": 14.32
+  },
+  {
+   "w": "a",
+   "start": 14.36,
+   "end": 14.4
+  },
+  {
+   "w": "la",
+   "start": 14.44,
+   "end": 14.48
+  },
+  {
+   "w": "costura",
+   "start": 14.56,
+   "end": 14.88
+  },
+  {
+   "w": "central",
+   "start": 14.96,
+   "end": 15.36
+  },
+  {
+   "w": "del",
+   "start": 15.44,
+   "end": 15.52
+  },
+  {
+   "w": "abdomen.",
+   "start": 15.6,
+   "end": 16.32
+  },
+  {
+   "w": "Un",
+   "start": 16.64,
+   "end": 16.72
+  },
+  {
+   "w": "estudio",
+   "start": 16.8,
+   "end": 17.12
+  },
+  {
+   "w": "nuevo",
+   "start": 17.2,
+   "end": 17.52
+  },
+  {
+   "w": "de",
+   "start": 17.56,
+   "end": 17.6
+  },
+  {
+   "w": "la",
+   "start": 17.64,
+   "end": 17.68
+  },
+  {
+   "w": "Universidad",
+   "start": 17.76,
+   "end": 18.32
+  },
+  {
+   "w": "de",
+   "start": 18.36,
+   "end": 18.4
+  },
+  {
+   "w": "Adelaida",
+   "start": 18.48,
+   "end": 19.04
+  },
+  {
+   "w": "lo",
+   "start": 19.12,
+   "end": 19.2
+  },
+  {
+   "w": "midió",
+   "start": 19.32,
+   "end": 19.52
+  },
+  {
+   "w": "con",
+   "start": 19.6,
+   "end": 19.76
+  },
+  {
+   "w": "ultrasonido.",
+   "start": 19.84,
+   "end": 20.84
+  },
+  {
+   "w": "Cuando",
+   "start": 21.12,
+   "end": 21.28
+  },
+  {
+   "w": "el",
+   "start": 21.36,
+   "end": 21.4
+  },
+  {
+   "w": "piramidal",
+   "start": 21.44,
+   "end": 21.84
+  },
+  {
+   "w": "se",
+   "start": 21.92,
+   "end": 22.08
+  },
+  {
+   "w": "contrae,",
+   "start": 22.32,
+   "end": 22.88
+  },
+  {
+   "w": "esa",
+   "start": 22.96,
+   "end": 23.04
+  },
+  {
+   "w": "costura",
+   "start": 23.12,
+   "end": 23.44
+  },
+  {
+   "w": "se",
+   "start": 23.52,
+   "end": 23.6
+  },
+  {
+   "w": "pone",
+   "start": 23.68,
+   "end": 23.84
+  },
+  {
+   "w": "más",
+   "start": 24.0,
+   "end": 24.16
+  },
+  {
+   "w": "de",
+   "start": 24.24,
+   "end": 24.28
+  },
+  {
+   "w": "un",
+   "start": 24.32,
+   "end": 24.4
+  },
+  {
+   "w": "cincuenta",
+   "start": 24.48,
+   "end": 25.04
+  },
+  {
+   "w": "por",
+   "start": 25.2,
+   "end": 25.36
+  },
+  {
+   "w": "ciento",
+   "start": 25.4,
+   "end": 25.68
+  },
+  {
+   "w": "más",
+   "start": 25.84,
+   "end": 26.08
+  },
+  {
+   "w": "firme.",
+   "start": 26.16,
+   "end": 26.56
+  },
+  {
+   "w": "Funciona",
+   "start": 27.04,
+   "end": 27.44
+  },
+  {
+   "w": "como",
+   "start": 27.52,
+   "end": 27.6
+  },
+  {
+   "w": "un",
+   "start": 27.64,
+   "end": 27.68
+  },
+  {
+   "w": "tensor",
+   "start": 27.76,
+   "end": 28.32
+  },
+  {
+   "w": "que",
+   "start": 28.4,
+   "end": 28.48
+  },
+  {
+   "w": "aprieta",
+   "start": 28.6,
+   "end": 29.04
+  },
+  {
+   "w": "la",
+   "start": 29.08,
+   "end": 29.12
+  },
+  {
+   "w": "faja",
+   "start": 29.28,
+   "end": 29.52
+  },
+  {
+   "w": "de",
+   "start": 29.56,
+   "end": 29.6
+  },
+  {
+   "w": "tu",
+   "start": 29.68,
+   "end": 29.76
+  },
+  {
+   "w": "abdomen.",
+   "start": 29.8,
+   "end": 30.24
+  },
+  {
+   "w": "Los",
+   "start": 30.8,
+   "end": 30.96
+  },
+  {
+   "w": "investigadores",
+   "start": 31.08,
+   "end": 31.6
+  },
+  {
+   "w": "sospechan",
+   "start": 31.64,
+   "end": 32.16
+  },
+  {
+   "w": "que",
+   "start": 32.24,
+   "end": 32.32
+  },
+  {
+   "w": "ayuda",
+   "start": 32.4,
+   "end": 32.64
+  },
+  {
+   "w": "en",
+   "start": 32.68,
+   "end": 32.72
+  },
+  {
+   "w": "el",
+   "start": 32.76,
+   "end": 32.8
+  },
+  {
+   "w": "embarazo,",
+   "start": 32.88,
+   "end": 33.6
+  },
+  {
+   "w": "cuando",
+   "start": 33.64,
+   "end": 33.84
+  },
+  {
+   "w": "seis",
+   "start": 34.0,
+   "end": 34.24
+  },
+  {
+   "w": "de",
+   "start": 34.32,
+   "end": 34.4
+  },
+  {
+   "w": "cada",
+   "start": 34.44,
+   "end": 34.64
+  },
+  {
+   "w": "diez",
+   "start": 34.72,
+   "end": 34.96
+  },
+  {
+   "w": "mujeres",
+   "start": 35.04,
+   "end": 35.44
+  },
+  {
+   "w": "tienen",
+   "start": 35.52,
+   "end": 35.76
+  },
+  {
+   "w": "separación",
+   "start": 35.84,
+   "end": 36.32
+  },
+  {
+   "w": "abdominal.",
+   "start": 36.4,
+   "end": 36.96
+  },
+  {
+   "w": "Todavía",
+   "start": 37.52,
+   "end": 37.84
+  },
+  {
+   "w": "es",
+   "start": 37.92,
+   "end": 38.0
+  },
+  {
+   "w": "preliminar,",
+   "start": 38.08,
+   "end": 38.88
+  },
+  {
+   "w": "pero",
+   "start": 38.96,
+   "end": 39.08
+  },
+  {
+   "w": "promete.",
+   "start": 39.12,
+   "end": 39.84
+  },
+  {
+   "w": "Así",
+   "start": 40.08,
+   "end": 40.28
+  },
+  {
+   "w": "que,",
+   "start": 40.32,
+   "end": 40.64
+  },
+  {
+   "w": "si",
+   "start": 40.72,
+   "end": 40.8
+  },
+  {
+   "w": "tienes",
+   "start": 40.88,
+   "end": 41.12
+  },
+  {
+   "w": "el",
+   "start": 41.2,
+   "end": 41.28
+  },
+  {
+   "w": "tuyo,",
+   "start": 41.387,
+   "end": 41.92
+  },
+  {
+   "w": "no",
+   "start": 42.0,
+   "end": 42.16
+  },
+  {
+   "w": "es",
+   "start": 42.24,
+   "end": 42.32
+  },
+  {
+   "w": "inútil:",
+   "start": 42.4,
+   "end": 43.2
+  },
+  {
+   "w": "es",
+   "start": 43.28,
+   "end": 43.36
+  },
+  {
+   "w": "tu",
+   "start": 43.44,
+   "end": 43.52
+  },
+  {
+   "w": "cinturón",
+   "start": 43.56,
+   "end": 44.16
+  },
+  {
+   "w": "de",
+   "start": 44.2,
+   "end": 44.24
+  },
+  {
+   "w": "seguridad",
+   "start": 44.32,
+   "end": 44.8
+  },
+  {
+   "w": "de",
+   "start": 44.88,
+   "end": 44.96
+  },
+  {
+   "w": "fábrica.",
+   "start": 45.04,
+   "end": 45.76
+  }
+ ]
+}

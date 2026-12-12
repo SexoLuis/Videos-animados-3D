@@ -65,3 +65,5 @@
 | 2026-12-12 | 2026-12-12-sangre-ciclo | Tu sangre cambia de química según el día de tu ciclo (pedido: mujeres, más detalle; guion de la cola del 08-dic) | «Tu sangre cambia de química según el día de tu ciclo.» | Sofi (con la Dra. Lupe) |
 | 2026-12-12 | 2026-12-12-menopausia-escalon | La menopausia no llega poco a poco: llega de golpe (pedido: mujeres; guion de la cola del 09-dic) | «La menopausia no llega poco a poco: llega de golpe.» | Doña Rosa (con la Dra. Lupe y Don Chema) |
 | 2026-12-12 | 2026-12-12-mamografia-corazon | Tu mamografía también puede ver tu corazón (pedido: mujeres) | «Tu mamografía también puede ver tu corazón.» | Tere (nueva, 48 años; con la Dra. Lupe) |
+| 2026-12-12 | 2026-12-12-espermograma-mitocondrias | Un espermograma perfecto no garantiza ser papá (tarea diaria; guion de la cola del 08-dic) | «Un espermograma perfecto no garantiza que vayas a ser papá.» | el barbudo (con Sofi y la Dra. Lupe) |
+| 2026-12-12 | 2026-12-12-musculo-piramidal | 1 de cada 5 personas nace sin el músculo piramidal (tarea diaria; guion de la cola del 07-dic) | «Una de cada cinco personas nace sin este músculo.» | Vale (con la Dra. Lupe) |

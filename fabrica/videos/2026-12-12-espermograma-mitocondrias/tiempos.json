@@ -1,0 +1,640 @@
+{
+ "duracion": 47.804082,
+ "palabras": [
+  {
+   "w": "Un",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "w": "espermograma",
+   "start": 0.16,
+   "end": 0.72
+  },
+  {
+   "w": "perfecto",
+   "start": 0.8,
+   "end": 1.52
+  },
+  {
+   "w": "no",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "w": "garantiza",
+   "start": 1.92,
+   "end": 2.48
+  },
+  {
+   "w": "que",
+   "start": 2.56,
+   "end": 2.64
+  },
+  {
+   "w": "vayas",
+   "start": 2.747,
+   "end": 2.96
+  },
+  {
+   "w": "a",
+   "start": 2.987,
+   "end": 3.013
+  },
+  {
+   "w": "ser",
+   "start": 3.04,
+   "end": 3.2
+  },
+  {
+   "w": "papá.",
+   "start": 3.24,
+   "end": 4.08
+  },
+  {
+   "w": "Pero",
+   "start": 4.133,
+   "end": 4.24
+  },
+  {
+   "w": "lo",
+   "start": 4.32,
+   "end": 4.4
+  },
+  {
+   "w": "raro",
+   "start": 4.48,
+   "end": 4.8
+  },
+  {
+   "w": "es",
+   "start": 4.88,
+   "end": 5.04
+  },
+  {
+   "w": "dónde",
+   "start": 5.2,
+   "end": 5.52
+  },
+  {
+   "w": "se",
+   "start": 5.56,
+   "end": 5.6
+  },
+  {
+   "w": "esconde",
+   "start": 5.68,
+   "end": 6.0
+  },
+  {
+   "w": "el",
+   "start": 6.04,
+   "end": 6.08
+  },
+  {
+   "w": "problema:",
+   "start": 6.16,
+   "end": 6.96
+  },
+  {
+   "w": "en",
+   "start": 7.04,
+   "end": 7.12
+  },
+  {
+   "w": "el",
+   "start": 7.16,
+   "end": 7.2
+  },
+  {
+   "w": "motor",
+   "start": 7.28,
+   "end": 7.68
+  },
+  {
+   "w": "del",
+   "start": 7.76,
+   "end": 7.84
+  },
+  {
+   "w": "espermatozoide.",
+   "start": 7.92,
+   "end": 8.8
+  },
+  {
+   "w": "Cada",
+   "start": 9.2,
+   "end": 9.36
+  },
+  {
+   "w": "espermatozoide",
+   "start": 9.44,
+   "end": 10.32
+  },
+  {
+   "w": "nada",
+   "start": 10.48,
+   "end": 10.8
+  },
+  {
+   "w": "gracias",
+   "start": 10.88,
+   "end": 11.2
+  },
+  {
+   "w": "a",
+   "start": 11.24,
+   "end": 11.28
+  },
+  {
+   "w": "sus",
+   "start": 11.36,
+   "end": 11.44
+  },
+  {
+   "w": "mitocondrias,",
+   "start": 11.52,
+   "end": 12.48
+  },
+  {
+   "w": "unas",
+   "start": 12.6,
+   "end": 12.72
+  },
+  {
+   "w": "pilas",
+   "start": 12.88,
+   "end": 13.12
+  },
+  {
+   "w": "diminutas",
+   "start": 13.28,
+   "end": 13.92
+  },
+  {
+   "w": "en",
+   "start": 13.96,
+   "end": 14.0
+  },
+  {
+   "w": "su",
+   "start": 14.08,
+   "end": 14.16
+  },
+  {
+   "w": "cuello.",
+   "start": 14.2,
+   "end": 14.56
+  },
+  {
+   "w": "Al",
+   "start": 14.96,
+   "end": 15.12
+  },
+  {
+   "w": "madurar,",
+   "start": 15.2,
+   "end": 15.84
+  },
+  {
+   "w": "debería",
+   "start": 15.88,
+   "end": 16.16
+  },
+  {
+   "w": "deshacerse",
+   "start": 16.24,
+   "end": 16.72
+  },
+  {
+   "w": "de",
+   "start": 16.8,
+   "end": 16.96
+  },
+  {
+   "w": "casi",
+   "start": 17.04,
+   "end": 17.2
+  },
+  {
+   "w": "todo",
+   "start": 17.44,
+   "end": 17.68
+  },
+  {
+   "w": "el",
+   "start": 17.72,
+   "end": 17.76
+  },
+  {
+   "w": "ADN",
+   "start": 17.84,
+   "end": 18.24
+  },
+  {
+   "w": "de",
+   "start": 18.28,
+   "end": 18.32
+  },
+  {
+   "w": "esas",
+   "start": 18.4,
+   "end": 18.56
+  },
+  {
+   "w": "pilas,",
+   "start": 18.72,
+   "end": 19.2
+  },
+  {
+   "w": "como",
+   "start": 19.28,
+   "end": 19.36
+  },
+  {
+   "w": "quien",
+   "start": 19.44,
+   "end": 19.6
+  },
+  {
+   "w": "vacía",
+   "start": 19.72,
+   "end": 19.92
+  },
+  {
+   "w": "la",
+   "start": 19.96,
+   "end": 20.0
+  },
+  {
+   "w": "mochila",
+   "start": 20.08,
+   "end": 20.48
+  },
+  {
+   "w": "antes",
+   "start": 20.6,
+   "end": 20.72
+  },
+  {
+   "w": "de",
+   "start": 20.8,
+   "end": 20.84
+  },
+  {
+   "w": "una",
+   "start": 20.88,
+   "end": 20.96
+  },
+  {
+   "w": "carrera.",
+   "start": 21.04,
+   "end": 21.44
+  },
+  {
+   "w": "Un",
+   "start": 21.92,
+   "end": 22.0
+  },
+  {
+   "w": "estudio",
+   "start": 22.12,
+   "end": 22.4
+  },
+  {
+   "w": "de",
+   "start": 22.48,
+   "end": 22.56
+  },
+  {
+   "w": "la",
+   "start": 22.6,
+   "end": 22.64
+  },
+  {
+   "w": "Universidad",
+   "start": 22.72,
+   "end": 23.28
+  },
+  {
+   "w": "Wayne",
+   "start": 23.36,
+   "end": 23.6
+  },
+  {
+   "w": "State",
+   "start": 23.68,
+   "end": 24.08
+  },
+  {
+   "w": "revisó",
+   "start": 24.16,
+   "end": 24.52
+  },
+  {
+   "w": "a",
+   "start": 24.56,
+   "end": 24.64
+  },
+  {
+   "w": "trescientos",
+   "start": 24.72,
+   "end": 25.28
+  },
+  {
+   "w": "veintisiete",
+   "start": 25.36,
+   "end": 25.84
+  },
+  {
+   "w": "hombres",
+   "start": 26.0,
+   "end": 26.32
+  },
+  {
+   "w": "con",
+   "start": 26.4,
+   "end": 26.48
+  },
+  {
+   "w": "resultados",
+   "start": 26.64,
+   "end": 27.04
+  },
+  {
+   "w": "normales.",
+   "start": 27.12,
+   "end": 27.84
+  },
+  {
+   "w": "Los",
+   "start": 28.0,
+   "end": 28.16
+  },
+  {
+   "w": "que",
+   "start": 28.2,
+   "end": 28.24
+  },
+  {
+   "w": "guardaban",
+   "start": 28.36,
+   "end": 28.72
+  },
+  {
+   "w": "más",
+   "start": 28.88,
+   "end": 29.12
+  },
+  {
+   "w": "ADN",
+   "start": 29.16,
+   "end": 29.52
+  },
+  {
+   "w": "mitocondrial",
+   "start": 29.6,
+   "end": 30.32
+  },
+  {
+   "w": "tardaban",
+   "start": 30.48,
+   "end": 30.96
+  },
+  {
+   "w": "más",
+   "start": 31.04,
+   "end": 31.2
+  },
+  {
+   "w": "en",
+   "start": 31.28,
+   "end": 31.36
+  },
+  {
+   "w": "lograr",
+   "start": 31.44,
+   "end": 31.68
+  },
+  {
+   "w": "un",
+   "start": 31.72,
+   "end": 31.76
+  },
+  {
+   "w": "embarazo.",
+   "start": 31.84,
+   "end": 32.52
+  },
+  {
+   "w": "Ojo:",
+   "start": 32.72,
+   "end": 33.28
+  },
+  {
+   "w": "es",
+   "start": 33.36,
+   "end": 33.44
+  },
+  {
+   "w": "una",
+   "start": 33.52,
+   "end": 33.6
+  },
+  {
+   "w": "asociación,",
+   "start": 33.68,
+   "end": 34.64
+  },
+  {
+   "w": "todavía",
+   "start": 34.72,
+   "end": 35.12
+  },
+  {
+   "w": "no",
+   "start": 35.2,
+   "end": 35.28
+  },
+  {
+   "w": "prueba",
+   "start": 35.36,
+   "end": 35.68
+  },
+  {
+   "w": "que",
+   "start": 35.72,
+   "end": 35.76
+  },
+  {
+   "w": "lo",
+   "start": 35.84,
+   "end": 35.92
+  },
+  {
+   "w": "cause.",
+   "start": 36.12,
+   "end": 36.64
+  },
+  {
+   "w": "Pero",
+   "start": 36.68,
+   "end": 36.8
+  },
+  {
+   "w": "podría",
+   "start": 36.88,
+   "end": 37.2
+  },
+  {
+   "w": "convertirse",
+   "start": 37.28,
+   "end": 37.84
+  },
+  {
+   "w": "en",
+   "start": 37.92,
+   "end": 38.0
+  },
+  {
+   "w": "un",
+   "start": 38.04,
+   "end": 38.08
+  },
+  {
+   "w": "análisis",
+   "start": 38.16,
+   "end": 38.64
+  },
+  {
+   "w": "nuevo",
+   "start": 38.72,
+   "end": 39.04
+  },
+  {
+   "w": "para",
+   "start": 39.12,
+   "end": 39.28
+  },
+  {
+   "w": "parejas",
+   "start": 39.36,
+   "end": 39.76
+  },
+  {
+   "w": "que",
+   "start": 39.84,
+   "end": 39.92
+  },
+  {
+   "w": "no",
+   "start": 40.0,
+   "end": 40.08
+  },
+  {
+   "w": "saben",
+   "start": 40.24,
+   "end": 40.48
+  },
+  {
+   "w": "por",
+   "start": 40.64,
+   "end": 40.8
+  },
+  {
+   "w": "qué",
+   "start": 40.88,
+   "end": 41.04
+  },
+  {
+   "w": "no",
+   "start": 41.12,
+   "end": 41.2
+  },
+  {
+   "w": "llega",
+   "start": 41.253,
+   "end": 41.4
+  },
+  {
+   "w": "el",
+   "start": 41.44,
+   "end": 41.48
+  },
+  {
+   "w": "bebé.",
+   "start": 41.52,
+   "end": 41.84
+  },
+  {
+   "w": "O",
+   "start": 42.24,
+   "end": 42.28
+  },
+  {
+   "w": "sea:",
+   "start": 42.32,
+   "end": 42.88
+  },
+  {
+   "w": "tus",
+   "start": 42.92,
+   "end": 43.04
+  },
+  {
+   "w": "nadadores",
+   "start": 43.12,
+   "end": 43.6
+  },
+  {
+   "w": "pueden",
+   "start": 43.68,
+   "end": 43.92
+  },
+  {
+   "w": "verse",
+   "start": 44.08,
+   "end": 44.24
+  },
+  {
+   "w": "perfectos...",
+   "start": 44.32,
+   "end": 45.44
+  },
+  {
+   "w": "y",
+   "start": 45.48,
+   "end": 45.52
+  },
+  {
+   "w": "aun",
+   "start": 45.56,
+   "end": 45.68
+  },
+  {
+   "w": "así",
+   "start": 45.76,
+   "end": 46.0
+  },
+  {
+   "w": "cargar",
+   "start": 46.24,
+   "end": 46.56
+  },
+  {
+   "w": "maleta",
+   "start": 46.64,
+   "end": 47.04
+  },
+  {
+   "w": "de",
+   "start": 47.12,
+   "end": 47.2
+  },
+  {
+   "w": "más.",
+   "start": 47.24,
+   "end": 47.84
+  }
+ ]
+}
