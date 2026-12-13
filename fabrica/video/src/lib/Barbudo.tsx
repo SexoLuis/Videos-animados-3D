@@ -15,6 +15,8 @@ export type Cejas = 'normal' | 'arriba' | 'enojo' | 'preocupado' | 'cansado' | '
 export interface CabezaProps {
   boca?: Boca; cejas?: Cejas; mira?: [number, number]; parpado?: number; ojoGuino?: boolean; parpadea?: boolean;
   sudor?: number; rubor?: number; dormido?: boolean; mejillasLlenas?: number; color?: string;
+  /** 0 = pelo completo; 1 = calvo en frente y coronilla (pelo solo a los lados), con pelusa fina en medio */
+  calvo?: number;
 }
 
 const ojo = (x: number, mira: [number, number], parpado: number, bl: number, cerrado: boolean) => {
@@ -45,7 +47,7 @@ const CEJAS: Record<Cejas, [number, number, number, number]> = {
 };
 
 export const Cabeza: React.FC<CabezaProps> = ({ boca = 'sonrisa', cejas = 'normal', mira = [0, 0], parpado = 0, ojoGuino = false, parpadea = true,
-  sudor = 0, rubor = 0, dormido = false, mejillasLlenas = 0, color = PIEL }) => {
+  sudor = 0, rubor = 0, dormido = false, mejillasLlenas = 0, color = PIEL, calvo = 0 }) => {
   const f = useCurrentFrame();
   const uid = 'c' + useId().replace(/[^a-zA-Z0-9]/g, '');
   const ph = (f + 23) % 105;
@@ -57,7 +59,8 @@ export const Cabeza: React.FC<CabezaProps> = ({ boca = 'sonrisa', cejas = 'norma
   const picos: string[] = [];
   for (let k = 0; k <= 14; k++) {
     const a = Math.PI * (1.08 + (k / 14) * 0.84);
-    const r = k % 2 ? 175 : 228;
+    const tope = k >= 3 && k <= 11 ? 1 - calvo * 0.8 : 1;
+    const r = (k % 2 ? 175 : 228) * tope;
     picos.push(`${Math.cos(a) * r * 1.02},${Math.sin(a) * r * 1.05 - 20}`);
   }
   return (
@@ -85,7 +88,9 @@ export const Cabeza: React.FC<CabezaProps> = ({ boca = 'sonrisa', cejas = 'norma
       </g>
       <ellipse cx={0} cy={0} rx={150 + mejillasLlenas * 22} ry={172} fill="none" stroke={INK} strokeWidth={SW} />
       {/* entradas del pelo en la frente */}
-      <path d="M-146,-70 Q-140,-176 0,-180 Q140,-176 146,-70 Q126,-112 86,-116 Q50,-118 30,-96 L0,-66 L-30,-96 Q-50,-118 -86,-116 Q-126,-112 -146,-70 Z" fill={PELO} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+      <path d="M-146,-70 Q-140,-176 0,-180 Q140,-176 146,-70 Q126,-112 86,-116 Q50,-118 30,-96 L0,-66 L-30,-96 Q-50,-118 -86,-116 Q-126,-112 -146,-70 Z" fill={PELO} stroke={INK} strokeWidth={SW} strokeLinejoin="round" opacity={1 - calvo} />
+      {calvo > 0.2 && calvo < 0.95 && Array.from({ length: 14 }).map((_, k) => <path key={'pz' + k} d={`M${-110 + k * 17},${-150 + Math.abs(k - 6.5) * 6} l${(k % 3) - 1},-14`} stroke={PELO} strokeWidth={3} strokeLinecap="round" opacity={0.7 * (1 - calvo)} />)}
+      {calvo > 0.5 && <ellipse cx={-40} cy={-140} rx={44} ry={14} fill="#fff" opacity={0.5 * calvo} transform="rotate(-15,-40,-140)" />}
       {/* cachetes */}
       {[-1, 1].map((s) => (
         <g key={s}>
