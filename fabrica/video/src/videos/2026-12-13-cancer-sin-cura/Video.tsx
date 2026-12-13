@@ -1,11 +1,13 @@
 /**
  * ¿Cómo funciona el cáncer y por qué no tiene una sola cura? (2026-12-13, pedido del usuario) — 50,1 s + remate
  * Receta «ilustrativa»: 26 planos, cada trozo de frase con su ilustración; infografías a color con piezas de lib/Cancer.tsx.
+ * v2 (pedido: explicación más ilustrativa y con zoom): zooms extremos de Leo a la célula, al ADN y al tumor; la célula como carrito
+ * con freno y acelerador; daño por sol y tabaco; batalla de tratamientos dentro del tejido; sin tarjetas blancas.
  * Estilo v6: <Realce> + <Caricatura>. Protagonista: Leo (con la Dra. Lupe).
  * Datos: NCI (cambios genéticos, heterogeneidad tumoral, resistencia previa y adquirida, combinaciones), ICR y Worldwide Cancer Research.
  */
 import React from 'react';
-import { useCurrentFrame } from 'remotion';
+import { AbsoluteFill, useCurrentFrame } from 'remotion';
 import { Stage, Cam, ip, lin, pop, shake, rnd, INK, SW, Video, PlanoDef } from '../../lib/base';
 import { Persona, REPARTO, Realce } from '../../lib/Reparto';
 import type { Rasgos } from '../../lib/Reparto';
@@ -207,6 +209,125 @@ const Confeti: React.FC<{ f0?: number }> = ({ f0 = 0 }) => {
   return <g>{Array.from({ length: 40 }).map((_, i) => <rect key={i} x={rnd(i) * 1080} y={460 + ((f * (6 + rnd(i + 2) * 6) + rnd(i + 5) * 300) % 1300)} width={22} height={12} fill={COLORES[i % COLORES.length]} transform={`rotate(${f * 8 + i * 40},${rnd(i) * 1080},${460 + ((f * (6 + rnd(i + 2) * 6)) % 1300)})`} />)}</g>;
 };
 
+// ======================= zoom y piezas nuevas (v2: explicación más ilustrativa) =======================
+/** Zoom extremo a un punto (x,y) de la escena «fuera»; al llegar, destello y aparece la escena «dentro» creciendo */
+const ZoomIn: React.FC<{ dur?: number; x: number; y: number; fuera: React.ReactNode; fondo?: string; children: React.ReactNode }> = ({ dur = 14, x, y, fuera, fondo = '#140812', children }) => {
+  const f = useCurrentFrame();
+  if (f < dur) {
+    const k = Math.pow(lin(f, [0, dur], [0, 1]), 2);
+    return (
+      <AbsoluteFill style={{ overflow: 'hidden' }}>
+        <AbsoluteFill style={{ transform: `scale(${1 + k * 9})`, transformOrigin: `${x}px ${y}px` }}>{fuera}</AbsoluteFill>
+        <AbsoluteFill style={{ background: '#fff', opacity: lin(f, [dur - 5, dur], [0, 0.95]) }} />
+      </AbsoluteFill>
+    );
+  }
+  const g = f - dur;
+  return (
+    <AbsoluteFill style={{ background: fondo, overflow: 'hidden' }}>
+      <AbsoluteFill style={{ transform: `scale(${ip(g, [0, 10], [0.5, 1])})` }}>{children}</AbsoluteFill>
+      <AbsoluteFill style={{ background: '#fff', opacity: lin(g, [0, 9], [0.95, 0]) }} />
+    </AbsoluteFill>
+  );
+};
+
+/** La célula como carrito: piloto (sana o mala), volante, pedales de freno (rojo) y acelerador (verde) */
+const Kart: React.FC<{ x: number; y: number; s?: number; mala?: number; vel?: number; pisa?: 'freno' | 'acel' | 'no'; roto?: number; r?: number }> =
+  ({ x, y, s = 1, mala = 0, vel = 0, pisa = 'no', roto = 0, r = 0 }) => {
+    const f = useCurrentFrame();
+    const giro = f * 10 * vel;
+    return (
+      <g transform={`translate(${x},${y}) rotate(${r}) scale(${s})`}>
+        {vel > 0.2 && [0, 1, 2, 3].map((k) => <path key={k} d={`M${-330 - ((f * 12 + k * 40) % 120)},${-120 + k * 50} l-120,0`} stroke="#fff" strokeWidth={10} strokeLinecap="round" opacity={0.6 * vel} />)}
+        <ellipse cx={0} cy={110} rx={300} ry={26} fill="#000" opacity={0.25} />
+        {/* piloto */}
+        {mala > 0.5 ? <CelulaMala x={-60} y={-150} s={0.8} ojos="enojo" boca="sonrisa" /> : <Sana x={-60} y={-150} s={0.85} ojos={roto > 0.3 ? 'susto' : 'feliz'} />}
+        {/* carrocería */}
+        <path d="M-280,-60 Q-280,-110 -230,-110 L-140,-110 Q-110,-40 20,-40 L180,-60 Q280,-60 290,10 L290,40 L-280,40 Z" fill={mala > 0.5 ? '#9a4ac8' : '#3fb8a8'} {...P} />
+        <path d="M-260,-20 L270,-20" stroke="#fff" strokeWidth={10} opacity={0.5} />
+        <rect x={-230} y={-10} width={120} height={24} rx={12} fill={COL} stroke={INK} strokeWidth={4} />
+        {/* volante */}
+        <path d="M60,-40 L110,-150" stroke={INK} strokeWidth={14} strokeLinecap="round" />
+        <g transform={`translate(110,-160) rotate(${Math.sin(f / 4) * 20})`}><circle r={44} fill="none" stroke={INK} strokeWidth={16} /><path d="M-44,0 L44,0" stroke={INK} strokeWidth={10} /></g>
+        {/* pedales */}
+        <g transform={`translate(200,-30) rotate(${pisa === 'freno' ? 18 : 0 + roto * 70},0,-60)`} opacity={1 - roto * 0.3}>
+          <rect x={-10} y={-70} width={20} height={60} fill="#8a8aa0" stroke={INK} strokeWidth={4} />
+          <rect x={-40} y={-20} width={80} height={44} rx={10} fill="#ff3a4a" stroke={INK} strokeWidth={5} />
+        </g>
+        <g transform={`translate(250,-30) rotate(${pisa === 'acel' ? 18 : 0},0,-60)`}>
+          <rect x={-10} y={-70} width={20} height={60} fill="#8a8aa0" stroke={INK} strokeWidth={4} />
+          <rect x={-30} y={-30} width={60} height={70} rx={10} fill="#3fb85a" stroke={INK} strokeWidth={5} />
+        </g>
+        {roto > 0.2 && <g transform={`translate(${200 + roto * 160},${-60 - roto * 220}) rotate(${roto * 300})`}><rect x={-40} y={-22} width={80} height={44} rx={10} fill="#ff3a4a" stroke={INK} strokeWidth={5} /></g>}
+        {[-190, 190].map((cx) => <g key={cx} transform={`translate(${cx},50) rotate(${giro})`}><circle r={66} fill="#2a2a38" {...P} /><circle r={26} fill="#c8ccd8" stroke={INK} strokeWidth={5} /><path d="M0,-26 L0,26 M-26,0 L26,0" stroke={INK} strokeWidth={5} /></g>)}
+      </g>
+    );
+  };
+
+/** Cromosoma en X con bandas */
+const Cromosoma: React.FC<{ x: number; y: number; s?: number; r?: number }> = ({ x, y, s = 1, r = 0 }) => (
+  <g transform={`translate(${x},${y}) rotate(${r}) scale(${s})`}>
+    {[-24, 24].map((a) => (
+      <g key={a} transform={`rotate(${a})`}>
+        <rect x={-34} y={-170} width={68} height={340} rx={34} fill="#f59ac0" {...P} />
+        {[-120, -70, 40, 90, 130].map((yy, i) => <rect key={i} x={-32} y={yy} width={64} height={16} fill={i % 2 ? '#c2557f' : '#7ed957'} />)}
+        <rect x={-34} y={-170} width={68} height={340} rx={34} fill="none" {...P} />
+      </g>
+    ))}
+    <circle r={26} fill="#c2557f" stroke={INK} strokeWidth={5} />
+  </g>
+);
+
+/** Rayos UV en zigzag que caen hacia (x,y) */
+const RayosUV: React.FC<{ x: number; y: number; t: number }> = ({ x, y, t }) => (
+  <g opacity={t}>
+    {[-1, 0, 1].map((k) => <path key={k} d={`M${x + k * 120 + 80},${y - 520} l-40,90 l40,30 l-50,100 l40,30 l-60,120`} fill="none" stroke="#c87aff" strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" />)}
+    {[-1, 0, 1].map((k) => <path key={'b' + k} d={`M${x + k * 120 + 80},${y - 520} l-40,90 l40,30 l-50,100 l40,30 l-60,120`} fill="none" stroke="#fff" strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" />)}
+  </g>
+);
+
+/** Rayo de radioterapia (haz amarillo desde arriba) */
+const Haz: React.FC<{ x: number; y: number; t: number }> = ({ x, y, t }) => {
+  const f = useCurrentFrame();
+  return (
+    <g opacity={t}>
+      <path d={`M${x - 40},440 L${x + 40},440 L${x + 90},${y} L${x - 90},${y} Z`} fill="#ffe08a" opacity={0.45 + 0.15 * Math.sin(f / 2)} />
+      <path d={`M${x},440 L${x},${y}`} stroke="#fff" strokeWidth={10} opacity={0.8} />
+      <g transform={`translate(${x},470)`}><rect x={-90} y={-40} width={180} height={70} rx={16} fill="#c8ccd8" {...P} /><circle cy={30} r={30} fill="#ffd23f" stroke={INK} strokeWidth={5} /></g>
+    </g>
+  );
+};
+
+const LEO_VIEJO: Rasgos = { ...LEO, pelo: '#c8c8d0', peloBrillo: '#e8e8f0', arrugas: true };
+
+/** Escena «fuera» para los zooms: Leo en su sala (s = escala de cámara) */
+const LeoSala: React.FC<{ boca?: 'o' | 'sonrisa' | 'ondulada'; s?: number; cy?: number }> = ({ boca = 'o', s = 1.1, cy = 1060 }) => (
+  <Stage fondo="noche" bokeh={false}>
+    <Cam cx={540} cy={cy} s={s}>
+      <Sala piso={1500}>
+        <Persona r={LEO} x={540} y={1260} s={0.85} cabeza={{ boca, cejas: 'arriba', mira: [0, 0.4] }}
+          brazoI={{ e: [-220, 60], m: [-60, 100], mano: 'abierta' }} brazoD={abajoD} />
+      </Sala>
+    </Cam>
+  </Stage>
+);
+
+/** Carretera dentro del cuerpo (fondo para el carrito) */
+const Carretera: React.FC<{ baja?: number; children?: React.ReactNode }> = ({ baja = 0, children }) => {
+  const f = useCurrentFrame();
+  return (
+    <g>
+      <TejidoCuerpo>
+        <g transform={`rotate(${baja * 14},540,1300)`}>
+          <rect x={-400} y={1260} width={1880} height={220} fill="#5a3a4a" stroke={INK} strokeWidth={7} />
+          {Array.from({ length: 12 }).map((_, i) => <rect key={i} x={-380 + ((i * 180 - f * 14 * (1 + baja * 2)) % 2160 + 2160) % 2160 - 200} y={1360} width={100} height={16} fill="#ffd23f" />)}
+          {children}
+        </g>
+      </TejidoCuerpo>
+    </g>
+  );
+};
+
 // ======================= planos =======================
 const P1: React.FC = () => { // El cáncer no viene de fuera:
   const f = useCurrentFrame();
@@ -268,41 +389,69 @@ const P3: React.FC = () => { // Pero lo raro es por qué no existe una sola cura
   );
 };
 
-const P4: React.FC = () => { // Cada célula tiene frenos y aceleradores
-  const f = useCurrentFrame();
+const P4: React.FC = () => { // Cada célula tiene frenos y aceleradores (zoom: Leo → su brazo → la célula-carrito)
+  const f = useCurrentFrame() - 16;
   return (
-    <Info c={['#4a8ad0', '#13284a']} cy={1080}>
-      <Paso x={170} y={600} n={1} s={pop(f, 0)} />
-      <g transform="translate(540,830) scale(0.5)"><Sana x={0} y={0} s={1.6} /></g>
-      <Pedal x={340} y={1460} tipo="freno" pisa={Math.abs(Math.sin(f / 8))} s={pop(f, 14)} />
-      <Pedal x={740} y={1460} tipo="acel" pisa={Math.abs(Math.cos(f / 8))} s={pop(f, 28)} />
-      <Callout x={340} y={1300} tx={260} ty={1180} t="Freno" o={pop(f, 20)} />
-      <Callout x={740} y={1300} tx={700} ty={1180} t="Acelerador" o={pop(f, 34)} />
-    </Info>
+    <ZoomIn dur={16} x={470} y={1150} fuera={<LeoSala />}>
+      <Stage colores={['#8a2a4a', '#2a0814']} bokeh={false}>
+        <Cam cx={ip(f, [0, 50], [600, 640])} cy={ip(f, [0, 50], [1120, 1100])} s={ip(f, [0, 50], [1.35, 1.5])}>
+          <Carretera>
+            <Kart x={480} y={1220} s={1.05} vel={0.6} pisa={f % 30 < 15 ? 'freno' : 'acel'} />
+          </Carretera>
+          <Callout x={680} y={1160} tx={600} ty={760} t="Freno" o={pop(f, 8)} />
+          <Callout x={730} y={1180} tx={820} ty={860} t="Acelerador" o={pop(f, 20)} />
+        </Cam>
+        <Impacto x={540} y={1100} t={f / 12} r={260} c="#fff" />
+      </Stage>
+    </ZoomIn>
   );
 };
 
-const P5: React.FC = () => { // en su ADN.
-  const f = useCurrentFrame();
+const P5: React.FC = () => { // en su ADN. (zoom: célula → núcleo → cromosoma → ADN)
+  const f = useCurrentFrame() - 14;
+  const fuera = (
+    <Stage colores={['#8a2a4a', '#2a0814']} bokeh={false}>
+      <Cam cx={540} cy={1080} s={1}>
+        <TejidoBase />
+        <CelulaGrande x={540} y={1080} s={1.05}><Cromosoma x={-130} y={-90} s={0.4} r={10} /></CelulaGrande>
+      </Cam>
+    </Stage>
+  );
   return (
-    <Info c={['#4a8ad0', '#13284a']} tarjeta={false} cy={1080} s={ip(f, [0, 47], [1.4, 1.05])}>
-      <CelulaGrande x={540} y={1080} s={1.05} />
-      <ADN x={420} y={990} w={420} s={0.8} tramos />
-      <Callout x={300} y={960} tx={260} ty={1520} t="Frenos" o={pop(f, 10)} />
-      <Callout x={560} y={960} tx={800} ty={1560} t="Aceleradores" o={pop(f, 20)} />
-    </Info>
+    <ZoomIn dur={14} x={540 - 130 * 1.05} y={1080 - 90 * 1.05} fuera={fuera}>
+      <Info c={['#4a8ad0', '#13284a']} tarjeta={false} cy={1080} s={ip(f, [0, 33], [1.0, 1.1])}>
+        <Cromosoma x={180} y={760} s={0.7} r={-15} />
+        <path d="M260,830 Q400,900 420,960" fill="none" stroke="#fff" strokeWidth={8} strokeDasharray="16 10" />
+        <ADN x={560} y={1100} w={820} s={0.95} tramos />
+        <g transform={`translate(300,1350) scale(${0.7 * pop(f, 6)})`}><Pedal x={0} y={200} tipo="freno" /></g>
+        <g transform={`translate(820,1350) scale(${0.7 * pop(f, 12)})`}><Pedal x={0} y={200} tipo="acel" /></g>
+        <Callout x={300} y={1060} tx={260} ty={1560} t="Frenos" o={pop(f, 6)} />
+        <Callout x={820} y={1060} tx={760} ty={1560} t="Aceleradores" o={pop(f, 12)} />
+      </Info>
+    </ZoomIn>
   );
 };
 
 const P6: React.FC = () => { // Con los años,
   const f = useCurrentFrame();
+  const viejo = f > 16;
   return (
-    <Info c={['#7a6ad8', '#1a1040']} cy={1080}>
-      <Reloj x={540} y={950} r={220} hora={f * 0.8} cara={false} />
-      {[0, 1, 2, 3].map((k) => <g key={k} transform={`translate(${300 + k * 160},${1400 - (f > k * 6 ? Math.min(140, (f - k * 6) * 10) : 0)}) rotate(${(f - k * 6) * 6})`} opacity={f > k * 6 ? 1 - Math.min(1, (f - k * 6) / 30) : 0}>
-        <rect x={-50} y={-60} width={100} height={120} fill="#fff" stroke={INK} strokeWidth={5} /><rect x={-50} y={-60} width={100} height={30} fill="#ff3a4a" stroke={INK} strokeWidth={5} />
-      </g>)}
-    </Info>
+    <Stage fondo="ambar" bokeh={false}>
+      <Cam cx={540} cy={ip(f, [0, 33], [1100, 1000])} s={ip(f, [0, 33], [1.05, 1.35])}>
+        <Sala piso={1500}>
+          <Reloj x={820} y={700} r={110} hora={f * 0.9} cara={false} />
+          <Sillon x={480} y={1430} w={620} c="#5a6a8a" />
+          <Persona r={viejo ? LEO_VIEJO : LEO} x={460} y={1240} s={0.8} cabeza={{ boca: viejo ? 'o' : 'sonrisa', cejas: 'arriba', mira: [1, -0.6] }}
+            brazoI={abajoI} brazoD={{ e: [220, 60], m: [240, -20], mano: 'abierta' }} />
+          {[0, 1, 2, 3, 4].map((k) => {
+            const p = lin(f - k * 5, [0, 24], [0, 1]);
+            return <g key={k} transform={`translate(${300 + k * 110 + p * 120},${780 - p * 200}) rotate(${p * 200})`} opacity={p > 0 && p < 1 ? 1 : 0}>
+              <rect x={-40} y={-50} width={80} height={100} fill="#fff" stroke={INK} strokeWidth={5} /><rect x={-40} y={-50} width={80} height={26} fill="#ff3a4a" stroke={INK} strokeWidth={5} />
+            </g>;
+          })}
+        </Sala>
+      </Cam>
+    </Stage>
   );
 };
 
@@ -310,11 +459,12 @@ const P7: React.FC = () => { // el sol,
   const f = useCurrentFrame();
   return (
     <Stage colores={['#ffd88a', '#c8703a']} bokeh={false}>
-      <Cam cx={540} cy={1080} s={ip(f, [0, 16], [1.05, 1.15])}>
+      <Cam cx={ip(f, [0, 16], [540, 470])} cy={ip(f, [0, 16], [1080, 1160])} s={ip(f, [0, 16], [1.05, 1.9])}>
         <Playa>
           <Persona r={LEO_PLAYA} x={540} y={1340} s={0.75} cabeza={{ boca: 'o', cejas: 'arriba', sudor: 1, mira: [0.6, -1] }}
             brazoI={{ e: [-200, 0], m: [-130, -180], mano: 'abierta' }} brazoD={abajoD} />
-          {[0, 1, 2, 3].map((k) => <path key={k} d={`M${880 - k * 60},${560 + k * 40} L${640 - k * 50},${1000 + k * 30}`} stroke="#ffe08a" strokeWidth={14} strokeLinecap="round" strokeDasharray="30 20" strokeDashoffset={-f * 6} />)}
+          <RayosUV x={430} y={1220} t={1} />
+          <ADN x={420} y={1300} w={200} s={0.45} roto={lin(f, [6, 12], [0, 1])} />
         </Playa>
       </Cam>
     </Stage>
@@ -324,71 +474,93 @@ const P7: React.FC = () => { // el sol,
 const P8: React.FC = () => { // el tabaco
   const f = useCurrentFrame();
   return (
-    <Info c={['#6a6a7a', '#1a1a22']} tarjeta={false} cy={1080} s={ip(f, [0, 18], [1.0, 1.1])}>
-      <Cigarro x={620} y={1260} s={1.1} />
-      {f > 6 && <Tache x={820} y={1080} s={pop(f, 6)} />}
+    <Info c={['#6a6a7a', '#1a1a22']} tarjeta={false} cy={1080} s={ip(f, [0, 18], [1.0, 1.15])}>
+      <Cigarro x={720} y={1420} s={0.9} />
+      <ADN x={460} y={860} w={560} s={0.8} marcas={f > 8 ? 2 : 0} />
+      <Impacto x={460} y={860} t={(f - 8) / 10} r={200} c="#fff" />
     </Info>
   );
 };
 
-const P9: React.FC = () => { // o simple mala suerte,
+const P9: React.FC = () => { // o simple mala suerte, (la célula copia su ADN y un dado decide el error)
   const f = useCurrentFrame();
-  const rueda = f < 30;
+  const rueda = f < 28;
+  const copia = lin(f, [0, 40], [0, 1]);
   return (
-    <Info c={['#3fb85a', '#0a3018']} cy={1080}>
-      {/* mesa de juego */}
-      <ellipse cx={540} cy={1150} rx={420} ry={260} fill="#2a8a4a" {...P} />
-      <ellipse cx={540} cy={1150} rx={380} ry={220} fill="none" stroke="#ffd23f" strokeWidth={6} strokeDasharray="20 14" />
-      <Dado x={ip(f, [0, 30], [200, 420])} y={rueda ? 1100 - Math.abs(Math.sin(f / 3)) * 120 : 1100} r={rueda ? f * 30 : 8} n={rueda ? (Math.floor(f / 3) % 6) + 1 : 1} />
-      <Dado x={ip(f, [0, 30], [880, 660])} y={rueda ? 1160 - Math.abs(Math.cos(f / 3)) * 120 : 1160} r={rueda ? -f * 26 : -10} n={rueda ? (Math.floor(f / 3 + 2) % 6) + 1 : 1} />
-      {!rueda && <Impacto x={540} y={1130} t={(f - 30) / 14} r={260} c="#ff3a4a" />}
+    <Info c={['#3fb85a', '#0a3018']} tarjeta={false} cy={1080} s={ip(f, [28, 40, 54], [1.0, 1.25, 1.3])}>
+      {/* fotocopiadora de ADN */}
+      <g transform="translate(540,900)">
+        <rect x={-300} y={-120} width={600} height={240} rx={30} fill="#c8ccd8" {...P} />
+        <rect x={-260} y={-150} width={520} height={50} rx={14} fill="#8a9ab8" {...P} strokeWidth={5} />
+        <rect x={-240} y={-60} width={480} height={30} rx={10} fill="#2a2a38" />
+        <circle cx={230} cy={60} r={22} fill={f % 10 < 5 ? '#3fb85a' : '#1a4a2a'} stroke={INK} strokeWidth={4} />
+      </g>
+      <ADN x={540} y={700} w={460} s={0.6} />
+      <g transform={`translate(${540 + copia * 0},${1130 + copia * 40})`} opacity={copia > 0.05 ? 1 : 0}>
+        <ADN x={0} y={0} w={460} s={0.6} />
+        {f > 30 && <g><rect x={-12} y={-70} width={24} height={140} rx={10} fill="#ff3a4a" stroke={INK} strokeWidth={4} /><Tache x={0} y={-110} s={0.6} /></g>}
+      </g>
+      <Dado x={ip(f, [0, 28], [140, 230])} y={rueda ? 1480 - Math.abs(Math.sin(f / 3)) * 120 : 1480} s={0.7} r={rueda ? f * 30 : 8} n={rueda ? (Math.floor(f / 3) % 6) + 1 : 1} />
+      <Dado x={ip(f, [0, 28], [940, 850])} y={rueda ? 1500 - Math.abs(Math.cos(f / 3)) * 120 : 1500} s={0.7} r={rueda ? -f * 26 : -10} n={rueda ? (Math.floor(f / 3 + 2) % 6) + 1 : 1} />
+      {!rueda && <Impacto x={540} y={1170} t={(f - 30) / 14} r={200} c="#ff3a4a" />}
     </Info>
   );
 };
 
-const P10: React.FC = () => { // se acumulan errores.
-  const f = useCurrentFrame();
+const P10: React.FC = () => { // se acumulan errores. (zoom: pecho de Leo → ADN que se llena de errores)
+  const f = useCurrentFrame() - 14;
   return (
-    <Info c={['#d05a6a', '#3a0e1a']} tarjeta={false} cy={1080} s={ip(f, [0, 49], [1.0, 1.08])}>
-      <ADN x={540} y={1080} w={880} s={1} marcas={lin(f, [0, 40], [0, 7.9])} />
-      <Callout x={540} y={1080} tx={600} ty={1500} t="Errores" o={pop(f, 8)} />
-    </Info>
+    <ZoomIn dur={14} x={540} y={1180} fuera={<LeoSala boca="ondulada" />}>
+      <Info c={['#d05a6a', '#3a0e1a']} tarjeta={false} cx={ip(f, [0, 35], [380, 700])} cy={1080} s={ip(f, [0, 35], [1.5, 1.2])}>
+        <TejidoBase />
+        <ADN x={540} y={1080} w={1000} s={1} marcas={lin(f, [0, 30], [0, 7.9])} />
+        {f > 4 && <Cifra x={540} y={1500} texto={`${Math.min(7, Math.floor(lin(f, [0, 30], [0, 7.9])))}`} s={0.5} />}
+      </Info>
+    </ZoomIn>
   );
 };
 
-const P11: React.FC = () => { // Cuando se rompen varios frenos,
+const P11: React.FC = () => { // Cuando se rompen varios frenos, (el carrito se queda sin freno cuesta abajo)
   const f = useCurrentFrame();
   const [sx, sy] = shake(f, f > 14 && f < 28 ? 10 : 0);
   return (
-    <Info c={['#d05a6a', '#3a0e1a']} cx={540 + sx} cy={1080 + sy}>
-      <Paso x={170} y={600} n={2} s={1} />
-      {[0, 1, 2].map((k) => <Pedal key={k} x={290 + k * 250} y={1440} s={0.8} tipo="freno" roto={ip(f, [12 + k * 8, 24 + k * 8], [0, 1])} />)}
-      <Impacto x={540} y={1200} t={(f - 14) / 16} r={260} c="#fff" />
-      <Callout x={540} y={1180} tx={600} ty={760} t="Frenos rotos" o={pop(f, 30)} />
-    </Info>
+    <Stage colores={['#8a2a4a', '#2a0814']} bokeh={false}>
+      <Cam cx={540 + sx} cy={1120 + sy} s={ip(f, [0, 14, 55], [1.0, 1.25, 1.3])}>
+        <Carretera baja={ip(f, [20, 40], [0, 1])}>
+          <Kart x={480} y={1220} s={1.05} vel={ip(f, [20, 40], [0.2, 1])} pisa="freno" roto={ip(f, [12, 30], [0, 1])} />
+        </Carretera>
+      </Cam>
+      <Impacto x={700} y={1000} t={(f - 12) / 14} r={240} c="#fff" />
+    </Stage>
   );
 };
 
-const P12: React.FC = () => { // la célula se divide sin parar
+const P12: React.FC = () => { // la célula se divide sin parar (el piloto se vuelve mala y se multiplica; la cámara se aleja)
   const f = useCurrentFrame();
-  const g = Math.min(5, Math.floor(f / 11));
+  const g = Math.min(5, Math.floor(Math.max(0, f - 10) / 9));
   const n = Math.pow(2, g);
   const cols = Math.ceil(Math.sqrt(n));
-  const sz = 760 / cols;
   return (
-    <Info c={['#9a4ac8', '#2a0a40']} cy={1080}>
-      {Array.from({ length: n }).map((_, i) => (
-        <CelulaMala key={i + '-' + g} x={160 + sz / 2 + (i % cols) * sz} y={720 + sz / 2 + Math.floor(i / cols) * sz} s={(sz / 260) * pop(f, g * 11)} seed={i} />
-      ))}
-      <Cifra x={540} y={1600} texto={`${n}`} s={0.55} />
-    </Info>
+    <Stage colores={['#8a2a4a', '#2a0814']} bokeh={false}>
+      <Cam cx={540} cy={1080} s={ip(f, [0, 10, 58], [2.2, 1.6, 1.0])}>
+        <TejidoCuerpo>
+          {[[150, 700], [930, 720], [120, 1500], [960, 1480], [540, 1620]].map(([x, y], i) => <Sana key={i} x={x + (x < 540 ? -1 : 1) * g * 14} y={y} s={0.6} seed={i} ojos={g > 2 ? 'susto' : 'feliz'} />)}
+          {Array.from({ length: n }).map((_, i) => (
+            <CelulaMala key={i + '-' + g} x={540 + ((i % cols) - (cols - 1) / 2) * 150} y={1080 + (Math.floor(i / cols) - (Math.ceil(n / cols) - 1) / 2) * 150}
+              s={(n === 1 ? 1.1 : 0.55) * pop(f, 10 + g * 9)} seed={i} ojos="enojo" boca="sonrisa" />
+          ))}
+        </TejidoCuerpo>
+      </Cam>
+      {g > 0 && <Cifra x={540} y={1660} texto={`${n}`} s={0.5} />}
+    </Stage>
   );
 };
+
 
 const P13: React.FC = () => { // y engaña a tus defensas.
   const f = useCurrentFrame();
   return (
-    <Info c={['#4a8ad0', '#13284a']} tarjeta={false} cy={1080} s={ip(f, [0, 56], [1.0, 1.08])}>
+    <Info c={['#4a8ad0', '#13284a']} tarjeta={false} cx={ip(f, [26, 46], [540, 700])} cy={ip(f, [26, 46], [1080, 1080])} s={ip(f, [0, 26, 46], [1.0, 1.05, 1.7])}>
       <TejidoBase />
       <Defensa x={ip(f, [0, 40], [180, 330])} y={1080} s={1.05} mira={[1, 0]} duda={f > 26 ? 1 : 0} />
       <CelulaMala x={760} y={1120} s={1.0} ojos="normal" boca="sonrisa" />
@@ -415,117 +587,154 @@ const P14: React.FC = () => { // Y aquí está el problema:
   );
 };
 
-const P15: React.FC = () => { // no es una sola enfermedad,
-  const f = useCurrentFrame();
+const P15: React.FC = () => { // no es una sola enfermedad, (zoom: Leo → rayos X con cada órgano y su cáncer distinto)
+  const f = useCurrentFrame() - 14;
   const org: [number, number, number, number, string][] = [[0, -470, 70, 52, '#f59ac0'], [-70, -250, 60, 80, '#e8a0a0'], [70, -250, 60, 80, '#e8a0a0'], [60, -110, 80, 50, '#a8503a'], [-40, 0, 70, 46, '#e8b04a'], [0, 160, 90, 60, '#e8707a'], [-90, 380, 40, 60, '#f4ead8']];
   return (
-    <Info c={['#4a8ad0', '#13284a']} cy={1080}>
-      <g transform="translate(540,1120) scale(0.95)">
-        <circle cx={0} cy={-560} r={110} fill="#bfe3f5" {...P} />
-        <path d="M-170,-430 Q-200,-200 -160,120 L-120,520 L-30,520 L0,200 L30,520 L120,520 L160,120 Q200,-200 170,-430 Q0,-480 -170,-430 Z" fill="#bfe3f5" {...P} />
-        {org.map(([x, y, rx, ry, c], i) => <g key={i}>
-          <ellipse cx={x} cy={y} rx={rx} ry={ry} fill={c} stroke={INK} strokeWidth={5} />
-          {f > 6 + i * 5 && <Mutante x={x + 50} y={y - 20} s={0.32 * pop(f, 6 + i * 5)} seed={i * 7} />}
-        </g>)}
-      </g>
-    </Info>
+    <ZoomIn dur={14} x={540} y={1150} fuera={<LeoSala boca="o" s={1.0} />} fondo="#0b1830">
+      <Stage colores={['#1a3a6a', '#050a18']} bokeh={false}>
+        <Cam cx={540} cy={1080} s={ip(f, [0, 43], [1.0, 1.08])}>
+          {Array.from({ length: 24 }).map((_, i) => <path key={i} d={`M0,${480 + i * 70} L1080,${480 + i * 70}`} stroke="#2a5a9a" strokeWidth={2} opacity={0.5} />)}
+          <g transform="translate(540,1130) scale(0.95)">
+            <circle cx={0} cy={-560} r={110} fill="#3a7ac8" fillOpacity={0.5} stroke="#bfe3f5" strokeWidth={8} />
+            <path d="M-170,-430 Q-200,-200 -160,120 L-120,520 L-30,520 L0,200 L30,520 L120,520 L160,120 Q200,-200 170,-430 Q0,-480 -170,-430 Z" fill="#3a7ac8" fillOpacity={0.5} stroke="#bfe3f5" strokeWidth={8} />
+            {org.map(([x, y, rx, ry, c], i) => <g key={i}>
+              <ellipse cx={x} cy={y} rx={rx} ry={ry} fill={c} stroke={INK} strokeWidth={5} />
+              {f > 4 + i * 4 && <Mutante x={x + 60} y={y - 20} s={0.34 * pop(f, 4 + i * 4)} seed={i * 7} />}
+            </g>)}
+          </g>
+          <path d={`M0,${500 + ((f * 30) % 1300)} L1080,${500 + ((f * 30) % 1300)}`} stroke="#9ff0ff" strokeWidth={8} opacity={0.6} />
+        </Cam>
+      </Stage>
+    </ZoomIn>
   );
 };
 
-const P16: React.FC = () => { // son más de cien distintas.
+const P16: React.FC = () => { // son más de cien distintas. (de una célula, la cámara se aleja y aparecen cien)
   const f = useCurrentFrame();
   return (
-    <Info c={['#9a4ac8', '#2a0a40']} cy={1080}>
+    <Info c={['#9a4ac8', '#2a0a40']} tarjeta={false} cx={ip(f, [0, 40], [130 + 4 * 91, 540])} cy={ip(f, [0, 40], [600 + 4 * 92, 1060])} s={ip(f, [0, 40], [3.2, 1.0])}>
       {Array.from({ length: 100 }).map((_, i) => {
-        const x = 130 + (i % 10) * 91, y = 600 + Math.floor(i / 10) * 92;
-        return f > i * 0.45 ? <Mutante key={i} x={x} y={y} s={0.32 * pop(f, i * 0.45)} seed={i * 3 + 1} /> : null;
+        const x = 130 + (i % 10) * 91, y = 560 + Math.floor(i / 10) * 92;
+        return <Mutante key={i} x={x} y={y} s={0.32 * (i === 44 ? 1 : pop(f, 6 + i * 0.3))} seed={i * 3 + 1} />;
       })}
-      <Cifra x={540} y={1610} texto="+100" s={0.6 * pop(f, 40)} />
+      <Cifra x={540} y={1560} texto="+100" s={0.6 * pop(f, 40)} />
     </Info>
   );
 };
 
-const P17: React.FC = () => { // Incluso dentro del mismo tumor,
+const P17: React.FC = () => { // Incluso dentro del mismo tumor, (lupa y zoom dentro del tumor)
   const f = useCurrentFrame();
-  const z = ip(f, [16, 40], [0, 1]);
+  const z = ip(f, [8, 26], [0, 1]);
   return (
-    <Info c={['#d05a6a', '#3a0e1a']} tarjeta={false} cy={1080} s={ip(f, [0, 58], [1.0, 1.1])}>
-      <TejidoBase />
-      <Tumor x={480} y={1180} s={1.0} />
-      <LupaZoom x={700} y={900} r={240 * z} o={z} id="lzT">
-        {[0, 1, 2, 3, 4].map((i) => <Mutante key={i} x={620 + (i % 3) * 90} y={840 + Math.floor(i / 3) * 120} s={0.4} seed={i * 5 + 2} />)}
-      </LupaZoom>
-      <Callout x={380} y={1300} tx={260} ty={1580} t="Tumor" o={pop(f, 8)} />
-    </Info>
+    <Stage colores={['#8a2a4a', '#2a0814']} bokeh={false}>
+      <Cam cx={ip(f, [30, 62], [540, 700])} cy={ip(f, [30, 62], [1080, 900])} s={ip(f, [30, 62], [1.0, 2.2])}>
+        <TejidoCuerpo>
+          <Tumor x={480} y={1180} s={1.0} />
+          <LupaZoom x={700} y={900} r={240 * z} o={z} id="lzT">
+            <rect x={400} y={600} width={600} height={600} fill="#c89ae0" />
+            {[0, 1, 2, 3, 4, 5].map((i) => <Mutante key={i} x={600 + (i % 3) * 100} y={840 + Math.floor(i / 3) * 120} s={0.42} seed={i * 5 + 2} />)}
+          </LupaZoom>
+          <Callout x={380} y={1300} tx={260} ty={1580} t="Tumor" o={pop(f, 4)} />
+        </TejidoCuerpo>
+      </Cam>
+    </Stage>
   );
 };
 
-const P18: React.FC = () => { // las células mutan y son diferentes entre sí.
+const P18: React.FC = () => { // las células mutan y son diferentes entre sí. (dentro del tumor: cada una cambia con un chispazo)
   const f = useCurrentFrame();
-  const cambio = Math.floor(f / 18);
+  const cambio = Math.floor(f / 12);
+  const quien = (cambio * 5) % 9;
   return (
-    <Info c={['#d05a6a', '#3a0e1a']} cy={1080}>
-      {Array.from({ length: 9 }).map((_, i) => (
-        <Mutante key={i + '-' + cambio} x={250 + (i % 3) * 290} y={760 + Math.floor(i / 3) * 290} s={0.95 * (i === cambio % 9 ? pop(f % 18, 0) : 1)} seed={i * 13 + (i === cambio % 9 ? cambio : 0)} />
-      ))}
-      <Callout x={830} y={1340} tx={700} ty={1600} t="Todas distintas" o={pop(f, 30)} />
-    </Info>
+    <Stage colores={['#b07ad0', '#2a0a40']} bokeh={false}>
+      <Cam cx={540} cy={1080} s={ip(f, [0, 91], [1.15, 1.0])}>
+        {Array.from({ length: 16 }).map((_, i) => <circle key={i} cx={rnd(i) * 1080} cy={500 + rnd(i + 4) * 1300} r={30 + rnd(i + 2) * 40} fill="#c89ae0" opacity={0.5} />)}
+        {Array.from({ length: 9 }).map((_, i) => {
+          const x = 250 + (i % 3) * 290 + Math.sin(f / 10 + i) * 10, y = 760 + Math.floor(i / 3) * 290;
+          const sd = i * 13 + (i === quien ? cambio : Math.floor((cambio + 9 - ((i * 5) % 9)) / 9) * 3);
+          return <g key={i}>
+            <Mutante x={x} y={y} s={0.95 * (i === quien ? 0.7 + 0.3 * pop(f % 12, 0) : 1)} seed={sd} />
+            {i === quien && <Impacto x={x} y={y} t={(f % 12) / 12} r={150} c="#fff" />}
+          </g>;
+        })}
+      </Cam>
+    </Stage>
   );
 };
 
-const P19: React.FC = () => { // Si un medicamento mata a la mayoría,
+const P19: React.FC = () => { // Si un medicamento mata a la mayoría, (pastillas que caen sobre el tejido)
   const f = useCurrentFrame();
-  const cae = ip(f, [0, 18], [0, 1]);
+  const [sx, sy] = shake(f, f > 18 && f < 30 ? 8 : 0);
   return (
-    <Info c={['#4ab070', '#0a2a18']} cy={1080}>
-      <PastillaB x={540} y={ip(f, [0, 18], [560, 760])} s={0.8} r={cae * 20} />
-      {Array.from({ length: 12 }).map((_, i) => {
-        const x = 220 + (i % 4) * 213, y = 1010 + Math.floor(i / 4) * 210;
-        const res = i === 2 || i === 9;
-        return <Mutante key={i} x={x} y={y} s={0.7} seed={i * 4} gris={res ? 0 : ip(f, [20 + i * 2, 30 + i * 2], [0, 1])} c={res ? '#e8505b' : undefined} />;
-      })}
-      <Impacto x={540} y={820} t={(f - 18) / 14} r={240} c={COL} />
-    </Info>
+    <Stage colores={['#8a2a4a', '#2a0814']} bokeh={false}>
+      <Cam cx={540 + sx} cy={1080 + sy} s={ip(f, [0, 67], [1.05, 1.15])}>
+        <TejidoCuerpo>
+          {[0, 1, 2].map((k) => <PastillaB key={k} x={260 + k * 280} y={ip(f - k * 4, [0, 20], [400, 860])} s={0.5} r={20 - k * 20} c={['#ff9a3c', '#3f9fe0', '#7ed957'][k]} />)}
+          {Array.from({ length: 12 }).map((_, i) => {
+            const x = 220 + (i % 4) * 213, y = 1060 + Math.floor(i / 4) * 200;
+            const res = i === 2 || i === 9;
+            return <Mutante key={i} x={x} y={y} s={0.7} seed={i * 4} gris={res ? 0 : ip(f, [20 + i * 2, 30 + i * 2], [0, 1])} c={res ? '#e8505b' : undefined} />;
+          })}
+          {[0, 1, 2].map((k) => <Impacto key={k} x={260 + k * 280} y={900} t={(f - 18 - k * 4) / 14} r={160} c={COL} />)}
+        </TejidoCuerpo>
+      </Cam>
+    </Stage>
   );
 };
 
-const P20: React.FC = () => { // las pocas resistentes sobreviven
+const P20: React.FC = () => { // las pocas resistentes sobreviven (zoom a las que se ponen casco)
   const f = useCurrentFrame();
   return (
-    <Info c={['#4ab070', '#0a2a18']} cy={1080} s={ip(f, [0, 57], [1.05, 1.15])}>
-      {Array.from({ length: 12 }).map((_, i) => {
-        const x = 220 + (i % 4) * 213, y = 1010 + Math.floor(i / 4) * 210;
-        const res = i === 2 || i === 9;
-        return res ? <Mutante key={i} x={x} y={y} s={0.7 + 0.1 * pop(f, 6)} seed={i * 4} c="#e8505b" casco={f > 8} /> : <Mutante key={i} x={x} y={y + 20} s={0.55} seed={i * 4} gris={1} />;
-      })}
-      <Callout x={220 + 2 * 213} y={1010} tx={700} ty={720} t="Resistentes" o={pop(f, 14)} />
-    </Info>
+    <Stage colores={['#8a2a4a', '#2a0814']} bokeh={false}>
+      <Cam cx={ip(f, [0, 20], [540, 646])} cy={ip(f, [0, 20], [1080, 1060])} s={ip(f, [0, 20, 57], [1.15, 2.0, 2.15])}>
+        <TejidoCuerpo>
+          {Array.from({ length: 12 }).map((_, i) => {
+            const x = 220 + (i % 4) * 213, y = 1060 + Math.floor(i / 4) * 200;
+            const res = i === 2 || i === 9;
+            return res ? <Mutante key={i} x={x} y={y} s={0.7 + 0.1 * pop(f, 10)} seed={i * 4} c="#e8505b" casco={f > 12} /> : <Mutante key={i} x={x} y={y + 20} s={0.55} seed={i * 4} gris={1} />;
+          })}
+          <Impacto x={646} y={1060} t={(f - 12) / 14} r={140} c="#fff" />
+        </TejidoCuerpo>
+      </Cam>
+    </Stage>
   );
 };
 
-const P21: React.FC = () => { // y vuelven a crecer.
+const P21: React.FC = () => { // y vuelven a crecer. (se multiplican con casco; la cámara se aleja)
   const f = useCurrentFrame();
-  const n = Math.min(16, 2 + Math.floor(f / 3));
+  const n = Math.min(20, 2 + Math.floor(f / 2.5));
   return (
-    <Info c={['#d05a6a', '#3a0e1a']} cy={1080}>
-      {Array.from({ length: n }).map((_, i) => <Mutante key={i} x={210 + (i % 4) * 220} y={740 + Math.floor(i / 4) * 220} s={0.62 * pop(f, i * 3)} seed={4} c="#e8505b" casco />)}
-      <path d={`M960,${1500 - ip(f, [0, 40], [0, 500])} l0,-60 m-30,30 l30,-30 l30,30`} fill="none" stroke="#ff3a4a" strokeWidth={16} strokeLinecap="round" strokeLinejoin="round" />
-    </Info>
+    <Stage colores={['#8a2a4a', '#2a0814']} bokeh={false}>
+      <Cam cx={540} cy={1100} s={ip(f, [0, 51], [1.7, 1.0])}>
+        <TejidoCuerpo>
+          {Array.from({ length: n }).map((_, i) => <Mutante key={i} x={210 + (i % 4) * 220} y={700 + Math.floor(i / 4) * 210} s={0.62 * pop(f, i * 2.5)} seed={4} c="#e8505b" casco />)}
+        </TejidoCuerpo>
+      </Cam>
+    </Stage>
   );
 };
 
-const P22: React.FC = () => { // Por eso se combinan tratamientos,
+const P22: React.FC = () => { // Por eso se combinan tratamientos, (pastilla + radioterapia + defensas contra la resistente)
   const f = useCurrentFrame();
-  const j = ip(f, [0, 24], [0, 1]);
+  const j = ip(f, [6, 30], [0, 1]);
+  const gana = ip(f, [36, 46], [0, 1]);
   return (
-    <Info c={['#f0b040', '#5a3008']} cy={1080}>
-      <Paso x={170} y={600} n={3} s={1} />
-      <PastillaB x={540 - 260 * j - 80} y={960} s={0.65} r={-10} c="#3f9fe0" />
-      <PastillaB x={540} y={960 - 120 * (1 - j)} s={0.65} c="#ff9a3c" />
-      <PastillaB x={540 + 260 * j + 80} y={960} s={0.65} r={10} c="#7ed957" />
-      <Impacto x={540} y={960} t={(f - 24) / 14} r={260} c="#fff" />
-      {[0, 1, 2].map((i) => <Mutante key={i} x={300 + i * 240} y={1380} s={0.55} seed={4} c="#e8505b" casco gris={ip(f, [34 + i * 6, 44 + i * 6], [0, 1])} />)}
-    </Info>
+    <Stage colores={['#8a2a4a', '#2a0814']} bokeh={false}>
+      <Cam cx={540} cy={1080} s={ip(f, [0, 67], [1.0, 1.1])}>
+        <TejidoCuerpo>
+          <Paso x={170} y={600} n={1} s={pop(f, 0) * 0.8} c="#ff9a3c" />
+          <Paso x={170} y={740} n={2} s={pop(f, 8) * 0.8} c="#3f9fe0" />
+          <Paso x={170} y={880} n={3} s={pop(f, 16) * 0.8} c="#3fb85a" />
+          <Mutante x={600} y={1220} s={1.1} seed={4} c="#e8505b" casco={gana < 0.5} gris={gana} />
+          <PastillaB x={ip(f, [0, 30], [120, 400])} y={1500} s={0.55} c="#ff9a3c" />
+          <Haz x={600} y={1100} t={ip(f, [8, 18], [0, 1])} />
+          <Defensa x={ip(f, [16, 34], [1100, 820])} y={1450} s={0.65} mira={[-1, -0.5]} />
+          <Impacto x={600} y={1220} t={(f - 34) / 14} r={260} c="#fff" />
+          {j > 0.9 && gana > 0.5 && <Palomita x={800} y={1000} s={pop(f, 44)} />}
+        </TejidoCuerpo>
+      </Cam>
+    </Stage>
   );
 };
 
@@ -605,6 +814,8 @@ const P26: React.FC = () => { // es un ejército que cambia de disfraz.
     </Stage>
   );
 };
+
+// cortes justo antes de cada trozo de frase (tiempos.json × 30 − 2)
 
 // cortes justo antes de cada trozo de frase (tiempos.json × 30 − 2)
 const PLANOS: PlanoDef[] = [
