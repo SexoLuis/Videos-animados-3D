@@ -21,6 +21,11 @@ NocheNevada, CalleNavidad, CasaNevada, Sala + Sillon, Consultorio, TejidoCuerpo 
 Posada, Playa y utilería (Vaho, Carambanos, Pino, MunecoNieve, Farol, Corona, LucesNavidad, Farolito, Pinata, Nochebuena, OllaPonche).
 `Escenas2.tsx`: Bano, Parque, SalaTomografia, Aula (pizarrón), Lab3D + Bacilo, Gardnerella, PlacaPetri, Robot, Esqueleto,
 Balanza, Grasita, Musculito, Columna, CorteTomografia, RayoDolor, Lupa e Icono (íconos de sistemas del cuerpo).
+**Estilo v6 (13-dic-2026, pedido del usuario para los guiones que él manda):** envolver el `Componente` en `<Realce>` (de `lib/Reparto.tsx`:
+más brillo, sombra y contorno en el reparto) y `<Caricatura>` (de `lib/Histologia.tsx`), y contar las explicaciones de «dentro del cuerpo»
+como láminas caricaturescas con las piezas de `lib/Histologia.tsx` (CortePiel, MacrofagoR, TintaR, VasoLinfatico, GanglioR, Callout,
+Impacto…): fondo gris con cuadrícula, contorno de tinta grueso, sombras de corte, brillos y etiquetas con línea guía, **sin «FIG.»**.
+Referencia: `videos/2026-12-12-tatuaje-defensas/Video.tsx`.
 **Ningún plano sobre fondo liso**: cada plano lleva un escenario completo (lugar o interior del cuerpo) más utilería animada.
 Para temas íntimos, mira como ejemplos los videos `2026-11-30-sueno-intimidad`, `-tienda-campana`, `-deseo-calendario`,
 `-dolor-cabeza` y `-beso-bacterias`: todo se cuenta con metáforas (hormonas con accesorios, plomería, montaña rusa,
