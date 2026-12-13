@@ -1,0 +1,620 @@
+{
+ "duracion": 48.43102,
+ "palabras": [
+  {
+   "w": "La",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "pastilla",
+   "start": 0.28,
+   "end": 0.56
+  },
+  {
+   "w": "azul",
+   "start": 0.68,
+   "end": 0.96
+  },
+  {
+   "w": "podría",
+   "start": 1.04,
+   "end": 1.44
+  },
+  {
+   "w": "ayudar",
+   "start": 1.52,
+   "end": 1.84
+  },
+  {
+   "w": "a",
+   "start": 1.88,
+   "end": 1.92
+  },
+  {
+   "w": "frenar",
+   "start": 1.96,
+   "end": 2.24
+  },
+  {
+   "w": "el",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "w": "cáncer.",
+   "start": 2.48,
+   "end": 3.28
+  },
+  {
+   "w": "Pero",
+   "start": 3.32,
+   "end": 3.52
+  },
+  {
+   "w": "lo",
+   "start": 3.6,
+   "end": 3.68
+  },
+  {
+   "w": "raro",
+   "start": 3.76,
+   "end": 4.0
+  },
+  {
+   "w": "es",
+   "start": 4.12,
+   "end": 4.24
+  },
+  {
+   "w": "cómo",
+   "start": 4.32,
+   "end": 4.56
+  },
+  {
+   "w": "lo",
+   "start": 4.6,
+   "end": 4.64
+  },
+  {
+   "w": "haría:",
+   "start": 4.72,
+   "end": 5.44
+  },
+  {
+   "w": "dejando",
+   "start": 5.52,
+   "end": 5.84
+  },
+  {
+   "w": "a",
+   "start": 5.867,
+   "end": 5.893
+  },
+  {
+   "w": "las",
+   "start": 5.92,
+   "end": 6.0
+  },
+  {
+   "w": "células",
+   "start": 6.08,
+   "end": 6.48
+  },
+  {
+   "w": "malas",
+   "start": 6.56,
+   "end": 6.96
+  },
+  {
+   "w": "sin",
+   "start": 7.04,
+   "end": 7.28
+  },
+  {
+   "w": "colesterol.",
+   "start": 7.36,
+   "end": 8.2
+  },
+  {
+   "w": "El",
+   "start": 8.48,
+   "end": 8.56
+  },
+  {
+   "w": "sildenafil,",
+   "start": 8.64,
+   "end": 9.52
+  },
+  {
+   "w": "el",
+   "start": 9.56,
+   "end": 9.6
+  },
+  {
+   "w": "famoso",
+   "start": 9.68,
+   "end": 10.0
+  },
+  {
+   "w": "Viagra,",
+   "start": 10.08,
+   "end": 10.8
+  },
+  {
+   "w": "se",
+   "start": 10.88,
+   "end": 10.96
+  },
+  {
+   "w": "creó",
+   "start": 11.04,
+   "end": 11.2
+  },
+  {
+   "w": "para",
+   "start": 11.28,
+   "end": 11.44
+  },
+  {
+   "w": "relajar",
+   "start": 11.52,
+   "end": 11.92
+  },
+  {
+   "w": "los",
+   "start": 12.0,
+   "end": 12.08
+  },
+  {
+   "w": "vasos",
+   "start": 12.16,
+   "end": 12.4
+  },
+  {
+   "w": "sanguíneos.",
+   "start": 12.48,
+   "end": 13.28
+  },
+  {
+   "w": "Científicos",
+   "start": 13.52,
+   "end": 14.08
+  },
+  {
+   "w": "del",
+   "start": 14.16,
+   "end": 14.24
+  },
+  {
+   "w": "Instituto",
+   "start": 14.28,
+   "end": 14.72
+  },
+  {
+   "w": "Weizmann,",
+   "start": 14.8,
+   "end": 15.32
+  },
+  {
+   "w": "en",
+   "start": 15.36,
+   "end": 15.44
+  },
+  {
+   "w": "Israel,",
+   "start": 15.68,
+   "end": 16.24
+  },
+  {
+   "w": "vieron",
+   "start": 16.28,
+   "end": 16.48
+  },
+  {
+   "w": "que",
+   "start": 16.56,
+   "end": 16.64
+  },
+  {
+   "w": "además",
+   "start": 16.68,
+   "end": 17.12
+  },
+  {
+   "w": "activa",
+   "start": 17.2,
+   "end": 17.6
+  },
+  {
+   "w": "un",
+   "start": 17.64,
+   "end": 17.68
+  },
+  {
+   "w": "mensajero",
+   "start": 17.76,
+   "end": 18.4
+  },
+  {
+   "w": "dentro",
+   "start": 18.56,
+   "end": 18.88
+  },
+  {
+   "w": "de",
+   "start": 18.92,
+   "end": 18.96
+  },
+  {
+   "w": "la",
+   "start": 19.04,
+   "end": 19.12
+  },
+  {
+   "w": "célula.",
+   "start": 19.2,
+   "end": 19.6
+  },
+  {
+   "w": "Ese",
+   "start": 20.0,
+   "end": 20.16
+  },
+  {
+   "w": "mensajero",
+   "start": 20.24,
+   "end": 20.8
+  },
+  {
+   "w": "frena",
+   "start": 20.96,
+   "end": 21.28
+  },
+  {
+   "w": "al",
+   "start": 21.32,
+   "end": 21.36
+  },
+  {
+   "w": "camioncito",
+   "start": 21.44,
+   "end": 22.0
+  },
+  {
+   "w": "que",
+   "start": 22.08,
+   "end": 22.16
+  },
+  {
+   "w": "reparte",
+   "start": 22.24,
+   "end": 22.64
+  },
+  {
+   "w": "el",
+   "start": 22.68,
+   "end": 22.72
+  },
+  {
+   "w": "colesterol.",
+   "start": 22.84,
+   "end": 23.36
+  },
+  {
+   "w": "Y",
+   "start": 23.76,
+   "end": 23.84
+  },
+  {
+   "w": "sin",
+   "start": 23.92,
+   "end": 24.08
+  },
+  {
+   "w": "colesterol,",
+   "start": 24.2,
+   "end": 24.88
+  },
+  {
+   "w": "a",
+   "start": 24.96,
+   "end": 25.0
+  },
+  {
+   "w": "las",
+   "start": 25.04,
+   "end": 25.12
+  },
+  {
+   "w": "células",
+   "start": 25.2,
+   "end": 25.52
+  },
+  {
+   "w": "del",
+   "start": 25.6,
+   "end": 25.68
+  },
+  {
+   "w": "cáncer",
+   "start": 25.76,
+   "end": 26.08
+  },
+  {
+   "w": "les",
+   "start": 26.16,
+   "end": 26.32
+  },
+  {
+   "w": "cuesta",
+   "start": 26.4,
+   "end": 26.64
+  },
+  {
+   "w": "escaparse",
+   "start": 26.76,
+   "end": 27.36
+  },
+  {
+   "w": "y",
+   "start": 27.44,
+   "end": 27.52
+  },
+  {
+   "w": "viajar",
+   "start": 27.64,
+   "end": 27.92
+  },
+  {
+   "w": "a",
+   "start": 27.96,
+   "end": 28.0
+  },
+  {
+   "w": "otros",
+   "start": 28.16,
+   "end": 28.32
+  },
+  {
+   "w": "órganos.",
+   "start": 28.4,
+   "end": 28.88
+  },
+  {
+   "w": "En",
+   "start": 29.28,
+   "end": 29.36
+  },
+  {
+   "w": "ratones",
+   "start": 29.48,
+   "end": 29.92
+  },
+  {
+   "w": "funcionó",
+   "start": 30.04,
+   "end": 30.36
+  },
+  {
+   "w": "todavía",
+   "start": 30.4,
+   "end": 30.88
+  },
+  {
+   "w": "mejor",
+   "start": 31.0,
+   "end": 31.28
+  },
+  {
+   "w": "junto",
+   "start": 31.44,
+   "end": 31.68
+  },
+  {
+   "w": "con",
+   "start": 31.76,
+   "end": 31.84
+  },
+  {
+   "w": "estatinas.",
+   "start": 31.92,
+   "end": 32.72
+  },
+  {
+   "w": "Y",
+   "start": 32.88,
+   "end": 32.92
+  },
+  {
+   "w": "en",
+   "start": 32.96,
+   "end": 33.0
+  },
+  {
+   "w": "registros",
+   "start": 33.04,
+   "end": 33.52
+  },
+  {
+   "w": "médicos",
+   "start": 33.6,
+   "end": 33.92
+  },
+  {
+   "w": "de",
+   "start": 33.96,
+   "end": 34.0
+  },
+  {
+   "w": "Israel,",
+   "start": 34.08,
+   "end": 34.72
+  },
+  {
+   "w": "los",
+   "start": 34.8,
+   "end": 34.88
+  },
+  {
+   "w": "pacientes",
+   "start": 34.96,
+   "end": 35.28
+  },
+  {
+   "w": "con",
+   "start": 35.36,
+   "end": 35.44
+  },
+  {
+   "w": "cáncer",
+   "start": 35.6,
+   "end": 35.84
+  },
+  {
+   "w": "que",
+   "start": 35.92,
+   "end": 36.0
+  },
+  {
+   "w": "la",
+   "start": 36.04,
+   "end": 36.08
+  },
+  {
+   "w": "tomaban",
+   "start": 36.16,
+   "end": 36.56
+  },
+  {
+   "w": "sobrevivían",
+   "start": 36.72,
+   "end": 37.44
+  },
+  {
+   "w": "más.",
+   "start": 37.48,
+   "end": 38.0
+  },
+  {
+   "w": "Ojo:",
+   "start": 38.24,
+   "end": 38.96
+  },
+  {
+   "w": "falta",
+   "start": 39.04,
+   "end": 39.28
+  },
+  {
+   "w": "probarlo",
+   "start": 39.36,
+   "end": 39.76
+  },
+  {
+   "w": "en",
+   "start": 39.8,
+   "end": 39.84
+  },
+  {
+   "w": "ensayos",
+   "start": 39.92,
+   "end": 40.24
+  },
+  {
+   "w": "con",
+   "start": 40.32,
+   "end": 40.4
+  },
+  {
+   "w": "humanos,",
+   "start": 40.48,
+   "end": 40.96
+  },
+  {
+   "w": "así",
+   "start": 41.04,
+   "end": 41.2
+  },
+  {
+   "w": "que",
+   "start": 41.28,
+   "end": 41.36
+  },
+  {
+   "w": "nada",
+   "start": 41.52,
+   "end": 41.84
+  },
+  {
+   "w": "de",
+   "start": 41.88,
+   "end": 41.92
+  },
+  {
+   "w": "automedicarse.",
+   "start": 42.0,
+   "end": 42.8
+  },
+  {
+   "w": "Así",
+   "start": 43.2,
+   "end": 43.4
+  },
+  {
+   "w": "que",
+   "start": 43.44,
+   "end": 43.6
+  },
+  {
+   "w": "esa",
+   "start": 43.76,
+   "end": 43.92
+  },
+  {
+   "w": "pastillita",
+   "start": 44.0,
+   "end": 44.64
+  },
+  {
+   "w": "podría",
+   "start": 44.72,
+   "end": 45.04
+  },
+  {
+   "w": "tener",
+   "start": 45.12,
+   "end": 45.36
+  },
+  {
+   "w": "un",
+   "start": 45.4,
+   "end": 45.44
+  },
+  {
+   "w": "trabajo",
+   "start": 45.52,
+   "end": 45.92
+  },
+  {
+   "w": "secreto:",
+   "start": 46.0,
+   "end": 46.96
+  },
+  {
+   "w": "guardia",
+   "start": 47.04,
+   "end": 47.44
+  },
+  {
+   "w": "de",
+   "start": 47.52,
+   "end": 47.56
+  },
+  {
+   "w": "frontera.",
+   "start": 47.6,
+   "end": 48.48
+  }
+ ]
+}

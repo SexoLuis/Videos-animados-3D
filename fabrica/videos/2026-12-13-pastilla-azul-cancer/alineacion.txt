@@ -1,0 +1,14 @@
+  0.00-  3.28  La pastilla azul podría ayudar a frenar el cáncer.
+  3.32-  5.44  Pero lo raro es cómo lo haría:
+  5.52-  8.20  dejando a las células malas sin colesterol.
+  8.48- 13.28  El sildenafil, el famoso Viagra, se creó para relajar los vasos sanguíneos.
+ 13.52- 19.60  Científicos del Instituto Weizmann, en Israel, vieron que además activa un mensajero dentro de la célula.
+ 20.00- 23.36  Ese mensajero frena al camioncito que reparte el colesterol.
+ 23.76- 28.88  Y sin colesterol, a las células del cáncer les cuesta escaparse y viajar a otros órganos.
+ 29.28- 32.72  En ratones funcionó todavía mejor junto con estatinas.
+ 32.88- 38.00  Y en registros médicos de Israel, los pacientes con cáncer que la tomaban sobrevivían más.
+ 38.24- 38.96  Ojo:
+ 39.04- 42.80  falta probarlo en ensayos con humanos, así que nada de automedicarse.
+ 43.20- 46.96  Así que esa pastillita podría tener un trabajo secreto:
+ 47.04- 48.48  guardia de frontera.
+(tiempos exactos de ElevenLabs)
