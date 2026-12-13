@@ -3,12 +3,15 @@
  * Receta «ilustrativa»: 26 planos, cada trozo de frase con su ilustración; infografías a color con piezas de lib/Cancer.tsx.
  * v2 (pedido: explicación más ilustrativa y con zoom): zooms extremos de Leo a la célula, al ADN y al tumor; la célula como carrito
  * con freno y acelerador; daño por sol y tabaco; batalla de tratamientos dentro del tejido; sin tarjetas blancas.
+ * v3 (pedido: «lo más realista que puedas sin dejar de ser cartoon»): células semirrealistas (degradado, textura, membrana doble,
+ * mitocondrias con crestas, núcleo con cromatina y nucléolos; las de cáncer con núcleo enorme e irregular), ADN con volumen,
+ * tumor con vasos (angiogénesis), macrófagos de lib/Histologia y fondo con profundidad de campo.
  * Estilo v6: <Realce> + <Caricatura>. Protagonista: Leo (con la Dra. Lupe).
  * Datos: NCI (cambios genéticos, heterogeneidad tumoral, resistencia previa y adquirida, combinaciones), ICR y Worldwide Cancer Research.
  */
-import React from 'react';
+import React, { useId } from 'react';
 import { AbsoluteFill, useCurrentFrame } from 'remotion';
-import { Stage, Cam, ip, lin, pop, shake, rnd, INK, SW, Video, PlanoDef } from '../../lib/base';
+import { Stage, Cam, ip, lin, pop, shake, rnd, mix, INK, SW, Video, PlanoDef } from '../../lib/base';
 import { Persona, REPARTO, Realce } from '../../lib/Reparto';
 import type { Rasgos } from '../../lib/Reparto';
 import { Cifra, Corazones } from '../../lib/Utileria';
@@ -16,8 +19,8 @@ import { Ojitos, Boquita } from '../../lib/Cuerpo';
 import { Pastilla } from '../../lib/Intimo';
 import { Consultorio, Sala, Sillon, TejidoCuerpo, Playa } from '../../lib/Invierno';
 import { Reloj } from '../../lib/Escenarios';
-import { Caricatura, Impacto, Callout } from '../../lib/Histologia';
-import { Info, Paso, Palomita, Tache, CelulaMala, CelulaGrande, LupaZoom, TejidoBase, Alto, COL, MALA } from '../../lib/Cancer';
+import { Caricatura, Impacto, Callout, MacrofagoR } from '../../lib/Histologia';
+import { Info, Paso, Palomita, Tache, LupaZoom, COL } from '../../lib/Cancer';
 import tiempos from './tiempos.json';
 
 export const TOTAL = 1556;
@@ -29,46 +32,6 @@ const abajoD = { e: [230, 200] as [number, number], m: [200, 380] as [number, nu
 const COLORES = ['#9a4ac8', '#e8505b', '#3fb8a8', '#ff9a3c', '#3f9fe0', '#7ed957', '#f59ac0', '#c8a03a'];
 
 // ======================= utilería =======================
-/** Célula sana: rosada, redonda, sonriente */
-const Sana: React.FC<{ x: number; y: number; s?: number; seed?: number; ojos?: 'feliz' | 'normal' | 'susto' }> = ({ x, y, s = 1, seed = 0, ojos = 'feliz' }) => {
-  const f = useCurrentFrame();
-  return (
-    <g transform={`translate(${x},${y + Math.sin(f / 6 + seed) * 4}) scale(${s})`}>
-      <ellipse rx={100} ry={92} fill="#ffb8c8" {...P} />
-      <circle cx={30} cy={30} r={26} fill="#e8809a" opacity={0.6} />
-      <ellipse cx={-36} cy={-44} rx={22} ry={10} fill="#fff" opacity={0.7} />
-      <Ojitos y={-10} sep={28} r={16} tipo={ojos} piel="#ffb8c8" />
-      <Boquita y={34} tipo={ojos === 'susto' ? 'o' : 'sonrisa'} w={30} />
-    </g>
-  );
-};
-
-/** Célula de cáncer con forma y color variables (para mostrar que todas son distintas) */
-const Mutante: React.FC<{ x: number; y: number; s?: number; seed: number; c?: string; casco?: boolean; gris?: number; picos?: number }> = ({ x, y, s = 1, seed, c, casco = false, gris = 0, picos }) => {
-  const f = useCurrentFrame();
-  const n = picos ?? 6 + Math.floor(rnd(seed) * 8);
-  const col = gris > 0.5 ? '#9a9aa8' : c ?? COLORES[Math.floor(rnd(seed + 11) * COLORES.length)];
-  const d = 'M' + Array.from({ length: n * 2 }).map((_, i) => {
-    const a = (i / (n * 2)) * Math.PI * 2;
-    const R = (i % 2 ? 70 : 92 + rnd(seed + i) * 22) + Math.sin(f / 6 + i + seed) * 4;
-    return `${(Math.cos(a) * R).toFixed(1)},${(Math.sin(a) * R).toFixed(1)}`;
-  }).join(' L') + ' Z';
-  return (
-    <g transform={`translate(${x},${y}) scale(${s})`} opacity={1 - gris * 0.5}>
-      <path d={d} fill={col} {...P} />
-      <ellipse cx={-24} cy={-30} rx={16} ry={8} fill="#fff" opacity={0.5} />
-      <Ojitos y={-6} sep={24} r={15} tipo={gris > 0.5 ? 'cerrados' : 'enojo'} piel={col} />
-      {gris <= 0.5 && <path d="M-46,-32 L-12,-20 M46,-32 L12,-20" stroke={INK} strokeWidth={7} strokeLinecap="round" />}
-      <Boquita y={30} tipo={gris > 0.5 ? 'triste' : 'grande'} w={28} />
-      {casco && <g transform="translate(0,-64)">
-        <path d="M-74,10 Q-74,-60 0,-62 Q74,-60 74,10 Z" fill="#8a9ab8" {...P} />
-        <path d="M-84,10 L84,10" stroke={INK} strokeWidth={14} strokeLinecap="round" />
-        <circle cx={0} cy={-30} r={10} fill={COL} stroke={INK} strokeWidth={4} />
-      </g>}
-    </g>
-  );
-};
-
 /** Disfraz sobre una célula: k = 0 bigote, 1 lentes, 2 sombrero, 3 peluca */
 const Disfraz: React.FC<{ x: number; y: number; s?: number; k: number }> = ({ x, y, s = 1, k }) => (
   <g transform={`translate(${x},${y}) scale(${s})`}>
@@ -78,31 +41,6 @@ const Disfraz: React.FC<{ x: number; y: number; s?: number; k: number }> = ({ x,
     {k % 4 === 3 && <path d="M-80,-40 Q-90,-110 0,-110 Q90,-110 80,-40 Q60,-80 0,-76 Q-60,-80 -80,-40 Z" fill="#ffd23f" {...P} />}
   </g>
 );
-
-/** ADN horizontal grande con tramos de color; marcas = número de errores (X rojas) */
-const ADN: React.FC<{ x: number; y: number; w?: number; s?: number; tramos?: boolean; marcas?: number; roto?: number }> = ({ x, y, w = 900, s = 1, tramos = false, marcas = 0, roto = 0 }) => {
-  const f = useCurrentFrame();
-  const n = 40;
-  const a = (i: number) => (i / n) * Math.PI * 4 + f / 8;
-  const xs = (i: number) => -w / 2 + (i / n) * w;
-  const pa = Array.from({ length: n + 1 }).map((_, i) => `${i ? 'L' : 'M'}${xs(i).toFixed(1)},${(Math.sin(a(i)) * 90).toFixed(1)}`).join(' ');
-  const pb = Array.from({ length: n + 1 }).map((_, i) => `${i ? 'L' : 'M'}${xs(i).toFixed(1)},${(-Math.sin(a(i)) * 90).toFixed(1)}`).join(' ');
-  const errores = [0.12, 0.3, 0.52, 0.7, 0.86, 0.22, 0.62];
-  return (
-    <g transform={`translate(${x},${y}) scale(${s})`}>
-      {Array.from({ length: n }).map((_, i) => i % 2 ? null : (
-        <line key={i} x1={xs(i)} x2={xs(i)} y1={Math.sin(a(i)) * 90} y2={-Math.sin(a(i)) * 90}
-          stroke={tramos ? (i < n * 0.4 ? '#ff3a4a' : i > n * 0.6 ? '#3fb85a' : '#ffd23f') : i % 4 ? '#7affd9' : COL} strokeWidth={16} strokeLinecap="round" />
-      ))}
-      <path d={pa} fill="none" stroke={INK} strokeWidth={30} strokeLinecap="round" />
-      <path d={pa} fill="none" stroke="#3f9fe0" strokeWidth={18} strokeLinecap="round" />
-      <path d={pb} fill="none" stroke={INK} strokeWidth={30} strokeLinecap="round" />
-      <path d={pb} fill="none" stroke="#f59ac0" strokeWidth={18} strokeLinecap="round" />
-      {errores.slice(0, Math.floor(marcas)).map((e, i) => <Tache key={i} x={-w / 2 + e * w} y={(i % 2 ? 1 : -1) * 120} s={0.6} />)}
-      {roto > 0 && <path d={`M${-w * 0.1},-140 L${-w * 0.06},-40 L${-w * 0.12},20 L${-w * 0.07},140`} fill="none" stroke="#fff" strokeWidth={14} strokeLinecap="round" opacity={roto} />}
-    </g>
-  );
-};
 
 /** Pedal de freno (rojo) o acelerador (verde); roto: el pedal cuelga y salta un resorte */
 const Pedal: React.FC<{ x: number; y: number; s?: number; tipo: 'freno' | 'acel'; pisa?: number; roto?: number }> = ({ x, y, s = 1, tipo, pisa = 0, roto = 0 }) => {
@@ -128,26 +66,6 @@ const Dado: React.FC<{ x: number; y: number; s?: number; r?: number; n: number }
       <rect x={-90} y={-90} width={180} height={180} rx={34} fill="#fff" {...P} />
       {(pts[((n - 1) % 6) + 1] ?? []).map(([a, b], i) => <circle key={i} cx={a} cy={b} r={16} fill={n === 1 ? '#ff3a4a' : INK} />)}
       <ellipse cx={-44} cy={-60} rx={30} ry={10} fill="#fff" opacity={0.8} />
-    </g>
-  );
-};
-
-/** Glóbulo blanco policía (defensa) */
-const Defensa: React.FC<{ x: number; y: number; s?: number; mira?: [number, number]; duda?: number }> = ({ x, y, s = 1, mira = [0, 0], duda = 0 }) => {
-  const f = useCurrentFrame();
-  const d = 'M' + Array.from({ length: 18 }).map((_, i) => { const a = (i / 18) * Math.PI * 2; const R = 120 + Math.sin(f / 5 + i * 1.7) * 10; return `${(Math.cos(a) * R).toFixed(1)},${(Math.sin(a) * R).toFixed(1)}`; }).join(' L') + ' Z';
-  return (
-    <g transform={`translate(${x},${y}) scale(${s})`}>
-      <path d={d} fill="#f4f6fb" {...P} />
-      <circle cx={30} cy={40} r={34} fill="#c8c8e8" opacity={0.6} />
-      <Ojitos y={-10} sep={32} r={18} tipo="normal" mira={mira} piel="#f4f6fb" />
-      <Boquita y={36} tipo={duda > 0.5 ? 'plana' : 'sonrisa'} w={30} />
-      <g transform="translate(0,-110)">
-        <path d="M-80,10 Q-80,-60 0,-62 Q80,-60 80,10 Z" fill="#2a3a66" {...P} />
-        <path d="M-90,10 L110,10 Q124,10 124,22 L-90,22 Z" fill="#1a2240" {...P} strokeWidth={5} />
-        <path d="M0,-48 l12,22 l-12,10 l-12,-10 Z" fill={COL} stroke={INK} strokeWidth={4} />
-      </g>
-      {duda > 0.5 && <text x={120} y={-150} fontFamily="Poppins, sans-serif" fontWeight={800} fontSize={90} fill={COL} stroke={INK} strokeWidth={6} paintOrder="stroke">?</text>}
     </g>
   );
 };
@@ -181,33 +99,281 @@ const Cigarro: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }
   );
 };
 
-/** Tumor: bulto grande con células dentro */
-const Tumor: React.FC<{ x: number; y: number; s?: number; seed?: number }> = ({ x, y, s = 1, seed = 0 }) => {
-  const f = useCurrentFrame();
-  const d = 'M' + Array.from({ length: 22 }).map((_, i) => { const a = (i / 22) * Math.PI * 2; const R = 260 + rnd(i + seed) * 60 + Math.sin(f / 8 + i) * 6; return `${(Math.cos(a) * R).toFixed(1)},${(Math.sin(a) * R * 0.85).toFixed(1)}`; }).join(' L') + ' Z';
-  return (
-    <g transform={`translate(${x},${y}) scale(${s})`}>
-      <path d={d} fill="#b07ad0" {...P} />
-      {Array.from({ length: 14 }).map((_, i) => <circle key={i} cx={(rnd(i + 3) - 0.5) * 380} cy={(rnd(i + 9) - 0.5) * 300} r={20 + rnd(i) * 20} fill={COLORES[i % COLORES.length]} stroke={INK} strokeWidth={4} opacity={0.8} />)}
-    </g>
-  );
-};
-
-/** Pastilla genérica (blanca/naranja) con ojitos */
-const PastillaB: React.FC<{ x: number; y: number; s?: number; r?: number; c?: string }> = ({ x, y, s = 1, r = 0, c = '#ff9a3c' }) => (
-  <g transform={`translate(${x},${y}) rotate(${r}) scale(${s})`}>
-    <rect x={-120} y={-56} width={240} height={112} rx={56} fill="#fff" {...P} />
-    <path d="M0,-56 L64,-56 A56,56 0 0 1 64,56 L0,56 Z" fill={c} {...P} />
-    <Ojitos y={0} sep={26} r={14} tipo="enojo" piel="#fff" />
-  </g>
-);
-
 /** Confeti */
 const Confeti: React.FC<{ f0?: number }> = ({ f0 = 0 }) => {
   const f = useCurrentFrame() - f0;
   if (f < 0) return null;
   return <g>{Array.from({ length: 40 }).map((_, i) => <rect key={i} x={rnd(i) * 1080} y={460 + ((f * (6 + rnd(i + 2) * 6) + rnd(i + 5) * 300) % 1300)} width={22} height={12} fill={COLORES[i % COLORES.length]} transform={`rotate(${f * 8 + i * 40},${rnd(i) * 1080},${460 + ((f * (6 + rnd(i + 2) * 6)) % 1300)})`} />)}</g>;
 };
+
+// ======================= v3: células «realistas sin dejar de ser cartoon» =======================
+const uidR = (s: string) => s.replace(/[^a-zA-Z0-9]/g, '');
+const PALETA = ['#b06ad0', '#d0609a', '#8a5ad8', '#c8507a', '#a070c0', '#e07090', '#7a60c8', '#c890e0'];
+
+/** Contorno suave (curvas cuadráticas) de una célula con N puntos e irregularidad */
+const contorno = (N: number, R: number, irr: number, seed: number, f: number, sx = 1, sy = 1) => {
+  const pts = Array.from({ length: N }).map((_, k) => {
+    const a = (k / N) * Math.PI * 2;
+    const r = R * (1 + (rnd(seed * 31 + k) - 0.5) * irr) + Math.sin(f / 14 + k * 1.7 + seed) * R * 0.04;
+    return [Math.cos(a) * r * sx, Math.sin(a) * r * sy] as [number, number];
+  });
+  const mid = (i: number) => { const [ax, ay] = pts[i % N], [bx, by] = pts[(i + 1) % N]; return `${((ax + bx) / 2).toFixed(1)},${((ay + by) / 2).toFixed(1)}`; };
+  return `M${mid(N - 1)} ` + pts.map(([px, py], k) => `Q${px.toFixed(1)},${py.toFixed(1)} ${mid(k)}`).join(' ') + ' Z';
+};
+
+/** Célula semirrealista: citoplasma con degradado y textura, membrana doble, mitocondrias con crestas, retículo,
+ * núcleo con cromatina y nucléolos, sombra proyectada y brillo; con ojitos cartoon. */
+const CelulaR: React.FC<{ x: number; y: number; s?: number; seed?: number; base: string; nucleo: string; tamN?: number; nucleolos?: number; irr?: number; irrN?: number;
+  ojos?: 'feliz' | 'normal' | 'susto' | 'enojo' | 'sueño' | 'cerrados'; boca?: 'sonrisa' | 'o' | 'plana' | 'triste' | 'grande'; gris?: number; sx?: number; sy?: number; lite?: boolean; children?: React.ReactNode }> =
+  ({ x, y, s = 1, seed = 0, base, nucleo, tamN = 0.34, nucleolos = 1, irr = 0.12, irrN = 0.08, ojos = 'feliz', boca = 'sonrisa', gris = 0, sx = 1, sy = 1, lite = false, children }) => {
+    const f = useCurrentFrame();
+    const id = 'cr' + uidR(useId());
+    const b = mix(base, '#9a96a2', gris), n = mix(nucleo, '#5a5664', gris);
+    const d = contorno(16, 100, irr, seed, f, sx, sy * 0.92);
+    const dn = contorno(12, 100 * tamN * 1.5, irrN, seed + 7, f, 1, 0.9);
+    return (
+      <g transform={`translate(${x},${y}) scale(${s})`} opacity={1 - gris * 0.35}>
+        <defs>
+          <radialGradient id={id + 'g'} cx="38%" cy="32%" r="72%"><stop offset="0" stopColor={mix(b, '#ffffff', 0.6)} /><stop offset="0.55" stopColor={b} /><stop offset="1" stopColor={mix(b, '#1a0a20', 0.4)} /></radialGradient>
+          <radialGradient id={id + 'n'} cx="35%" cy="30%" r="75%"><stop offset="0" stopColor={mix(n, '#ffffff', 0.35)} /><stop offset="1" stopColor={mix(n, '#10041a', 0.45)} /></radialGradient>
+          {!lite && <filter id={id + 'k'} x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx={6} dy={12} stdDeviation={7} floodColor="#000" floodOpacity={0.45} /></filter>}
+          {!lite && <filter id={id + 'l'} x="-10%" y="-10%" width="120%" height="120%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves={3} seed={seed + 5} result="t" />
+            <feDiffuseLighting in="t" surfaceScale={3} lightingColor="#fff" result="luz"><feDistantLight azimuth={225} elevation={50} /></feDiffuseLighting>
+            <feComposite in="luz" in2="SourceAlpha" operator="in" />
+          </filter>}
+          <clipPath id={id + 'c'}><path d={d} /></clipPath>
+        </defs>
+        <g filter={lite ? undefined : `url(#${id}k)`}><path d={d} fill={`url(#${id}g)`} stroke={INK} strokeWidth={6} strokeLinejoin="round" /></g>
+        <g clipPath={`url(#${id}c)`}>
+          {!lite && <path d={d} fill="#fff" filter={`url(#${id}l)`} opacity={0.28} style={{ mixBlendMode: 'multiply' }} />}
+          {/* retículo endoplásmico */}
+          {[0, 1, 2].map((k) => <path key={'r' + k} d={`M${-70 + k * 8},${-6 + k * 14} q20,-14 40,0 q20,14 40,0 q20,-14 40,0`} fill="none" stroke={mix(b, '#5a1a3a', 0.45)} strokeWidth={4} opacity={0.45} transform={`rotate(${-30 + k * 6})`} />)}
+          {/* mitocondrias */}
+          {[[-52, 40, 20], [56, -46, -30], [-20, -62, 10]].slice(0, lite ? 1 : 3).map(([mx, my, mr], k) => (
+            <g key={'m' + k} transform={`translate(${mx},${my}) rotate(${mr + Math.sin(f / 10 + k) * 6})`}>
+              <ellipse rx={22} ry={11} fill="#ff9a6a" stroke={INK} strokeWidth={3} />
+              <path d="M-14,0 l5,-6 l5,12 l5,-12 l5,12 l5,-6" fill="none" stroke="#a8402a" strokeWidth={2.5} />
+            </g>
+          ))}
+          {/* membrana interna (doble capa) */}
+          <path d={d} fill="none" stroke="#fff" strokeWidth={3} opacity={0.45} transform="scale(0.93)" />
+          {/* núcleo */}
+          <g transform={`translate(${22 * (1 - tamN)},${24 * (1 - tamN) + 6})`}>
+            <path d={dn} fill={`url(#${id}n)`} stroke={INK} strokeWidth={4} />
+            <path d={dn} fill="none" stroke="#fff" strokeWidth={2} opacity={0.35} transform="scale(0.88)" />
+            {Array.from({ length: lite ? 3 : 9 }).map((_, k) => <circle key={'c' + k} cx={(rnd(seed + k * 3) - 0.5) * 100 * tamN * 1.6} cy={(rnd(seed + k * 5) - 0.5) * 100 * tamN * 1.3} r={3 + rnd(k + seed) * 4} fill={mix(n, '#10041a', 0.6)} opacity={0.6} />)}
+            {Array.from({ length: nucleolos }).map((_, k) => <circle key={'nu' + k} cx={(k - (nucleolos - 1) / 2) * 22} cy={-6 + (k % 2) * 12} r={8 + (k === 0 ? 3 : 0)} fill="#3a0a4a" stroke={INK} strokeWidth={2} />)}
+          </g>
+        </g>
+        <ellipse cx={-38} cy={-52} rx={26} ry={12} fill="#fff" opacity={0.55} transform="rotate(-25,-38,-52)" />
+        <circle cx={-62} cy={-30} r={5} fill="#fff" opacity={0.7} />
+        <Ojitos y={-18} sep={30} r={16} tipo={ojos} piel={b} />
+        {ojos === 'enojo' && <path d="M-58,-46 L-16,-32 M58,-46 L16,-32" stroke={INK} strokeWidth={7} strokeLinecap="round" />}
+        <Boquita y={22} tipo={boca} w={26} />
+        {gris > 0.5 && [0, 1, 2, 3].map((k) => <circle key={'ap' + k} cx={Math.cos(k * 1.7) * 112} cy={Math.sin(k * 1.7) * 92} r={14 - k * 2} fill={b} stroke={INK} strokeWidth={4} />)}
+        {children}
+      </g>
+    );
+  };
+
+/** Célula sana (epitelial rosada, núcleo pequeño y ordenado) */
+const Sana: React.FC<{ x: number; y: number; s?: number; seed?: number; ojos?: 'feliz' | 'normal' | 'susto' }> = ({ x, y, s = 1, seed = 0, ojos = 'feliz' }) => (
+  <CelulaR x={x} y={y} s={s} seed={seed} base="#f6a8bc" nucleo="#a070c8" tamN={0.3} nucleolos={1} irr={0.1} ojos={ojos} boca={ojos === 'susto' ? 'o' : 'sonrisa'} />
+);
+
+/** Célula de cáncer: forma irregular con vesículas, núcleo enorme y oscuro (hipercromático), varios nucléolos */
+const CelulaMala: React.FC<{ x: number; y: number; s?: number; seed?: number; ojos?: 'enojo' | 'susto' | 'normal' | 'sueño'; boca?: 'plana' | 'triste' | 'o' | 'grande' | 'sonrisa'; flaca?: number; estira?: number }> =
+  ({ x, y, s = 1, seed = 0, ojos = 'enojo', boca = 'grande', flaca = 0, estira = 0 }) => (
+    <CelulaR x={x} y={y} s={s * (1 - flaca * 0.2)} seed={seed + 3} base={flaca > 0.5 ? '#c0a0d0' : '#a868cc'} nucleo="#4a1a6a" tamN={0.5} nucleolos={3} irr={0.5} irrN={0.35}
+      ojos={ojos} boca={boca} sx={1 + estira * 0.5} sy={1 - estira * 0.25} />
+  );
+
+/** Célula de cáncer con color/forma variable; casco = resistente; gris = muerta (apoptosis) */
+const Mutante: React.FC<{ x: number; y: number; s?: number; seed: number; c?: string; casco?: boolean; gris?: number; picos?: number }> = ({ x, y, s = 1, seed, c, casco = false, gris = 0 }) => {
+  const col = c ?? PALETA[Math.floor(rnd(seed + 11) * PALETA.length)];
+  return (
+    <CelulaR x={x} y={y} s={s} seed={seed} base={col} nucleo="#3a0e58" tamN={0.42 + rnd(seed) * 0.12} nucleolos={2 + Math.floor(rnd(seed + 2) * 2)} irr={0.4 + rnd(seed + 4) * 0.3} irrN={0.3}
+      ojos={gris > 0.5 ? 'cerrados' : 'enojo'} boca={gris > 0.5 ? 'triste' : 'grande'} gris={gris} lite={s < 0.4}>
+      {casco && <g transform="translate(0,-86)">
+        <path d="M-74,14 Q-74,-56 0,-58 Q74,-56 74,14 Z" fill="#8a9ab8" {...P} />
+        <path d="M-60,-10 Q0,-46 50,-20" fill="none" stroke="#fff" strokeWidth={8} opacity={0.5} strokeLinecap="round" />
+        <path d="M-84,14 L84,14" stroke={INK} strokeWidth={14} strokeLinecap="round" />
+      </g>}
+    </CelulaR>
+  );
+};
+
+/** Célula grande en corte (semirrealista): envoltura nuclear con poros, nucléolo, retículo rugoso con ribosomas,
+ * aparato de Golgi, mitocondrias con crestas y vesículas */
+const CelulaGrande: React.FC<{ x: number; y: number; s?: number; mala?: boolean; children?: React.ReactNode }> = ({ x, y, s = 1, children }) => {
+  const f = useCurrentFrame();
+  const id = 'cg' + uidR(useId());
+  const d = contorno(24, 420, 0.06, 2, f, 1, 0.88);
+  return (
+    <g transform={`translate(${x},${y}) scale(${s})`}>
+      <defs>
+        <radialGradient id={id + 'g'} cx="40%" cy="35%" r="75%"><stop offset="0" stopColor="#ffeef2" /><stop offset="0.6" stopColor="#f8c4d0" /><stop offset="1" stopColor="#d88aa0" /></radialGradient>
+        <radialGradient id={id + 'n'} cx="35%" cy="30%" r="75%"><stop offset="0" stopColor="#d8a8e8" /><stop offset="1" stopColor="#7a3a9a" /></radialGradient>
+        <filter id={id + 'k'} x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx={8} dy={16} stdDeviation={10} floodColor="#000" floodOpacity={0.45} /></filter>
+        <clipPath id={id + 'c'}><path d={d} /></clipPath>
+      </defs>
+      <g filter={`url(#${id}k)`}><path d={d} fill={`url(#${id}g)`} stroke={INK} strokeWidth={10} /></g>
+      <g clipPath={`url(#${id}c)`}>
+        <path d={d} fill="none" stroke="#fff" strokeWidth={6} opacity={0.5} transform="scale(0.96)" />
+        {/* retículo rugoso con ribosomas */}
+        {[0, 1, 2, 3].map((k) => <g key={'re' + k}>
+          <path d={`M${-330 + k * 20},${60 + k * 38} q50,-30 100,0 q50,30 100,0 q50,-30 100,0`} fill="none" stroke="#c8607a" strokeWidth={10} strokeLinecap="round" />
+          {Array.from({ length: 8 }).map((_, j) => <circle key={j} cx={-320 + k * 20 + j * 40} cy={52 + k * 38 + (j % 2 ? 14 : -6)} r={4} fill="#5a1a3a" />)}
+        </g>)}
+        {/* aparato de Golgi */}
+        {[0, 1, 2, 3].map((k) => <path key={'go' + k} d={`M${120},${150 + k * 22} q80,-40 170,0`} fill="none" stroke={INK} strokeWidth={16 - k} strokeLinecap="round" />)}
+        {[0, 1, 2, 3].map((k) => <path key={'gi' + k} d={`M${120},${150 + k * 22} q80,-40 170,0`} fill="none" stroke="#ffb04a" strokeWidth={9 - k} strokeLinecap="round" />)}
+        {/* mitocondrias */}
+        {[[200, -150, 20], [250, 30, -30], [-220, 200, 50], [40, 250, 0], [-300, -60, 70]].map(([ox, oy, r], i) => (
+          <g key={i} transform={`translate(${ox},${oy + Math.sin(f / 8 + i) * 5}) rotate(${r})`}>
+            <ellipse rx={60} ry={28} fill="#ff9a6a" stroke={INK} strokeWidth={5} />
+            <ellipse rx={50} ry={19} fill="#ffc8a0" />
+            <path d="M-44,0 l9,-14 l9,28 l9,-28 l9,28 l9,-28 l9,28 l9,-14" fill="none" stroke="#c8502a" strokeWidth={4} strokeLinejoin="round" />
+          </g>
+        ))}
+        {/* vesículas */}
+        {Array.from({ length: 7 }).map((_, i) => <circle key={'v' + i} cx={(rnd(i + 40) - 0.5) * 620} cy={(rnd(i + 50) - 0.5) * 520} r={10 + rnd(i) * 10} fill="#fff6f8" stroke={INK} strokeWidth={3} />)}
+        {/* núcleo con envoltura y poros */}
+        <g transform="translate(-130,-90)">
+          <ellipse rx={130} ry={110} fill={`url(#${id}n)`} stroke={INK} strokeWidth={7} />
+          <ellipse rx={118} ry={98} fill="none" stroke="#fff" strokeWidth={3} opacity={0.5} />
+          {Array.from({ length: 14 }).map((_, k) => { const a = (k / 14) * Math.PI * 2; return <circle key={k} cx={Math.cos(a) * 124} cy={Math.sin(a) * 104} r={5} fill="#f8c4d0" stroke={INK} strokeWidth={2} />; })}
+          {Array.from({ length: 16 }).map((_, k) => <circle key={'ch' + k} cx={(rnd(k + 60) - 0.5) * 180} cy={(rnd(k + 70) - 0.5) * 140} r={5 + rnd(k) * 6} fill="#5a2a78" opacity={0.55} />)}
+          <circle cx={20} cy={-20} r={30} fill="#4a1a6a" stroke={INK} strokeWidth={4} />
+          <ellipse cx={-50} cy={-50} rx={30} ry={12} fill="#fff" opacity={0.35} />
+        </g>
+      </g>
+      <ellipse cx={-200} cy={-260} rx={90} ry={26} fill="#fff" opacity={0.45} transform="rotate(-25,-200,-260)" />
+      {children}
+    </g>
+  );
+};
+
+/** Fondo con profundidad de campo: células desenfocadas detrás */
+const TejidoBase: React.FC = () => {
+  const f = useCurrentFrame();
+  const id = 'tb' + uidR(useId());
+  return (
+    <g>
+      <defs><filter id={id} x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation={9} /></filter>
+        <radialGradient id={id + 'g'} cx="40%" cy="35%" r="70%"><stop offset="0" stopColor="#ffd0dc" /><stop offset="1" stopColor="#c86a88" /></radialGradient></defs>
+      <g filter={`url(#${id})`} opacity={0.75}>
+        {Array.from({ length: 16 }).map((_, i) => (
+          <g key={i} transform={`translate(${(i % 4) * 300 + (Math.floor(i / 4) % 2) * 150 - 40},${520 + Math.floor(i / 4) * 330 + Math.sin(f / 10 + i) * 6})`}>
+            <ellipse rx={130} ry={110} fill={`url(#${id}g)`} />
+            <circle cx={20} cy={20} r={40} fill="#8a4a9a" opacity={0.6} />
+          </g>
+        ))}
+      </g>
+    </g>
+  );
+};
+
+/** ADN semirrealista: dos cadenas como tubos con volumen (sombra + brillo), pares de bases A-T / G-C a dos colores,
+ * las cadenas de atrás más oscuras. tramos: zona roja (frenos) y verde (aceleradores); marcas = errores; roto = rayo */
+const ADN: React.FC<{ x: number; y: number; w?: number; s?: number; tramos?: boolean; marcas?: number; roto?: number }> = ({ x, y, w = 900, s = 1, tramos = false, marcas = 0, roto = 0 }) => {
+  const f = useCurrentFrame();
+  const n = 60;
+  const a = (i: number) => (i / n) * Math.PI * 4 + f / 8;
+  const xs = (i: number) => -w / 2 + (i / n) * w;
+  const tubo = (sg: number, delante: boolean) => {
+    const segs: React.ReactNode[] = [];
+    for (let i = 0; i < n; i++) {
+      const z = Math.cos(a(i)) * sg; // >0 delante
+      if ((z > 0) !== delante) continue;
+      const d = `M${xs(i).toFixed(1)},${(Math.sin(a(i)) * 90 * sg).toFixed(1)} L${xs(i + 1).toFixed(1)},${(Math.sin(a(i + 1)) * 90 * sg).toFixed(1)}`;
+      const c = sg > 0 ? '#3f8fe0' : '#e86a9a';
+      segs.push(<g key={i}>
+        <path d={d} stroke={INK} strokeWidth={34} strokeLinecap="round" />
+        <path d={d} stroke={delante ? c : mix(c, '#1a1030', 0.45)} strokeWidth={22} strokeLinecap="round" />
+        <path d={d} stroke="#fff" strokeWidth={6} strokeLinecap="round" opacity={delante ? 0.55 : 0.15} transform="translate(0,-6)" />
+      </g>);
+    }
+    return segs;
+  };
+  const errores = [0.12, 0.3, 0.52, 0.7, 0.86, 0.22, 0.62];
+  const bases = ['#ff7a5a', '#ffd23f', '#3fb8a8', '#9a8ae0'];
+  return (
+    <g transform={`translate(${x},${y}) scale(${s})`}>
+      <ellipse cx={0} cy={150} rx={w / 2} ry={24} fill="#000" opacity={0.2} />
+      {tubo(1, false)}{tubo(-1, false)}
+      {Array.from({ length: n }).map((_, i) => {
+        if (i % 2) return null;
+        const y1 = Math.sin(a(i)) * 90, k = i / n;
+        const tr = tramos ? (k < 0.4 ? '#ff3a4a' : k > 0.6 ? '#3fb85a' : null) : null;
+        const c1 = tr ?? bases[(i / 2) % 4 | 0], c2 = tr ? mix(tr, '#ffffff', 0.35) : bases[3 - ((i / 2) % 4 | 0)];
+        return <g key={'b' + i}>
+          <line x1={xs(i)} x2={xs(i)} y1={y1} y2={-y1} stroke={INK} strokeWidth={18} strokeLinecap="round" />
+          <line x1={xs(i)} x2={xs(i)} y1={y1} y2={0} stroke={c1} strokeWidth={10} strokeLinecap="round" />
+          <line x1={xs(i)} x2={xs(i)} y1={0} y2={-y1} stroke={c2} strokeWidth={10} strokeLinecap="round" />
+        </g>;
+      })}
+      {tubo(1, true)}{tubo(-1, true)}
+      {errores.slice(0, Math.floor(marcas)).map((e, i) => <Tache key={i} x={-w / 2 + e * w} y={(i % 2 ? 1 : -1) * 130} s={0.6} />)}
+      {roto > 0 && <path d={`M${-w * 0.1},-150 L${-w * 0.06},-40 L${-w * 0.12},20 L${-w * 0.07},150`} fill="none" stroke="#fff" strokeWidth={14} strokeLinecap="round" opacity={roto} />}
+    </g>
+  );
+};
+
+/** Defensa: macrófago semirrealista (de lib/Histologia) con ojitos que buscan y duda */
+const Defensa: React.FC<{ x: number; y: number; s?: number; mira?: [number, number]; duda?: number }> = ({ x, y, s = 1, mira = [0, 0], duda = 0 }) => (
+  <g>
+    <MacrofagoR x={x} y={y} s={s * 1.1} seed={3} pseudo={[mira[0] > 0 ? 0 : 180, 0.5]} />
+    <g transform={`translate(${x},${y - 30 * s}) scale(${s})`}>
+      <Ojitos y={-20} sep={30} r={17} tipo="normal" mira={mira} piel="#e8d8ec" />
+      <Boquita y={22} tipo={duda > 0.5 ? 'plana' : 'sonrisa'} w={26} />
+      {duda > 0.5 && <text x={110} y={-120} fontFamily="Poppins, sans-serif" fontWeight={800} fontSize={90} fill={COL} stroke={INK} strokeWidth={6} paintOrder="stroke">?</text>}
+    </g>
+  </g>
+);
+
+/** Tumor semirrealista: masa lobulada con degradado, textura de núcleos y vasos sanguíneos que la alimentan */
+const Tumor: React.FC<{ x: number; y: number; s?: number; seed?: number }> = ({ x, y, s = 1, seed = 0 }) => {
+  const f = useCurrentFrame();
+  const id = 'tu' + uidR(useId());
+  const d = contorno(22, 290, 0.28, seed + 9, f, 1, 0.85);
+  return (
+    <g transform={`translate(${x},${y}) scale(${s})`}>
+      <defs>
+        <radialGradient id={id + 'g'} cx="38%" cy="32%" r="75%"><stop offset="0" stopColor="#e8b8f0" /><stop offset="0.55" stopColor="#a868cc" /><stop offset="1" stopColor="#4a1a6a" /></radialGradient>
+        <filter id={id + 'k'} x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx={10} dy={18} stdDeviation={12} floodColor="#000" floodOpacity={0.5} /></filter>
+        <clipPath id={id + 'c'}><path d={d} /></clipPath>
+      </defs>
+      {/* vasos que llegan al tumor (angiogénesis) */}
+      {[[-520, -260], [520, -200], [-480, 300], [460, 320]].map(([vx, vy], i) => {
+        const dd = `M${vx},${vy} Q${vx * 0.5},${vy * 0.2 + 40} ${vx * 0.25},${vy * 0.25}`;
+        return <g key={i}><path d={dd} fill="none" stroke={INK} strokeWidth={34} strokeLinecap="round" /><path d={dd} fill="none" stroke="#d8303a" strokeWidth={22} strokeLinecap="round" />
+          <path d={dd} fill="none" stroke="#ff8a8a" strokeWidth={6} strokeLinecap="round" transform="translate(0,-5)" />
+          <path d={`M${vx * 0.6},${vy * 0.35} l${i % 2 ? 50 : -50},${-60}`} stroke={INK} strokeWidth={18} strokeLinecap="round" /><path d={`M${vx * 0.6},${vy * 0.35} l${i % 2 ? 50 : -50},${-60}`} stroke="#d8303a" strokeWidth={9} strokeLinecap="round" /></g>;
+      })}
+      <g filter={`url(#${id}k)`}><path d={d} fill={`url(#${id}g)`} stroke={INK} strokeWidth={8} /></g>
+      <g clipPath={`url(#${id}c)`}>
+        {Array.from({ length: 60 }).map((_, i) => <ellipse key={i} cx={(rnd(i + 3) - 0.5) * 560} cy={(rnd(i + 9) - 0.5) * 480} rx={12 + rnd(i) * 10} ry={9 + rnd(i + 1) * 8} fill="#3a0a4a" opacity={0.35 + rnd(i + 2) * 0.3} />)}
+        {Array.from({ length: 4 }).map((_, i) => <path key={'cap' + i} d={`M${-250 + i * 140},${-200 + i * 60} q60,80 20,160 q-40,80 40,160`} fill="none" stroke="#d8303a" strokeWidth={6} opacity={0.6} />)}
+      </g>
+      <ellipse cx={-110} cy={-150} rx={90} ry={30} fill="#fff" opacity={0.35} transform="rotate(-25,-110,-150)" />
+    </g>
+  );
+};
+
+/** Pastilla genérica con brillo y sombra (volumen) */
+const PastillaB: React.FC<{ x: number; y: number; s?: number; r?: number; c?: string }> = ({ x, y, s = 1, r = 0, c = '#ff9a3c' }) => (
+  <g transform={`translate(${x},${y}) rotate(${r}) scale(${s})`}>
+    <ellipse cx={10} cy={74} rx={120} ry={18} fill="#000" opacity={0.25} />
+    <rect x={-120} y={-56} width={240} height={112} rx={56} fill="#f4f4f8" {...P} />
+    <path d="M0,-56 L64,-56 A56,56 0 0 1 64,56 L0,56 Z" fill={c} {...P} />
+    <path d="M-100,22 Q0,52 100,22" fill="none" stroke="#000" strokeWidth={10} opacity={0.12} />
+    <ellipse cx={-50} cy={-30} rx={48} ry={12} fill="#fff" opacity={0.85} />
+    <ellipse cx={74} cy={-28} rx={20} ry={8} fill="#fff" opacity={0.5} />
+    <Ojitos y={0} sep={26} r={14} tipo="enojo" piel="#f4f4f8" />
+  </g>
+);
 
 // ======================= zoom y piezas nuevas (v2: explicación más ilustrativa) =======================
 /** Zoom extremo a un punto (x,y) de la escena «fuera»; al llegar, destello y aparece la escena «dentro» creciendo */
