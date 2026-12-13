@@ -173,7 +173,7 @@ const P2: React.FC = () => { // te las manda tu bebé.
   const t = lin(f, [15, 50], [0, 1]);
   return (
     <Stage fondo="ciruela" bokeh={false}>
-      <Cam cx={540} cy={ip(f, [0, 52], [1200, 1150])} s={ip(f, [0, 52], [1.35, 1.5])}>
+      <Cam cx={540} cy={ip(f, [0, 52], [1260, 1240])} s={ip(f, [0, 52], [1.35, 1.45])}>
         <Sala piso={1640}>
           <Persona r={VALE_VERDE} x={540} y={1300} s={0.85} panza={PANZA} cabeza={{ boca: 'o', cejas: 'arriba', mira: [0, 0.8] }} brazoI={panzaI} brazoD={abajoD} />
           {/* ventanita en la panza con el bebé */}
