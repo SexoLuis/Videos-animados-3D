@@ -1,0 +1,650 @@
+{
+ "duracion": 46.28898,
+ "palabras": [
+  {
+   "w": "Tu",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "leche",
+   "start": 0.24,
+   "end": 0.4
+  },
+  {
+   "w": "de",
+   "start": 0.44,
+   "end": 0.48
+  },
+  {
+   "w": "avena",
+   "start": 0.56,
+   "end": 0.88
+  },
+  {
+   "w": "podría",
+   "start": 0.96,
+   "end": 1.28
+  },
+  {
+   "w": "estar",
+   "start": 1.4,
+   "end": 1.52
+  },
+  {
+   "w": "dejándote",
+   "start": 1.6,
+   "end": 2.08
+  },
+  {
+   "w": "corto",
+   "start": 2.16,
+   "end": 2.48
+  },
+  {
+   "w": "de",
+   "start": 2.52,
+   "end": 2.56
+  },
+  {
+   "w": "yodo.",
+   "start": 2.64,
+   "end": 3.04
+  },
+  {
+   "w": "Pero",
+   "start": 3.44,
+   "end": 3.6
+  },
+  {
+   "w": "lo",
+   "start": 3.68,
+   "end": 3.76
+  },
+  {
+   "w": "raro",
+   "start": 3.84,
+   "end": 4.16
+  },
+  {
+   "w": "es",
+   "start": 4.32,
+   "end": 4.4
+  },
+  {
+   "w": "que",
+   "start": 4.48,
+   "end": 4.56
+  },
+  {
+   "w": "casi",
+   "start": 4.64,
+   "end": 4.96
+  },
+  {
+   "w": "nadie",
+   "start": 5.04,
+   "end": 5.36
+  },
+  {
+   "w": "lo",
+   "start": 5.44,
+   "end": 5.52
+  },
+  {
+   "w": "revisa",
+   "start": 5.6,
+   "end": 5.84
+  },
+  {
+   "w": "en",
+   "start": 5.88,
+   "end": 5.92
+  },
+  {
+   "w": "la",
+   "start": 5.96,
+   "end": 6.0
+  },
+  {
+   "w": "etiqueta.",
+   "start": 6.08,
+   "end": 6.8
+  },
+  {
+   "w": "Investigadores",
+   "start": 7.04,
+   "end": 7.76
+  },
+  {
+   "w": "de",
+   "start": 7.8,
+   "end": 7.84
+  },
+  {
+   "w": "Surrey",
+   "start": 8.0,
+   "end": 8.4
+  },
+  {
+   "w": "y",
+   "start": 8.44,
+   "end": 8.48
+  },
+  {
+   "w": "de",
+   "start": 8.52,
+   "end": 8.56
+  },
+  {
+   "w": "Belfast",
+   "start": 8.64,
+   "end": 9.2
+  },
+  {
+   "w": "simularon",
+   "start": 9.36,
+   "end": 9.84
+  },
+  {
+   "w": "qué",
+   "start": 10.0,
+   "end": 10.08
+  },
+  {
+   "w": "pasa",
+   "start": 10.24,
+   "end": 10.56
+  },
+  {
+   "w": "si",
+   "start": 10.64,
+   "end": 10.72
+  },
+  {
+   "w": "cambias",
+   "start": 10.76,
+   "end": 11.12
+  },
+  {
+   "w": "leche,",
+   "start": 11.2,
+   "end": 11.68
+  },
+  {
+   "w": "yogur",
+   "start": 11.72,
+   "end": 12.16
+  },
+  {
+   "w": "y",
+   "start": 12.24,
+   "end": 12.32
+  },
+  {
+   "w": "queso",
+   "start": 12.4,
+   "end": 12.72
+  },
+  {
+   "w": "por",
+   "start": 12.88,
+   "end": 12.96
+  },
+  {
+   "w": "versiones",
+   "start": 13.04,
+   "end": 13.44
+  },
+  {
+   "w": "vegetales.",
+   "start": 13.6,
+   "end": 14.28
+  },
+  {
+   "w": "Usaron",
+   "start": 14.48,
+   "end": 14.8
+  },
+  {
+   "w": "la",
+   "start": 14.84,
+   "end": 14.88
+  },
+  {
+   "w": "dieta",
+   "start": 14.96,
+   "end": 15.2
+  },
+  {
+   "w": "real",
+   "start": 15.28,
+   "end": 15.6
+  },
+  {
+   "w": "de",
+   "start": 15.68,
+   "end": 15.76
+  },
+  {
+   "w": "más",
+   "start": 15.8,
+   "end": 15.92
+  },
+  {
+   "w": "de",
+   "start": 15.96,
+   "end": 16.0
+  },
+  {
+   "w": "tres",
+   "start": 16.16,
+   "end": 16.32
+  },
+  {
+   "w": "mil",
+   "start": 16.48,
+   "end": 16.56
+  },
+  {
+   "w": "quinientas",
+   "start": 16.72,
+   "end": 17.2
+  },
+  {
+   "w": "personas.",
+   "start": 17.28,
+   "end": 18.04
+  },
+  {
+   "w": "Bajaron",
+   "start": 18.24,
+   "end": 18.72
+  },
+  {
+   "w": "cuatro",
+   "start": 18.8,
+   "end": 19.04
+  },
+  {
+   "w": "nutrientes:",
+   "start": 19.12,
+   "end": 20.08
+  },
+  {
+   "w": "calcio,",
+   "start": 20.16,
+   "end": 20.72
+  },
+  {
+   "w": "vitamina",
+   "start": 20.8,
+   "end": 21.2
+  },
+  {
+   "w": "B",
+   "start": 21.28,
+   "end": 21.36
+  },
+  {
+   "w": "doce,",
+   "start": 21.44,
+   "end": 22.0
+  },
+  {
+   "w": "riboflavina",
+   "start": 22.08,
+   "end": 22.8
+  },
+  {
+   "w": "y",
+   "start": 23.04,
+   "end": 23.12
+  },
+  {
+   "w": "yodo.",
+   "start": 23.2,
+   "end": 23.76
+  },
+  {
+   "w": "El",
+   "start": 24.0,
+   "end": 24.08
+  },
+  {
+   "w": "yodo",
+   "start": 24.16,
+   "end": 24.48
+  },
+  {
+   "w": "es",
+   "start": 24.56,
+   "end": 24.64
+  },
+  {
+   "w": "el",
+   "start": 24.72,
+   "end": 24.88
+  },
+  {
+   "w": "más",
+   "start": 24.92,
+   "end": 25.04
+  },
+  {
+   "w": "grave:",
+   "start": 25.12,
+   "end": 25.76
+  },
+  {
+   "w": "tu",
+   "start": 25.84,
+   "end": 25.92
+  },
+  {
+   "w": "tiroides",
+   "start": 25.96,
+   "end": 26.32
+  },
+  {
+   "w": "lo",
+   "start": 26.4,
+   "end": 26.48
+  },
+  {
+   "w": "usa",
+   "start": 26.56,
+   "end": 26.72
+  },
+  {
+   "w": "para",
+   "start": 26.8,
+   "end": 26.88
+  },
+  {
+   "w": "fabricar",
+   "start": 26.96,
+   "end": 27.36
+  },
+  {
+   "w": "las",
+   "start": 27.44,
+   "end": 27.52
+  },
+  {
+   "w": "hormonas",
+   "start": 27.56,
+   "end": 28.0
+  },
+  {
+   "w": "que",
+   "start": 28.08,
+   "end": 28.16
+  },
+  {
+   "w": "marcan",
+   "start": 28.24,
+   "end": 28.56
+  },
+  {
+   "w": "tu",
+   "start": 28.64,
+   "end": 28.72
+  },
+  {
+   "w": "ritmo.",
+   "start": 28.84,
+   "end": 29.32
+  },
+  {
+   "w": "Las",
+   "start": 29.52,
+   "end": 29.68
+  },
+  {
+   "w": "bebidas",
+   "start": 29.76,
+   "end": 30.08
+  },
+  {
+   "w": "sin",
+   "start": 30.2,
+   "end": 30.32
+  },
+  {
+   "w": "fortificar",
+   "start": 30.44,
+   "end": 31.04
+  },
+  {
+   "w": "traen",
+   "start": 31.12,
+   "end": 31.36
+  },
+  {
+   "w": "apenas",
+   "start": 31.44,
+   "end": 31.76
+  },
+  {
+   "w": "el",
+   "start": 31.88,
+   "end": 32.0
+  },
+  {
+   "w": "dos",
+   "start": 32.08,
+   "end": 32.16
+  },
+  {
+   "w": "por",
+   "start": 32.32,
+   "end": 32.48
+  },
+  {
+   "w": "ciento",
+   "start": 32.56,
+   "end": 32.8
+  },
+  {
+   "w": "del",
+   "start": 32.88,
+   "end": 33.04
+  },
+  {
+   "w": "yodo",
+   "start": 33.12,
+   "end": 33.36
+  },
+  {
+   "w": "de",
+   "start": 33.4,
+   "end": 33.44
+  },
+  {
+   "w": "la",
+   "start": 33.52,
+   "end": 33.6
+  },
+  {
+   "w": "leche",
+   "start": 33.68,
+   "end": 33.84
+  },
+  {
+   "w": "de",
+   "start": 33.92,
+   "end": 34.0
+  },
+  {
+   "w": "vaca.",
+   "start": 34.04,
+   "end": 34.64
+  },
+  {
+   "w": "Y",
+   "start": 34.68,
+   "end": 34.72
+  },
+  {
+   "w": "en",
+   "start": 34.76,
+   "end": 34.8
+  },
+  {
+   "w": "el",
+   "start": 34.84,
+   "end": 34.88
+  },
+  {
+   "w": "estudio,",
+   "start": 34.96,
+   "end": 35.6
+  },
+  {
+   "w": "solo",
+   "start": 35.68,
+   "end": 35.84
+  },
+  {
+   "w": "doce",
+   "start": 36.0,
+   "end": 36.24
+  },
+  {
+   "w": "de",
+   "start": 36.32,
+   "end": 36.48
+  },
+  {
+   "w": "cada",
+   "start": 36.56,
+   "end": 36.72
+  },
+  {
+   "w": "cien",
+   "start": 36.88,
+   "end": 37.04
+  },
+  {
+   "w": "productos",
+   "start": 37.12,
+   "end": 37.68
+  },
+  {
+   "w": "tenían",
+   "start": 37.76,
+   "end": 38.08
+  },
+  {
+   "w": "yodo",
+   "start": 38.12,
+   "end": 38.32
+  },
+  {
+   "w": "añadido.",
+   "start": 38.4,
+   "end": 39.12
+  },
+  {
+   "w": "No",
+   "start": 39.36,
+   "end": 39.44
+  },
+  {
+   "w": "tienes",
+   "start": 39.52,
+   "end": 39.68
+  },
+  {
+   "w": "que",
+   "start": 39.76,
+   "end": 39.84
+  },
+  {
+   "w": "dejar",
+   "start": 39.88,
+   "end": 40.08
+  },
+  {
+   "w": "la",
+   "start": 40.12,
+   "end": 40.16
+  },
+  {
+   "w": "avena:",
+   "start": 40.24,
+   "end": 40.88
+  },
+  {
+   "w": "busca",
+   "start": 40.96,
+   "end": 41.2
+  },
+  {
+   "w": "una",
+   "start": 41.28,
+   "end": 41.36
+  },
+  {
+   "w": "fortificada",
+   "start": 41.44,
+   "end": 42.08
+  },
+  {
+   "w": "y",
+   "start": 42.24,
+   "end": 42.32
+  },
+  {
+   "w": "lee",
+   "start": 42.4,
+   "end": 42.64
+  },
+  {
+   "w": "la",
+   "start": 42.68,
+   "end": 42.72
+  },
+  {
+   "w": "etiqueta.",
+   "start": 42.8,
+   "end": 43.6
+  },
+  {
+   "w": "Tu",
+   "start": 43.68,
+   "end": 43.76
+  },
+  {
+   "w": "tiroides",
+   "start": 43.8,
+   "end": 44.24
+  },
+  {
+   "w": "no",
+   "start": 44.32,
+   "end": 44.48
+  },
+  {
+   "w": "lee,",
+   "start": 44.64,
+   "end": 45.04
+  },
+  {
+   "w": "pero",
+   "start": 45.12,
+   "end": 45.28
+  },
+  {
+   "w": "sí",
+   "start": 45.36,
+   "end": 45.52
+  },
+  {
+   "w": "cobra.",
+   "start": 45.6,
+   "end": 46.24
+  }
+ ]
+}
