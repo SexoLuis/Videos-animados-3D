@@ -1,0 +1,14 @@
+  0.00-  2.00  El cáncer no viene de fuera:
+  2.08-  4.88  son tus propias células desobedeciendo.
+  4.93-  8.32  Pero lo raro es por qué no existe una sola cura.
+  8.36- 11.88  Cada célula tiene frenos y aceleradores en su ADN.
+ 12.16- 17.56  Con los años, el sol, el tabaco o simple mala suerte, se acumulan errores.
+ 17.84- 23.52  Cuando se rompen varios frenos, la célula se divide sin parar y engaña a tus defensas.
+ 23.55- 25.12  Y aquí está el problema:
+ 25.20- 29.04  no es una sola enfermedad, son más de cien distintas.
+ 29.28- 34.08  Incluso dentro del mismo tumor, las células mutan y son diferentes entre sí.
+ 34.40- 39.68  Si un medicamento mata a la mayoría, las pocas resistentes sobreviven y vuelven a crecer.
+ 40.24- 45.52  Por eso se combinan tratamientos, y detectados a tiempo, muchos cánceres sí se curan.
+ 46.00- 47.52  No es un solo villano:
+ 47.60- 50.08  es un ejército que cambia de disfraz.
+(tiempos exactos de ElevenLabs)

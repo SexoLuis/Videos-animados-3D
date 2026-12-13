@@ -1,0 +1,655 @@
+{
+ "duracion": 50.050612,
+ "palabras": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "cáncer",
+   "start": 0.2,
+   "end": 0.48
+  },
+  {
+   "w": "no",
+   "start": 0.64,
+   "end": 0.72
+  },
+  {
+   "w": "viene",
+   "start": 0.8,
+   "end": 1.12
+  },
+  {
+   "w": "de",
+   "start": 1.2,
+   "end": 1.28
+  },
+  {
+   "w": "fuera:",
+   "start": 1.32,
+   "end": 2.0
+  },
+  {
+   "w": "son",
+   "start": 2.08,
+   "end": 2.16
+  },
+  {
+   "w": "tus",
+   "start": 2.24,
+   "end": 2.48
+  },
+  {
+   "w": "propias",
+   "start": 2.6,
+   "end": 2.96
+  },
+  {
+   "w": "células",
+   "start": 3.0,
+   "end": 3.44
+  },
+  {
+   "w": "desobedeciendo.",
+   "start": 3.52,
+   "end": 4.88
+  },
+  {
+   "w": "Pero",
+   "start": 4.933,
+   "end": 5.04
+  },
+  {
+   "w": "lo",
+   "start": 5.12,
+   "end": 5.2
+  },
+  {
+   "w": "raro",
+   "start": 5.28,
+   "end": 5.52
+  },
+  {
+   "w": "es",
+   "start": 5.6,
+   "end": 5.68
+  },
+  {
+   "w": "por",
+   "start": 5.92,
+   "end": 6.0
+  },
+  {
+   "w": "qué",
+   "start": 6.16,
+   "end": 6.24
+  },
+  {
+   "w": "no",
+   "start": 6.28,
+   "end": 6.32
+  },
+  {
+   "w": "existe",
+   "start": 6.4,
+   "end": 6.8
+  },
+  {
+   "w": "una",
+   "start": 6.88,
+   "end": 6.96
+  },
+  {
+   "w": "sola",
+   "start": 7.12,
+   "end": 7.36
+  },
+  {
+   "w": "cura.",
+   "start": 7.44,
+   "end": 8.32
+  },
+  {
+   "w": "Cada",
+   "start": 8.36,
+   "end": 8.56
+  },
+  {
+   "w": "célula",
+   "start": 8.72,
+   "end": 9.12
+  },
+  {
+   "w": "tiene",
+   "start": 9.16,
+   "end": 9.36
+  },
+  {
+   "w": "frenos",
+   "start": 9.52,
+   "end": 9.92
+  },
+  {
+   "w": "y",
+   "start": 9.96,
+   "end": 10.0
+  },
+  {
+   "w": "aceleradores",
+   "start": 10.08,
+   "end": 10.8
+  },
+  {
+   "w": "en",
+   "start": 10.84,
+   "end": 10.88
+  },
+  {
+   "w": "su",
+   "start": 10.96,
+   "end": 11.04
+  },
+  {
+   "w": "ADN.",
+   "start": 11.12,
+   "end": 11.88
+  },
+  {
+   "w": "Con",
+   "start": 12.16,
+   "end": 12.24
+  },
+  {
+   "w": "los",
+   "start": 12.32,
+   "end": 12.4
+  },
+  {
+   "w": "años,",
+   "start": 12.48,
+   "end": 12.96
+  },
+  {
+   "w": "el",
+   "start": 13.04,
+   "end": 13.12
+  },
+  {
+   "w": "sol,",
+   "start": 13.28,
+   "end": 13.76
+  },
+  {
+   "w": "el",
+   "start": 13.8,
+   "end": 13.84
+  },
+  {
+   "w": "tabaco",
+   "start": 13.92,
+   "end": 14.4
+  },
+  {
+   "w": "o",
+   "start": 14.56,
+   "end": 14.64
+  },
+  {
+   "w": "simple",
+   "start": 14.8,
+   "end": 15.12
+  },
+  {
+   "w": "mala",
+   "start": 15.16,
+   "end": 15.36
+  },
+  {
+   "w": "suerte,",
+   "start": 15.44,
+   "end": 16.08
+  },
+  {
+   "w": "se",
+   "start": 16.12,
+   "end": 16.16
+  },
+  {
+   "w": "acumulan",
+   "start": 16.24,
+   "end": 16.72
+  },
+  {
+   "w": "errores.",
+   "start": 16.88,
+   "end": 17.56
+  },
+  {
+   "w": "Cuando",
+   "start": 17.84,
+   "end": 18.0
+  },
+  {
+   "w": "se",
+   "start": 18.08,
+   "end": 18.16
+  },
+  {
+   "w": "rompen",
+   "start": 18.24,
+   "end": 18.56
+  },
+  {
+   "w": "varios",
+   "start": 18.64,
+   "end": 18.96
+  },
+  {
+   "w": "frenos,",
+   "start": 19.04,
+   "end": 19.68
+  },
+  {
+   "w": "la",
+   "start": 19.72,
+   "end": 19.76
+  },
+  {
+   "w": "célula",
+   "start": 19.92,
+   "end": 20.24
+  },
+  {
+   "w": "se",
+   "start": 20.28,
+   "end": 20.32
+  },
+  {
+   "w": "divide",
+   "start": 20.4,
+   "end": 20.72
+  },
+  {
+   "w": "sin",
+   "start": 20.88,
+   "end": 21.04
+  },
+  {
+   "w": "parar",
+   "start": 21.12,
+   "end": 21.44
+  },
+  {
+   "w": "y",
+   "start": 21.6,
+   "end": 21.64
+  },
+  {
+   "w": "engaña",
+   "start": 21.68,
+   "end": 22.16
+  },
+  {
+   "w": "a",
+   "start": 22.2,
+   "end": 22.24
+  },
+  {
+   "w": "tus",
+   "start": 22.28,
+   "end": 22.4
+  },
+  {
+   "w": "defensas.",
+   "start": 22.48,
+   "end": 23.52
+  },
+  {
+   "w": "Y",
+   "start": 23.547,
+   "end": 23.573
+  },
+  {
+   "w": "aquí",
+   "start": 23.6,
+   "end": 23.88
+  },
+  {
+   "w": "está",
+   "start": 23.92,
+   "end": 24.107
+  },
+  {
+   "w": "el",
+   "start": 24.133,
+   "end": 24.16
+  },
+  {
+   "w": "problema:",
+   "start": 24.24,
+   "end": 25.12
+  },
+  {
+   "w": "no",
+   "start": 25.2,
+   "end": 25.28
+  },
+  {
+   "w": "es",
+   "start": 25.36,
+   "end": 25.44
+  },
+  {
+   "w": "una",
+   "start": 25.52,
+   "end": 25.68
+  },
+  {
+   "w": "sola",
+   "start": 25.84,
+   "end": 26.0
+  },
+  {
+   "w": "enfermedad,",
+   "start": 26.08,
+   "end": 26.96
+  },
+  {
+   "w": "son",
+   "start": 27.04,
+   "end": 27.2
+  },
+  {
+   "w": "más",
+   "start": 27.24,
+   "end": 27.36
+  },
+  {
+   "w": "de",
+   "start": 27.44,
+   "end": 27.52
+  },
+  {
+   "w": "cien",
+   "start": 27.68,
+   "end": 28.0
+  },
+  {
+   "w": "distintas.",
+   "start": 28.08,
+   "end": 29.04
+  },
+  {
+   "w": "Incluso",
+   "start": 29.28,
+   "end": 29.76
+  },
+  {
+   "w": "dentro",
+   "start": 29.88,
+   "end": 30.08
+  },
+  {
+   "w": "del",
+   "start": 30.16,
+   "end": 30.24
+  },
+  {
+   "w": "mismo",
+   "start": 30.4,
+   "end": 30.64
+  },
+  {
+   "w": "tumor,",
+   "start": 30.72,
+   "end": 31.28
+  },
+  {
+   "w": "las",
+   "start": 31.36,
+   "end": 31.44
+  },
+  {
+   "w": "células",
+   "start": 31.52,
+   "end": 31.92
+  },
+  {
+   "w": "mutan",
+   "start": 32.0,
+   "end": 32.32
+  },
+  {
+   "w": "y",
+   "start": 32.4,
+   "end": 32.48
+  },
+  {
+   "w": "son",
+   "start": 32.56,
+   "end": 32.64
+  },
+  {
+   "w": "diferentes",
+   "start": 32.72,
+   "end": 33.28
+  },
+  {
+   "w": "entre",
+   "start": 33.4,
+   "end": 33.52
+  },
+  {
+   "w": "sí.",
+   "start": 33.6,
+   "end": 34.08
+  },
+  {
+   "w": "Si",
+   "start": 34.4,
+   "end": 34.48
+  },
+  {
+   "w": "un",
+   "start": 34.52,
+   "end": 34.56
+  },
+  {
+   "w": "medicamento",
+   "start": 34.64,
+   "end": 35.2
+  },
+  {
+   "w": "mata",
+   "start": 35.28,
+   "end": 35.52
+  },
+  {
+   "w": "a",
+   "start": 35.6,
+   "end": 35.64
+  },
+  {
+   "w": "la",
+   "start": 35.68,
+   "end": 35.72
+  },
+  {
+   "w": "mayoría,",
+   "start": 35.76,
+   "end": 36.56
+  },
+  {
+   "w": "las",
+   "start": 36.64,
+   "end": 36.72
+  },
+  {
+   "w": "pocas",
+   "start": 36.8,
+   "end": 37.12
+  },
+  {
+   "w": "resistentes",
+   "start": 37.2,
+   "end": 37.76
+  },
+  {
+   "w": "sobreviven",
+   "start": 37.84,
+   "end": 38.48
+  },
+  {
+   "w": "y",
+   "start": 38.56,
+   "end": 38.64
+  },
+  {
+   "w": "vuelven",
+   "start": 38.72,
+   "end": 39.12
+  },
+  {
+   "w": "a",
+   "start": 39.147,
+   "end": 39.173
+  },
+  {
+   "w": "crecer.",
+   "start": 39.2,
+   "end": 39.68
+  },
+  {
+   "w": "Por",
+   "start": 40.24,
+   "end": 40.32
+  },
+  {
+   "w": "eso",
+   "start": 40.4,
+   "end": 40.56
+  },
+  {
+   "w": "se",
+   "start": 40.64,
+   "end": 40.72
+  },
+  {
+   "w": "combinan",
+   "start": 40.8,
+   "end": 41.2
+  },
+  {
+   "w": "tratamientos,",
+   "start": 41.24,
+   "end": 42.24
+  },
+  {
+   "w": "y",
+   "start": 42.28,
+   "end": 42.32
+  },
+  {
+   "w": "detectados",
+   "start": 42.48,
+   "end": 42.88
+  },
+  {
+   "w": "a",
+   "start": 42.92,
+   "end": 42.96
+  },
+  {
+   "w": "tiempo,",
+   "start": 43.04,
+   "end": 43.6
+  },
+  {
+   "w": "muchos",
+   "start": 43.76,
+   "end": 44.0
+  },
+  {
+   "w": "cánceres",
+   "start": 44.08,
+   "end": 44.56
+  },
+  {
+   "w": "sí",
+   "start": 44.72,
+   "end": 44.88
+  },
+  {
+   "w": "se",
+   "start": 44.96,
+   "end": 45.04
+  },
+  {
+   "w": "curan.",
+   "start": 45.12,
+   "end": 45.52
+  },
+  {
+   "w": "No",
+   "start": 46.0,
+   "end": 46.08
+  },
+  {
+   "w": "es",
+   "start": 46.16,
+   "end": 46.24
+  },
+  {
+   "w": "un",
+   "start": 46.32,
+   "end": 46.4
+  },
+  {
+   "w": "solo",
+   "start": 46.48,
+   "end": 46.72
+  },
+  {
+   "w": "villano:",
+   "start": 46.76,
+   "end": 47.52
+  },
+  {
+   "w": "es",
+   "start": 47.6,
+   "end": 47.68
+  },
+  {
+   "w": "un",
+   "start": 47.72,
+   "end": 47.76
+  },
+  {
+   "w": "ejército",
+   "start": 47.84,
+   "end": 48.48
+  },
+  {
+   "w": "que",
+   "start": 48.56,
+   "end": 48.64
+  },
+  {
+   "w": "cambia",
+   "start": 48.8,
+   "end": 49.12
+  },
+  {
+   "w": "de",
+   "start": 49.16,
+   "end": 49.2
+  },
+  {
+   "w": "disfraz.",
+   "start": 49.28,
+   "end": 50.08
+  }
+ ]
+}

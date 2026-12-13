@@ -77,3 +77,4 @@
 | 2026-12-13 | 2026-12-13-tronarse-dedos | ¿Tronarte los dedos te va a dar artritis? (guion del usuario; v6, rehecho más ilustrativo; tema de la lista negra por pedido) | «¿Tronarte los dedos te va a dar artritis?» | El Godín (con Don Chema y la Dra. Lupe) |
 | 2026-12-13 | 2026-12-13-pastilla-azul-cancer | La pastilla azul podría ayudar a frenar el cáncer (tarea diaria; guion de la cola del 06-dic) | «La pastilla azul podría ayudar a frenar el cáncer.» | Don Chema (con Doña Rosa y la Dra. Lupe) |
 | 2026-12-13 | 2026-12-13-leche-vegetal-yodo | Tu leche de avena podría dejarte corto de yodo (tarea diaria; guion de la cola del 09-dic) | «Tu leche de avena podría estar dejándote corto de yodo.» | Vale (con El Godín y la Dra. Lupe) |
+| 2026-12-13 | 2026-12-13-cancer-sin-cura | ¿Cómo funciona el cáncer y por qué no tiene una sola cura? (pedido del usuario) | «El cáncer no viene de fuera: son tus propias células desobedeciendo.» | Leo (con la Dra. Lupe) |
