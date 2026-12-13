@@ -156,7 +156,7 @@ const Lamina: React.FC<{ cx: number; cy: number; s: number; children: React.Reac
   </Stage>
 );
 
-const SUP = 1000; // superficie de la piel en las láminas
+const SUP = 1080; // superficie de la piel en las láminas
 const XS = [180, 330, 480, 630, 780, 930];
 
 // =============== planos ===============
@@ -217,13 +217,13 @@ const P2: React.FC = () => { // No es magia ni tu champú nuevo.
 
 const P3: React.FC = () => { // Durante el embarazo, los estrógenos dejan cada pelo más tiempo en su etapa de crecimiento,
   const f = useCurrentFrame();
-  const crece = ip(f, [30, 140], [180, 420]);
+  const crece = ip(f, [30, 140], [140, 300]);
   return (
     <Lamina cx={540} cy={ip(f, [0, 156], [1080, 1040])} s={ip(f, [0, 156], [1.0, 1.06])}>
       <CortePiel y0={SUP} y1={1700} vaso={[880, 1560]} />
       {XS.map((x, i) => <Foliculo key={i} x={x} sup={SUP} largo={crece + (i % 3) * 30} seed={i} />)}
       {[0, 1, 2].map((i) => <Hormona key={i} x={260 + i * 280} y={1440 + Math.sin(f / 8 + i) * 12} s={0.75 * pop(f, 8 + i * 8)} c={ESTRO} acc="corona" ojos="feliz" boca="grande" baila={0.6} seed={i} />)}
-      <Callout x={480} y={SUP - 300} tx={560} ty={620} t="Crecimiento" o={pop(f, 40)} />
+      <Callout x={480} y={SUP - 220} tx={560} ty={720} t="Crecimiento" o={pop(f, 40)} />
       <Callout x={540} y={1440} tx={620} ty={1610} t="Estrógenos" o={pop(f, 20)} />
     </Lamina>
   );
@@ -235,9 +235,9 @@ const P4: React.FC = () => { // así que casi no se cae el que normalmente perde
   return (
     <Lamina cx={540} cy={1060} s={ip(f, [0, 113], [1.05, 1.12])}>
       <CortePiel y0={SUP} y1={1700} vaso={[880, 1560]} />
-      {XS.map((x, i) => <Foliculo key={i} x={x} sup={SUP} largo={360 + (i % 3) * 30} seed={i} reposo={i === 2 || i === 4 ? 0.6 : 0} sale={i === 2 || i === 4 ? jala : 0} />)}
+      {XS.map((x, i) => <Foliculo key={i} x={x} sup={SUP} largo={260 + (i % 3) * 25} seed={i} reposo={i === 2 || i === 4 ? 0.6 : 0} sale={i === 2 || i === 4 ? jala : 0} />)}
       {[480, 780].map((x, i) => <Hormona key={i} x={x} y={SUP + 160} s={0.6 * pop(f, 10 + i * 10)} c={ESTRO} acc="casco" ojos="enojo" boca="grande" brazos={[-70, -70]} seed={i} />)}
-      <Callout x={480} y={SUP - 200} tx={600} ty={560} t="Se queda" o={pop(f, 30)} />
+      <Callout x={480} y={SUP - 160} tx={600} ty={720} t="Se queda" o={pop(f, 30)} />
     </Lamina>
   );
 };
@@ -247,9 +247,9 @@ const P5: React.FC = () => { // Tu melena se llena de invitados que debieron irs
   return (
     <Lamina cx={540} cy={1040} s={ip(f, [0, 107], [1.1, 1.0])}>
       <CortePiel y0={SUP} y1={1700} vaso={[880, 1560]} />
-      {Array.from({ length: 11 }).map((_, i) => <Foliculo key={i} x={120 + i * 84} sup={SUP} largo={330 + (i % 4) * 40} seed={i} fiesta={pop(f, 10 + i * 4) > 0.5} />)}
+      {Array.from({ length: 11 }).map((_, i) => <Foliculo key={i} x={120 + i * 84} sup={SUP} largo={230 + (i % 4) * 30} seed={i} fiesta={pop(f, 10 + i * 4) > 0.5} />)}
       {Array.from({ length: 24 }).map((_, i) => <rect key={i} x={100 + rnd(i) * 880} y={520 + ((f * 4 + i * 37) % 420)} width={14} height={8} fill={['#ffd23f', '#6ec8ff', '#ff9ab0', '#7ed957'][i % 4]} transform={`rotate(${f * 6 + i * 30},${100 + rnd(i) * 880},${520 + ((f * 4 + i * 37) % 420)})`} />)}
-      <Callout x={540} y={SUP - 360} tx={300} ty={1580} t="Pelos que no se van" o={pop(f, 30)} s={0.9} />
+      <Callout x={540} y={SUP - 200} tx={600} ty={760} t="Pelos que no se van" o={pop(f, 30)} s={0.9} />
     </Lamina>
   );
 };
@@ -297,15 +297,15 @@ const P8: React.FC = () => { // Todos esos pelos retenidos reciben el aviso al m
   return (
     <Lamina cx={540} cy={1060} s={ip(f, [0, 156], [1.02, 1.1])}>
       <CortePiel y0={SUP} y1={1700} vaso={[880, 1560]} />
-      {XS.map((x, i) => <Foliculo key={i} x={x} sup={SUP} largo={360 + (i % 3) * 30} seed={i} reposo={lin(f, [30, 80], [0, 1])} sale={sale} />)}
+      {XS.map((x, i) => <Foliculo key={i} x={x} sup={SUP} largo={260 + (i % 3) * 25} seed={i} reposo={lin(f, [30, 80], [0, 1])} sale={sale} />)}
       {/* campana de aviso */}
-      <g transform={`translate(540,560) rotate(${Math.sin(f / 2) * 18 * aviso}) scale(${aviso})`}>
+      <g transform={`translate(540,640) rotate(${Math.sin(f / 2) * 18 * aviso}) scale(${aviso})`}>
         <path d="M-70,40 Q-70,-70 0,-80 Q70,-70 70,40 L90,60 L-90,60 Z" fill="#ffd23f" {...P} />
         <circle cx={0} cy={76} r={18} fill="#ffd23f" {...P} strokeWidth={5} />
         <ellipse cx={-30} cy={-30} rx={14} ry={24} fill="#fff" opacity={0.6} />
       </g>
-      <Impacto x={540} y={560} t={(f % 30) / 30} r={110} c="#ffe08a" />
-      <Callout x={330} y={SUP + 170} tx={150} ty={1600} t="Fase de caída" o={pop(f, 60)} s={0.9} />
+      <Impacto x={540} y={640} t={(f % 30) / 30} r={110} c="#ffe08a" />
+      <Callout x={330} y={SUP + 170} tx={420} ty={1620} t="Fase de caída" o={pop(f, 60)} s={0.9} />
     </Lamina>
   );
 };
@@ -376,9 +376,9 @@ const P12: React.FC = () => { // Es temporal, se llama efluvio telógeno, y el p
   return (
     <Lamina cx={540} cy={1060} s={ip(f, [0, 163], [1.05, 1.1])}>
       <CortePiel y0={SUP} y1={1700} vaso={[880, 1560]} />
-      {XS.map((x, i) => <Foliculo key={i} x={x} sup={SUP} largo={300} seed={i} reposo={1 - nuevo * 0.9} sale={1} nuevo={nuevo} />)}
+      {XS.map((x, i) => <Foliculo key={i} x={x} sup={SUP} largo={240} seed={i} reposo={1 - nuevo * 0.9} sale={1} nuevo={nuevo} />)}
       {Array.from({ length: 5 }).map((_, i) => <PeloSuelto key={i} x={200 + i * 170} y={700 + ((f * 3 + i * 50) % 260)} r={f * 3 + i * 50} />)}
-      <Callout x={330} y={SUP + 220} tx={160} ty={1600} t="Efluvio telógeno" o={pop(f, 20) * (1 - lin(f, [90, 100], [0, 1]))} s={0.9} />
+      <Callout x={330} y={SUP + 200} tx={420} ty={1620} t="Efluvio telógeno" o={pop(f, 20) * (1 - lin(f, [90, 100], [0, 1]))} s={0.9} />
       <Callout x={630} y={SUP + 60} tx={700} ty={600} t="Pelo nuevo" o={lin(f, [100, 110], [0, 1])} />
     </Lamina>
   );

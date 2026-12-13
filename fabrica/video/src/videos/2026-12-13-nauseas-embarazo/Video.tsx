@@ -225,7 +225,7 @@ const P4: React.FC = () => { // Y ojo con esto: la placenta es tejido del bebé,
 const P5: React.FC = () => { // así que casi toda esa hormona viene de él, no de ti.
   const f = useCurrentFrame();
   return (
-    <Lamina cx={540} cy={1080} s={1.0}>
+    <Lamina cx={540} cy={1140} s={1.1}>
       {/* chorro grande desde el bebé, gotita desde la mamá */}
       <circle cx={300} cy={820} r={130} fill="#f8e0e6" stroke={INK} strokeWidth={6} />
       <Bebe x={305} y={840} s={1.2} />
@@ -234,8 +234,8 @@ const P5: React.FC = () => { // así que casi toda esa hormona viene de él, no 
       {Array.from({ length: 12 }).map((_, i) => { const t = ((f / 30 + i / 12) % 1); return <GDF key={i} x={300 + (rnd(i) - 0.5) * 120} y={980 + t * 560} s={0.9} r={i * 30 + f * 4} o={1 - t * 0.3} />; })}
       {[0].map((i) => { const t = ((f / 60) % 1); return <GDF key={'m' + i} x={780} y={980 + t * 560} s={0.6} r={f * 4} />; })}
       {f > 70 && <path d="M690,1180 L870,1380 M870,1180 L690,1380" stroke="#ff3a4a" strokeWidth={0} />}
-      <Callout x={300} y={1300} tx={160} ty={1600} t="Casi toda" o={pop(f, 10)} />
-      <Callout x={780} y={1300} tx={850} ty={1600} t="Muy poca" o={pop(f, 60)} />
+      <Callout x={300} y={1300} tx={360} ty={1620} t="Casi toda" o={pop(f, 10)} />
+      <Callout x={780} y={1300} tx={720} ty={1520} t="Muy poca" o={pop(f, 60)} />
     </Lamina>
   );
 };
@@ -243,16 +243,16 @@ const P5: React.FC = () => { // así que casi toda esa hormona viene de él, no 
 const P6: React.FC = () => { // La sangre la lleva hasta una zona del cerebro que funciona como detector de venenos,
   const f = useCurrentFrame();
   return (
-    <Lamina cx={540} cy={ip(f, [0, 144], [1250, 980])} s={ip(f, [0, 144], [1.0, 1.15])}>
-      <Vaso d="M200,1900 C220,1500 620,1400 560,1080 C540,960 560,900 560,860" w={100} />
+    <Lamina cx={540} cy={ip(f, [0, 144], [1200, 1060])} s={ip(f, [0, 144], [1.0, 1.15])}>
+      <Vaso d="M200,1900 C220,1560 620,1480 560,1200 C540,1080 560,1020 560,980" w={100} />
       {Array.from({ length: 6 }).map((_, i) => {
         const t = ((f / 50 + i / 6) % 1);
-        const y = 1900 - t * 1040, x = 200 + Math.sin(t * Math.PI) * 330 + t * 160;
+        const y = 1900 - t * 920, x = 200 + Math.sin(t * Math.PI) * 330 + t * 160;
         return <GDF key={i} x={x} y={y} s={0.8} r={f * 4 + i * 60} />;
       })}
-      <g transform="translate(560,700) scale(1.15)"><Cerebro ojos="normal" boca="plana" /></g>
-      <circle cx={560} cy={880} r={46} fill="#ff5a6a" stroke={INK} strokeWidth={5} opacity={0.6 + 0.4 * Math.sin(f / 4)} />
-      <Callout x={560} y={880} tx={780} ty={1080} t="Detector de venenos" o={pop(f, 70)} />
+      <g transform="translate(560,820) scale(1.15)"><Cerebro ojos="normal" boca="plana" /></g>
+      <circle cx={560} cy={1000} r={46} fill="#ff5a6a" stroke={INK} strokeWidth={5} opacity={0.6 + 0.4 * Math.sin(f / 4)} />
+      <Callout x={560} y={1000} tx={600} ty={1220} t="Detector de venenos" s={0.7} o={pop(f, 70)} />
     </Lamina>
   );
 };
@@ -283,10 +283,10 @@ const P8: React.FC = () => { // Al recibir la hormona, enciende la alarma comple
   const [sx, sy] = shake(f, on ? 6 : 0);
   return (
     <Lamina cx={540 + sx} cy={1000 + sy} s={ip(f, [0, 104], [1.0, 1.15])}>
-      <g transform="translate(540,960) scale(1.3)"><Cerebro ojos={on ? 'susto' : 'normal'} boca={on ? 'o' : 'plana'} /></g>
+      <g transform="translate(540,1100) scale(1.3)"><Cerebro ojos={on ? 'susto' : 'normal'} boca={on ? 'o' : 'plana'} /></g>
       {[0, 1, 2].map((i) => { const t = lin(f, [i * 8, 40 + i * 8], [0, 1]); return t < 1 ? <GDF key={i} x={300 + i * 200 + (540 - 300 - i * 200) * t} y={1500 - t * 380} s={0.9} r={f * 6} /> : null; })}
-      <Sirena x={540} y={640} s={1.1} on={on} />
-      <Impacto x={540} y={1120} t={(f - 44) / 18} r={200} c="#ff8a9a" />
+      <Sirena x={540} y={790} s={1.0} on={on} />
+      <Impacto x={540} y={1250} t={(f - 44) / 18} r={200} c="#ff8a9a" />
     </Lamina>
   );
 };
@@ -354,8 +354,8 @@ const P12: React.FC = () => { // Por eso no a todas les pega igual: importa cuá
           <Persona r={SOFI} x={800} y={1260} s={0.62} panza={PANZA} cabeza={{ boca: 'sonrisa', cejas: 'arriba' }} brazoI={panzaI} brazoD={abajoD} />
           <Medidor x={280} y={860} s={0.9 * pop(f, 50)} v={lin(f, [50, 100], [0, 0.92])} />
           <Medidor x={800} y={860} s={0.9 * pop(f, 60)} v={lin(f, [60, 110], [0, 0.3])} />
-          {Array.from({ length: 8 }).map((_, i) => <GDF key={i} x={180 + (i % 4) * 66} y={1060 + Math.floor(i / 4) * 60 + Math.sin(f / 5 + i) * 8} s={0.55 * pop(f, 90 + i * 3)} r={i * 40} />)}
-          {Array.from({ length: 2 }).map((_, i) => <GDF key={'s' + i} x={760 + i * 80} y={1080 + Math.sin(f / 5 + i) * 8} s={0.55 * pop(f, 95 + i * 3)} r={i * 40} />)}
+          {Array.from({ length: 8 }).map((_, i) => <GDF key={i} x={180 + (i % 4) * 66} y={1400 + Math.floor(i / 4) * 60 + Math.sin(f / 5 + i) * 8} s={0.55 * pop(f, 90 + i * 3)} r={i * 40} />)}
+          {Array.from({ length: 2 }).map((_, i) => <GDF key={'s' + i} x={760 + i * 80} y={1420 + Math.sin(f / 5 + i) * 8} s={0.55 * pop(f, 95 + i * 3)} r={i * 40} />)}
         </Sala>
       </Cam>
     </Stage>
