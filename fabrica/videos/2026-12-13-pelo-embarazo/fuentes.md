@@ -1,0 +1,5 @@
+# Fuentes — pelo en el embarazo (guion del usuario)
+- https://www.aad.org/public/diseases/hair-loss/insider/new-moms (AAD: caída normal tras el parto por la baja de estrógenos; efluvio telógeno)
+- https://www.hopkinsmedicine.org/health/wellness-and-prevention/postpartum-hair-loss (empieza ~3 meses después del parto)
+- https://www.upmc.com/healthbeat/pregnancy-childbirth/postpartum-hair-loss-causes (vuelve a la normalidad hacia los 9-12 meses del bebé)
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC9274946/ (efluvio telógeno: inicia 2-3 meses tras el detonante)

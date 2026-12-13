@@ -1,0 +1,5 @@
+# Fuentes — náuseas del embarazo y GDF15 (guion del usuario)
+- https://pubmed.ncbi.nlm.nih.gov/38092039/ (Fejzo y col., Nature 2023/2024: GDF15 fetal-placentario; sensibilidad según exposición previa al embarazo; beta-talasemia)
+- https://www.mrl.ims.cam.ac.uk/files/gdf15_nvp_and_hg_blog_orahilly_final.pdf (Cambridge: el GDF15 en sangre materna viene sobre todo del trofoblasto fetal)
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC8158880 (receptor GFRAL en el área postrema, el «detector de venenos» del tronco cerebral)
+- https://academic.oup.com/emph/article/12/1/75/7656570 (el GDF15 placentario también ayuda al crecimiento fetal)
