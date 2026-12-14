@@ -61,6 +61,11 @@ fuegos artificiales, lámpara que se apaga) y nunca con nada explícito.
 
 ## 1 · Elegir los temas: cosas NUEVAS, no lo típico
 
+**Preferencia del usuario (14-dic-2026):** descartó dos temas sacados de estudios («alcohol y erección», «ayuno de 3 días y ansiedad») y eligió
+preguntas reales y cotidianas que se hace la gente sobre su cuerpo («¿la regla se sincroniza con tus amigas?», «¿por qué me despierto a las 3 a. m.?»).
+Prioriza esas preguntas de la gente (Google, «la gente también pregunta», lo que da pena preguntarle al médico); un estudio nuevo es un plus, no el punto de partida.
+Ideas aún sin usar: ver `fabrica/videos/PENDIENTE-2026-12-14.md`.
+
 ### Prioridad: salud sexual e íntima (pedido del usuario, 30-nov-2026)
 El reel que mejor ha funcionado es «¿Por qué a veces huele a pescado?» (una chica en toalla en el baño):
 196 mil visualizaciones, 1,9 mil likes, 509 compartidos, 486 guardados y 528 seguidores nuevos. El público guarda y
