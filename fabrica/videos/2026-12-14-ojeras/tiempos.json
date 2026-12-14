@@ -1,0 +1,750 @@
+{
+ "duracion": 54.047347,
+ "palabras": [
+  {
+   "w": "No",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "w": "todas",
+   "start": 0.24,
+   "end": 0.52
+  },
+  {
+   "w": "las",
+   "start": 0.56,
+   "end": 0.68
+  },
+  {
+   "w": "ojeras",
+   "start": 0.72,
+   "end": 1.12
+  },
+  {
+   "w": "son",
+   "start": 1.16,
+   "end": 1.32
+  },
+  {
+   "w": "por",
+   "start": 1.36,
+   "end": 1.44
+  },
+  {
+   "w": "dormir",
+   "start": 1.48,
+   "end": 1.8
+  },
+  {
+   "w": "poco.",
+   "start": 1.84,
+   "end": 2.56
+  },
+  {
+   "w": "De",
+   "start": 2.6,
+   "end": 2.68
+  },
+  {
+   "w": "hecho,",
+   "start": 2.72,
+   "end": 3.24
+  },
+  {
+   "w": "podrías",
+   "start": 3.28,
+   "end": 3.68
+  },
+  {
+   "w": "estar",
+   "start": 3.72,
+   "end": 3.96
+  },
+  {
+   "w": "intentando",
+   "start": 4.0,
+   "end": 4.44
+  },
+  {
+   "w": "solucionar",
+   "start": 4.48,
+   "end": 4.92
+  },
+  {
+   "w": "algo",
+   "start": 4.96,
+   "end": 5.24
+  },
+  {
+   "w": "que",
+   "start": 5.28,
+   "end": 5.48
+  },
+  {
+   "w": "no",
+   "start": 5.52,
+   "end": 5.72
+  },
+  {
+   "w": "tiene",
+   "start": 5.76,
+   "end": 6.12
+  },
+  {
+   "w": "nada",
+   "start": 6.16,
+   "end": 6.44
+  },
+  {
+   "w": "que",
+   "start": 6.48,
+   "end": 6.6
+  },
+  {
+   "w": "ver",
+   "start": 6.64,
+   "end": 6.76
+  },
+  {
+   "w": "con",
+   "start": 6.8,
+   "end": 6.92
+  },
+  {
+   "w": "el",
+   "start": 6.96,
+   "end": 7.0
+  },
+  {
+   "w": "sueño.",
+   "start": 7.04,
+   "end": 8.04
+  },
+  {
+   "w": "Debajo",
+   "start": 8.08,
+   "end": 8.36
+  },
+  {
+   "w": "de",
+   "start": 8.4,
+   "end": 8.52
+  },
+  {
+   "w": "tus",
+   "start": 8.56,
+   "end": 8.76
+  },
+  {
+   "w": "ojos,",
+   "start": 8.8,
+   "end": 9.28
+  },
+  {
+   "w": "la",
+   "start": 9.32,
+   "end": 9.48
+  },
+  {
+   "w": "piel",
+   "start": 9.52,
+   "end": 9.76
+  },
+  {
+   "w": "es",
+   "start": 9.8,
+   "end": 9.96
+  },
+  {
+   "w": "mucho",
+   "start": 10.0,
+   "end": 10.28
+  },
+  {
+   "w": "más",
+   "start": 10.32,
+   "end": 10.44
+  },
+  {
+   "w": "delgada",
+   "start": 10.48,
+   "end": 10.92
+  },
+  {
+   "w": "que",
+   "start": 10.96,
+   "end": 11.08
+  },
+  {
+   "w": "en",
+   "start": 11.12,
+   "end": 11.24
+  },
+  {
+   "w": "otras",
+   "start": 11.28,
+   "end": 11.56
+  },
+  {
+   "w": "partes",
+   "start": 11.6,
+   "end": 11.88
+  },
+  {
+   "w": "del",
+   "start": 11.92,
+   "end": 12.08
+  },
+  {
+   "w": "rostro.",
+   "start": 12.12,
+   "end": 12.84
+  },
+  {
+   "w": "Por",
+   "start": 12.88,
+   "end": 13.04
+  },
+  {
+   "w": "eso,",
+   "start": 13.08,
+   "end": 13.4
+  },
+  {
+   "w": "los",
+   "start": 13.44,
+   "end": 13.56
+  },
+  {
+   "w": "vasos",
+   "start": 13.6,
+   "end": 13.84
+  },
+  {
+   "w": "sanguíneos",
+   "start": 13.88,
+   "end": 14.44
+  },
+  {
+   "w": "pueden",
+   "start": 14.48,
+   "end": 15.0
+  },
+  {
+   "w": "transparentarse",
+   "start": 15.04,
+   "end": 15.8
+  },
+  {
+   "w": "y",
+   "start": 15.84,
+   "end": 16.0
+  },
+  {
+   "w": "darle",
+   "start": 16.04,
+   "end": 16.24
+  },
+  {
+   "w": "a",
+   "start": 16.28,
+   "end": 16.36
+  },
+  {
+   "w": "esa",
+   "start": 16.4,
+   "end": 16.52
+  },
+  {
+   "w": "zona",
+   "start": 16.56,
+   "end": 16.8
+  },
+  {
+   "w": "un",
+   "start": 16.84,
+   "end": 16.92
+  },
+  {
+   "w": "aspecto",
+   "start": 16.96,
+   "end": 17.32
+  },
+  {
+   "w": "oscuro",
+   "start": 17.36,
+   "end": 17.96
+  },
+  {
+   "w": "o",
+   "start": 18.0,
+   "end": 18.12
+  },
+  {
+   "w": "azulado.",
+   "start": 18.16,
+   "end": 19.133
+  },
+  {
+   "w": "Pero",
+   "start": 19.173,
+   "end": 19.36
+  },
+  {
+   "w": "hay",
+   "start": 19.4,
+   "end": 19.52
+  },
+  {
+   "w": "más",
+   "start": 19.56,
+   "end": 19.8
+  },
+  {
+   "w": "culpables:",
+   "start": 19.84,
+   "end": 20.72
+  },
+  {
+   "w": "la",
+   "start": 20.76,
+   "end": 20.84
+  },
+  {
+   "w": "genética,",
+   "start": 20.88,
+   "end": 21.68
+  },
+  {
+   "w": "la",
+   "start": 21.72,
+   "end": 21.8
+  },
+  {
+   "w": "pigmentación",
+   "start": 21.84,
+   "end": 22.4
+  },
+  {
+   "w": "de",
+   "start": 22.44,
+   "end": 22.48
+  },
+  {
+   "w": "la",
+   "start": 22.52,
+   "end": 22.68
+  },
+  {
+   "w": "piel",
+   "start": 22.72,
+   "end": 23.08
+  },
+  {
+   "w": "y",
+   "start": 23.12,
+   "end": 23.2
+  },
+  {
+   "w": "hasta",
+   "start": 23.24,
+   "end": 23.48
+  },
+  {
+   "w": "la",
+   "start": 23.52,
+   "end": 23.72
+  },
+  {
+   "w": "forma",
+   "start": 23.76,
+   "end": 24.08
+  },
+  {
+   "w": "de",
+   "start": 24.12,
+   "end": 24.2
+  },
+  {
+   "w": "tu",
+   "start": 24.24,
+   "end": 24.36
+  },
+  {
+   "w": "rostro.",
+   "start": 24.4,
+   "end": 25.24
+  },
+  {
+   "w": "Algunas",
+   "start": 25.28,
+   "end": 25.8
+  },
+  {
+   "w": "personas",
+   "start": 25.84,
+   "end": 26.2
+  },
+  {
+   "w": "tienen",
+   "start": 26.24,
+   "end": 26.44
+  },
+  {
+   "w": "una",
+   "start": 26.48,
+   "end": 26.6
+  },
+  {
+   "w": "especie",
+   "start": 26.64,
+   "end": 27.0
+  },
+  {
+   "w": "de",
+   "start": 27.04,
+   "end": 27.12
+  },
+  {
+   "w": "hundimiento",
+   "start": 27.16,
+   "end": 27.96
+  },
+  {
+   "w": "debajo",
+   "start": 28.0,
+   "end": 28.24
+  },
+  {
+   "w": "de",
+   "start": 28.28,
+   "end": 28.36
+  },
+  {
+   "w": "los",
+   "start": 28.4,
+   "end": 28.52
+  },
+  {
+   "w": "ojos",
+   "start": 28.56,
+   "end": 28.84
+  },
+  {
+   "w": "que",
+   "start": 28.88,
+   "end": 29.0
+  },
+  {
+   "w": "produce",
+   "start": 29.04,
+   "end": 29.4
+  },
+  {
+   "w": "sombras.",
+   "start": 29.44,
+   "end": 30.32
+  },
+  {
+   "w": "Y",
+   "start": 30.36,
+   "end": 30.4
+  },
+  {
+   "w": "si",
+   "start": 30.44,
+   "end": 30.52
+  },
+  {
+   "w": "tienes",
+   "start": 30.56,
+   "end": 30.84
+  },
+  {
+   "w": "alergias,",
+   "start": 30.88,
+   "end": 31.52
+  },
+  {
+   "w": "la",
+   "start": 31.56,
+   "end": 31.64
+  },
+  {
+   "w": "inflamación",
+   "start": 31.68,
+   "end": 32.32
+  },
+  {
+   "w": "y",
+   "start": 32.36,
+   "end": 32.4
+  },
+  {
+   "w": "la",
+   "start": 32.44,
+   "end": 32.52
+  },
+  {
+   "w": "congestión",
+   "start": 32.56,
+   "end": 33.24
+  },
+  {
+   "w": "pueden",
+   "start": 33.28,
+   "end": 33.68
+  },
+  {
+   "w": "empeorar",
+   "start": 33.72,
+   "end": 34.28
+  },
+  {
+   "w": "las",
+   "start": 34.32,
+   "end": 34.44
+  },
+  {
+   "w": "ojeras.",
+   "start": 34.48,
+   "end": 35.32
+  },
+  {
+   "w": "Además,",
+   "start": 35.36,
+   "end": 36.0
+  },
+  {
+   "w": "frotarte",
+   "start": 36.04,
+   "end": 36.52
+  },
+  {
+   "w": "los",
+   "start": 36.56,
+   "end": 36.68
+  },
+  {
+   "w": "ojos",
+   "start": 36.72,
+   "end": 37.0
+  },
+  {
+   "w": "constantemente",
+   "start": 37.04,
+   "end": 38.12
+  },
+  {
+   "w": "puede",
+   "start": 38.16,
+   "end": 38.44
+  },
+  {
+   "w": "irritar",
+   "start": 38.48,
+   "end": 38.92
+  },
+  {
+   "w": "la",
+   "start": 38.96,
+   "end": 39.2
+  },
+  {
+   "w": "piel",
+   "start": 39.24,
+   "end": 39.4
+  },
+  {
+   "w": "y",
+   "start": 39.44,
+   "end": 39.56
+  },
+  {
+   "w": "favorecer",
+   "start": 39.6,
+   "end": 40.08
+  },
+  {
+   "w": "que",
+   "start": 40.12,
+   "end": 40.16
+  },
+  {
+   "w": "se",
+   "start": 40.2,
+   "end": 40.28
+  },
+  {
+   "w": "oscurezca.",
+   "start": 40.32,
+   "end": 41.32
+  },
+  {
+   "w": "Así",
+   "start": 41.36,
+   "end": 41.48
+  },
+  {
+   "w": "que",
+   "start": 41.52,
+   "end": 41.72
+  },
+  {
+   "w": "puedes",
+   "start": 41.76,
+   "end": 42.0
+  },
+  {
+   "w": "dormir",
+   "start": 42.04,
+   "end": 42.52
+  },
+  {
+   "w": "ocho",
+   "start": 42.56,
+   "end": 42.84
+  },
+  {
+   "w": "horas,",
+   "start": 42.88,
+   "end": 43.44
+  },
+  {
+   "w": "tomar",
+   "start": 43.48,
+   "end": 43.72
+  },
+  {
+   "w": "agua",
+   "start": 43.76,
+   "end": 44.08
+  },
+  {
+   "w": "y",
+   "start": 44.12,
+   "end": 44.2
+  },
+  {
+   "w": "acostarte",
+   "start": 44.24,
+   "end": 44.76
+  },
+  {
+   "w": "temprano…",
+   "start": 44.8,
+   "end": 45.6
+  },
+  {
+   "w": "y",
+   "start": 45.64,
+   "end": 45.8
+  },
+  {
+   "w": "seguir",
+   "start": 45.84,
+   "end": 46.28
+  },
+  {
+   "w": "teniendo",
+   "start": 46.32,
+   "end": 46.76
+  },
+  {
+   "w": "ojeras.",
+   "start": 46.8,
+   "end": 47.64
+  },
+  {
+   "w": "Porque",
+   "start": 47.68,
+   "end": 47.827
+  },
+  {
+   "w": "a",
+   "start": 47.867,
+   "end": 47.907
+  },
+  {
+   "w": "veces",
+   "start": 47.92,
+   "end": 48.44
+  },
+  {
+   "w": "no",
+   "start": 48.48,
+   "end": 48.733
+  },
+  {
+   "w": "tienes",
+   "start": 48.773,
+   "end": 49.053
+  },
+  {
+   "w": "cara",
+   "start": 49.093,
+   "end": 49.24
+  },
+  {
+   "w": "de",
+   "start": 49.28,
+   "end": 49.4
+  },
+  {
+   "w": "cansado.",
+   "start": 49.44,
+   "end": 50.2
+  },
+  {
+   "w": "¡Simplemente",
+   "start": 50.24,
+   "end": 50.76
+  },
+  {
+   "w": "tu",
+   "start": 50.8,
+   "end": 50.92
+  },
+  {
+   "w": "genética",
+   "start": 50.96,
+   "end": 51.56
+  },
+  {
+   "w": "decidió",
+   "start": 51.6,
+   "end": 51.96
+  },
+  {
+   "w": "darte",
+   "start": 52.0,
+   "end": 52.28
+  },
+  {
+   "w": "el",
+   "start": 52.32,
+   "end": 52.44
+  },
+  {
+   "w": "modo",
+   "start": 52.48,
+   "end": 52.68
+  },
+  {
+   "w": "mapache",
+   "start": 52.72,
+   "end": 53.24
+  },
+  {
+   "w": "de",
+   "start": 53.28,
+   "end": 53.347
+  },
+  {
+   "w": "fábrica!",
+   "start": 53.387,
+   "end": 54.08
+  }
+ ]
+}

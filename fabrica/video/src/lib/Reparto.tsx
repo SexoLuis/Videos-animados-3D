@@ -59,7 +59,7 @@ export const cejaPath = (sg: number, dy: number) =>
 
 /** Cabeza de cualquier personaje del reparto, centrada en (0,0) */
 export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos }> = ({ r, boca = 'sonrisa', cejas = 'normal', mira = [0, 0], parpado = 0, ojoGuino = false,
-  parpadea = true, sudor = 0, rubor = 0, dormido = false }) => {
+  parpadea = true, sudor = 0, rubor = 0, dormido = false, ojeras = 0 }) => {
   const f = useCurrentFrame();
   const uid = 'p' + useId().replace(/[^a-zA-Z0-9]/g, '');
   const realce = useRealce();
@@ -246,6 +246,12 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos }> = ({ r, boca =
         </g>
       ))}
       {r.pecas && [[-100, 14], [-84, 24], [-110, 30], [100, 14], [84, 24], [110, 30], [-20, 30], [20, 30]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={4} fill={r.pielS} />)}
+      {ojeras > 0 && [-54, 54].map((x) => (
+        <g key={'oj' + x} opacity={ojeras}>
+          <path d={`M${x - 44},4 Q${x},${52} ${x + 44},4 Q${x},${26} ${x - 44},4 Z`} fill="#6a4a8a" opacity={0.55} />
+          <path d={`M${x - 38},10 Q${x},${40} ${x + 38},10`} fill="none" stroke="#4a2a5a" strokeWidth={5} strokeLinecap="round" opacity={0.6} />
+        </g>
+      ))}
       {ojo(-54, dormido)}
       {ojoGuino ? <path d="M22,-26 Q54,-42 86,-26" fill="none" stroke={INK} strokeWidth={8} strokeLinecap="round" /> : ojo(54, dormido)}
       {r.lentes && r.lentesPasta && (

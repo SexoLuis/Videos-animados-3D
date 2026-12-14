@@ -15,6 +15,8 @@ export type Cejas = 'normal' | 'arriba' | 'enojo' | 'preocupado' | 'cansado' | '
 export interface CabezaProps {
   boca?: Boca; cejas?: Cejas; mira?: [number, number]; parpado?: number; ojoGuino?: boolean; parpadea?: boolean;
   sudor?: number; rubor?: number; dormido?: boolean; mejillasLlenas?: number; color?: string;
+  /** 0-1: ojeras moradas bajo los ojos (solo en CabezaPersona) */
+  ojeras?: number;
   /** 0 = pelo completo; 1 = calvo en frente y coronilla (pelo solo a los lados), con pelusa fina en medio */
   calvo?: number;
 }
