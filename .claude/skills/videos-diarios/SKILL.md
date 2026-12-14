@@ -65,6 +65,9 @@ fuegos artificiales, lámpara que se apaga) y nunca con nada explícito.
 preguntas reales y cotidianas que se hace la gente sobre su cuerpo («¿la regla se sincroniza con tus amigas?», «¿por qué me despierto a las 3 a. m.?»).
 Prioriza esas preguntas de la gente (Google, «la gente también pregunta», lo que da pena preguntarle al médico); un estudio nuevo es un plus, no el punto de partida.
 Ideas aún sin usar: ver `fabrica/videos/PENDIENTE-2026-12-14.md`.
+También pidió guiones **con humor y científicos, fáciles de entender** y explicaciones **«más ilustrativas pero científicas»**: láminas cartoon con
+datos reales (gráficas con ejes, curvas hormonales, hipnograma, ondas EEG, órganos con etiquetas). Piezas listas en `lib/Ciencia.tsx`;
+referencias: `videos/2026-12-14-regla-ciencia` y `-despertar-3am-ciencia`.
 
 ### Prioridad: salud sexual e íntima (pedido del usuario, 30-nov-2026)
 El reel que mejor ha funcionado es «¿Por qué a veces huele a pescado?» (una chica en toalla en el baño):

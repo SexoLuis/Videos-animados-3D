@@ -1,0 +1,655 @@
+{
+ "duracion": 48.927347,
+ "palabras": [
+  {
+   "w": "Tu",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "regla",
+   "start": 0.28,
+   "end": 0.56
+  },
+  {
+   "w": "no",
+   "start": 0.64,
+   "end": 0.8
+  },
+  {
+   "w": "se",
+   "start": 0.88,
+   "end": 1.04
+  },
+  {
+   "w": "pone",
+   "start": 1.16,
+   "end": 1.28
+  },
+  {
+   "w": "de",
+   "start": 1.32,
+   "end": 1.36
+  },
+  {
+   "w": "acuerdo",
+   "start": 1.44,
+   "end": 1.76
+  },
+  {
+   "w": "con",
+   "start": 1.84,
+   "end": 1.92
+  },
+  {
+   "w": "la",
+   "start": 1.96,
+   "end": 2.0
+  },
+  {
+   "w": "de",
+   "start": 2.04,
+   "end": 2.08
+  },
+  {
+   "w": "tus",
+   "start": 2.16,
+   "end": 2.32
+  },
+  {
+   "w": "amigas.",
+   "start": 2.4,
+   "end": 3.04
+  },
+  {
+   "w": "Es",
+   "start": 3.2,
+   "end": 3.36
+  },
+  {
+   "w": "un",
+   "start": 3.44,
+   "end": 3.52
+  },
+  {
+   "w": "mito,",
+   "start": 3.6,
+   "end": 4.16
+  },
+  {
+   "w": "aunque",
+   "start": 4.2,
+   "end": 4.4
+  },
+  {
+   "w": "tu",
+   "start": 4.48,
+   "end": 4.56
+  },
+  {
+   "w": "grupo",
+   "start": 4.72,
+   "end": 4.88
+  },
+  {
+   "w": "jure",
+   "start": 5.04,
+   "end": 5.28
+  },
+  {
+   "w": "lo",
+   "start": 5.36,
+   "end": 5.44
+  },
+  {
+   "w": "contrario.",
+   "start": 5.56,
+   "end": 6.28
+  },
+  {
+   "w": "Todo",
+   "start": 6.56,
+   "end": 6.72
+  },
+  {
+   "w": "empezó",
+   "start": 6.8,
+   "end": 7.12
+  },
+  {
+   "w": "en",
+   "start": 7.2,
+   "end": 7.28
+  },
+  {
+   "w": "mil",
+   "start": 7.36,
+   "end": 7.52
+  },
+  {
+   "w": "novecientos",
+   "start": 7.6,
+   "end": 8.16
+  },
+  {
+   "w": "setenta",
+   "start": 8.24,
+   "end": 8.56
+  },
+  {
+   "w": "y",
+   "start": 8.6,
+   "end": 8.64
+  },
+  {
+   "w": "uno:",
+   "start": 8.72,
+   "end": 9.28
+  },
+  {
+   "w": "un",
+   "start": 9.32,
+   "end": 9.36
+  },
+  {
+   "w": "estudio",
+   "start": 9.44,
+   "end": 9.84
+  },
+  {
+   "w": "con",
+   "start": 9.92,
+   "end": 10.0
+  },
+  {
+   "w": "universitarias",
+   "start": 10.04,
+   "end": 10.88
+  },
+  {
+   "w": "sugirió",
+   "start": 10.96,
+   "end": 11.36
+  },
+  {
+   "w": "que",
+   "start": 11.4,
+   "end": 11.44
+  },
+  {
+   "w": "se",
+   "start": 11.52,
+   "end": 11.6
+  },
+  {
+   "w": "contagiaban",
+   "start": 11.68,
+   "end": 12.24
+  },
+  {
+   "w": "el",
+   "start": 12.32,
+   "end": 12.4
+  },
+  {
+   "w": "ciclo",
+   "start": 12.48,
+   "end": 12.8
+  },
+  {
+   "w": "por",
+   "start": 12.88,
+   "end": 12.96
+  },
+  {
+   "w": "el",
+   "start": 13.04,
+   "end": 13.12
+  },
+  {
+   "w": "olor.",
+   "start": 13.2,
+   "end": 13.8
+  },
+  {
+   "w": "Pero",
+   "start": 14.0,
+   "end": 14.16
+  },
+  {
+   "w": "otros",
+   "start": 14.32,
+   "end": 14.48
+  },
+  {
+   "w": "científicos",
+   "start": 14.6,
+   "end": 15.12
+  },
+  {
+   "w": "lo",
+   "start": 15.16,
+   "end": 15.2
+  },
+  {
+   "w": "repitieron,",
+   "start": 15.28,
+   "end": 16.16
+  },
+  {
+   "w": "y",
+   "start": 16.24,
+   "end": 16.32
+  },
+  {
+   "w": "nada.",
+   "start": 16.4,
+   "end": 16.96
+  },
+  {
+   "w": "Luego,",
+   "start": 17.2,
+   "end": 17.68
+  },
+  {
+   "w": "la",
+   "start": 17.76,
+   "end": 17.84
+  },
+  {
+   "w": "app",
+   "start": 17.92,
+   "end": 18.08
+  },
+  {
+   "w": "Clue",
+   "start": 18.24,
+   "end": 18.64
+  },
+  {
+   "w": "y",
+   "start": 18.72,
+   "end": 18.76
+  },
+  {
+   "w": "la",
+   "start": 18.8,
+   "end": 18.88
+  },
+  {
+   "w": "Universidad",
+   "start": 19.04,
+   "end": 19.44
+  },
+  {
+   "w": "de",
+   "start": 19.52,
+   "end": 19.56
+  },
+  {
+   "w": "Oxford",
+   "start": 19.6,
+   "end": 20.08
+  },
+  {
+   "w": "revisaron",
+   "start": 20.24,
+   "end": 20.72
+  },
+  {
+   "w": "trescientas",
+   "start": 20.8,
+   "end": 21.44
+  },
+  {
+   "w": "sesenta",
+   "start": 21.52,
+   "end": 21.92
+  },
+  {
+   "w": "parejas",
+   "start": 22.0,
+   "end": 22.32
+  },
+  {
+   "w": "de",
+   "start": 22.4,
+   "end": 22.44
+  },
+  {
+   "w": "amigas:",
+   "start": 22.48,
+   "end": 23.28
+  },
+  {
+   "w": "en",
+   "start": 23.32,
+   "end": 23.36
+  },
+  {
+   "w": "la",
+   "start": 23.4,
+   "end": 23.44
+  },
+  {
+   "w": "mayoría,",
+   "start": 23.52,
+   "end": 24.16
+  },
+  {
+   "w": "las",
+   "start": 24.24,
+   "end": 24.32
+  },
+  {
+   "w": "fechas",
+   "start": 24.4,
+   "end": 24.64
+  },
+  {
+   "w": "se",
+   "start": 24.68,
+   "end": 24.72
+  },
+  {
+   "w": "separaron.",
+   "start": 24.8,
+   "end": 25.36
+  },
+  {
+   "w": "Y",
+   "start": 25.76,
+   "end": 25.8
+  },
+  {
+   "w": "es",
+   "start": 25.84,
+   "end": 25.92
+  },
+  {
+   "w": "lógico:",
+   "start": 26.0,
+   "end": 26.8
+  },
+  {
+   "w": "tu",
+   "start": 26.88,
+   "end": 26.96
+  },
+  {
+   "w": "ciclo",
+   "start": 27.04,
+   "end": 27.36
+  },
+  {
+   "w": "lo",
+   "start": 27.4,
+   "end": 27.44
+  },
+  {
+   "w": "controla",
+   "start": 27.52,
+   "end": 27.92
+  },
+  {
+   "w": "tu",
+   "start": 28.0,
+   "end": 28.16
+  },
+  {
+   "w": "propio",
+   "start": 28.24,
+   "end": 28.56
+  },
+  {
+   "w": "cerebro",
+   "start": 28.64,
+   "end": 29.04
+  },
+  {
+   "w": "con",
+   "start": 29.12,
+   "end": 29.2
+  },
+  {
+   "w": "hormonas,",
+   "start": 29.24,
+   "end": 30.0
+  },
+  {
+   "w": "no",
+   "start": 30.08,
+   "end": 30.16
+  },
+  {
+   "w": "el",
+   "start": 30.2,
+   "end": 30.24
+  },
+  {
+   "w": "de",
+   "start": 30.32,
+   "end": 30.4
+  },
+  {
+   "w": "tu",
+   "start": 30.44,
+   "end": 30.48
+  },
+  {
+   "w": "amiga.",
+   "start": 30.56,
+   "end": 31.12
+  },
+  {
+   "w": "¿Entonces",
+   "start": 31.36,
+   "end": 31.92
+  },
+  {
+   "w": "por",
+   "start": 32.16,
+   "end": 32.32
+  },
+  {
+   "w": "qué",
+   "start": 32.4,
+   "end": 32.56
+  },
+  {
+   "w": "parece",
+   "start": 32.64,
+   "end": 32.88
+  },
+  {
+   "w": "que",
+   "start": 32.96,
+   "end": 33.12
+  },
+  {
+   "w": "pasa?",
+   "start": 33.227,
+   "end": 33.72
+  },
+  {
+   "w": "Matemáticas,",
+   "start": 34.0,
+   "end": 35.04
+  },
+  {
+   "w": "no",
+   "start": 35.12,
+   "end": 35.28
+  },
+  {
+   "w": "telepatía.",
+   "start": 35.36,
+   "end": 36.4
+  },
+  {
+   "w": "Si",
+   "start": 36.44,
+   "end": 36.48
+  },
+  {
+   "w": "tu",
+   "start": 36.56,
+   "end": 36.64
+  },
+  {
+   "w": "ciclo",
+   "start": 36.72,
+   "end": 37.04
+  },
+  {
+   "w": "dura",
+   "start": 37.12,
+   "end": 37.28
+  },
+  {
+   "w": "veintiocho",
+   "start": 37.32,
+   "end": 37.76
+  },
+  {
+   "w": "días,",
+   "start": 37.84,
+   "end": 38.4
+  },
+  {
+   "w": "lo",
+   "start": 38.48,
+   "end": 38.56
+  },
+  {
+   "w": "más",
+   "start": 38.64,
+   "end": 38.8
+  },
+  {
+   "w": "lejos",
+   "start": 38.88,
+   "end": 39.12
+  },
+  {
+   "w": "que",
+   "start": 39.2,
+   "end": 39.28
+  },
+  {
+   "w": "puedes",
+   "start": 39.333,
+   "end": 39.52
+  },
+  {
+   "w": "estar",
+   "start": 39.6,
+   "end": 39.84
+  },
+  {
+   "w": "de",
+   "start": 39.88,
+   "end": 39.92
+  },
+  {
+   "w": "tu",
+   "start": 40.0,
+   "end": 40.08
+  },
+  {
+   "w": "amiga",
+   "start": 40.16,
+   "end": 40.48
+  },
+  {
+   "w": "es",
+   "start": 40.56,
+   "end": 40.64
+  },
+  {
+   "w": "catorce.",
+   "start": 40.72,
+   "end": 41.6
+  },
+  {
+   "w": "En",
+   "start": 41.64,
+   "end": 41.68
+  },
+  {
+   "w": "promedio,",
+   "start": 41.76,
+   "end": 42.48
+  },
+  {
+   "w": "siete.",
+   "start": 42.56,
+   "end": 43.28
+  },
+  {
+   "w": "Coincidir",
+   "start": 43.4,
+   "end": 43.84
+  },
+  {
+   "w": "es",
+   "start": 43.92,
+   "end": 44.08
+  },
+  {
+   "w": "facilísimo.",
+   "start": 44.16,
+   "end": 45.36
+  },
+  {
+   "w": "Tus",
+   "start": 45.4,
+   "end": 45.52
+  },
+  {
+   "w": "ovarios",
+   "start": 45.6,
+   "end": 45.92
+  },
+  {
+   "w": "no",
+   "start": 46.0,
+   "end": 46.08
+  },
+  {
+   "w": "tienen",
+   "start": 46.16,
+   "end": 46.32
+  },
+  {
+   "w": "grupo",
+   "start": 46.44,
+   "end": 46.56
+  },
+  {
+   "w": "de",
+   "start": 46.64,
+   "end": 46.72
+  },
+  {
+   "w": "WhatsApp:",
+   "start": 46.96,
+   "end": 47.52
+  },
+  {
+   "w": "es",
+   "start": 47.64,
+   "end": 47.76
+  },
+  {
+   "w": "pura",
+   "start": 47.84,
+   "end": 48.0
+  },
+  {
+   "w": "casualidad.",
+   "start": 48.08,
+   "end": 48.96
+  }
+ ]
+}

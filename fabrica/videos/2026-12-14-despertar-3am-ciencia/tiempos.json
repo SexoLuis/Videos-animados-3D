@@ -1,0 +1,650 @@
+{
+ "duracion": 48.43102,
+ "palabras": [
+  {
+   "w": "Despertarte",
+   "start": 0.0,
+   "end": 0.64
+  },
+  {
+   "w": "a",
+   "start": 0.68,
+   "end": 0.72
+  },
+  {
+   "w": "las",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "w": "tres",
+   "start": 0.96,
+   "end": 1.12
+  },
+  {
+   "w": "de",
+   "start": 1.16,
+   "end": 1.2
+  },
+  {
+   "w": "la",
+   "start": 1.28,
+   "end": 1.32
+  },
+  {
+   "w": "mañana",
+   "start": 1.36,
+   "end": 1.76
+  },
+  {
+   "w": "no",
+   "start": 1.92,
+   "end": 2.08
+  },
+  {
+   "w": "es",
+   "start": 2.16,
+   "end": 2.24
+  },
+  {
+   "w": "un",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "w": "fantasma:",
+   "start": 2.52,
+   "end": 3.36
+  },
+  {
+   "w": "es",
+   "start": 3.44,
+   "end": 3.52
+  },
+  {
+   "w": "tu",
+   "start": 3.56,
+   "end": 3.6
+  },
+  {
+   "w": "cerebro",
+   "start": 3.68,
+   "end": 4.08
+  },
+  {
+   "w": "haciendo",
+   "start": 4.12,
+   "end": 4.48
+  },
+  {
+   "w": "guardia.",
+   "start": 4.64,
+   "end": 5.44
+  },
+  {
+   "w": "Y",
+   "start": 5.48,
+   "end": 5.52
+  },
+  {
+   "w": "lo",
+   "start": 5.6,
+   "end": 5.68
+  },
+  {
+   "w": "raro",
+   "start": 5.76,
+   "end": 6.08
+  },
+  {
+   "w": "es",
+   "start": 6.16,
+   "end": 6.24
+  },
+  {
+   "w": "que",
+   "start": 6.32,
+   "end": 6.48
+  },
+  {
+   "w": "pasa",
+   "start": 6.56,
+   "end": 6.72
+  },
+  {
+   "w": "a",
+   "start": 6.76,
+   "end": 6.8
+  },
+  {
+   "w": "la",
+   "start": 6.88,
+   "end": 7.04
+  },
+  {
+   "w": "misma",
+   "start": 7.12,
+   "end": 7.44
+  },
+  {
+   "w": "hora,",
+   "start": 7.52,
+   "end": 8.0
+  },
+  {
+   "w": "como",
+   "start": 8.08,
+   "end": 8.16
+  },
+  {
+   "w": "si",
+   "start": 8.24,
+   "end": 8.28
+  },
+  {
+   "w": "tuvieras",
+   "start": 8.32,
+   "end": 8.72
+  },
+  {
+   "w": "alarma.",
+   "start": 8.8,
+   "end": 9.76
+  },
+  {
+   "w": "Tu",
+   "start": 9.84,
+   "end": 9.92
+  },
+  {
+   "w": "sueño",
+   "start": 9.96,
+   "end": 10.32
+  },
+  {
+   "w": "va",
+   "start": 10.4,
+   "end": 10.48
+  },
+  {
+   "w": "en",
+   "start": 10.56,
+   "end": 10.64
+  },
+  {
+   "w": "ciclos",
+   "start": 10.68,
+   "end": 11.04
+  },
+  {
+   "w": "de",
+   "start": 11.08,
+   "end": 11.12
+  },
+  {
+   "w": "unos",
+   "start": 11.2,
+   "end": 11.44
+  },
+  {
+   "w": "noventa",
+   "start": 11.52,
+   "end": 12.0
+  },
+  {
+   "w": "minutos.",
+   "start": 12.08,
+   "end": 12.96
+  },
+  {
+   "w": "Al",
+   "start": 13.04,
+   "end": 13.12
+  },
+  {
+   "w": "inicio",
+   "start": 13.28,
+   "end": 13.44
+  },
+  {
+   "w": "de",
+   "start": 13.48,
+   "end": 13.52
+  },
+  {
+   "w": "la",
+   "start": 13.6,
+   "end": 13.64
+  },
+  {
+   "w": "noche",
+   "start": 13.68,
+   "end": 14.0
+  },
+  {
+   "w": "tienes",
+   "start": 14.08,
+   "end": 14.4
+  },
+  {
+   "w": "sueño",
+   "start": 14.44,
+   "end": 14.72
+  },
+  {
+   "w": "profundo:",
+   "start": 14.88,
+   "end": 16.0
+  },
+  {
+   "w": "ondas",
+   "start": 16.08,
+   "end": 16.24
+  },
+  {
+   "w": "cerebrales",
+   "start": 16.32,
+   "end": 16.88
+  },
+  {
+   "w": "lentas,",
+   "start": 16.96,
+   "end": 17.76
+  },
+  {
+   "w": "y",
+   "start": 17.8,
+   "end": 17.84
+  },
+  {
+   "w": "duermes",
+   "start": 17.92,
+   "end": 18.4
+  },
+  {
+   "w": "como",
+   "start": 18.48,
+   "end": 18.64
+  },
+  {
+   "w": "piedra.",
+   "start": 18.8,
+   "end": 19.68
+  },
+  {
+   "w": "De",
+   "start": 19.72,
+   "end": 19.76
+  },
+  {
+   "w": "madrugada",
+   "start": 19.8,
+   "end": 20.4
+  },
+  {
+   "w": "casi",
+   "start": 20.44,
+   "end": 20.72
+  },
+  {
+   "w": "no",
+   "start": 20.88,
+   "end": 20.96
+  },
+  {
+   "w": "queda",
+   "start": 21.04,
+   "end": 21.28
+  },
+  {
+   "w": "sueño",
+   "start": 21.36,
+   "end": 21.6
+  },
+  {
+   "w": "profundo,",
+   "start": 21.68,
+   "end": 22.32
+  },
+  {
+   "w": "y",
+   "start": 22.4,
+   "end": 22.48
+  },
+  {
+   "w": "cualquier",
+   "start": 22.52,
+   "end": 22.96
+  },
+  {
+   "w": "cosa",
+   "start": 23.12,
+   "end": 23.36
+  },
+  {
+   "w": "te",
+   "start": 23.44,
+   "end": 23.52
+  },
+  {
+   "w": "despierta:",
+   "start": 23.6,
+   "end": 24.4
+  },
+  {
+   "w": "el",
+   "start": 24.44,
+   "end": 24.48
+  },
+  {
+   "w": "perro,",
+   "start": 24.64,
+   "end": 25.12
+  },
+  {
+   "w": "el",
+   "start": 25.2,
+   "end": 25.28
+  },
+  {
+   "w": "calor",
+   "start": 25.36,
+   "end": 25.76
+  },
+  {
+   "w": "o",
+   "start": 26.0,
+   "end": 26.08
+  },
+  {
+   "w": "la",
+   "start": 26.12,
+   "end": 26.16
+  },
+  {
+   "w": "vejiga",
+   "start": 26.24,
+   "end": 26.64
+  },
+  {
+   "w": "pidiendo",
+   "start": 26.72,
+   "end": 27.04
+  },
+  {
+   "w": "permiso.",
+   "start": 27.16,
+   "end": 28.0
+  },
+  {
+   "w": "Además,",
+   "start": 28.08,
+   "end": 28.64
+  },
+  {
+   "w": "hacia",
+   "start": 28.68,
+   "end": 28.88
+  },
+  {
+   "w": "el",
+   "start": 28.92,
+   "end": 28.96
+  },
+  {
+   "w": "amanecer",
+   "start": 29.08,
+   "end": 29.52
+  },
+  {
+   "w": "tus",
+   "start": 29.68,
+   "end": 29.84
+  },
+  {
+   "w": "glándulas",
+   "start": 29.92,
+   "end": 30.32
+  },
+  {
+   "w": "suprarrenales",
+   "start": 30.44,
+   "end": 31.12
+  },
+  {
+   "w": "empiezan",
+   "start": 31.2,
+   "end": 31.68
+  },
+  {
+   "w": "a",
+   "start": 31.72,
+   "end": 31.76
+  },
+  {
+   "w": "soltar",
+   "start": 31.84,
+   "end": 32.08
+  },
+  {
+   "w": "cortisol,",
+   "start": 32.24,
+   "end": 33.2
+  },
+  {
+   "w": "la",
+   "start": 33.24,
+   "end": 33.28
+  },
+  {
+   "w": "hormona",
+   "start": 33.36,
+   "end": 33.76
+  },
+  {
+   "w": "que",
+   "start": 33.8,
+   "end": 33.84
+  },
+  {
+   "w": "te",
+   "start": 33.92,
+   "end": 34.0
+  },
+  {
+   "w": "enciende.",
+   "start": 34.08,
+   "end": 35.12
+  },
+  {
+   "w": "Y",
+   "start": 35.16,
+   "end": 35.2
+  },
+  {
+   "w": "si",
+   "start": 35.28,
+   "end": 35.36
+  },
+  {
+   "w": "pasa",
+   "start": 35.44,
+   "end": 35.68
+  },
+  {
+   "w": "varias",
+   "start": 35.76,
+   "end": 36.08
+  },
+  {
+   "w": "noches,",
+   "start": 36.16,
+   "end": 36.72
+  },
+  {
+   "w": "tu",
+   "start": 36.76,
+   "end": 36.8
+  },
+  {
+   "w": "cerebro",
+   "start": 36.88,
+   "end": 37.28
+  },
+  {
+   "w": "aprende",
+   "start": 37.36,
+   "end": 37.68
+  },
+  {
+   "w": "la",
+   "start": 37.72,
+   "end": 37.76
+  },
+  {
+   "w": "hora.",
+   "start": 37.84,
+   "end": 38.48
+  },
+  {
+   "w": "El",
+   "start": 38.52,
+   "end": 38.56
+  },
+  {
+   "w": "verdadero",
+   "start": 38.64,
+   "end": 39.12
+  },
+  {
+   "w": "problema",
+   "start": 39.2,
+   "end": 39.6
+  },
+  {
+   "w": "es",
+   "start": 39.68,
+   "end": 39.84
+  },
+  {
+   "w": "ponerte",
+   "start": 39.92,
+   "end": 40.24
+  },
+  {
+   "w": "a",
+   "start": 40.28,
+   "end": 40.32
+  },
+  {
+   "w": "pensar",
+   "start": 40.36,
+   "end": 40.64
+  },
+  {
+   "w": "en",
+   "start": 40.72,
+   "end": 40.8
+  },
+  {
+   "w": "las",
+   "start": 40.88,
+   "end": 40.96
+  },
+  {
+   "w": "deudas",
+   "start": 41.04,
+   "end": 41.44
+  },
+  {
+   "w": "a",
+   "start": 41.48,
+   "end": 41.52
+  },
+  {
+   "w": "las",
+   "start": 41.6,
+   "end": 41.68
+  },
+  {
+   "w": "tres.",
+   "start": 41.76,
+   "end": 42.56
+  },
+  {
+   "w": "Si",
+   "start": 42.6,
+   "end": 42.64
+  },
+  {
+   "w": "pasa",
+   "start": 42.72,
+   "end": 42.96
+  },
+  {
+   "w": "diario,",
+   "start": 43.04,
+   "end": 43.6
+  },
+  {
+   "w": "ve",
+   "start": 43.68,
+   "end": 43.76
+  },
+  {
+   "w": "al",
+   "start": 43.84,
+   "end": 43.92
+  },
+  {
+   "w": "médico.",
+   "start": 44.04,
+   "end": 44.72
+  },
+  {
+   "w": "Si",
+   "start": 44.76,
+   "end": 44.8
+  },
+  {
+   "w": "no,",
+   "start": 44.88,
+   "end": 45.36
+  },
+  {
+   "w": "a",
+   "start": 45.4,
+   "end": 45.44
+  },
+  {
+   "w": "dormir:",
+   "start": 45.52,
+   "end": 46.32
+  },
+  {
+   "w": "ni",
+   "start": 46.36,
+   "end": 46.4
+  },
+  {
+   "w": "tus",
+   "start": 46.48,
+   "end": 46.64
+  },
+  {
+   "w": "pendientes",
+   "start": 46.72,
+   "end": 47.28
+  },
+  {
+   "w": "están",
+   "start": 47.36,
+   "end": 47.52
+  },
+  {
+   "w": "despiertos.",
+   "start": 47.6,
+   "end": 48.48
+  }
+ ]
+}

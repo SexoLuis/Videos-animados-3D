@@ -1,0 +1,15 @@
+  0.00-  3.36  Despertarte a las tres de la mañana no es un fantasma:
+  3.44-  5.44  es tu cerebro haciendo guardia.
+  5.48-  9.76  Y lo raro es que pasa a la misma hora, como si tuvieras alarma.
+  9.84- 12.96  Tu sueño va en ciclos de unos noventa minutos.
+ 13.04- 16.00  Al inicio de la noche tienes sueño profundo:
+ 16.08- 19.68  ondas cerebrales lentas, y duermes como piedra.
+ 19.72- 24.40  De madrugada casi no queda sueño profundo, y cualquier cosa te despierta:
+ 24.44- 28.00  el perro, el calor o la vejiga pidiendo permiso.
+ 28.08- 35.12  Además, hacia el amanecer tus glándulas suprarrenales empiezan a soltar cortisol, la hormona que te enciende.
+ 35.16- 38.48  Y si pasa varias noches, tu cerebro aprende la hora.
+ 38.52- 42.56  El verdadero problema es ponerte a pensar en las deudas a las tres.
+ 42.60- 44.72  Si pasa diario, ve al médico.
+ 44.76- 46.32  Si no, a dormir:
+ 46.36- 48.48  ni tus pendientes están despiertos.
+(tiempos exactos de ElevenLabs)
