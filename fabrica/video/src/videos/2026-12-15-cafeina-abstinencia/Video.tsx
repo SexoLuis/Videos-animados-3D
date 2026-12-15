@@ -2,6 +2,9 @@
  * ¿Por qué te duele la cabeza cuando no tomas café ni soda? (2026-12-15, guion del usuario) — 59,5 s + remate
  * Abstinencia de cafeína: la adenosina (alarma de cansancio) se une a sus receptores; la cafeína los ocupa (cinta adhesiva
  * a la alarma); con el consumo diario aumentan los receptores y al dejarla llegan dolor de cabeza, cansancio e irritabilidad.
+ * v2 (pedido): «Windows 98» → «batería al uno por ciento» (solo esa frase regrabada y empalmada); explicación de la cafeína como
+ * láminas científicas cartoon: sinapsis con receptores, moléculas de adenosina y cafeína, zooms extremos cerebro→neuronas→sinapsis y taza→moléculas,
+ * gráficas de adenosina y de receptores antes/después.
  * Receta «ilustrativa»: 35 planos, cada trozo de frase ilustrado; escenarios: oficina, computadora vieja, teatro, lámina de
  * la membrana con receptores (antes/después), calendario de tazas, alarma con cinta. Sin marcas: lata y vaso de refresco genéricos.
  * Estilo v6: <Realce> + <Caricatura>. Protagonista: El Godín (con Vale y la Dra. Lupe).
@@ -19,6 +22,7 @@ import { Oficina, CalendarioPared } from '../../lib/Lugares';
 import { Cerebro } from '../../lib/Cuerpo';
 import { Caricatura, Impacto, Callout } from '../../lib/Histologia';
 import { Info, Palomita, Tache, Alto } from '../../lib/Cancer';
+import { Ejes, Etiq } from '../../lib/Ciencia';
 import tiempos from './tiempos.json';
 
 export const TOTAL = 1840;
@@ -32,14 +36,125 @@ const mesaD: Br = { e: [230, 210], m: [120, 250] };
 const ADENO = '#9a7ae0', CAFE = '#8a5a3a';
 
 // ======================= utilería =======================
-/** Adenosina: bolita morada con gorro de dormir */
-const Adeno: React.FC<{ x: number; y: number; s?: number; ojos?: 'sueño' | 'feliz' | 'enojo' | 'susto' | 'normal'; boca?: 'bostezo' | 'sonrisa' | 'grande' | 'triste' | 'o' | 'plana'; seed?: number; baila?: number; brazos?: [number, number] }> = ({ x, y, s = 1, ojos = 'sueño', boca = 'bostezo', seed = 0, baila = 0, brazos }) => (
-  <Hormona x={x} y={y} s={s} c={ADENO} acc="gorro" ojos={ojos} boca={boca} seed={seed} baila={baila} brazos={brazos} />
+/** Molécula caricatura: anillo de purina (hexágono + pentágono). 'a' = adenosina (+ ribosa y gorrito), 'c' = cafeína (+ 3 metilos y casco) */
+const Mol: React.FC<{ x: number; y: number; s?: number; tipo: 'a' | 'c'; ojos?: 'sueño' | 'feliz' | 'enojo' | 'susto' | 'normal'; boca?: 'bostezo' | 'sonrisa' | 'grande' | 'triste' | 'o' | 'plana'; seed?: number; baila?: number; rot?: number; brillo?: boolean }> = ({ x, y, s = 1, tipo, ojos, boca, seed = 0, baila = 0, rot = 0, brillo = false }) => {
+  const f = useCurrentFrame();
+  const b = Math.abs(Math.sin(f / 5 + seed)) * 18 * baila;
+  const c = tipo === 'a' ? '#a68af0' : '#f0a040', c2 = tipo === 'a' ? '#7a5ad0' : '#c87a20', cl = tipo === 'a' ? '#d8ccff' : '#ffd890';
+  const o = ojos ?? (tipo === 'a' ? 'sueño' : 'feliz');
+  const bo = boca ?? (tipo === 'a' ? 'bostezo' : 'grande');
+  const hex = Array.from({ length: 6 }).map((_, k) => { const a = ((30 + 60 * k) * Math.PI) / 180; return `${(60 * Math.cos(a)).toFixed(1)},${(60 * Math.sin(a)).toFixed(1)}`; }).join(' ');
+  const R = 51, cx = 93.3;
+  const pen = [180 - 36, 180 + 36, 180 + 108, 0, 72].map((d) => { const a = (d * Math.PI) / 180; return `${(cx + R * Math.cos(a)).toFixed(1)},${(R * Math.sin(a)).toFixed(1)}`; }).join(' ');
+  const bola = (bx: number, by: number, r: number, col: string, k: number) => <g key={k}><line x1={bx * 0.55} y1={by * 0.55} x2={bx} y2={by} stroke={INK} strokeWidth={7} /><circle cx={bx} cy={by} r={r} fill={col} stroke={INK} strokeWidth={5} /><circle cx={bx - r * 0.3} cy={by - r * 0.3} r={r * 0.3} fill="#fff" opacity={0.6} /></g>;
+  return (
+    <g transform={`translate(${x - 20 * s},${y - b}) scale(${s}) rotate(${rot + Math.sin(f / 9 + seed) * 4})`}>
+      {brillo && <circle cx={20} cy={0} r={150} fill={c} opacity={0.25} />}
+      {tipo === 'a' ? (
+        <g><path d="M120,60 L150,110" stroke={INK} strokeWidth={7} /><polygon points="130,100 175,92 190,135 155,165 118,140" fill="#ff9ac0" stroke={INK} strokeWidth={5} strokeLinejoin="round" />{bola(-48, -95, 20, '#7ae0ff', 1)}</g>
+      ) : (
+        <g>{bola(-95, -40, 22, '#ffd23f', 1)}{bola(0, 105, 22, '#ffd23f', 2)}{bola(120, -75, 22, '#ffd23f', 3)}</g>
+      )}
+      <polygon points={pen} fill={c2} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+      <polygon points={hex} fill={c} stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+      <polygon points={hex} fill="none" stroke={cl} strokeWidth={5} transform="scale(0.72)" opacity={0.8} />
+      <ellipse cx={-26} cy={-34} rx={16} ry={8} fill="#fff" opacity={0.55} />
+      {/* cara */}
+      {o === 'sueño' ? <g><path d="M-36,-6 q12,8 24,0 M12,-6 q12,8 24,0" fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" /></g>
+        : o === 'feliz' ? <g><path d="M-36,-2 q12,-14 24,0 M12,-2 q12,-14 24,0" fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" /></g>
+          : <g>
+            <ellipse cx={-22} cy={-6} rx={13} ry={o === 'susto' ? 17 : 14} fill="#fff" stroke={INK} strokeWidth={4} /><ellipse cx={22} cy={-6} rx={13} ry={o === 'susto' ? 17 : 14} fill="#fff" stroke={INK} strokeWidth={4} />
+            <circle cx={-20} cy={-4} r={6} fill={INK} /><circle cx={24} cy={-4} r={6} fill={INK} />
+            {o === 'enojo' && <path d="M-36,-26 L-10,-16 M36,-26 L10,-16" stroke={INK} strokeWidth={6} strokeLinecap="round" />}
+          </g>}
+      {bo === 'bostezo' && <ellipse cx={0} cy={26} rx={10} ry={13} fill="#5a1020" stroke={INK} strokeWidth={4} />}
+      {bo === 'sonrisa' && <path d="M-16,20 q16,16 32,0" fill="none" stroke={INK} strokeWidth={5} strokeLinecap="round" />}
+      {bo === 'grande' && <path d="M-20,16 q20,30 40,0 Z" fill="#8a1a2a" stroke={INK} strokeWidth={4} />}
+      {bo === 'o' && <ellipse cx={0} cy={26} rx={8} ry={10} fill={INK} />}
+      {bo === 'triste' && <path d="M-14,32 q14,-12 28,0" fill="none" stroke={INK} strokeWidth={5} strokeLinecap="round" />}
+      {bo === 'plana' && <path d="M-12,26 L12,26" stroke={INK} strokeWidth={5} strokeLinecap="round" />}
+      <ellipse cx={-40} cy={18} rx={9} ry={6} fill="#ff6a8a" opacity={0.5} /><ellipse cx={40} cy={18} rx={9} ry={6} fill="#ff6a8a" opacity={0.5} />
+      {tipo === 'a' && <g transform="translate(-10,-52) rotate(-14)"><path d="M-46,10 Q-10,-50 40,-24 Q70,-6 74,30 L62,34 Q56,-4 30,-12 Q-10,-24 -46,14 Z" fill="#5a4ab0" stroke={INK} strokeWidth={4} /><circle cx={70} cy={38} r={11} fill="#fff" stroke={INK} strokeWidth={3} /></g>}
+      {tipo === 'c' && <g transform="translate(0,-50)"><path d="M-52,6 Q-52,-44 0,-44 Q52,-44 52,6 Z" fill="#ffd23f" stroke={INK} strokeWidth={4} /><rect x={-62} y={0} width={124} height={14} rx={7} fill="#ffd23f" stroke={INK} strokeWidth={4} /></g>}
+    </g>
+  );
+};
+/** Adenosina y cafeína (personajes = moléculas) */
+const Adeno: React.FC<{ x: number; y: number; s?: number; ojos?: 'sueño' | 'feliz' | 'enojo' | 'susto' | 'normal'; boca?: 'bostezo' | 'sonrisa' | 'grande' | 'triste' | 'o' | 'plana'; seed?: number; baila?: number; brazos?: [number, number] }> = ({ x, y, s = 1, ojos, boca, seed = 0, baila = 0 }) => (
+  <Mol x={x} y={y} s={s} tipo="a" ojos={ojos} boca={boca} seed={seed} baila={baila} />
 );
-/** Cafeína: bolita café con casco (la que bloquea) */
 const Cafeina: React.FC<{ x: number; y: number; s?: number; seed?: number; baila?: number; ojos?: 'feliz' | 'enojo' | 'normal' }> = ({ x, y, s = 1, seed = 0, baila = 0, ojos = 'feliz' }) => (
-  <Hormona x={x} y={y} s={s} c={CAFE} acc="casco" ojos={ojos} boca="grande" seed={seed} baila={baila} brazos={[60, -60]} />
+  <Mol x={x} y={y} s={s} tipo="c" ojos={ojos} seed={seed} baila={baila} />
 );
+
+/** Sinapsis científica-cartoon: terminal de arriba (amarilla, con vesículas), hendidura, membrana de abajo (bicapa) con receptores
+ *  magenta y una señal (onda violeta) que baja por la neurona. ocup: 'a' | 'c' | '' por receptor. señal 0-1, bloqueo pinta la onda plana. */
+const Sinap: React.FC<{ n?: number; ocup?: string[]; senal?: number; bloqueo?: boolean; nuevo?: number; children?: React.ReactNode; alarma?: number }> = ({ n = 4, ocup = [], senal = 0, bloqueo = false, nuevo = 0, children, alarma = 0 }) => {
+  const f = useCurrentFrame();
+  const w = 940 / n, Y = 1220;
+  const onda = (a: number) => 'M60,1560 ' + Array.from({ length: 48 }).map((_, i) => `L${60 + i * 20},${1560 + Math.sin(i / 2 - f / 3) * a}`).join(' ');
+  return (
+    <g>
+      {/* terminal presináptica */}
+      <path d="M100,380 L100,780 Q100,960 540,960 Q980,960 980,780 L980,380 Z" fill="#ffb84a" {...P} />
+      <path d="M150,400 L150,770 Q150,900 540,905" fill="none" stroke="#fff" strokeWidth={12} strokeLinecap="round" opacity={0.35} />
+      {Array.from({ length: 9 }).map((_, i) => <g key={i} transform={`translate(${200 + (i % 5) * 170 + (i > 4 ? 85 : 0)},${640 + (i > 4 ? 140 : 0) + Math.sin(f / 10 + i) * 6})`}><circle r={42} fill="#fff3d0" stroke={INK} strokeWidth={5} />{[0, 1, 2].map((k) => <circle key={k} cx={-14 + k * 14} cy={(k % 2) * 10 - 4} r={7} fill="#ff9a3a" />)}</g>)}
+      {/* hendidura con partículas */}
+      {Array.from({ length: 14 }).map((_, i) => <circle key={i} cx={80 + rnd(i) * 920} cy={990 + ((f * (0.6 + rnd(i + 2)) + rnd(i + 5) * 200) % 200)} r={5 + rnd(i + 1) * 5} fill="#bfe8ff" opacity={0.35} />)}
+      {/* membrana postsináptica: bicapa */}
+      <rect x={-400} y={Y} width={1880} height={900} fill="#1f8a8a" />
+      <rect x={-400} y={Y + 140} width={1880} height={800} fill="#176a78" />
+      {Array.from({ length: 30 }).map((_, i) => <g key={i}><circle cx={-380 + i * 66} cy={Y + 16} r={20} fill="#6ae8d8" stroke={INK} strokeWidth={4} /><circle cx={-380 + i * 66} cy={Y + 124} r={20} fill="#6ae8d8" stroke={INK} strokeWidth={4} /><path d={`M${-388 + i * 66},${Y + 36} q-6,34 0,68 M${-372 + i * 66},${Y + 36} q6,34 0,68`} fill="none" stroke="#bff8ee" strokeWidth={4} /></g>)}
+      <line x1={-400} x2={1480} y1={Y - 4} y2={Y - 4} stroke={INK} strokeWidth={6} />
+      {/* señal dentro de la neurona */}
+      {alarma > 0 && <rect x={-400} y={Y + 150} width={1880} height={800} fill="#ff3a5a" opacity={alarma * (0.18 + 0.12 * Math.sin(f / 2))} />}
+      <path d={onda(bloqueo ? 2 : 10 + senal * 70)} fill="none" stroke={INK} strokeWidth={22} strokeLinecap="round" opacity={senal > 0 || bloqueo ? 1 : 0} />
+      <path d={onda(bloqueo ? 2 : 10 + senal * 70)} fill="none" stroke={bloqueo ? '#8aa0b0' : '#c89aff'} strokeWidth={12} strokeLinecap="round" opacity={senal > 0 || bloqueo ? 1 : 0} />
+      {/* receptores */}
+      {Array.from({ length: n }).map((_, i) => {
+        const cx = 70 + w * (i + 0.5);
+        const sc = (i >= n - nuevo ? pop(f, (i - (n - nuevo)) * 5) : 1) * Math.min(1.25, w / 180);
+        const o = ocup[i] ?? '';
+        return (
+          <g key={i} transform={`translate(${cx},${Y + 20}) scale(${sc})`}>
+            {o === 'a' && <circle cx={0} cy={-40} r={120} fill="#c89aff" opacity={0.25 + 0.15 * Math.sin(f / 3 + i)} />}
+            <path d="M-80,-110 L-80,40 Q-80,150 0,150 Q80,150 80,40 L80,-110 L48,-110 L48,30 Q48,90 0,90 Q-48,90 -48,30 L-48,-110 Z" fill="#ff5aa8" {...P} strokeWidth={6} />
+            <path d="M-66,-96 L-66,30" stroke="#fff" strokeWidth={8} strokeLinecap="round" opacity={0.45} />
+            {o === 'a' && <Mol x={0} y={-20} s={0.5} tipo="a" seed={i} />}
+            {o === 'c' && <Mol x={0} y={-20} s={0.5} tipo="c" seed={i} />}
+          </g>
+        );
+      })}
+      {children}
+    </g>
+  );
+};
+
+/** Red de neuronas brillantes (paso intermedio del zoom) */
+const RedNeuronas: React.FC = () => {
+  const f = useCurrentFrame();
+  const pts: [number, number][] = [[200, 700], [540, 560], [880, 760], [320, 1150], [760, 1220], [540, 960], [180, 1500], [900, 1480], [540, 1600]];
+  return (
+    <g>
+      {[[0, 1], [1, 2], [0, 5], [1, 5], [2, 5], [3, 5], [4, 5], [3, 6], [4, 7], [6, 8], [7, 8], [3, 4]].map(([a, b], i) => <path key={i} d={`M${pts[a][0]},${pts[a][1]} Q${(pts[a][0] + pts[b][0]) / 2 + 60},${(pts[a][1] + pts[b][1]) / 2 - 40} ${pts[b][0]},${pts[b][1]}`} fill="none" stroke="#ffd23f" strokeWidth={10} opacity={0.8} />)}
+      {pts.map(([x, y], i) => <g key={i}><circle cx={x} cy={y} r={70} fill="#ffd23f" opacity={0.25 + 0.15 * Math.sin(f / 4 + i)} /><circle cx={x} cy={y} r={40} fill="#ffcf4a" stroke={INK} strokeWidth={6} /><circle cx={x - 10} cy={y - 6} r={8} fill={INK} /><circle cx={x + 12} cy={y - 6} r={8} fill={INK} /></g>)}
+    </g>
+  );
+};
+
+/** Batería de celular con nivel 0-1 */
+const Bateria: React.FC<{ x: number; y: number; s?: number; nivel: number }> = ({ x, y, s = 1, nivel }) => {
+  const f = useCurrentFrame();
+  const rojo = nivel < 0.15;
+  return (
+    <g transform={`translate(${x},${y}) scale(${s})`}>
+      <rect x={-130} y={-300} width={260} height={560} rx={40} fill="#2a2a38" {...P} />
+      <rect x={-50} y={-340} width={100} height={50} rx={14} fill="#2a2a38" {...P} />
+      <rect x={-100} y={220 - 480 * Math.max(0.04, nivel)} width={200} height={480 * Math.max(0.04, nivel)} rx={20} fill={rojo ? (f % 16 < 8 ? '#ff3a4a' : '#a8202a') : '#3fd06a'} />
+      <path d="M-90,-260 L-90,180" stroke="#fff" strokeWidth={14} strokeLinecap="round" opacity={0.25} />
+    </g>
+  );
+};
 
 /** Taza de café (vacía o llena), con cara opcional */
 const Taza: React.FC<{ x: number; y: number; s?: number; llena?: boolean; cara?: 'feliz' | 'triste' | 'heroe'; capa?: boolean }> = ({ x, y, s = 1, llena = true, cara, capa = false }) => {
@@ -240,12 +355,14 @@ const P4: React.FC = () => { // sientes que tu cerebro está funcionando
   );
 };
 
-const P5: React.FC = () => { // con Windows 98?
+const P5: React.FC = () => { // la batería al uno por ciento?
   const f = useCurrentFrame();
+  const n = ip(f, [0, 30], [0.5, 0.01]);
   return (
-    <Info c={['#3aa0a0', '#0a2a3a']} tarjeta={false} s={ip(f, [0, 60], [1.0, 1.08])}>
-      <CompuVieja x={540} y={1100} s={1.3 * pop(f, 0)} carga={ip(f, [0, 60], [0.05, 0.25])} />
-      <Cifra x={540} y={620} texto="98" s={0.9 * pop(f, 10)} />
+    <Info c={['#ff7a6a', '#3a0a14']} tarjeta={false} s={ip(f, [0, 60], [1.0, 1.06])}>
+      <Bateria x={700} y={1150} s={1.15 * pop(f, 0)} nivel={n} />
+      <g transform={`translate(330,1250) scale(0.9) rotate(${-8 + Math.sin(f / 8) * 3})`}><Cerebro ojos="sueño" boca="bostezo" /></g>
+      <Cifra x={540} y={780} texto={`${Math.max(1, Math.round(n * 100))}%`} s={0.9 * pop(f, 6)} />
     </Info>
   );
 };
@@ -296,22 +413,37 @@ const P8: React.FC = () => { // Durante el día,
 
 const P9: React.FC = () => { // tu cerebro acumula una sustancia
   const f = useCurrentFrame();
-  const n = Math.min(10, Math.floor(f / 5) + 1);
+  const t = ip(f, [0, 44], [0, 1]);
+  const X0 = 170, Y0 = 1480, W = 760, H = 640;
+  const pts = Array.from({ length: Math.max(2, Math.round(40 * t)) }).map((_, i) => { const u = i / 39; return [X0 + u * W, Y0 - (0.08 + 0.85 * u ** 1.3) * H]; });
+  const d = 'M' + pts.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(' L');
+  const [lx, ly] = pts[pts.length - 1];
   return (
-    <Info c={['#f59ac0', '#4a1030']} tarjeta={false}>
-      <g transform="translate(540,1080) scale(1.4)"><Cerebro ojos={n > 6 ? 'sueño' : 'normal'} boca={n > 6 ? 'bostezo' : 'o'} /></g>
-      {Array.from({ length: n }).map((_, i) => <Adeno key={i} x={200 + (i % 5) * 170} y={i < 5 ? 1460 : 700} s={0.42 * pop(f, i * 5)} seed={i} />)}
+    <Info c={['#6a5ae0', '#140a40']}>
+      <Ejes x={X0} y={Y0} w={W} h={H} xl="Horas despierto" yl="Adenosina" />
+      <path d={`${d} L${lx},${Y0} L${X0},${Y0} Z`} fill="#a68af0" opacity={0.3} />
+      <path d={d} fill="none" stroke={INK} strokeWidth={18} strokeLinecap="round" strokeLinejoin="round" />
+      <path d={d} fill="none" stroke="#9a6af0" strokeWidth={10} strokeLinecap="round" strokeLinejoin="round" />
+      <Mol x={lx} y={ly - 60} s={0.45} tipo="a" ojos={t > 0.7 ? 'sueño' : 'normal'} boca={t > 0.7 ? 'bostezo' : 'o'} />
+      <g transform={`translate(${X0 + 40},${Y0 + 120})`}><circle r={30} fill="#ffd23f" stroke={INK} strokeWidth={4} /></g>
+      <g transform={`translate(${X0 + W - 20},${Y0 + 120})`}><circle r={30} fill="#fff6c0" stroke={INK} strokeWidth={4} /><circle cx={12} cy={-8} r={26} fill="#fffaf0" /></g>
     </Info>
   );
 };
 
 const P10: React.FC = () => { // llamada adenosina,
   const f = useCurrentFrame();
-  return (
-    <Info c={['#b8a0f0', '#1a0e40']} tarjeta={false} s={ip(f, [0, 48], [1.15, 1.0])}>
-      <Adeno x={540} y={1120} s={2.2 * pop(f, 0)} />
-      <Zzz x={760} y={760} />
-      <Callout x={420} y={1000} tx={300} ty={640} t="Adenosina" o={pop(f, 10)} s={1.4} />
+  const dentro = f >= 14;
+  return dentro ? (
+    <Info c={['#b8a0f0', '#1a0e40']} tarjeta={false} s={ip(f, [14, 48], [1.25, 1.0])}>
+      <Mol x={540} y={1120} s={2.6} tipo="a" brillo />
+      <Impacto x={540} y={1120} t={(f - 14) / 12} r={420} c="#fff" />
+      <Callout x={420} y={1060} tx={380} ty={660} t="Adenosina" o={pop(f, 18)} s={1.4} />
+      <Zzz x={800} y={760} />
+    </Info>
+  ) : (
+    <Info c={['#f59ac0', '#4a1030']} tarjeta={false} s={ip(f, [0, 14], [1.0, 4.5])} cy={ip(f, [0, 14], [1080, 1000])}>
+      <g transform="translate(540,1080) scale(1.4)"><Cerebro ojos="sueño" boca="bostezo" /></g>
     </Info>
   );
 };
@@ -345,14 +477,26 @@ const P12: React.FC = () => { // que te avisa que necesitas descansar.
   );
 };
 
-const P13: React.FC = () => { // Esta sustancia se conecta a unos receptores
+const P13: React.FC = () => { // Esta sustancia se conecta a unos receptores (ZOOM EXTREMO: cerebro → neuronas → sinapsis)
   const f = useCurrentFrame();
-  const llega = ip(f, [10, 60], [0, 1]);
+  if (f < 14) return (
+    <Info c={['#f59ac0', '#4a1030']} tarjeta={false} s={ip(f, [0, 14], [1.0, 5])} cx={600} cy={1000}>
+      <g transform="translate(540,1080) scale(1.4)"><Cerebro ojos="sueño" boca="bostezo" /></g>
+    </Info>
+  );
+  if (f < 30) return (
+    <Info c={['#3a2a8a', '#0a0828']} tarjeta={false} s={ip(f, [14, 30], [1.0, 4.2])} cx={540} cy={960}>
+      <RedNeuronas />
+    </Info>
+  );
+  const llega = ip(f, [30, 70], [0, 1]);
   return (
-    <Info c={['#ffc8d8', '#5a1a3a']} tarjeta={false}>
-      <Membrana y={1260} n={4} ocup={llega > 0.98 ? ['a', 'a', 'a', 'a'] : []} />
-      {llega < 0.98 && [0, 1, 2, 3].map((i) => <Adeno key={i} x={165 + i * 250} y={700 + llega * 570} s={0.7} seed={i} />)}
-      <Callout x={415} y={1330} tx={380} ty={1640} t="Receptor" o={pop(f, 6)} s={1.3} />
+    <Info c={['#3a2a8a', '#0a0828']} tarjeta={false} s={ip(f, [30, 86], [1.2, 1.0])}>
+      <Sinap n={4} ocup={llega > 0.98 ? ['a', 'a', 'a', 'a'] : []} />
+      {llega < 0.98 && [0, 1, 2, 3].map((i) => <Mol key={i} x={70 + 235 * (i + 0.5)} y={1000 + llega * 200} s={0.6} tipo="a" seed={i} />)}
+      <Impacto x={540} y={1100} t={(f - 30) / 12} r={460} c="#fff" />
+      <Callout x={305} y={1330} tx={300} ty={1700} t="Receptor" o={pop(f, 36)} s={1.3} />
+      <Callout x={540} y={700} tx={740} ty={560} t="Neurona" o={pop(f, 40)} s={1.3} />
     </Info>
   );
 };
@@ -360,10 +504,9 @@ const P13: React.FC = () => { // Esta sustancia se conecta a unos receptores
 const P14: React.FC = () => { // y le dice:
   const f = useCurrentFrame();
   return (
-    <Info c={['#ffc8d8', '#5a1a3a']} tarjeta={false} s={ip(f, [0, 27], [1.0, 1.1])}>
-      <Membrana y={1260} n={4} ocup={['a', 'a', 'a', 'a']} brillo={1} />
-      {[0, 1, 2].map((k) => <path key={k} d={`M${380 - k * 50},${1000 - k * 60} Q540,${900 - k * 60} ${700 + k * 50},${1000 - k * 60}`} fill="none" stroke="#fff" strokeWidth={10} strokeLinecap="round" opacity={((f / 4 + k) % 3) / 3} />)}
-      <g transform="translate(540,640) scale(0.6)"><Cerebro ojos="normal" boca="o" /></g>
+    <Info c={['#3a2a8a', '#0a0828']} tarjeta={false} s={ip(f, [0, 27], [1.0, 1.12])} cy={1200}>
+      <Sinap n={4} ocup={['a', 'a', 'a', 'a']} senal={ip(f, [0, 14], [0, 1])} />
+      <Callout x={700} y={1560} tx={600} ty={1760} t="Cansancio" o={pop(f, 8)} s={1.3} />
     </Info>
   );
 };
@@ -414,25 +557,33 @@ const P18: React.FC = () => { // como la Coca-Cola.
   );
 };
 
-const P19: React.FC = () => { // Ambos pueden contener cafeína,
+const P19: React.FC = () => { // Ambos pueden contener cafeína, (ZOOM EXTREMO: taza → bebida → moléculas)
   const f = useCurrentFrame();
-  return (
-    <Info c={['#c88a4a', '#3a1a08']} tarjeta={false}>
-      <Taza x={300} y={1250} s={0.85} />
-      <VasoCola x={790} y={1300} s={0.85} />
-      {[0, 1, 2, 3].map((k) => <Cafeina key={k} x={k < 2 ? 220 + k * 150 : 720 + (k - 2) * 150} y={ip(f, [4 + k * 6, 30 + k * 6], [1150, 760])} s={0.5 * pop(f, 4 + k * 6)} seed={k} baila={1} />)}
+  if (f < 16) return (
+    <Info c={['#c88a4a', '#3a1a08']} tarjeta={false} s={ip(f, [0, 16], [1.0, 6])} cx={540} cy={ip(f, [0, 16], [1050, 1010])}>
+      <Taza x={540} y={1150} s={1.3} />
     </Info>
+  );
+  return (
+    <Stage colores={['#8a4a1a', '#1a0804']} bokeh={false}>
+      <Cam cx={540} cy={1080} s={ip(f, [16, 56], [1.3, 1.0])}>
+        {Array.from({ length: 16 }).map((_, i) => <circle key={i} cx={rnd(i) * 1080} cy={1920 - ((f * (2 + rnd(i + 1) * 3) + rnd(i + 4) * 1920) % 1920)} r={10 + rnd(i + 2) * 18} fill="#fff" opacity={0.12} />)}
+        {[[300, 820], [780, 900], [520, 1250], [250, 1500], [820, 1480]].map(([x, y], i) => <Mol key={i} x={x} y={y + Math.sin(f / 7 + i) * 20} s={0.85 * pop(f, 16 + i * 4)} tipo="c" seed={i} rot={i * 20} brillo={i === 2} />)}
+      </Cam>
+      <Impacto x={540} y={1080} t={(f - 16) / 12} r={460} c="#fff" />
+      <Callout x={520} y={1180} tx={700} ty={640} t="Cafeína" o={pop(f, 22)} s={1.4} />
+    </Stage>
   );
 };
 
 const P20: React.FC = () => { // que ocupa esos receptores
   const f = useCurrentFrame();
-  const llega = ip(f, [0, 30], [0, 1]);
+  const llega = ip(f, [0, 28], [0, 1]);
   return (
-    <Info c={['#ffc8d8', '#5a1a3a']} tarjeta={false}>
-      <Membrana y={1260} n={4} ocup={llega > 0.98 ? ['c', 'c', 'c', 'c'] : []} />
-      {llega < 0.98 && [0, 1, 2, 3].map((i) => <Cafeina key={i} x={165 + i * 250} y={700 + llega * 570} s={0.7} seed={i} />)}
-      {[0, 1, 2].map((k) => <Adeno key={k} x={260 + k * 280} y={760} s={0.55} seed={k} ojos="susto" boca="o" />)}
+    <Info c={['#3a2a8a', '#0a0828']} tarjeta={false}>
+      <Sinap n={4} ocup={llega > 0.98 ? ['c', 'c', 'c', 'c'] : []} />
+      {llega < 0.98 && [0, 1, 2, 3].map((i) => <Mol key={i} x={70 + 235 * (i + 0.5)} y={1000 + llega * 200} s={0.6} tipo="c" seed={i} />)}
+      {[0, 1, 2].map((k) => <Mol key={k} x={260 + k * 280} y={1040 - llega * 60} s={0.5} tipo="a" seed={k} ojos="susto" boca="o" rot={-20 + k * 20} />)}
     </Info>
   );
 };
@@ -440,11 +591,11 @@ const P20: React.FC = () => { // que ocupa esos receptores
 const P21: React.FC = () => { // y bloquea temporalmente la señal de cansancio.
   const f = useCurrentFrame();
   return (
-    <Info c={['#ffc8d8', '#5a1a3a']} tarjeta={false}>
-      <Membrana y={1260} n={4} ocup={['c', 'c', 'c', 'c']} />
-      <path d="M200,760 L880,760" stroke="#ffd23f" strokeWidth={22} strokeLinecap="round" strokeDasharray="40 24" />
-      <Alto x={540} y={720} s={0.8 * pop(f, 6)} />
-      <Reloj x={880} y={560} r={90 * pop(f, 30)} hora={ip(f, [30, 96], [1, 4])} />
+    <Info c={['#3a2a8a', '#0a0828']} tarjeta={false} s={ip(f, [0, 96], [1.0, 1.08])} cy={1150}>
+      <Sinap n={4} ocup={['c', 'c', 'c', 'c']} bloqueo />
+      <Alto x={540} y={1600} s={0.7 * pop(f, 8)} />
+      {[0, 1, 2].map((k) => <Mol key={k} x={260 + k * 280} y={1010 + Math.sin(f / 6 + k) * 16} s={0.5} tipo="a" seed={k} ojos="enojo" boca="triste" />)}
+      <Reloj x={880} y={1640} r={90 * pop(f, 30)} hora={ip(f, [30, 96], [1, 4])} />
     </Info>
   );
 };
@@ -504,27 +655,37 @@ const P25: React.FC = () => { // Si consumes cafeína todos los días,
   );
 };
 
-const P26: React.FC = () => { // tu cerebro se adapta
+const P26: React.FC = () => { // tu cerebro se adapta (zoom: cerebro con casco → neurona en obra)
   const f = useCurrentFrame();
-  return (
-    <Info c={['#f59ac0', '#4a1030']} tarjeta={false}>
+  if (f < 16) return (
+    <Info c={['#f59ac0', '#4a1030']} tarjeta={false} s={ip(f, [0, 16], [1.0, 4.5])}>
       <g transform="translate(540,1100) scale(1.5)"><Cerebro ojos="feliz" boca="sonrisa" /></g>
-      <g transform="translate(540,830)">
-        <path d="M-150,30 Q-150,-110 0,-110 Q150,-110 150,30 Z" fill="#ffd23f" {...P} />
-        <rect x={-180} y={20} width={360} height={30} rx={12} fill="#ffd23f" {...P} />
-      </g>
-      <g transform={`translate(820,1300) rotate(${Math.sin(f / 3) * 30})`}><rect x={-10} y={-120} width={20} height={140} fill="#8a5a3a" {...P} strokeWidth={4} /><rect x={-50} y={-150} width={100} height={50} rx={8} fill="#8a8aa0" {...P} strokeWidth={4} /></g>
+      <g transform="translate(540,830)"><path d="M-150,30 Q-150,-110 0,-110 Q150,-110 150,30 Z" fill="#ffd23f" {...P} /><rect x={-180} y={20} width={360} height={30} rx={12} fill="#ffd23f" {...P} /></g>
+    </Info>
+  );
+  return (
+    <Info c={['#3a2a8a', '#0a0828']} tarjeta={false}>
+      <Sinap n={6} nuevo={ip(f, [16, 34], [0, 2]) > 1 ? 2 : 0} />
+      <Impacto x={540} y={1240} t={(f - 16) / 12} r={420} c="#fff" />
+      {[0, 1].map((k) => <g key={k} transform={`translate(${700 + k * 160},${1140}) rotate(${Math.sin(f / 3 + k) * 25})`}><rect x={-8} y={-110} width={16} height={120} fill="#8a5a3a" {...P} strokeWidth={4} /><rect x={-40} y={-140} width={80} height={40} rx={8} fill="#8a8aa0" {...P} strokeWidth={4} /></g>)}
     </Info>
   );
 };
 
-const P27: React.FC = () => { // y aumenta la cantidad de receptores.
+const P27: React.FC = () => { // y aumenta la cantidad de receptores. (gráfica antes / después)
   const f = useCurrentFrame();
-  const mas = f > 20;
+  const X0 = 220, Y0 = 1420, H = 620;
+  const h2 = ip(f, [20, 50], [0.42, 0.84]);
   return (
-    <Info c={['#ffc8d8', '#5a1a3a']} tarjeta={false}>
-      <Membrana y={1260} n={mas ? 8 : 4} nuevo={mas ? 4 : 0} />
-      <Cifra x={540} y={720} texto={mas ? 'x2' : 'x1'} s={0.9 * pop(f, mas ? 20 : 0)} />
+    <Info c={['#6a5ae0', '#140a40']}>
+      <Ejes x={X0} y={Y0} w={640} h={H} yl="Receptores" />
+      <rect x={X0 + 80} y={Y0 - 0.42 * H} width={180} height={0.42 * H} rx={14} fill="#ff5aa8" {...P} />
+      <rect x={X0 + 380} y={Y0 - h2 * H} width={180} height={h2 * H} rx={14} fill="#ff5aa8" {...P} />
+      {Array.from({ length: Math.round(h2 * 10) }).map((_, k) => <path key={k} transform={`translate(${X0 + 470},${Y0 - 40 - k * 58}) scale(0.32)`} d="M-80,-110 L-80,40 Q-80,150 0,150 Q80,150 80,40 L80,-110 L48,-110 L48,30 Q48,90 0,90 Q-48,90 -48,30 L-48,-110 Z" fill="#fff" opacity={0.85} />)}
+      {Array.from({ length: 4 }).map((_, k) => <path key={'a' + k} transform={`translate(${X0 + 170},${Y0 - 40 - k * 58}) scale(0.32)`} d="M-80,-110 L-80,40 Q-80,150 0,150 Q80,150 80,40 L80,-110 L48,-110 L48,30 Q48,90 0,90 Q-48,90 -48,30 L-48,-110 Z" fill="#fff" opacity={0.85} />)}
+      <Etiq x={X0 + 170} y={Y0 + 60} t="Antes" s={1.1} />
+      <Etiq x={X0 + 470} y={Y0 + 60} t="Después" s={1.1} />
+      <Cifra x={X0 + 470} y={Y0 - h2 * H - 70} texto="x2" s={0.6 * pop(f, 30)} />
     </Info>
   );
 };
@@ -546,13 +707,14 @@ const P28: React.FC = () => { // Entonces, cuando dejas de tomarla,
 
 const P29: React.FC = () => { // aparecen los reclamos:
   const f = useCurrentFrame();
+  const [sx, sy] = shake(f, 3);
   return (
-    <Info c={['#ffc8d8', '#5a1a3a']} tarjeta={false}>
-      <Membrana y={1300} n={8} ocup={Array.from({ length: 8 }).map((_, i) => (f > 8 + i * 4 ? 'a' : ''))} brillo={1} />
+    <Info c={['#3a2a8a', '#0a0828']} tarjeta={false} cx={540 + sx} cy={1080 + sy}>
+      <Sinap n={8} ocup={Array.from({ length: 8 }).map((_, i) => (f > 6 + i * 3 ? 'a' : ''))} senal={ip(f, [10, 30], [0.3, 1])} alarma={ip(f, [10, 30], [0, 1])} />
       {[0, 1, 2].map((k) => (
         <g key={k}>
-          <Adeno x={250 + k * 290} y={820} s={0.6} seed={k} ojos="enojo" boca="grande" baila={1} brazos={[-90, 20]} />
-          <g transform={`translate(${310 + k * 290},${760}) rotate(-20)`}><path d="M0,0 L80,-40 L80,40 Z" fill="#ffd23f" {...P} strokeWidth={5} /><rect x={-20} y={-14} width={24} height={28} fill="#ffd23f" {...P} strokeWidth={4} /></g>
+          <Mol x={250 + k * 290} y={1040} s={0.55} tipo="a" seed={k} ojos="enojo" boca="grande" baila={1} />
+          <g transform={`translate(${320 + k * 290},${990}) rotate(-20)`}><path d="M0,0 L80,-40 L80,40 Z" fill="#ffd23f" {...P} strokeWidth={5} /><rect x={-20} y={-14} width={24} height={28} fill="#ffd23f" {...P} strokeWidth={4} /></g>
         </g>
       ))}
     </Info>
@@ -652,7 +814,7 @@ const PLANOS: PlanoDef[] = [
   [1186, P25, 'barrido'], [1257, P26, 'zoom'], [1292, P27, 'empuje'], [1368, P28, 'barrido'], [1428, P29, 'zoom'], [1475, P30, 'destello'],
   [1513, P31, 'fundido'], [1536, P32, 'destello'], [1577, P33, 'barrido'], [1614, P34, 'zoom'], [1708, P35, 'destello'],
 ];
-const CLAVES = ['café', 'Windows', 'cafeína!', 'adenosina,', 'receptores', 'cansado!».', 'Coca-Cola.', 'bloquea', 'cinta', 'problema?', 'receptores.', 'reclamos:', 'cabeza,', 'recuerda:', 'silencio'];
+const CLAVES = ['café', 'batería', 'cafeína!', 'adenosina,', 'receptores', 'cansado!».', 'Coca-Cola.', 'bloquea', 'cinta', 'problema?', 'receptores.', 'reclamos:', 'cabeza,', 'recuerda:', 'silencio'];
 
 export const Componente: React.FC = () => (
   <Realce>

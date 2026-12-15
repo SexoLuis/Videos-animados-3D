@@ -18,13 +18,13 @@
   },
   {
    "w": "tomas",
-   "start": 0.64,
+   "start": 0.6,
    "end": 0.88
   },
   {
    "w": "tu",
-   "start": 0.96,
-   "end": 1.0
+   "start": 0.92,
+   "end": 0.96
   },
   {
    "w": "café",
@@ -39,76 +39,91 @@
   {
    "w": "tu",
    "start": 1.68,
-   "end": 1.76
+   "end": 1.84
   },
   {
    "w": "soda",
-   "start": 1.84,
-   "end": 2.24
+   "start": 1.92,
+   "end": 2.32
   },
   {
    "w": "y",
-   "start": 2.32,
-   "end": 2.48
+   "start": 2.48,
+   "end": 2.64
   },
   {
    "w": "para",
-   "start": 2.56,
-   "end": 2.72
+   "start": 2.72,
+   "end": 2.88
   },
   {
    "w": "el",
-   "start": 2.76,
-   "end": 2.8
+   "start": 2.92,
+   "end": 2.96
   },
   {
    "w": "mediodía",
-   "start": 2.88,
-   "end": 3.28
+   "start": 3.04,
+   "end": 3.52
   },
   {
    "w": "sientes",
-   "start": 3.36,
-   "end": 3.68
+   "start": 3.68,
+   "end": 4.0
   },
   {
    "w": "que",
-   "start": 3.76,
-   "end": 3.8
+   "start": 4.08,
+   "end": 4.12
   },
   {
    "w": "tu",
-   "start": 3.84,
-   "end": 3.92
+   "start": 4.16,
+   "end": 4.24
   },
   {
    "w": "cerebro",
-   "start": 4.0,
-   "end": 4.32
+   "start": 4.32,
+   "end": 4.72
   },
   {
-   "w": "está",
-   "start": 4.4,
-   "end": 4.56
-  },
-  {
-   "w": "funcionando",
-   "start": 4.68,
-   "end": 5.12
+   "w": "anda",
+   "start": 4.84,
+   "end": 4.96
   },
   {
    "w": "con",
-   "start": 5.2,
-   "end": 5.36
+   "start": 5.04,
+   "end": 5.12
   },
   {
-   "w": "Windows",
-   "start": 5.44,
+   "w": "la",
+   "start": 5.2,
+   "end": 5.24
+  },
+  {
+   "w": "batería",
+   "start": 5.28,
    "end": 5.76
   },
   {
-   "w": "98?",
-   "start": 5.84,
+   "w": "al",
+   "start": 5.88,
+   "end": 6.0
+  },
+  {
+   "w": "uno",
+   "start": 6.08,
+   "end": 6.24
+  },
+  {
+   "w": "por",
+   "start": 6.32,
+   "end": 6.48
+  },
+  {
+   "w": "ciento?",
+   "start": 6.52,
    "end": 7.12
   },
   {
