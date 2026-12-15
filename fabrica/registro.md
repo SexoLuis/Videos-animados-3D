@@ -88,3 +88,4 @@
 | 2026-12-14 | (proyectos/ojeras) | ¿Por qué salen las ojeras? — versión estilo Instagram (DESCARTADA por el usuario) | «No todas las ojeras son por dormir poco.» | elenco kawaii |
 | 2026-12-14 | 2026-12-14-ojeras | ¿Por qué salen las ojeras? (guion del usuario; estilo predeterminado v6 + láminas; misma voz) | «No todas las ojeras son por dormir poco.» | El Godín (con la Dra. Lupe, Don Chema y Doña Rosa) |
 | 2026-12-15 | 2026-12-15-dormir-borracho | ¿Qué pasa si te duermes borracho? (pedido del usuario; con nota de seguridad: ponerlo de lado y pedir ayuda) | «Dormirte borracho no es dormir: es desmayarte con estilo.» | Leo (con Vale y la Dra. Lupe) |
+| 2026-12-15 | 2026-12-15-primer-respiro | El primer respiro de tu bebé (guion del usuario; estilo predeterminado) | «Tu bebé lleva nueve meses sin respirar, y al nacer tiene que aprender en segundos.» | Caro (con la Dra. Lupe y Sofi) |
