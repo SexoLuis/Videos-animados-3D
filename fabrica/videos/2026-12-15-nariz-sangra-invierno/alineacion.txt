@@ -1,0 +1,12 @@
+  0.00-  3.44  Tu nariz sangra más en invierno por culpa de la calefacción.
+  3.92-  7.68  Pero lo curioso es que casi siempre sangra del mismo punto.
+  8.24- 13.12  En la entrada de la nariz hay una red de vasitos superdelgados, pegados a la superficie.
+ 13.60- 18.40  El aire frío de afuera trae poca humedad, y adentro la calefacción lo seca más.
+ 18.80- 21.52  La mucosa se agrieta como tierra en sequía.
+ 21.76- 27.52  Luego llega un estornudo, te suenas fuerte o te metes el dedo, y ¡pum!, se rompe un vasito.
+ 28.16- 29.12  Lo correcto:
+ 29.20- 35.76  siéntate, inclínate hacia adelante, no hacia atrás, y aprieta la parte blanda de la nariz diez minutos.
+ 36.16- 38.48  Un humidificador y suero salino ayudan.
+ 38.88- 42.56  Si no para en veinte minutos o fue por un golpe, ve a urgencias.
+ 42.88- 46.88  Y no, echar la cabeza para atrás solo te hace tragar sangre.
+(tiempos exactos de ElevenLabs)
