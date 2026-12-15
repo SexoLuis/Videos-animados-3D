@@ -1,0 +1,15 @@
+  0.00-  2.40  Dormirte borracho no es dormir:
+  2.48-  4.24  es desmayarte con estilo.
+  4.72-  8.60  Pero lo raro es que despiertas de madrugada con los ojos pelones.
+  8.88- 13.44  Primero, el alcohol te noquea rápido y te roba el sueño REM, el de los sueños.
+ 13.68- 18.00  Tu garganta se relaja, roncas como tractor y respiras peor.
+ 18.24- 21.76  Cuando el hígado termina de limpiar el alcohol, llega el rebote:
+ 21.84- 27.12  sueño ligero, pesadillas, el corazón acelerado y la vejiga tocando la puerta.
+ 27.36- 30.84  Por eso amaneces cansado aunque hayas dormido diez horas.
+ 31.04- 31.84  Y ojo:
+ 31.92- 36.48  si alguien está tan borracho que no reacciona, no lo dejes dormir boca arriba.
+ 36.52- 38.64  Puede ahogarse con su propio vómito.
+ 38.68- 40.64  Ponlo de lado y pide ayuda.
+ 40.72- 42.08  La fiesta se acaba;
+ 42.16- 43.44  tu amigo, no.
+(tiempos exactos de ElevenLabs)
