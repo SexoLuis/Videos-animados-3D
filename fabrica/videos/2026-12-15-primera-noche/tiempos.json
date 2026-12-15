@@ -1,0 +1,790 @@
+{
+ "duracion": 55.875918,
+ "palabras": [
+  {
+   "w": "No",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "es",
+   "start": 0.2,
+   "end": 0.24
+  },
+  {
+   "w": "necesariamente",
+   "start": 0.32,
+   "end": 1.04
+  },
+  {
+   "w": "el",
+   "start": 1.08,
+   "end": 1.12
+  },
+  {
+   "w": "colchón",
+   "start": 1.2,
+   "end": 1.68
+  },
+  {
+   "w": "ni",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "w": "la",
+   "start": 1.88,
+   "end": 1.92
+  },
+  {
+   "w": "almohada…",
+   "start": 2.0,
+   "end": 2.88
+  },
+  {
+   "w": "¡es",
+   "start": 2.933,
+   "end": 3.04
+  },
+  {
+   "w": "tu",
+   "start": 3.12,
+   "end": 3.2
+  },
+  {
+   "w": "cerebro,",
+   "start": 3.28,
+   "end": 4.08
+  },
+  {
+   "w": "que",
+   "start": 4.16,
+   "end": 4.24
+  },
+  {
+   "w": "parece",
+   "start": 4.32,
+   "end": 4.48
+  },
+  {
+   "w": "que",
+   "start": 4.52,
+   "end": 4.56
+  },
+  {
+   "w": "no",
+   "start": 4.64,
+   "end": 4.72
+  },
+  {
+   "w": "confía",
+   "start": 4.8,
+   "end": 5.2
+  },
+  {
+   "w": "ni",
+   "start": 5.28,
+   "end": 5.36
+  },
+  {
+   "w": "en",
+   "start": 5.44,
+   "end": 5.52
+  },
+  {
+   "w": "ese",
+   "start": 5.64,
+   "end": 5.76
+  },
+  {
+   "w": "lugar!",
+   "start": 5.84,
+   "end": 6.32
+  },
+  {
+   "w": "Esto",
+   "start": 6.88,
+   "end": 7.12
+  },
+  {
+   "w": "se",
+   "start": 7.2,
+   "end": 7.28
+  },
+  {
+   "w": "conoce",
+   "start": 7.36,
+   "end": 7.68
+  },
+  {
+   "w": "como",
+   "start": 7.76,
+   "end": 7.84
+  },
+  {
+   "w": "el",
+   "start": 7.88,
+   "end": 7.92
+  },
+  {
+   "w": "efecto",
+   "start": 8.0,
+   "end": 8.4
+  },
+  {
+   "w": "de",
+   "start": 8.48,
+   "end": 8.52
+  },
+  {
+   "w": "la",
+   "start": 8.56,
+   "end": 8.64
+  },
+  {
+   "w": "primera",
+   "start": 8.72,
+   "end": 9.12
+  },
+  {
+   "w": "noche.",
+   "start": 9.2,
+   "end": 9.84
+  },
+  {
+   "w": "Cuando",
+   "start": 10.08,
+   "end": 10.32
+  },
+  {
+   "w": "duermes",
+   "start": 10.4,
+   "end": 10.72
+  },
+  {
+   "w": "en",
+   "start": 10.8,
+   "end": 10.88
+  },
+  {
+   "w": "un",
+   "start": 10.92,
+   "end": 10.96
+  },
+  {
+   "w": "lugar",
+   "start": 11.0,
+   "end": 11.28
+  },
+  {
+   "w": "desconocido,",
+   "start": 11.36,
+   "end": 12.24
+  },
+  {
+   "w": "tu",
+   "start": 12.32,
+   "end": 12.4
+  },
+  {
+   "w": "cerebro",
+   "start": 12.44,
+   "end": 12.8
+  },
+  {
+   "w": "puede",
+   "start": 12.84,
+   "end": 13.04
+  },
+  {
+   "w": "mantener",
+   "start": 13.12,
+   "end": 13.44
+  },
+  {
+   "w": "una",
+   "start": 13.52,
+   "end": 13.6
+  },
+  {
+   "w": "parte",
+   "start": 13.68,
+   "end": 14.04
+  },
+  {
+   "w": "más",
+   "start": 14.16,
+   "end": 14.32
+  },
+  {
+   "w": "alerta",
+   "start": 14.4,
+   "end": 14.8
+  },
+  {
+   "w": "de",
+   "start": 14.84,
+   "end": 14.88
+  },
+  {
+   "w": "lo",
+   "start": 14.96,
+   "end": 15.0
+  },
+  {
+   "w": "normal,",
+   "start": 15.04,
+   "end": 15.76
+  },
+  {
+   "w": "vigilando",
+   "start": 15.84,
+   "end": 16.24
+  },
+  {
+   "w": "sonidos",
+   "start": 16.36,
+   "end": 16.88
+  },
+  {
+   "w": "y",
+   "start": 16.92,
+   "end": 16.96
+  },
+  {
+   "w": "movimientos",
+   "start": 17.04,
+   "end": 17.68
+  },
+  {
+   "w": "por",
+   "start": 17.76,
+   "end": 17.84
+  },
+  {
+   "w": "si",
+   "start": 17.88,
+   "end": 17.92
+  },
+  {
+   "w": "aparece",
+   "start": 18.0,
+   "end": 18.32
+  },
+  {
+   "w": "algún",
+   "start": 18.4,
+   "end": 18.64
+  },
+  {
+   "w": "peligro.",
+   "start": 18.72,
+   "end": 19.6
+  },
+  {
+   "w": "Y",
+   "start": 19.64,
+   "end": 19.68
+  },
+  {
+   "w": "esto",
+   "start": 19.84,
+   "end": 20.0
+  },
+  {
+   "w": "no",
+   "start": 20.16,
+   "end": 20.24
+  },
+  {
+   "w": "es",
+   "start": 20.32,
+   "end": 20.4
+  },
+  {
+   "w": "una",
+   "start": 20.48,
+   "end": 20.56
+  },
+  {
+   "w": "simple",
+   "start": 20.64,
+   "end": 20.88
+  },
+  {
+   "w": "teoría:",
+   "start": 20.96,
+   "end": 21.84
+  },
+  {
+   "w": "científicos",
+   "start": 21.96,
+   "end": 22.48
+  },
+  {
+   "w": "descubrieron",
+   "start": 22.56,
+   "end": 23.12
+  },
+  {
+   "w": "que,",
+   "start": 23.2,
+   "end": 23.44
+  },
+  {
+   "w": "durante",
+   "start": 23.52,
+   "end": 23.76
+  },
+  {
+   "w": "la",
+   "start": 23.84,
+   "end": 23.92
+  },
+  {
+   "w": "primera",
+   "start": 24.04,
+   "end": 24.32
+  },
+  {
+   "w": "noche,",
+   "start": 24.4,
+   "end": 24.96
+  },
+  {
+   "w": "una",
+   "start": 25.04,
+   "end": 25.12
+  },
+  {
+   "w": "parte",
+   "start": 25.28,
+   "end": 25.52
+  },
+  {
+   "w": "del",
+   "start": 25.6,
+   "end": 25.68
+  },
+  {
+   "w": "cerebro",
+   "start": 25.76,
+   "end": 26.08
+  },
+  {
+   "w": "reacciona",
+   "start": 26.16,
+   "end": 26.64
+  },
+  {
+   "w": "más",
+   "start": 26.8,
+   "end": 26.96
+  },
+  {
+   "w": "rápido",
+   "start": 27.12,
+   "end": 27.44
+  },
+  {
+   "w": "ante",
+   "start": 27.52,
+   "end": 27.68
+  },
+  {
+   "w": "sonidos",
+   "start": 27.76,
+   "end": 28.08
+  },
+  {
+   "w": "extraños.",
+   "start": 28.16,
+   "end": 28.8
+  },
+  {
+   "w": "Es",
+   "start": 29.2,
+   "end": 29.28
+  },
+  {
+   "w": "como",
+   "start": 29.36,
+   "end": 29.52
+  },
+  {
+   "w": "si",
+   "start": 29.6,
+   "end": 29.68
+  },
+  {
+   "w": "una",
+   "start": 29.76,
+   "end": 29.84
+  },
+  {
+   "w": "mitad",
+   "start": 29.92,
+   "end": 30.24
+  },
+  {
+   "w": "estuviera",
+   "start": 30.32,
+   "end": 30.64
+  },
+  {
+   "w": "durmiendo",
+   "start": 30.72,
+   "end": 31.28
+  },
+  {
+   "w": "y",
+   "start": 31.36,
+   "end": 31.44
+  },
+  {
+   "w": "la",
+   "start": 31.52,
+   "end": 31.6
+  },
+  {
+   "w": "otra",
+   "start": 31.68,
+   "end": 31.92
+  },
+  {
+   "w": "trabajando",
+   "start": 32.0,
+   "end": 32.56
+  },
+  {
+   "w": "de",
+   "start": 32.6,
+   "end": 32.64
+  },
+  {
+   "w": "guardia,",
+   "start": 32.72,
+   "end": 33.36
+  },
+  {
+   "w": "¡sin",
+   "start": 33.44,
+   "end": 33.6
+  },
+  {
+   "w": "cobrar",
+   "start": 33.68,
+   "end": 34.0
+  },
+  {
+   "w": "horas",
+   "start": 34.08,
+   "end": 34.24
+  },
+  {
+   "w": "extra!",
+   "start": 34.32,
+   "end": 34.72
+  },
+  {
+   "w": "De",
+   "start": 35.2,
+   "end": 35.28
+  },
+  {
+   "w": "hecho,",
+   "start": 35.36,
+   "end": 35.76
+  },
+  {
+   "w": "algunos",
+   "start": 35.84,
+   "end": 36.08
+  },
+  {
+   "w": "animales,",
+   "start": 36.16,
+   "end": 36.72
+  },
+  {
+   "w": "como",
+   "start": 36.8,
+   "end": 36.88
+  },
+  {
+   "w": "los",
+   "start": 36.96,
+   "end": 37.04
+  },
+  {
+   "w": "delfines",
+   "start": 37.12,
+   "end": 37.68
+  },
+  {
+   "w": "y",
+   "start": 37.76,
+   "end": 37.8
+  },
+  {
+   "w": "ciertas",
+   "start": 37.84,
+   "end": 38.24
+  },
+  {
+   "w": "aves,",
+   "start": 38.4,
+   "end": 38.8
+  },
+  {
+   "w": "pueden",
+   "start": 38.84,
+   "end": 39.04
+  },
+  {
+   "w": "dormir",
+   "start": 39.12,
+   "end": 39.44
+  },
+  {
+   "w": "con",
+   "start": 39.52,
+   "end": 39.68
+  },
+  {
+   "w": "una",
+   "start": 39.76,
+   "end": 39.84
+  },
+  {
+   "w": "mitad",
+   "start": 39.92,
+   "end": 40.24
+  },
+  {
+   "w": "del",
+   "start": 40.32,
+   "end": 40.4
+  },
+  {
+   "w": "cerebro",
+   "start": 40.48,
+   "end": 40.8
+  },
+  {
+   "w": "despierta.",
+   "start": 40.92,
+   "end": 41.84
+  },
+  {
+   "w": "Pero",
+   "start": 41.88,
+   "end": 42.08
+  },
+  {
+   "w": "normalmente,",
+   "start": 42.24,
+   "end": 42.88
+  },
+  {
+   "w": "la",
+   "start": 42.96,
+   "end": 43.04
+  },
+  {
+   "w": "segunda",
+   "start": 43.12,
+   "end": 43.52
+  },
+  {
+   "w": "noche",
+   "start": 43.6,
+   "end": 43.84
+  },
+  {
+   "w": "tu",
+   "start": 44.0,
+   "end": 44.08
+  },
+  {
+   "w": "cerebro",
+   "start": 44.16,
+   "end": 44.56
+  },
+  {
+   "w": "ya",
+   "start": 44.64,
+   "end": 44.72
+  },
+  {
+   "w": "reconoce",
+   "start": 44.8,
+   "end": 45.28
+  },
+  {
+   "w": "el",
+   "start": 45.32,
+   "end": 45.36
+  },
+  {
+   "w": "lugar",
+   "start": 45.4,
+   "end": 45.76
+  },
+  {
+   "w": "y",
+   "start": 45.84,
+   "end": 45.92
+  },
+  {
+   "w": "se",
+   "start": 46.0,
+   "end": 46.08
+  },
+  {
+   "w": "relaja.",
+   "start": 46.16,
+   "end": 46.96
+  },
+  {
+   "w": "Así",
+   "start": 47.04,
+   "end": 47.16
+  },
+  {
+   "w": "que",
+   "start": 47.2,
+   "end": 47.28
+  },
+  {
+   "w": "la",
+   "start": 47.36,
+   "end": 47.44
+  },
+  {
+   "w": "próxima",
+   "start": 47.48,
+   "end": 47.84
+  },
+  {
+   "w": "vez",
+   "start": 47.92,
+   "end": 48.08
+  },
+  {
+   "w": "que",
+   "start": 48.12,
+   "end": 48.16
+  },
+  {
+   "w": "duermas",
+   "start": 48.24,
+   "end": 48.64
+  },
+  {
+   "w": "mal",
+   "start": 48.72,
+   "end": 48.8
+  },
+  {
+   "w": "en",
+   "start": 48.84,
+   "end": 48.88
+  },
+  {
+   "w": "un",
+   "start": 48.96,
+   "end": 49.04
+  },
+  {
+   "w": "hotel,",
+   "start": 49.2,
+   "end": 49.6
+  },
+  {
+   "w": "recuerda:",
+   "start": 49.72,
+   "end": 50.56
+  },
+  {
+   "w": "no",
+   "start": 50.64,
+   "end": 50.72
+  },
+  {
+   "w": "fue",
+   "start": 50.88,
+   "end": 50.96
+  },
+  {
+   "w": "la",
+   "start": 51.04,
+   "end": 51.12
+  },
+  {
+   "w": "cama…",
+   "start": 51.2,
+   "end": 51.92
+  },
+  {
+   "w": "¡tu",
+   "start": 51.973,
+   "end": 52.08
+  },
+  {
+   "w": "cerebro",
+   "start": 52.16,
+   "end": 52.64
+  },
+  {
+   "w": "se",
+   "start": 52.72,
+   "end": 52.8
+  },
+  {
+   "w": "pasó",
+   "start": 52.88,
+   "end": 53.04
+  },
+  {
+   "w": "la",
+   "start": 53.08,
+   "end": 53.12
+  },
+  {
+   "w": "noche",
+   "start": 53.2,
+   "end": 53.44
+  },
+  {
+   "w": "cuidándote",
+   "start": 53.52,
+   "end": 54.24
+  },
+  {
+   "w": "en",
+   "start": 54.32,
+   "end": 54.4
+  },
+  {
+   "w": "lugar",
+   "start": 54.44,
+   "end": 54.72
+  },
+  {
+   "w": "de",
+   "start": 54.76,
+   "end": 54.8
+  },
+  {
+   "w": "dejarte",
+   "start": 54.88,
+   "end": 55.2
+  },
+  {
+   "w": "dormir!",
+   "start": 55.28,
+   "end": 55.92
+  }
+ ]
+}
