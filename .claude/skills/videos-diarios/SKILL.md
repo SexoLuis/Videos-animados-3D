@@ -68,6 +68,12 @@ Ideas aún sin usar: ver `fabrica/videos/PENDIENTE-2026-12-14.md`.
 También pidió guiones **con humor y científicos, fáciles de entender** y explicaciones **«más ilustrativas pero científicas»**: láminas cartoon con
 datos reales (gráficas con ejes, curvas hormonales, hipnograma, ondas EEG, órganos con etiquetas). Piezas listas en `lib/Ciencia.tsx`;
 referencias: `videos/2026-12-14-regla-ciencia` y `-despertar-3am-ciencia`.
+**Explicaciones «superrealistas pero cartoon» (pedido del usuario, 15-dic-2026):** «esfuérzate más; explicativo, científico, ilustrativo,
+superrealista pero cartoon». En cada explicación: zoom extremo de entrada (personaje → corte del cráneo/órgano → tejido o célula), volumen
+con degradados, relieve (surcos con sombra y brillo), brillos especulares, sombra proyectada, chispas o pulsos animados, y datos reales
+(gráficas con ejes, trazos EEG, rutas anatómicas, antes/después), siempre con contorno de tinta y caritas pequeñas. Piezas listas en
+`lib/Neuro.tsx` (CerebroReal, CabezaCorte, CabezaFrente, DelfinCerebro, MonitorReal). Referencias: `videos/2026-12-15-primera-noche` (v2)
+y `-cafeina-abstinencia` (v2: sinapsis con receptores y moléculas).
 **Cambios: haz SOLO lo que se pide (regla del usuario, 15-dic-2026).** Si pide rediseñar un elemento (p. ej. «el diseño del ano» = la
 pieza que lo representa), cambia únicamente esa pieza y deja intactas la explicación, las láminas y los demás planos. Si el alcance es
 ambiguo, pregunta antes de rehacer de más. (Error de referencia: en `2026-12-15-ano-oscuro` se rehizo toda la explicación cuando solo se

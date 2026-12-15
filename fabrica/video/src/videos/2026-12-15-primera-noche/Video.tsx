@@ -4,6 +4,8 @@
  * reacciona más rápido a sonidos raros; delfines y aves duermen con medio cerebro; la segunda noche se relaja.
  * Receta «ilustrativa» + estilo aprobado en cafeína v2: láminas científicas cartoon con colores vivos y zooms extremos
  * (cabeza → cerebro visto desde arriba con un hemisferio de guardia y otro dormido; trazos EEG izquierdo vs. derecho; cerebro de delfín).
+ * v2 (pedido: «más esfuerzo, explicativo, científico, superrealista pero cartoon»): piezas de lib/Neuro.tsx — cerebro con volumen,
+ * surcos con relieve, brillos y chispas; corte del cráneo; ruta oído derecho → hemisferio izquierdo; monitor EEG realista; delfín con cerebro visible.
  * Estilo v6: <Realce> + <Caricatura>. Protagonista: Vale (con la Dra. Lupe).
  * Fuentes: Tamaki et al. 2016 (PubMed/PMC), Brown University, ScienceDaily, Scientific American.
  */
@@ -19,6 +21,7 @@ import { Laboratorio, CalendarioPared } from '../../lib/Lugares';
 import { Caricatura, Impacto, Callout } from '../../lib/Histologia';
 import { Info, Palomita, Tache } from '../../lib/Cancer';
 import { Ejes, Etiq } from '../../lib/Ciencia';
+import { CerebroReal, CabezaCorte, CabezaFrente, DelfinCerebro, MonitorReal } from '../../lib/Neuro';
 import tiempos from './tiempos.json';
 
 export const TOTAL = 1732;
@@ -190,6 +193,7 @@ const Bocina: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 })
 );
 
 // ======================= planos =======================
+
 const P1: React.FC = () => { // No es necesariamente el colchón
   const f = useCurrentFrame();
   return (
@@ -217,19 +221,22 @@ const P2: React.FC = () => { // ni la almohada…
   );
 };
 
-const P3: React.FC = () => { // ¡es tu cerebro, (ZOOM EXTREMO cabeza → cerebro)
+const P3: React.FC = () => { // ¡es tu cerebro, (ZOOM EXTREMO cabeza → corte del cráneo → cerebro)
   const f = useCurrentFrame();
-  if (f < 16) return (
+  if (f < 11) return (
     <Stage fondo="noche" bokeh={false}>
-      <Cam cx={540} cy={ip(f, [0, 16], [1000, 890])} s={ip(f, [0, 16], [1.4, 5])}>
-        <Hotel cab={{ boca: 'o', cejas: 'arriba', mira: [0, -1] }} />
-      </Cam>
+      <Cam cx={540} cy={ip(f, [0, 11], [1000, 890])} s={ip(f, [0, 11], [1.4, 4.5])}><Hotel cab={{ boca: 'o', cejas: 'arriba', mira: [0, -1] }} /></Cam>
     </Stage>
   );
+  if (f < 22) return (
+    <Info c={['#2a3a8a', '#0a0e2a']} tarjeta={false} s={ip(f, [11, 22], [1.0, 1.9])} cx={ip(f, [11, 22], [540, 552])} cy={ip(f, [11, 22], [1100, 1040])}>
+      <CabezaCorte x={540} y={1180} s={1.6} abre={ip(f, [11, 16], [0, 1])} brillo={1} />
+    </Info>
+  );
   return (
-    <Info c={['#ff9ac0', '#4a1030']} tarjeta={false} s={ip(f, [16, 37], [1.35, 1.0])}>
-      <CerebroArriba x={540} y={1120} s={1.2} izq="alerta" der="alerta" />
-      <Impacto x={540} y={1120} t={(f - 16) / 12} r={460} c="#fff" />
+    <Info c={['#ff9ac0', '#4a1030']} tarjeta={false} s={ip(f, [22, 37], [1.35, 1.0])}>
+      <CerebroReal x={540} y={1120} s={1.15} izq="alerta" der="alerta" />
+      <Impacto x={540} y={1120} t={(f - 22) / 12} r={460} c="#fff" />
     </Info>
   );
 };
@@ -241,7 +248,7 @@ const P4: React.FC = () => { // que parece que no confía ni en ese lugar!
       <Cam cx={ip(f, [0, 81], [400, 680])} cy={1000} s={1.25}>
         <Hotel cab={{ boca: 'plana', cejas: 'enojo', mira: [Math.sin(f / 8), -0.3] }} />
       </Cam>
-      <g transform={`translate(800,700) scale(${0.45 * pop(f, 4)})`}><circle r={330} fill="#2a3a66" {...P} /><CerebroArriba x={0} y={20} s={0.85} izq="alerta" der="alerta" glow={false} /></g>
+      <g transform={`translate(800,700) scale(${0.45 * pop(f, 4)})`}><circle r={330} fill="#2a3a66" {...P} /><CerebroReal x={0} y={20} s={0.85} izq="alerta" der="alerta" /></g>
     </Stage>
   );
 };
@@ -277,31 +284,39 @@ const P6: React.FC = () => { // Cuando duermes en un lugar desconocido,
   );
 };
 
-const P7: React.FC = () => { // tu cerebro puede mantener una parte más alerta de lo normal, (ZOOM)
+const P7: React.FC = () => { // tu cerebro puede mantener una parte más alerta de lo normal, (ZOOM + lámina de ondas)
   const f = useCurrentFrame();
-  if (f < 14) return (
-    <Stage fondo="noche" bokeh={false}>
-      <Cam cx={540} cy={ip(f, [0, 14], [1000, 890])} s={ip(f, [0, 14], [1.4, 5])}><Hotel cab={{ boca: 'plana', cejas: 'cansado', mira: [0, -1] }} /></Cam>
-    </Stage>
+  if (f < 18) return (
+    <Info c={['#2a3a8a', '#0a0e2a']} tarjeta={false} s={ip(f, [0, 18], [1.0, 2.0])} cx={ip(f, [0, 18], [540, 552])} cy={ip(f, [0, 18], [1100, 1040])}>
+      <CabezaCorte x={540} y={1180} s={1.6} brillo={1} />
+    </Info>
   );
+  const onda = (x0: number, w: number, y0: number, amp: number, fr: number, c: string) => {
+    const d = 'M' + Array.from({ length: 80 }).map((_, i) => { const u = i / 79; return `${(x0 + u * w).toFixed(1)},${(y0 + Math.sin(u * fr * Math.PI * 2 - f / 5) * amp).toFixed(1)}`; }).join(' L');
+    return <g><path d={d} fill="none" stroke={INK} strokeWidth={16} strokeLinecap="round" /><path d={d} fill="none" stroke={c} strokeWidth={8} strokeLinecap="round" /></g>;
+  };
   return (
-    <Info c={['#3a2a8a', '#0a0828']} tarjeta={false} s={ip(f, [14, 105], [1.25, 1.0])}>
-      <CerebroArriba x={540} y={1150} s={1.15} izq={f > 30 ? 'alerta' : 'dormido'} der="dormido" />
-      <Impacto x={540} y={1150} t={(f - 14) / 12} r={460} c="#fff" />
-      <Callout x={330} y={1000} tx={300} ty={620} t="Alerta" o={pop(f, 34)} s={1.4} />
-      <Callout x={740} y={1000} tx={740} ty={620} t="Dormido" o={pop(f, 44)} s={1.4} />
-      <Zzz x={860} y={1500} />
+    <Info c={['#3a2a8a', '#0a0828']} tarjeta={false} s={ip(f, [18, 105], [1.2, 1.0])}>
+      <CerebroReal x={540} y={1020} s={0.95} izq={f > 34 ? 'alerta' : 'dormido'} der="dormido" />
+      <Impacto x={540} y={1020} t={(f - 18) / 12} r={460} c="#fff" />
+      <rect x={70} y={1400} width={440} height={190} rx={24} fill="#0e1a3a" {...P} strokeWidth={6} />
+      <rect x={570} y={1400} width={440} height={190} rx={24} fill="#0e1a3a" {...P} strokeWidth={6} />
+      {onda(95, 390, 1495, 22, 7, '#ffd23f')}
+      {onda(595, 390, 1495, 62, 2, '#7ab0ff')}
+      <Etiq x={290} y={1660} t="Sueño ligero" s={1.15} c="#ffd23f" o={pop(f, 36)} />
+      <Etiq x={790} y={1660} t="Sueño profundo" s={1.15} c="#9ab8ff" o={pop(f, 46)} />
     </Info>
   );
 };
 
-const P8: React.FC = () => { // vigilando sonidos
+const P8: React.FC = () => { // vigilando sonidos (ruta: oído derecho → hemisferio izquierdo)
   const f = useCurrentFrame();
   return (
-    <Info c={['#3a2a8a', '#0a0828']} tarjeta={false}>
-      <CerebroArriba x={660} y={1150} s={0.9} izq="alerta" der="dormido" />
-      <Sonido x={-60} y={1150} dir={1} c="#ffd23f" />
-      <g transform="translate(250,1150)"><path d="M0,-60 q-60,0 -60,60 q0,50 40,60 q30,10 20,40" fill="#f1b38a" {...P} strokeWidth={6} /></g>
+    <Info c={['#1a4a7a', '#04122a']} tarjeta={false}>
+      <CabezaFrente x={560} y={1130} s={1.05} t={ip(f, [2, 30], [0, 1])} />
+      <Sonido x={-80} y={1172} dir={1} c="#ffd23f" />
+      <Callout x={245} y={1172} tx={260} ty={1640} t="Oído derecho" o={pop(f, 4)} s={1.15} />
+      <Callout x={720} y={930} tx={690} ty={640} t="Lado izquierdo" o={pop(f, 18)} s={1.15} />
     </Info>
   );
 };
@@ -358,7 +373,7 @@ const P12: React.FC = () => { // científicos descubrieron que,
         <rect x={-400} y={-300} width={1880} height={2600} fill="#2a3a5a" />
         <rect x={-400} y={1500} width={1880} height={700} fill="#3a4a6a" {...P} />
         <Voluntario x={420} y={1380} s={1.0} />
-        <MonitorEEG x={620} y={800} s={0.75} pico={0} />
+        <MonitorReal x={600} y={820} s={0.72} pico={0} marca={false} />
         <Persona r={LUPE} x={900} y={1250} s={0.6} cabeza={{ boca: 'o', cejas: 'arriba', mira: [-1, -0.6] }} brazoI={{ e: [-220, 100], m: [-120, 160], mano: 'abierta' }} brazoD={abajoD} />
       </Cam>
     </Stage>
@@ -375,13 +390,19 @@ const P13: React.FC = () => { // durante la primera noche,
   );
 };
 
-const P14: React.FC = () => { // una parte del cerebro reacciona más rápido
+const P14: React.FC = () => { // una parte del cerebro reacciona más rápido (EEG + despertares izq vs der)
   const f = useCurrentFrame();
+  const b = ip(f, [24, 50], [0, 1]);
   return (
     <Info c={['#1a5a6a', '#041a20']} tarjeta={false}>
-      <MonitorEEG x={540} y={1050} s={1.25} pico={ip(f, [10, 24], [0, 1])} />
-      <Callout x={540 + 0.62 * 660 * 1.25 - 330 * 1.25} y={1050 - 90 * 1.25 - 120} tx={600} ty={560} t="¡Más rápido!" o={pop(f, 24)} s={1.3} />
-      <Sonido x={60} y={1560} dir={1} c="#ffd23f" raro />
+      <MonitorReal x={540} y={860} s={0.95} pico={ip(f, [8, 22], [0, 1])} />
+      <Callout x={540 + (0.62 * 660 - 330) * 0.95} y={860 - 90 * 0.95 - 110} tx={560} ty={560} t="¡Más rápido!" o={pop(f, 22)} s={1.25} />
+      <rect x={180} y={1260} width={720} height={420} rx={30} fill="#fffaf0" {...P} />
+      <Ejes x={300} y={1600} w={500} h={260} yl="Despertares" />
+      <rect x={380} y={1600 - 240 * b} width={130} height={240 * b} rx={12} fill="#ffd23f" {...P} />
+      <rect x={600} y={1600 - 90 * b} width={130} height={90 * b} rx={12} fill="#7ab0ff" {...P} />
+      <Etiq x={445} y={1645} t="Izq." s={0.95} />
+      <Etiq x={665} y={1645} t="Der." s={0.95} />
     </Info>
   );
 };
@@ -405,7 +426,7 @@ const P16: React.FC = () => { // Es como si una mitad estuviera durmiendo
   const f = useCurrentFrame();
   return (
     <Info c={['#3a5ad8', '#0a1040']} tarjeta={false} s={ip(f, [0, 65], [1.15, 1.0])}>
-      <CerebroArriba x={540} y={1150} s={1.2} izq="normal" der="dormido" />
+      <CerebroReal x={540} y={1150} s={1.2} izq="normal" der="dormido" />
       <Zzz x={820} y={720} />
     </Info>
   );
@@ -415,7 +436,7 @@ const P17: React.FC = () => { // y la otra trabajando de guardia,
   const f = useCurrentFrame();
   return (
     <Info c={['#3a2a8a', '#0a0828']} tarjeta={false} s={ip(f, [0, 62], [1.0, 1.08])}>
-      <CerebroArriba x={600} y={1150} s={1.1} izq="guardia" der="dormido" />
+      <CerebroReal x={600} y={1150} s={1.1} izq="guardia" der="dormido" />
     </Info>
   );
 };
@@ -424,7 +445,7 @@ const P18: React.FC = () => { // ¡sin cobrar horas extra!
   const f = useCurrentFrame();
   return (
     <Info c={['#ff9a4a', '#4a1a08']} tarjeta={false}>
-      <CerebroArriba x={420} y={1250} s={0.8} izq="guardia" der="dormido" />
+      <CerebroReal x={420} y={1250} s={0.8} izq="guardia" der="dormido" />
       <Reloj x={800} y={760} r={130} hora={3} cara ojos="sueño" />
       <Cifra x={800} y={1080} texto="$0" s={1.0 * pop(f, 8)} />
     </Info>
@@ -449,10 +470,11 @@ const P20: React.FC = () => { // como los delfines
   const f = useCurrentFrame();
   return (
     <Stage colores={['#2a6aa8', '#041a3a']} bokeh={false}>
-      <Cam cx={600} cy={1150} s={ip(f, [0, 21], [1.2, 1.5])}>
+      <Cam cx={600} cy={1150} s={ip(f, [0, 21], [1.0, 1.25])}>
         <rect x={-400} y={-300} width={1880} height={2600} fill="#0e5a8a" />
+        {Array.from({ length: 6 }).map((_, i) => <path key={i} d={`M${-200 + i * 300},${-300} L${-100 + i * 300},2200`} stroke="#bfe8ff" strokeWidth={60} opacity={0.08} />)}
         {Array.from({ length: 14 }).map((_, i) => <circle key={i} cx={rnd(i) * 1080} cy={1920 - ((f * 3 + i * 140) % 1500)} r={8 + rnd(i) * 8} fill="#fff" opacity={0.3} />)}
-        <Delfin x={540} y={1150} s={1.1} />
+        <DelfinCerebro x={540} y={1150} s={1.15} turno={0} />
       </Cam>
     </Stage>
   );
@@ -475,11 +497,10 @@ const P22: React.FC = () => { // pueden dormir con una mitad del cerebro despier
   const turno = Math.floor(f / 30) % 2;
   return (
     <Info c={['#1a6a8a', '#041a2a']} tarjeta={false} s={ip(f, [0, 91], [1.0, 1.06])}>
-      <Delfin x={540} y={1500} s={0.6} />
-      <CerebroArriba x={540} y={1010} s={0.8} izq={turno ? 'dormido' : 'alerta'} der={turno ? 'alerta' : 'dormido'} />
-      <path d="M380,1300 Q540,1380 700,1300" fill="none" stroke="#fff" strokeWidth={10} strokeLinecap="round" />
-      <path d="M680,1280 L705,1302 L676,1320" fill="none" stroke="#fff" strokeWidth={10} strokeLinecap="round" strokeLinejoin="round" />
-      <Callout x={turno ? 760 : 320} y={900} tx={turno ? 700 : 380} ty={680} t="Despierta" o={pop(f, 6)} s={1.3} />
+      <DelfinCerebro x={500} y={1080} s={1.45} turno={turno} />
+      <Callout x={660} y={1020} tx={760} ty={660} t={turno ? 'Duerme' : 'Despierta'} o={pop(f, 4)} s={1.3} />
+      <Callout x={804} y={1051} tx={780} ty={1560} t={turno ? 'Ojo cerrado' : 'Ojo abierto'} o={pop(f, 12)} s={1.2} />
+      <Reloj x={220} y={1560} r={90} hora={ip(f, [0, 91], [1, 5])} />
     </Info>
   );
 };
@@ -502,7 +523,7 @@ const P24: React.FC = () => { // tu cerebro ya reconoce el lugar
       <Cam cx={540} cy={1100} s={1.1}>
         <Hotel cab={{ boca: 'sonrisa', cejas: 'normal', parpado: 0.5 }} />
       </Cam>
-      <g transform={`translate(800,700) scale(${0.45 * pop(f, 2)})`}><circle r={330} fill="#2a3a66" {...P} /><CerebroArriba x={0} y={20} s={0.85} izq="relajado" der="relajado" glow={false} /></g>
+      <g transform={`translate(800,700) scale(${0.45 * pop(f, 2)})`}><circle r={330} fill="#2a3a66" {...P} /><CerebroReal x={0} y={20} s={0.85} izq="relajado" der="relajado" /></g>
       <Palomita x={300} y={700} s={1.2 * pop(f, 20)} />
     </Stage>
   );
@@ -565,7 +586,7 @@ const P29: React.FC = () => { // ¡tu cerebro se pasó la noche cuidándote
   return (
     <Stage fondo="noche" bokeh={false}>
       <Cam cx={540} cy={1080} s={1.1}>
-        <Hotel cab={{ dormido: true, boca: 'plana' }} encima={<g transform={`translate(780,${830 + Math.sin(f / 8) * 14}) scale(0.42)`}><CerebroArriba x={0} y={0} izq="guardia" der="dormido" /></g>} />
+        <Hotel cab={{ dormido: true, boca: 'plana' }} encima={<g transform={`translate(780,${830 + Math.sin(f / 8) * 14}) scale(0.42)`}><CerebroReal x={0} y={0} izq="guardia" der="dormido" /></g>} />
       </Cam>
     </Stage>
   );
@@ -578,7 +599,7 @@ const P30: React.FC = () => { // en lugar de dejarte dormir!
       <Cam cx={540} cy={ip(f, [0, 104], [1000, 960])} s={ip(f, [0, 104], [1.3, 1.5])}>
         <Hotel hora={7} cab={{ boca: 'abierta', cejas: 'cansado', parpado: 0.4, ojeras: 1, mira: [0, 0] }} brazos={{ i: { e: [-230, 40], m: [-300, -60], mano: 'puño' } }} />
       </Cam>
-      <g transform={`translate(820,640) scale(${0.36 * pop(f, 10)})`}><CerebroArriba x={0} y={0} izq="guardia" der="relajado" /></g>
+      <g transform={`translate(820,640) scale(${0.36 * pop(f, 10)})`}><CerebroReal x={0} y={0} izq="guardia" der="relajado" /></g>
     </Stage>
   );
 };
