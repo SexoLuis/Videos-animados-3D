@@ -68,6 +68,9 @@ Ideas aún sin usar: ver `fabrica/videos/PENDIENTE-2026-12-14.md`.
 También pidió guiones **con humor y científicos, fáciles de entender** y explicaciones **«más ilustrativas pero científicas»**: láminas cartoon con
 datos reales (gráficas con ejes, curvas hormonales, hipnograma, ondas EEG, órganos con etiquetas). Piezas listas en `lib/Ciencia.tsx`;
 referencias: `videos/2026-12-14-regla-ciencia` y `-despertar-3am-ciencia`.
+**Guiones del usuario: se narra TODO, incluida la primera línea (regla del usuario, 15-dic-2026).** Aunque la primera línea parezca
+un título («¿Por qué…?»), es parte de la narración: nunca la quites. (Error de referencia: `2026-12-15-primera-noche` y
+`-cafeina-abstinencia` salieron sin la pregunta inicial.)
 **Explicaciones «superrealistas pero cartoon» (pedido del usuario, 15-dic-2026):** «esfuérzate más; explicativo, científico, ilustrativo,
 superrealista pero cartoon». En cada explicación: zoom extremo de entrada (personaje → corte del cráneo/órgano → tejido o célula), volumen
 con degradados, relieve (surcos con sombra y brillo), brillos especulares, sombra proyectada, chispas o pulsos animados, y datos reales

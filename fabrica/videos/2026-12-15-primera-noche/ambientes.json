@@ -1,7 +1,1 @@
-[{"desde": 0, "hasta": 2.9, "tipo": "noche", "g": 0.3}, {"desde": 2.9, "hasta": 4.1, "tipo": "cuerpo", "g": 0.3},
- {"desde": 4.1, "hasta": 6.8, "tipo": "noche", "g": 0.3}, {"desde": 6.8, "hasta": 10.0, "tipo": "naturaleza", "g": 0.2},
- {"desde": 10.0, "hasta": 12.3, "tipo": "calle", "g": 0.25}, {"desde": 12.3, "hasta": 16.8, "tipo": "cuerpo", "g": 0.3},
- {"desde": 16.8, "hasta": 19.6, "tipo": "noche", "g": 0.3}, {"desde": 19.6, "hasta": 29.1, "tipo": "control", "g": 0.2},
- {"desde": 29.1, "hasta": 35.1, "tipo": "cuerpo", "g": 0.3}, {"desde": 35.1, "hasta": 38.8, "tipo": "lluvia", "g": 0.15},
- {"desde": 38.8, "hasta": 41.8, "tipo": "cuerpo", "g": 0.3}, {"desde": 41.8, "hasta": 49.7, "tipo": "noche", "g": 0.3},
- {"desde": 49.7, "hasta": 50.6, "tipo": "oficina", "g": 0.2}, {"desde": 50.6, "hasta": 57.8, "tipo": "noche", "g": 0.3}]
+[{"desde": 0, "hasta": 9.4, "tipo": "noche", "g": 0.3}, {"desde": 9.4, "hasta": 10.6, "tipo": "cuerpo", "g": 0.3}, {"desde": 10.6, "hasta": 13.3, "tipo": "noche", "g": 0.3}, {"desde": 13.3, "hasta": 16.5, "tipo": "naturaleza", "g": 0.2}, {"desde": 16.5, "hasta": 18.8, "tipo": "calle", "g": 0.25}, {"desde": 18.8, "hasta": 23.3, "tipo": "cuerpo", "g": 0.3}, {"desde": 23.3, "hasta": 26.1, "tipo": "noche", "g": 0.3}, {"desde": 26.1, "hasta": 35.6, "tipo": "control", "g": 0.2}, {"desde": 35.6, "hasta": 41.6, "tipo": "cuerpo", "g": 0.3}, {"desde": 41.6, "hasta": 45.3, "tipo": "lluvia", "g": 0.15}, {"desde": 45.3, "hasta": 48.3, "tipo": "cuerpo", "g": 0.3}, {"desde": 48.3, "hasta": 56.2, "tipo": "noche", "g": 0.3}, {"desde": 56.2, "hasta": 57.1, "tipo": "oficina", "g": 0.2}, {"desde": 57.1, "hasta": 64.3, "tipo": "noche", "g": 0.3}]

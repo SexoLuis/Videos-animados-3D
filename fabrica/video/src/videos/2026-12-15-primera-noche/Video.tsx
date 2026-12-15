@@ -4,6 +4,7 @@
  * reacciona más rápido a sonidos raros; delfines y aves duermen con medio cerebro; la segunda noche se relaja.
  * Receta «ilustrativa» + estilo aprobado en cafeína v2: láminas científicas cartoon con colores vivos y zooms extremos
  * (cabeza → cerebro visto desde arriba con un hemisferio de guardia y otro dormido; trazos EEG izquierdo vs. derecho; cerebro de delfín).
+ * v3: se añadió la pregunta inicial del guion (antes se tomó por título y no se narró); todo se recorrió 6,5 s.
  * v2 (pedido: «más esfuerzo, explicativo, científico, superrealista pero cartoon»): piezas de lib/Neuro.tsx — cerebro con volumen,
  * surcos con relieve, brillos y chispas; corte del cráneo; ruta oído derecho → hemisferio izquierdo; monitor EEG realista; delfín con cerebro visible.
  * Estilo v6: <Realce> + <Caricatura>. Protagonista: Vale (con la Dra. Lupe).
@@ -24,7 +25,7 @@ import { Ejes, Etiq } from '../../lib/Ciencia';
 import { CerebroReal, CabezaCorte, CabezaFrente, DelfinCerebro, MonitorReal } from '../../lib/Neuro';
 import tiempos from './tiempos.json';
 
-export const TOTAL = 1732;
+export const TOTAL = 1927;
 const P = { stroke: INK, strokeWidth: SW, strokeLinejoin: 'round' as const };
 const VALE: Rasgos = { ...REPARTO.deportista, ropa: 'playera', color: '#8ab0f0', colorS: '#6a90d0', manga: 'larga', extras: [] };
 const LUPE = REPARTO.doctora;
@@ -604,15 +605,61 @@ const P30: React.FC = () => { // en lugar de dejarte dormir!
   );
 };
 
+const Q1: React.FC = () => { // ¿Por qué cuando duermes en otro lugar
+  const f = useCurrentFrame();
+  return (
+    <Stage fondo="noche" bokeh={false}>
+      <Cam cx={540} cy={ip(f, [0, 60], [1250, 1050])} s={ip(f, [0, 60], [0.95, 1.25])}>
+        <Hotel cab={{ boca: 'plana', cejas: 'preocupado', mira: [Math.sin(f / 9), -0.6] }} inclina={Math.sin(f / 10) * 6} />
+      </Cam>
+      <Reloj x={830} y={700} r={110 * pop(f, 6)} hora={ip(f, [0, 60], [1, 1.5])} cara ojos="normal" />
+    </Stage>
+  );
+};
+
+const Q2: React.FC = () => { // que no es tu casa,
+  const f = useCurrentFrame();
+  const casa = (x: number, c: string, t: string) => (
+    <g transform={`translate(${x},1150)`}>
+      <path d="M-170,-40 L0,-200 L170,-40 Z" fill={t} {...P} />
+      <rect x={-140} y={-40} width={280} height={240} fill={c} {...P} />
+      <rect x={-40} y={70} width={80} height={130} rx={8} fill="#6a3a2a" {...P} strokeWidth={5} />
+      <rect x={-110} y={0} width={60} height={60} rx={6} fill="#ffcf4a" {...P} strokeWidth={5} /><rect x={50} y={0} width={60} height={60} rx={6} fill="#ffcf4a" {...P} strokeWidth={5} />
+    </g>
+  );
+  return (
+    <Info c={['#4a8ad8', '#0a1a40']} tarjeta={false} s={1.45} cy={1110}>
+      <g opacity={pop(f, 0)}>{casa(290, '#f4b860', '#c8503a')}</g>
+      <g opacity={pop(f, 8)}><rect x={630} y={880} width={300} height={520} fill="#6a4a8a" {...P} />
+        {Array.from({ length: 8 }).map((_, i) => <rect key={i} x={660 + (i % 2) * 140} y={920 + Math.floor(i / 2) * 110} width={100} height={70} rx={6} fill={i === 5 ? '#ffcf4a' : '#2a2a48'} {...P} strokeWidth={4} />)}</g>
+      <Palomita x={290} y={820} s={pop(f, 4)} />
+      <Tache x={780} y={760} s={pop(f, 14)} />
+    </Info>
+  );
+};
+
+const Q3: React.FC = () => { // parece que nunca logras dormir del todo bien?
+  const f = useCurrentFrame();
+  return (
+    <Stage fondo="noche" bokeh={false}>
+      <Cam cx={540} cy={ip(f, [0, 102], [1000, 920])} s={ip(f, [0, 102], [1.3, 1.7])}>
+        <Hotel cab={{ boca: 'ondulada', cejas: 'cansado', parpado: 0.6, ojeras: 1, mira: [0, -1] }} />
+      </Cam>
+      {[0, 1, 2].map((k) => <g key={k} transform={`translate(${ip(f, [k * 25, k * 25 + 40], [-120, 1200])},${720 - Math.abs(Math.sin((f - k * 25) / 6)) * 80})`}><ellipse rx={70} ry={50} fill="#fff" {...P} strokeWidth={5} /><circle cx={60} cy={-20} r={26} fill="#3a3a4a" stroke={INK} strokeWidth={4} />{[-40, 30].map((dx) => <rect key={dx} x={dx} y={40} width={12} height={34} fill="#3a3a4a" />)}</g>)}
+    </Stage>
+  );
+};
+
 // cortes justo antes de cada trozo de frase (tiempos × 30 − 2)
 const PLANOS: PlanoDef[] = [
-  [0, P1], [51, P2, 'barrido'], [86, P3, 'zoom'], [123, P4, 'barrido'], [204, P5, 'fundido'], [300, P6, 'barrido'],
-  [368, P7, 'zoom'], [473, P8, 'empuje'], [505, P9, 'barrido'], [531, P10, 'destello'], [587, P11, 'barrido'], [657, P12, 'zoom'],
-  [704, P13, 'iris'], [749, P14, 'zoom'], [824, P15, 'barrido'], [874, P16, 'destello'], [939, P17, 'empuje'], [1001, P18, 'destello'],
-  [1054, P19, 'fundido'], [1112, P20, 'zoom'], [1133, P21, 'barrido'], [1163, P22, 'zoom'], [1254, P23, 'fundido'], [1318, P24, 'iris'],
-  [1373, P25, 'fundido'], [1409, P26, 'barrido'], [1490, P27, 'zoom'], [1517, P28, 'destello'], [1557, P29, 'empuje'], [1628, P30, 'destello'],
+  [0, Q1], [58, Q2, 'barrido'], [93, Q3, 'zoom'],
+  [195, P1, 'destello'], [246, P2, 'barrido'], [281, P3, 'zoom'], [318, P4, 'barrido'], [399, P5, 'fundido'], [495, P6, 'barrido'],
+  [563, P7, 'zoom'], [668, P8, 'empuje'], [700, P9, 'barrido'], [726, P10, 'destello'], [782, P11, 'barrido'], [852, P12, 'zoom'],
+  [899, P13, 'iris'], [944, P14, 'zoom'], [1019, P15, 'barrido'], [1069, P16, 'destello'], [1134, P17, 'empuje'], [1196, P18, 'destello'],
+  [1249, P19, 'fundido'], [1307, P20, 'zoom'], [1328, P21, 'barrido'], [1358, P22, 'zoom'], [1449, P23, 'fundido'], [1513, P24, 'iris'],
+  [1568, P25, 'fundido'], [1604, P26, 'barrido'], [1685, P27, 'zoom'], [1712, P28, 'destello'], [1752, P29, 'empuje'], [1823, P30, 'destello'],
 ];
-const CLAVES = ['cerebro,', 'primera', 'alerta', 'peligro.', 'teoría:', 'rápido', 'durmiendo', 'guardia,', 'delfines', 'mitad', 'segunda', 'hotel,', 'cama…', 'cuidándote'];
+const CLAVES = ['casa,', 'cerebro,', 'primera', 'alerta', 'peligro.', 'teoría:', 'rápido', 'durmiendo', 'guardia,', 'delfines', 'mitad', 'segunda', 'hotel,', 'cama…', 'cuidándote'];
 
 export const Componente: React.FC = () => (
   <Realce>
