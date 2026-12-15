@@ -1,0 +1,10 @@
+[{"desde": 0, "hasta": 1.0, "tipo": "oficina", "g": 0.25}, {"desde": 1.0, "hasta": 2.3, "tipo": "cuerpo", "g": 0.3},
+ {"desde": 2.3, "hasta": 3.3, "tipo": "oficina", "g": 0.25}, {"desde": 3.3, "hasta": 7.1, "tipo": "control", "g": 0.2},
+ {"desde": 7.1, "hasta": 10.6, "tipo": "calle", "g": 0.2}, {"desde": 10.6, "hasta": 11.5, "tipo": "naturaleza", "g": 0.25},
+ {"desde": 11.5, "hasta": 16.4, "tipo": "cuerpo", "g": 0.3}, {"desde": 16.4, "hasta": 18.7, "tipo": "oficina", "g": 0.25},
+ {"desde": 18.7, "hasta": 22.5, "tipo": "cuerpo", "g": 0.3}, {"desde": 22.5, "hasta": 24.5, "tipo": "oficina", "g": 0.25},
+ {"desde": 24.5, "hasta": 28.3, "tipo": "cocina", "g": 0.25}, {"desde": 28.3, "hasta": 37.3, "tipo": "cuerpo", "g": 0.3},
+ {"desde": 37.3, "hasta": 38.5, "tipo": "oficina", "g": 0.25}, {"desde": 38.5, "hasta": 39.5, "tipo": "control", "g": 0.2},
+ {"desde": 39.5, "hasta": 45.6, "tipo": "cuerpo", "g": 0.3}, {"desde": 45.6, "hasta": 47.6, "tipo": "oficina", "g": 0.25},
+ {"desde": 47.6, "hasta": 49.2, "tipo": "cuerpo", "g": 0.3}, {"desde": 49.2, "hasta": 52.5, "tipo": "oficina", "g": 0.3},
+ {"desde": 52.5, "hasta": 53.8, "tipo": "control", "g": 0.2}, {"desde": 53.8, "hasta": 61.4, "tipo": "cuerpo", "g": 0.3}]
