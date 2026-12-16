@@ -1,0 +1,650 @@
+{
+ "duracion": 45.557551,
+ "palabras": [
+  {
+   "w": "Tus",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "w": "pies",
+   "start": 0.16,
+   "end": 0.42
+  },
+  {
+   "w": "huelen",
+   "start": 0.48,
+   "end": 0.72
+  },
+  {
+   "w": "a",
+   "start": 0.8,
+   "end": 0.84
+  },
+  {
+   "w": "queso",
+   "start": 0.88,
+   "end": 1.04
+  },
+  {
+   "w": "porque",
+   "start": 1.04,
+   "end": 1.16
+  },
+  {
+   "w": "tienen",
+   "start": 1.2,
+   "end": 1.573
+  },
+  {
+   "w": "bacterias",
+   "start": 1.627,
+   "end": 2.219
+  },
+  {
+   "w": "parientes",
+   "start": 2.24,
+   "end": 2.773
+  },
+  {
+   "w": "de",
+   "start": 2.84,
+   "end": 2.973
+  },
+  {
+   "w": "las",
+   "start": 3.04,
+   "end": 3.12
+  },
+  {
+   "w": "del",
+   "start": 3.2,
+   "end": 3.28
+  },
+  {
+   "w": "queso.",
+   "start": 3.32,
+   "end": 3.56
+  },
+  {
+   "w": "Pero",
+   "start": 3.62,
+   "end": 4.293
+  },
+  {
+   "w": "lo",
+   "start": 4.347,
+   "end": 4.382
+  },
+  {
+   "w": "raro",
+   "start": 4.4,
+   "end": 4.64
+  },
+  {
+   "w": "es",
+   "start": 4.76,
+   "end": 4.84
+  },
+  {
+   "w": "que",
+   "start": 4.88,
+   "end": 5.04
+  },
+  {
+   "w": "el",
+   "start": 5.12,
+   "end": 5.147
+  },
+  {
+   "w": "sudor,",
+   "start": 5.16,
+   "end": 5.48
+  },
+  {
+   "w": "solito,",
+   "start": 5.52,
+   "end": 6.24
+  },
+  {
+   "w": "casi",
+   "start": 6.347,
+   "end": 6.88
+  },
+  {
+   "w": "no",
+   "start": 7.0,
+   "end": 7.08
+  },
+  {
+   "w": "huele.",
+   "start": 7.12,
+   "end": 7.42
+  },
+  {
+   "w": "Cada",
+   "start": 7.48,
+   "end": 8.16
+  },
+  {
+   "w": "pie",
+   "start": 8.24,
+   "end": 8.32
+  },
+  {
+   "w": "tiene",
+   "start": 8.4,
+   "end": 8.7
+  },
+  {
+   "w": "unas",
+   "start": 8.72,
+   "end": 9.04
+  },
+  {
+   "w": "doscientas",
+   "start": 9.08,
+   "end": 9.584
+  },
+  {
+   "w": "cincuenta",
+   "start": 9.632,
+   "end": 10.048
+  },
+  {
+   "w": "mil",
+   "start": 10.096,
+   "end": 10.24
+  },
+  {
+   "w": "glándulas",
+   "start": 10.48,
+   "end": 10.96
+  },
+  {
+   "w": "de",
+   "start": 11.02,
+   "end": 11.14
+  },
+  {
+   "w": "sudor,",
+   "start": 11.2,
+   "end": 11.48
+  },
+  {
+   "w": "más",
+   "start": 11.52,
+   "end": 11.92
+  },
+  {
+   "w": "que",
+   "start": 12.0,
+   "end": 12.16
+  },
+  {
+   "w": "casi",
+   "start": 12.24,
+   "end": 12.4
+  },
+  {
+   "w": "cualquier",
+   "start": 12.48,
+   "end": 12.928
+  },
+  {
+   "w": "parte",
+   "start": 12.976,
+   "end": 13.26
+  },
+  {
+   "w": "del",
+   "start": 13.32,
+   "end": 13.48
+  },
+  {
+   "w": "cuerpo.",
+   "start": 13.52,
+   "end": 13.893
+  },
+  {
+   "w": "Encierras",
+   "start": 13.92,
+   "end": 14.864
+  },
+  {
+   "w": "ese",
+   "start": 14.888,
+   "end": 14.96
+  },
+  {
+   "w": "sudor",
+   "start": 15.04,
+   "end": 15.28
+  },
+  {
+   "w": "en",
+   "start": 15.32,
+   "end": 15.44
+  },
+  {
+   "w": "un",
+   "start": 15.52,
+   "end": 15.72
+  },
+  {
+   "w": "zapato",
+   "start": 15.76,
+   "end": 16.16
+  },
+  {
+   "w": "tibio",
+   "start": 16.24,
+   "end": 16.64
+  },
+  {
+   "w": "todo",
+   "start": 16.76,
+   "end": 16.88
+  },
+  {
+   "w": "el",
+   "start": 16.96,
+   "end": 17.04
+  },
+  {
+   "w": "día,",
+   "start": 17.16,
+   "end": 17.52
+  },
+  {
+   "w": "y",
+   "start": 17.56,
+   "end": 17.6
+  },
+  {
+   "w": "se",
+   "start": 17.64,
+   "end": 17.68
+  },
+  {
+   "w": "vuelve",
+   "start": 17.76,
+   "end": 18.0
+  },
+  {
+   "w": "un",
+   "start": 18.08,
+   "end": 18.16
+  },
+  {
+   "w": "spa",
+   "start": 18.24,
+   "end": 18.56
+  },
+  {
+   "w": "para",
+   "start": 18.64,
+   "end": 18.8
+  },
+  {
+   "w": "bacterias.",
+   "start": 18.84,
+   "end": 19.84
+  },
+  {
+   "w": "Ahí",
+   "start": 19.92,
+   "end": 20.08
+  },
+  {
+   "w": "viven",
+   "start": 20.12,
+   "end": 20.4
+  },
+  {
+   "w": "las",
+   "start": 20.48,
+   "end": 20.56
+  },
+  {
+   "w": "Brevibacterium,",
+   "start": 20.64,
+   "end": 21.84
+  },
+  {
+   "w": "primas",
+   "start": 21.96,
+   "end": 22.24
+  },
+  {
+   "w": "de",
+   "start": 22.28,
+   "end": 22.32
+  },
+  {
+   "w": "las",
+   "start": 22.4,
+   "end": 22.48
+  },
+  {
+   "w": "que",
+   "start": 22.56,
+   "end": 22.64
+  },
+  {
+   "w": "maduran",
+   "start": 22.72,
+   "end": 23.04
+  },
+  {
+   "w": "la",
+   "start": 23.08,
+   "end": 23.12
+  },
+  {
+   "w": "corteza",
+   "start": 23.2,
+   "end": 23.6
+  },
+  {
+   "w": "de",
+   "start": 23.64,
+   "end": 23.68
+  },
+  {
+   "w": "algunos",
+   "start": 23.76,
+   "end": 24.0
+  },
+  {
+   "w": "quesos.",
+   "start": 24.08,
+   "end": 24.8
+  },
+  {
+   "w": "Se",
+   "start": 24.88,
+   "end": 24.96
+  },
+  {
+   "w": "comen",
+   "start": 25.04,
+   "end": 25.28
+  },
+  {
+   "w": "piel",
+   "start": 25.4,
+   "end": 25.52
+  },
+  {
+   "w": "muerta",
+   "start": 25.6,
+   "end": 26.0
+  },
+  {
+   "w": "y",
+   "start": 26.08,
+   "end": 26.16
+  },
+  {
+   "w": "sudor,",
+   "start": 26.24,
+   "end": 26.8
+  },
+  {
+   "w": "y",
+   "start": 26.84,
+   "end": 26.88
+  },
+  {
+   "w": "sueltan",
+   "start": 26.96,
+   "end": 27.28
+  },
+  {
+   "w": "gases",
+   "start": 27.36,
+   "end": 27.68
+  },
+  {
+   "w": "con",
+   "start": 27.76,
+   "end": 27.84
+  },
+  {
+   "w": "olor",
+   "start": 27.92,
+   "end": 28.08
+  },
+  {
+   "w": "a",
+   "start": 28.16,
+   "end": 28.24
+  },
+  {
+   "w": "queso,",
+   "start": 28.4,
+   "end": 28.8
+  },
+  {
+   "w": "a",
+   "start": 28.84,
+   "end": 28.88
+  },
+  {
+   "w": "vinagre",
+   "start": 28.96,
+   "end": 29.52
+  },
+  {
+   "w": "y",
+   "start": 29.6,
+   "end": 29.68
+  },
+  {
+   "w": "a",
+   "start": 29.72,
+   "end": 29.76
+  },
+  {
+   "w": "ajo.",
+   "start": 29.84,
+   "end": 30.4
+  },
+  {
+   "w": "La",
+   "start": 30.64,
+   "end": 30.72
+  },
+  {
+   "w": "solución:",
+   "start": 30.8,
+   "end": 31.68
+  },
+  {
+   "w": "lava",
+   "start": 31.76,
+   "end": 32.08
+  },
+  {
+   "w": "y",
+   "start": 32.16,
+   "end": 32.24
+  },
+  {
+   "w": "seca",
+   "start": 32.32,
+   "end": 32.56
+  },
+  {
+   "w": "bien",
+   "start": 32.72,
+   "end": 32.96
+  },
+  {
+   "w": "entre",
+   "start": 33.08,
+   "end": 33.2
+  },
+  {
+   "w": "los",
+   "start": 33.28,
+   "end": 33.36
+  },
+  {
+   "w": "dedos,",
+   "start": 33.44,
+   "end": 34.08
+  },
+  {
+   "w": "alterna",
+   "start": 34.24,
+   "end": 34.48
+  },
+  {
+   "w": "zapatos",
+   "start": 34.56,
+   "end": 35.12
+  },
+  {
+   "w": "y",
+   "start": 35.16,
+   "end": 35.2
+  },
+  {
+   "w": "usa",
+   "start": 35.28,
+   "end": 35.44
+  },
+  {
+   "w": "calcetines",
+   "start": 35.52,
+   "end": 36.08
+  },
+  {
+   "w": "de",
+   "start": 36.12,
+   "end": 36.16
+  },
+  {
+   "w": "algodón.",
+   "start": 36.24,
+   "end": 37.04
+  },
+  {
+   "w": "Si",
+   "start": 37.08,
+   "end": 37.12
+  },
+  {
+   "w": "hay",
+   "start": 37.2,
+   "end": 37.28
+  },
+  {
+   "w": "comezón",
+   "start": 37.44,
+   "end": 37.92
+  },
+  {
+   "w": "o",
+   "start": 37.96,
+   "end": 38.0
+  },
+  {
+   "w": "la",
+   "start": 38.08,
+   "end": 38.16
+  },
+  {
+   "w": "piel",
+   "start": 38.24,
+   "end": 38.4
+  },
+  {
+   "w": "se",
+   "start": 38.48,
+   "end": 38.56
+  },
+  {
+   "w": "pela,",
+   "start": 38.64,
+   "end": 39.12
+  },
+  {
+   "w": "puede",
+   "start": 39.2,
+   "end": 39.36
+  },
+  {
+   "w": "ser",
+   "start": 39.44,
+   "end": 39.52
+  },
+  {
+   "w": "hongo:",
+   "start": 39.6,
+   "end": 40.16
+  },
+  {
+   "w": "ve",
+   "start": 40.24,
+   "end": 40.4
+  },
+  {
+   "w": "al",
+   "start": 40.48,
+   "end": 40.64
+  },
+  {
+   "w": "médico.",
+   "start": 40.72,
+   "end": 41.6
+  },
+  {
+   "w": "Así",
+   "start": 41.68,
+   "end": 41.8
+  },
+  {
+   "w": "que,",
+   "start": 41.84,
+   "end": 42.24
+  },
+  {
+   "w": "técnicamente,",
+   "start": 42.293,
+   "end": 43.2
+  },
+  {
+   "w": "tus",
+   "start": 43.253,
+   "end": 43.36
+  },
+  {
+   "w": "pies",
+   "start": 43.44,
+   "end": 43.6
+  },
+  {
+   "w": "están",
+   "start": 43.68,
+   "end": 43.92
+  },
+  {
+   "w": "haciendo",
+   "start": 43.973,
+   "end": 44.24
+  },
+  {
+   "w": "queso",
+   "start": 44.4,
+   "end": 44.693
+  },
+  {
+   "w": "artesanal.",
+   "start": 44.747,
+   "end": 45.6
+  }
+ ]
+}
