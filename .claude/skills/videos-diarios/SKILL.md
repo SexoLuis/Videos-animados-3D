@@ -149,6 +149,8 @@ Hay dos vías; usa la que esté disponible en la sesión:
 - El resultado trae `words` (tiempos exactos por palabra). Guárdalos en `fabrica/videos/<slug>/palabras_elevenlabs.json`
   (lista de `{start, end, type}` en el mismo orden que las palabras del guion): `alinear.py` los usa tal cual y los
   subtítulos quedan clavados a la voz. Sin ese archivo, cae al alineador por energía (puede desfasarse ~1 s).
+  Si la respuesta no trae `words` (pasó el 16-dic-2026), usa `creative_transcribe_audio` (`eleven_scribe_v1`, mismo `flow_id`,
+  `connect_from` = node_id de la voz): costó 0 créditos y devuelve `words_download_url` con los tiempos exactos.
 - Espera con `creative_get_flow_run_status` (respeta `poll_after_seconds`). **Nunca** repitas la llamada de
   generación para reintentar: cobra otra vez.
   Descarga el `content_url` con `curl -sSf -o narracion.mp3 "<url>"` en la carpeta del video.

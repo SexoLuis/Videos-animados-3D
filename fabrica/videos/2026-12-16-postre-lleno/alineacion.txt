@@ -1,0 +1,13 @@
+  0.00-  4.44  ¿Por qué, aunque estés lleno, siempre quieres comer algo dulce después?
+  4.72-  8.40  Terminas de comer y dices que no puedes ni una cucharada más.
+  8.45- 13.20  Pero llega el momento del postre y, curiosamente, las ganas de comer regresan.
+ 13.52- 18.56  Esto tiene una explicación científica llamada saciedad sensorial específica.
+ 18.88- 24.56  Cuando comes durante un rato, tu cerebro empieza a perder interés en los sabores que estás consumiendo.
+ 24.60- 30.64  Pero cuando aparece un alimento diferente, como algo dulce, tu deseo de comer puede aumentar nuevamente.
+ 30.88- 32.32  Es como si tu cerebro dijera:
+ 32.72- 37.28  «Del pollo ya tuve suficiente, pero ese pastel todavía lo quiero».
+ 37.36- 48.32  Además, los alimentos dulces pueden activar los circuitos cerebrales relacionados con la recompensa y el placer, haciendo que tengas ganas de probarlos incluso cuando ya estás satisfecho.
+ 48.36- 54.64  Por eso puedes tener el estómago lleno y aun así querer chocolate, helado o cualquier otro postre.
+ 54.72- 58.64  Así que no, no tienes un segundo estómago escondido.
+ 58.72- 63.52  ¡Tu hambre terminó, pero tus ganas de postre todavía no recibieron el memorándum!
+(tiempos exactos de ElevenLabs)
