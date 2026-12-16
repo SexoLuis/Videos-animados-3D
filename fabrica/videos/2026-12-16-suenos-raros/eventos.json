@@ -1,0 +1,12 @@
+[{"t": 0.2, "sfx": "ronquido", "g": 0.4, "d": 0.8}, {"t": 0.6, "sfx": "whoosh", "g": 0.6}, {"t": 1.35, "sfx": "golpe", "g": 0.6}, {"t": 1.4, "sfx": "zumbido", "g": 0.3, "d": 0.8},
+ {"t": 2.1, "sfx": "alarma", "g": 0.6, "d": 1.0}, {"t": 3.7, "sfx": "whoosh", "g": 0.4}, {"t": 4.2, "sfx": "boing", "g": 0.5}, {"t": 5.7, "sfx": "whoosh", "g": 0.4}, {"t": 6.0, "sfx": "campanita", "g": 0.5},
+ {"t": 7.3, "sfx": "whoosh", "g": 0.4}, {"t": 7.5, "sfx": "viento", "g": 0.5, "d": 1.6}, {"t": 9.0, "sfx": "whoosh", "g": 0.4}, {"t": 9.8, "sfx": "pop", "g": 0.5}, {"t": 11.0, "sfx": "tictac", "g": 0.4, "d": 1.4},
+ {"t": 12.9, "sfx": "whoosh", "g": 0.3}, {"t": 14.9, "sfx": "whoosh", "g": 0.6}, {"t": 15.8, "sfx": "golpe", "g": 0.5}, {"t": 17.3, "sfx": "whoosh", "g": 0.4}, {"t": 18.0, "sfx": "click", "g": 0.5},
+ {"t": 20.2, "sfx": "whoosh", "g": 0.4}, {"t": 21.6, "sfx": "ding", "g": 0.7}, {"t": 22.6, "sfx": "whoosh", "g": 0.4}, {"t": 23.0, "sfx": "zumbido", "g": 0.4, "d": 3.0},
+ {"t": 26.9, "sfx": "whoosh", "g": 0.4}, {"t": 27.6, "sfx": "click", "g": 0.5}, {"t": 30.7, "sfx": "pop", "g": 0.5}, {"t": 31.7, "sfx": "pop", "g": 0.5}, {"t": 32.5, "sfx": "pop", "g": 0.5},
+ {"t": 33.9, "sfx": "whoosh", "g": 0.4}, {"t": 37.3, "sfx": "whoosh", "g": 0.4}, {"t": 39.8, "sfx": "whoosh", "g": 0.4}, {"t": 41.4, "sfx": "ding", "g": 0.7},
+ {"t": 42.1, "sfx": "whoosh", "g": 0.4}, {"t": 43.6, "sfx": "whoosh", "g": 0.5}, {"t": 46.2, "sfx": "latido", "g": 0.5, "d": 2.0}, {"t": 46.9, "sfx": "golpe", "g": 0.4},
+ {"t": 49.3, "sfx": "whoosh", "g": 0.4}, {"t": 51.0, "sfx": "click", "g": 0.5}, {"t": 54.3, "sfx": "whoosh", "g": 0.4}, {"t": 55.7, "sfx": "burbujas", "g": 0.5, "d": 1.6},
+ {"t": 57.5, "sfx": "whoosh", "g": 0.5}, {"t": 57.6, "sfx": "boing", "g": 0.5}, {"t": 58.9, "sfx": "whoosh", "g": 0.4}, {"t": 59.6, "sfx": "risa_tuba", "g": 0.5},
+ {"t": 60.8, "sfx": "whoosh", "g": 0.4}, {"t": 61.6, "sfx": "ding", "g": 0.7}, {"t": 64.3, "sfx": "whoosh", "g": 0.4}, {"t": 67.4, "sfx": "whoosh", "g": 0.3},
+ {"t": 67.6, "sfx": "ronquido", "g": 0.4, "d": 1.2}, {"t": 71.3, "sfx": "whoosh", "g": 0.4}, {"t": 72.0, "sfx": "campanita", "g": 0.7}, {"t": 74.6, "sfx": "risa_tuba", "g": 0.6}]

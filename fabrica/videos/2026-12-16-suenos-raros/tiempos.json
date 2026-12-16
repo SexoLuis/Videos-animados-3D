@@ -1,0 +1,925 @@
+{
+ "duracion": 74.684082,
+ "palabras": [
+  {
+   "w": "¿Por",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "qué",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "w": "soñamos",
+   "start": 0.4,
+   "end": 0.8
+  },
+  {
+   "w": "cosas",
+   "start": 0.88,
+   "end": 1.2
+  },
+  {
+   "w": "tan",
+   "start": 1.28,
+   "end": 1.44
+  },
+  {
+   "w": "extrañas",
+   "start": 1.64,
+   "end": 2.08
+  },
+  {
+   "w": "que,",
+   "start": 2.16,
+   "end": 2.48
+  },
+  {
+   "w": "cuando",
+   "start": 2.56,
+   "end": 2.8
+  },
+  {
+   "w": "despertamos,",
+   "start": 2.88,
+   "end": 3.76
+  },
+  {
+   "w": "ni",
+   "start": 3.8,
+   "end": 3.84
+  },
+  {
+   "w": "siquiera",
+   "start": 3.92,
+   "end": 4.32
+  },
+  {
+   "w": "tienen",
+   "start": 4.4,
+   "end": 4.64
+  },
+  {
+   "w": "sentido?",
+   "start": 4.76,
+   "end": 5.2
+  },
+  {
+   "w": "Un",
+   "start": 5.76,
+   "end": 5.84
+  },
+  {
+   "w": "día",
+   "start": 5.92,
+   "end": 6.08
+  },
+  {
+   "w": "estás",
+   "start": 6.16,
+   "end": 6.32
+  },
+  {
+   "w": "en",
+   "start": 6.4,
+   "end": 6.48
+  },
+  {
+   "w": "tu",
+   "start": 6.52,
+   "end": 6.56
+  },
+  {
+   "w": "escuela,",
+   "start": 6.64,
+   "end": 7.28
+  },
+  {
+   "w": "al",
+   "start": 7.36,
+   "end": 7.44
+  },
+  {
+   "w": "siguiente",
+   "start": 7.52,
+   "end": 7.92
+  },
+  {
+   "w": "estás",
+   "start": 8.0,
+   "end": 8.24
+  },
+  {
+   "w": "volando",
+   "start": 8.32,
+   "end": 8.8
+  },
+  {
+   "w": "y",
+   "start": 9.04,
+   "end": 9.08
+  },
+  {
+   "w": "de",
+   "start": 9.12,
+   "end": 9.2
+  },
+  {
+   "w": "repente",
+   "start": 9.32,
+   "end": 9.68
+  },
+  {
+   "w": "aparece",
+   "start": 9.76,
+   "end": 10.08
+  },
+  {
+   "w": "alguien",
+   "start": 10.16,
+   "end": 10.4
+  },
+  {
+   "w": "que",
+   "start": 10.48,
+   "end": 10.56
+  },
+  {
+   "w": "no",
+   "start": 10.64,
+   "end": 10.72
+  },
+  {
+   "w": "veías",
+   "start": 10.8,
+   "end": 11.2
+  },
+  {
+   "w": "desde",
+   "start": 11.28,
+   "end": 11.44
+  },
+  {
+   "w": "hace",
+   "start": 11.48,
+   "end": 11.68
+  },
+  {
+   "w": "diez",
+   "start": 11.84,
+   "end": 12.08
+  },
+  {
+   "w": "años.",
+   "start": 12.24,
+   "end": 12.64
+  },
+  {
+   "w": "¿Qué",
+   "start": 13.04,
+   "end": 13.12
+  },
+  {
+   "w": "está",
+   "start": 13.2,
+   "end": 13.44
+  },
+  {
+   "w": "pasando",
+   "start": 13.52,
+   "end": 13.92
+  },
+  {
+   "w": "ahí?",
+   "start": 14.0,
+   "end": 14.32
+  },
+  {
+   "w": "La",
+   "start": 14.96,
+   "end": 15.04
+  },
+  {
+   "w": "respuesta",
+   "start": 15.36,
+   "end": 15.68
+  },
+  {
+   "w": "está",
+   "start": 15.76,
+   "end": 16.08
+  },
+  {
+   "w": "en",
+   "start": 16.12,
+   "end": 16.16
+  },
+  {
+   "w": "tu",
+   "start": 16.24,
+   "end": 16.32
+  },
+  {
+   "w": "cerebro.",
+   "start": 16.4,
+   "end": 16.88
+  },
+  {
+   "w": "Mientras",
+   "start": 17.36,
+   "end": 17.68
+  },
+  {
+   "w": "duermes,",
+   "start": 17.76,
+   "end": 18.32
+  },
+  {
+   "w": "tu",
+   "start": 18.36,
+   "end": 18.4
+  },
+  {
+   "w": "cerebro",
+   "start": 18.48,
+   "end": 18.8
+  },
+  {
+   "w": "sigue",
+   "start": 18.96,
+   "end": 19.2
+  },
+  {
+   "w": "trabajando.",
+   "start": 19.28,
+   "end": 20.12
+  },
+  {
+   "w": "Especialmente",
+   "start": 20.32,
+   "end": 21.04
+  },
+  {
+   "w": "durante",
+   "start": 21.12,
+   "end": 21.44
+  },
+  {
+   "w": "la",
+   "start": 21.48,
+   "end": 21.52
+  },
+  {
+   "w": "fase",
+   "start": 21.6,
+   "end": 21.84
+  },
+  {
+   "w": "REM,",
+   "start": 22.0,
+   "end": 22.56
+  },
+  {
+   "w": "una",
+   "start": 22.64,
+   "end": 22.72
+  },
+  {
+   "w": "etapa",
+   "start": 22.8,
+   "end": 23.04
+  },
+  {
+   "w": "del",
+   "start": 23.12,
+   "end": 23.2
+  },
+  {
+   "w": "sueño",
+   "start": 23.28,
+   "end": 23.6
+  },
+  {
+   "w": "en",
+   "start": 23.64,
+   "end": 23.68
+  },
+  {
+   "w": "la",
+   "start": 23.76,
+   "end": 23.8
+  },
+  {
+   "w": "que",
+   "start": 23.84,
+   "end": 23.92
+  },
+  {
+   "w": "la",
+   "start": 23.96,
+   "end": 24.0
+  },
+  {
+   "w": "actividad",
+   "start": 24.12,
+   "end": 24.48
+  },
+  {
+   "w": "cerebral",
+   "start": 24.56,
+   "end": 25.04
+  },
+  {
+   "w": "es",
+   "start": 25.12,
+   "end": 25.28
+  },
+  {
+   "w": "muy",
+   "start": 25.52,
+   "end": 25.68
+  },
+  {
+   "w": "intensa.",
+   "start": 25.76,
+   "end": 26.32
+  },
+  {
+   "w": "Durante",
+   "start": 26.96,
+   "end": 27.28
+  },
+  {
+   "w": "este",
+   "start": 27.36,
+   "end": 27.44
+  },
+  {
+   "w": "proceso,",
+   "start": 27.52,
+   "end": 28.24
+  },
+  {
+   "w": "el",
+   "start": 28.32,
+   "end": 28.36
+  },
+  {
+   "w": "cerebro",
+   "start": 28.4,
+   "end": 28.8
+  },
+  {
+   "w": "reactiva",
+   "start": 29.0,
+   "end": 29.36
+  },
+  {
+   "w": "información",
+   "start": 29.52,
+   "end": 30.0
+  },
+  {
+   "w": "relacionada",
+   "start": 30.08,
+   "end": 30.56
+  },
+  {
+   "w": "con",
+   "start": 30.64,
+   "end": 30.72
+  },
+  {
+   "w": "recuerdos,",
+   "start": 30.8,
+   "end": 31.6
+  },
+  {
+   "w": "experiencias",
+   "start": 31.72,
+   "end": 32.48
+  },
+  {
+   "w": "y",
+   "start": 32.56,
+   "end": 32.6
+  },
+  {
+   "w": "emociones.",
+   "start": 32.64,
+   "end": 33.36
+  },
+  {
+   "w": "Los",
+   "start": 33.92,
+   "end": 34.08
+  },
+  {
+   "w": "científicos",
+   "start": 34.2,
+   "end": 34.64
+  },
+  {
+   "w": "creen",
+   "start": 34.72,
+   "end": 34.96
+  },
+  {
+   "w": "que",
+   "start": 35.04,
+   "end": 35.12
+  },
+  {
+   "w": "los",
+   "start": 35.2,
+   "end": 35.28
+  },
+  {
+   "w": "sueños",
+   "start": 35.32,
+   "end": 35.76
+  },
+  {
+   "w": "podrían",
+   "start": 35.84,
+   "end": 36.16
+  },
+  {
+   "w": "estar",
+   "start": 36.28,
+   "end": 36.4
+  },
+  {
+   "w": "relacionados",
+   "start": 36.48,
+   "end": 37.12
+  },
+  {
+   "w": "con",
+   "start": 37.2,
+   "end": 37.28
+  },
+  {
+   "w": "la",
+   "start": 37.36,
+   "end": 37.44
+  },
+  {
+   "w": "forma",
+   "start": 37.52,
+   "end": 37.76
+  },
+  {
+   "w": "en",
+   "start": 37.8,
+   "end": 37.84
+  },
+  {
+   "w": "que",
+   "start": 37.92,
+   "end": 38.0
+  },
+  {
+   "w": "procesamos",
+   "start": 38.08,
+   "end": 38.56
+  },
+  {
+   "w": "nuestras",
+   "start": 38.6,
+   "end": 38.96
+  },
+  {
+   "w": "emociones",
+   "start": 39.04,
+   "end": 39.52
+  },
+  {
+   "w": "y",
+   "start": 39.84,
+   "end": 39.92
+  },
+  {
+   "w": "organizamos",
+   "start": 40.0,
+   "end": 40.48
+  },
+  {
+   "w": "ciertos",
+   "start": 40.56,
+   "end": 40.88
+  },
+  {
+   "w": "recuerdos.",
+   "start": 40.96,
+   "end": 42.08
+  },
+  {
+   "w": "Pero",
+   "start": 42.133,
+   "end": 42.24
+  },
+  {
+   "w": "hay",
+   "start": 42.32,
+   "end": 42.4
+  },
+  {
+   "w": "algo",
+   "start": 42.48,
+   "end": 42.56
+  },
+  {
+   "w": "curioso:",
+   "start": 42.72,
+   "end": 43.6
+  },
+  {
+   "w": "durante",
+   "start": 43.68,
+   "end": 43.92
+  },
+  {
+   "w": "el",
+   "start": 43.96,
+   "end": 44.0
+  },
+  {
+   "w": "sueño",
+   "start": 44.08,
+   "end": 44.32
+  },
+  {
+   "w": "REM,",
+   "start": 44.48,
+   "end": 45.04
+  },
+  {
+   "w": "las",
+   "start": 45.12,
+   "end": 45.2
+  },
+  {
+   "w": "regiones",
+   "start": 45.36,
+   "end": 45.6
+  },
+  {
+   "w": "cerebrales",
+   "start": 45.68,
+   "end": 46.16
+  },
+  {
+   "w": "relacionadas",
+   "start": 46.24,
+   "end": 46.8
+  },
+  {
+   "w": "con",
+   "start": 46.88,
+   "end": 46.96
+  },
+  {
+   "w": "las",
+   "start": 47.04,
+   "end": 47.12
+  },
+  {
+   "w": "emociones",
+   "start": 47.2,
+   "end": 47.68
+  },
+  {
+   "w": "están",
+   "start": 47.76,
+   "end": 48.24
+  },
+  {
+   "w": "muy",
+   "start": 48.293,
+   "end": 48.4
+  },
+  {
+   "w": "activas,",
+   "start": 48.6,
+   "end": 49.28
+  },
+  {
+   "w": "mientras",
+   "start": 49.32,
+   "end": 49.6
+  },
+  {
+   "w": "que",
+   "start": 49.68,
+   "end": 49.733
+  },
+  {
+   "w": "algunas",
+   "start": 49.787,
+   "end": 50.16
+  },
+  {
+   "w": "áreas",
+   "start": 50.2,
+   "end": 50.4
+  },
+  {
+   "w": "encargadas",
+   "start": 50.48,
+   "end": 51.04
+  },
+  {
+   "w": "del",
+   "start": 51.12,
+   "end": 51.2
+  },
+  {
+   "w": "pensamiento",
+   "start": 51.24,
+   "end": 51.76
+  },
+  {
+   "w": "lógico",
+   "start": 51.84,
+   "end": 52.24
+  },
+  {
+   "w": "reducen",
+   "start": 52.48,
+   "end": 52.96
+  },
+  {
+   "w": "su",
+   "start": 53.04,
+   "end": 53.12
+  },
+  {
+   "w": "actividad.",
+   "start": 53.24,
+   "end": 54.24
+  },
+  {
+   "w": "Por",
+   "start": 54.32,
+   "end": 54.4
+  },
+  {
+   "w": "eso,",
+   "start": 54.52,
+   "end": 54.88
+  },
+  {
+   "w": "en",
+   "start": 54.96,
+   "end": 55.04
+  },
+  {
+   "w": "tus",
+   "start": 55.08,
+   "end": 55.2
+  },
+  {
+   "w": "sueños",
+   "start": 55.24,
+   "end": 55.6
+  },
+  {
+   "w": "puedes",
+   "start": 55.68,
+   "end": 55.92
+  },
+  {
+   "w": "estar",
+   "start": 56.04,
+   "end": 56.16
+  },
+  {
+   "w": "hablando",
+   "start": 56.2,
+   "end": 56.56
+  },
+  {
+   "w": "con",
+   "start": 56.6,
+   "end": 56.64
+  },
+  {
+   "w": "un",
+   "start": 56.72,
+   "end": 56.88
+  },
+  {
+   "w": "pez,",
+   "start": 57.04,
+   "end": 57.44
+  },
+  {
+   "w": "caminando",
+   "start": 57.52,
+   "end": 57.92
+  },
+  {
+   "w": "por",
+   "start": 58.0,
+   "end": 58.08
+  },
+  {
+   "w": "el",
+   "start": 58.12,
+   "end": 58.16
+  },
+  {
+   "w": "techo",
+   "start": 58.24,
+   "end": 58.64
+  },
+  {
+   "w": "o",
+   "start": 58.88,
+   "end": 58.96
+  },
+  {
+   "w": "llegando",
+   "start": 59.013,
+   "end": 59.28
+  },
+  {
+   "w": "desnudo",
+   "start": 59.36,
+   "end": 59.84
+  },
+  {
+   "w": "al",
+   "start": 59.88,
+   "end": 59.92
+  },
+  {
+   "w": "trabajo…",
+   "start": 60.0,
+   "end": 60.8
+  },
+  {
+   "w": "y",
+   "start": 60.84,
+   "end": 60.88
+  },
+  {
+   "w": "no",
+   "start": 60.96,
+   "end": 61.04
+  },
+  {
+   "w": "cuestionarte",
+   "start": 61.12,
+   "end": 61.84
+  },
+  {
+   "w": "absolutamente",
+   "start": 61.92,
+   "end": 63.04
+  },
+  {
+   "w": "nada.",
+   "start": 63.28,
+   "end": 63.96
+  },
+  {
+   "w": "Todavía",
+   "start": 64.32,
+   "end": 64.64
+  },
+  {
+   "w": "no",
+   "start": 64.72,
+   "end": 64.8
+  },
+  {
+   "w": "sabemos",
+   "start": 64.88,
+   "end": 65.2
+  },
+  {
+   "w": "con",
+   "start": 65.28,
+   "end": 65.36
+  },
+  {
+   "w": "certeza",
+   "start": 65.44,
+   "end": 65.92
+  },
+  {
+   "w": "por",
+   "start": 66.0,
+   "end": 66.16
+  },
+  {
+   "w": "qué",
+   "start": 66.24,
+   "end": 66.4
+  },
+  {
+   "w": "soñamos.",
+   "start": 66.48,
+   "end": 67.12
+  },
+  {
+   "w": "Pero",
+   "start": 67.44,
+   "end": 67.6
+  },
+  {
+   "w": "parece",
+   "start": 67.72,
+   "end": 68.0
+  },
+  {
+   "w": "que,",
+   "start": 68.08,
+   "end": 68.4
+  },
+  {
+   "w": "cuando",
+   "start": 68.44,
+   "end": 68.64
+  },
+  {
+   "w": "duermes,",
+   "start": 68.72,
+   "end": 69.36
+  },
+  {
+   "w": "tu",
+   "start": 69.4,
+   "end": 69.44
+  },
+  {
+   "w": "cerebro",
+   "start": 69.52,
+   "end": 69.92
+  },
+  {
+   "w": "sigue",
+   "start": 70.0,
+   "end": 70.32
+  },
+  {
+   "w": "trabajando…",
+   "start": 70.4,
+   "end": 71.36
+  },
+  {
+   "w": "¡solo",
+   "start": 71.387,
+   "end": 71.6
+  },
+  {
+   "w": "que",
+   "start": 71.64,
+   "end": 71.68
+  },
+  {
+   "w": "el",
+   "start": 71.72,
+   "end": 71.76
+  },
+  {
+   "w": "departamento",
+   "start": 71.84,
+   "end": 72.4
+  },
+  {
+   "w": "de",
+   "start": 72.48,
+   "end": 72.56
+  },
+  {
+   "w": "lógica",
+   "start": 72.64,
+   "end": 73.04
+  },
+  {
+   "w": "se",
+   "start": 73.2,
+   "end": 73.28
+  },
+  {
+   "w": "fue",
+   "start": 73.44,
+   "end": 73.52
+  },
+  {
+   "w": "de",
+   "start": 73.6,
+   "end": 73.68
+  },
+  {
+   "w": "vacaciones!",
+   "start": 73.76,
+   "end": 74.72
+  }
+ ]
+}
