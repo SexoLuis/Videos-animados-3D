@@ -1,0 +1,10 @@
+  0.00-  3.72  Esas manchitas flotantes son sombras dentro de tu ojo.
+  4.00-  7.60  Pero lo raro es que huyen cada vez que intentas mirarlas.
+  7.92- 13.60  Tu ojo está relleno de un gel transparente, el vítreo, hecho de agua y fibras de colágeno.
+ 14.08- 19.84  Con los años, ese gel se vuelve más aguado y se encoge, y las fibras se juntan en grumitos.
+ 20.40- 26.48  Cuando entra la luz, esos grumos proyectan su sombra sobre la retina, como una mosca frente a un proyector.
+ 26.88- 31.20  Y como flotan dentro del gel, cuando mueves el ojo, se mueven con él:
+ 31.28- 33.16  por eso nunca las alcanzas.
+ 33.44- 36.72  Se notan más frente a un cielo azul o una pared blanca.
+ 36.96- 45.92  Casi siempre son inofensivas, pero si de pronto aparecen muchas, con destellos o una sombra como cortina, ve al oculista ese mismo día.
+(tiempos exactos de ElevenLabs)

@@ -1,0 +1,650 @@
+{
+ "duracion": 46.210612,
+ "palabras": [
+  {
+   "w": "Con",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "w": "nervios,",
+   "start": 0.24,
+   "end": 0.88
+  },
+  {
+   "w": "tu",
+   "start": 0.92,
+   "end": 0.96
+  },
+  {
+   "w": "cerebro",
+   "start": 1.04,
+   "end": 1.36
+  },
+  {
+   "w": "le",
+   "start": 1.44,
+   "end": 1.52
+  },
+  {
+   "w": "ordena",
+   "start": 1.64,
+   "end": 2
+  },
+  {
+   "w": "a",
+   "start": 2.027,
+   "end": 2.053
+  },
+  {
+   "w": "tu",
+   "start": 2.08,
+   "end": 2.16
+  },
+  {
+   "w": "intestino:",
+   "start": 2.24,
+   "end": 3.04
+  },
+  {
+   "w": "¡vacíate!",
+   "start": 3.12,
+   "end": 3.76
+  },
+  {
+   "w": "Pero",
+   "start": 4.24,
+   "end": 4.4
+  },
+  {
+   "w": "lo",
+   "start": 4.48,
+   "end": 4.56
+  },
+  {
+   "w": "raro",
+   "start": 4.64,
+   "end": 4.88
+  },
+  {
+   "w": "es",
+   "start": 4.96,
+   "end": 5.04
+  },
+  {
+   "w": "que",
+   "start": 5.12,
+   "end": 5.2
+  },
+  {
+   "w": "pasa",
+   "start": 5.28,
+   "end": 5.6
+  },
+  {
+   "w": "justo",
+   "start": 5.68,
+   "end": 6.08
+  },
+  {
+   "w": "antes",
+   "start": 6.16,
+   "end": 6.4
+  },
+  {
+   "w": "del",
+   "start": 6.48,
+   "end": 6.56
+  },
+  {
+   "w": "examen,",
+   "start": 6.68,
+   "end": 7.28
+  },
+  {
+   "w": "la",
+   "start": 7.32,
+   "end": 7.36
+  },
+  {
+   "w": "cita",
+   "start": 7.52,
+   "end": 7.84
+  },
+  {
+   "w": "o",
+   "start": 7.92,
+   "end": 8
+  },
+  {
+   "w": "la",
+   "start": 8.04,
+   "end": 8.08
+  },
+  {
+   "w": "carrera.",
+   "start": 8.16,
+   "end": 8.64
+  },
+  {
+   "w": "Tu",
+   "start": 9.12,
+   "end": 9.2
+  },
+  {
+   "w": "cerebro",
+   "start": 9.28,
+   "end": 9.6
+  },
+  {
+   "w": "y",
+   "start": 9.68,
+   "end": 9.72
+  },
+  {
+   "w": "tu",
+   "start": 9.76,
+   "end": 9.8
+  },
+  {
+   "w": "intestino",
+   "start": 9.84,
+   "end": 10.4
+  },
+  {
+   "w": "están",
+   "start": 10.48,
+   "end": 10.72
+  },
+  {
+   "w": "conectados",
+   "start": 10.8,
+   "end": 11.28
+  },
+  {
+   "w": "por",
+   "start": 11.36,
+   "end": 11.44
+  },
+  {
+   "w": "un",
+   "start": 11.48,
+   "end": 11.52
+  },
+  {
+   "w": "cable",
+   "start": 11.68,
+   "end": 11.92
+  },
+  {
+   "w": "directo,",
+   "start": 12,
+   "end": 12.8
+  },
+  {
+   "w": "el",
+   "start": 12.88,
+   "end": 12.96
+  },
+  {
+   "w": "nervio",
+   "start": 13.04,
+   "end": 13.36
+  },
+  {
+   "w": "vago,",
+   "start": 13.52,
+   "end": 14.16
+  },
+  {
+   "w": "y",
+   "start": 14.24,
+   "end": 14.32
+  },
+  {
+   "w": "por",
+   "start": 14.4,
+   "end": 14.48
+  },
+  {
+   "w": "mensajeros",
+   "start": 14.56,
+   "end": 15.04
+  },
+  {
+   "w": "químicos.",
+   "start": 15.12,
+   "end": 15.84
+  },
+  {
+   "w": "Ante",
+   "start": 16.08,
+   "end": 16.28
+  },
+  {
+   "w": "el",
+   "start": 16.32,
+   "end": 16.4
+  },
+  {
+   "w": "peligro,",
+   "start": 16.44,
+   "end": 17.04
+  },
+  {
+   "w": "tu",
+   "start": 17.08,
+   "end": 17.12
+  },
+  {
+   "w": "cerebro",
+   "start": 17.2,
+   "end": 17.52
+  },
+  {
+   "w": "suelta",
+   "start": 17.6,
+   "end": 17.92
+  },
+  {
+   "w": "una",
+   "start": 18,
+   "end": 18.08
+  },
+  {
+   "w": "hormona",
+   "start": 18.16,
+   "end": 18.56
+  },
+  {
+   "w": "del",
+   "start": 18.64,
+   "end": 18.72
+  },
+  {
+   "w": "estrés",
+   "start": 18.84,
+   "end": 19.12
+  },
+  {
+   "w": "llamada",
+   "start": 19.16,
+   "end": 19.52
+  },
+  {
+   "w": "CRF.",
+   "start": 19.76,
+   "end": 20.8
+  },
+  {
+   "w": "En",
+   "start": 21.2,
+   "end": 21.28
+  },
+  {
+   "w": "el",
+   "start": 21.32,
+   "end": 21.36
+  },
+  {
+   "w": "intestino,",
+   "start": 21.44,
+   "end": 22.24
+  },
+  {
+   "w": "esa",
+   "start": 22.32,
+   "end": 22.48
+  },
+  {
+   "w": "hormona",
+   "start": 22.52,
+   "end": 22.96
+  },
+  {
+   "w": "hace",
+   "start": 23,
+   "end": 23.2
+  },
+  {
+   "w": "subir",
+   "start": 23.28,
+   "end": 23.68
+  },
+  {
+   "w": "la",
+   "start": 23.72,
+   "end": 23.76
+  },
+  {
+   "w": "serotonina,",
+   "start": 23.84,
+   "end": 24.72
+  },
+  {
+   "w": "y",
+   "start": 24.76,
+   "end": 24.8
+  },
+  {
+   "w": "el",
+   "start": 24.84,
+   "end": 24.88
+  },
+  {
+   "w": "colon",
+   "start": 25.04,
+   "end": 25.36
+  },
+  {
+   "w": "empieza",
+   "start": 25.48,
+   "end": 25.84
+  },
+  {
+   "w": "a",
+   "start": 25.88,
+   "end": 25.92
+  },
+  {
+   "w": "apretar",
+   "start": 26,
+   "end": 26.48
+  },
+  {
+   "w": "y",
+   "start": 26.56,
+   "end": 26.64
+  },
+  {
+   "w": "a",
+   "start": 26.667,
+   "end": 26.693
+  },
+  {
+   "w": "empujar",
+   "start": 26.72,
+   "end": 27.28
+  },
+  {
+   "w": "como",
+   "start": 27.36,
+   "end": 27.52
+  },
+  {
+   "w": "loco.",
+   "start": 27.6,
+   "end": 28
+  },
+  {
+   "w": "Con",
+   "start": 28.4,
+   "end": 28.56
+  },
+  {
+   "w": "tanta",
+   "start": 28.64,
+   "end": 28.88
+  },
+  {
+   "w": "prisa,",
+   "start": 29.04,
+   "end": 29.52
+  },
+  {
+   "w": "no",
+   "start": 29.56,
+   "end": 29.6
+  },
+  {
+   "w": "alcanza",
+   "start": 29.68,
+   "end": 30.16
+  },
+  {
+   "w": "a",
+   "start": 30.22,
+   "end": 30.28
+  },
+  {
+   "w": "absorber",
+   "start": 30.34,
+   "end": 30.64
+  },
+  {
+   "w": "el",
+   "start": 30.68,
+   "end": 30.72
+  },
+  {
+   "w": "agua,",
+   "start": 30.8,
+   "end": 31.28
+  },
+  {
+   "w": "y",
+   "start": 31.32,
+   "end": 31.36
+  },
+  {
+   "w": "sale",
+   "start": 31.44,
+   "end": 31.68
+  },
+  {
+   "w": "todo",
+   "start": 31.92,
+   "end": 32.16
+  },
+  {
+   "w": "con",
+   "start": 32.24,
+   "end": 32.32
+  },
+  {
+   "w": "urgencia.",
+   "start": 32.4,
+   "end": 32.96
+  },
+  {
+   "w": "Se",
+   "start": 33.52,
+   "end": 33.6
+  },
+  {
+   "w": "cree",
+   "start": 33.68,
+   "end": 33.84
+  },
+  {
+   "w": "que",
+   "start": 33.92,
+   "end": 34
+  },
+  {
+   "w": "es",
+   "start": 34.08,
+   "end": 34.16
+  },
+  {
+   "w": "un",
+   "start": 34.2,
+   "end": 34.24
+  },
+  {
+   "w": "sistema",
+   "start": 34.32,
+   "end": 34.72
+  },
+  {
+   "w": "antiguo:",
+   "start": 34.8,
+   "end": 35.68
+  },
+  {
+   "w": "para",
+   "start": 35.76,
+   "end": 35.84
+  },
+  {
+   "w": "huir",
+   "start": 35.92,
+   "end": 36.08
+  },
+  {
+   "w": "de",
+   "start": 36.16,
+   "end": 36.2
+  },
+  {
+   "w": "un",
+   "start": 36.24,
+   "end": 36.28
+  },
+  {
+   "w": "león,",
+   "start": 36.32,
+   "end": 36.8
+  },
+  {
+   "w": "mejor",
+   "start": 36.88,
+   "end": 37.04
+  },
+  {
+   "w": "ir",
+   "start": 37.12,
+   "end": 37.2
+  },
+  {
+   "w": "ligero.",
+   "start": 37.28,
+   "end": 37.88
+  },
+  {
+   "w": "Lo",
+   "start": 38.16,
+   "end": 38.24
+  },
+  {
+   "w": "malo",
+   "start": 38.32,
+   "end": 38.64
+  },
+  {
+   "w": "es",
+   "start": 38.72,
+   "end": 38.8
+  },
+  {
+   "w": "que",
+   "start": 38.84,
+   "end": 38.88
+  },
+  {
+   "w": "tu",
+   "start": 38.96,
+   "end": 39.04
+  },
+  {
+   "w": "cerebro",
+   "start": 39.12,
+   "end": 39.52
+  },
+  {
+   "w": "no",
+   "start": 39.68,
+   "end": 39.76
+  },
+  {
+   "w": "distingue",
+   "start": 39.84,
+   "end": 40.32
+  },
+  {
+   "w": "entre",
+   "start": 40.4,
+   "end": 40.64
+  },
+  {
+   "w": "un",
+   "start": 40.72,
+   "end": 40.8
+  },
+  {
+   "w": "león",
+   "start": 40.88,
+   "end": 41.2
+  },
+  {
+   "w": "y",
+   "start": 41.36,
+   "end": 41.44
+  },
+  {
+   "w": "tu",
+   "start": 41.52,
+   "end": 41.6
+  },
+  {
+   "w": "jefe.",
+   "start": 41.68,
+   "end": 42.24
+  },
+  {
+   "w": "Si",
+   "start": 42.48,
+   "end": 42.56
+  },
+  {
+   "w": "te",
+   "start": 42.64,
+   "end": 42.72
+  },
+  {
+   "w": "pasa",
+   "start": 42.8,
+   "end": 43.04
+  },
+  {
+   "w": "casi",
+   "start": 43.12,
+   "end": 43.36
+  },
+  {
+   "w": "diario",
+   "start": 43.44,
+   "end": 43.84
+  },
+  {
+   "w": "o",
+   "start": 43.92,
+   "end": 44
+  },
+  {
+   "w": "con",
+   "start": 44.08,
+   "end": 44.16
+  },
+  {
+   "w": "dolor,",
+   "start": 44.24,
+   "end": 44.88
+  },
+  {
+   "w": "consulta",
+   "start": 45.12,
+   "end": 45.36
+  },
+  {
+   "w": "al",
+   "start": 45.4,
+   "end": 45.44
+  },
+  {
+   "w": "médico.",
+   "start": 45.52,
+   "end": 46.24
+  }
+ ]
+}

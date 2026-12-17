@@ -4,3 +4,5 @@ Rehechos con preguntas de la gente: regla-sincronizada (363) y despertar-3am (34
 Ideas sin usar de la lista de preguntas: orinar al llegar a casa, doble chorro, café y baño, nervios y baño, pezones en hombres,
 pies a queso, moscas volantes, nariz que sangra en invierno, tripas que rugen, pie dormido.
 Cola restante sin voz (2 guiones): 05-ejercicio-nervio-vago, 06-centenarios-bilis.
+17-dic tarea diaria: nervios-bano (342) y moscas-volantes (347). Total del día: 688 créditos; quedan 23 433.
+Ideas aún sin usar: doble chorro, tripas que rugen, pie dormido, sudor de estrés.
