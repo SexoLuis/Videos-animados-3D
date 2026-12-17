@@ -1,0 +1,880 @@
+{
+ "duracion": 66.272653,
+ "palabras": [
+  {
+   "w": "¿Por",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "qué",
+   "start": 0.2,
+   "end": 0.24
+  },
+  {
+   "w": "te",
+   "start": 0.32,
+   "end": 0.36
+  },
+  {
+   "w": "acuerdas",
+   "start": 0.4,
+   "end": 0.8
+  },
+  {
+   "w": "perfecto",
+   "start": 0.88,
+   "end": 1.52
+  },
+  {
+   "w": "de",
+   "start": 1.56,
+   "end": 1.6
+  },
+  {
+   "w": "un",
+   "start": 1.68,
+   "end": 1.76
+  },
+  {
+   "w": "chisme",
+   "start": 1.8,
+   "end": 2.08
+  },
+  {
+   "w": "de",
+   "start": 2.12,
+   "end": 2.16
+  },
+  {
+   "w": "hace",
+   "start": 2.24,
+   "end": 2.4
+  },
+  {
+   "w": "cinco",
+   "start": 2.56,
+   "end": 2.88
+  },
+  {
+   "w": "años,",
+   "start": 2.96,
+   "end": 3.44
+  },
+  {
+   "w": "pero",
+   "start": 3.52,
+   "end": 3.64
+  },
+  {
+   "w": "no",
+   "start": 3.68,
+   "end": 3.76
+  },
+  {
+   "w": "de",
+   "start": 3.8,
+   "end": 3.84
+  },
+  {
+   "w": "dónde",
+   "start": 3.92,
+   "end": 4.08
+  },
+  {
+   "w": "dejaste",
+   "start": 4.16,
+   "end": 4.48
+  },
+  {
+   "w": "las",
+   "start": 4.56,
+   "end": 4.64
+  },
+  {
+   "w": "llaves",
+   "start": 4.68,
+   "end": 4.96
+  },
+  {
+   "w": "hace",
+   "start": 5.04,
+   "end": 5.2
+  },
+  {
+   "w": "cinco",
+   "start": 5.28,
+   "end": 5.52
+  },
+  {
+   "w": "minutos?",
+   "start": 5.6,
+   "end": 6.72
+  },
+  {
+   "w": "Porque",
+   "start": 6.8,
+   "end": 6.96
+  },
+  {
+   "w": "tu",
+   "start": 7.04,
+   "end": 7.12
+  },
+  {
+   "w": "cerebro",
+   "start": 7.2,
+   "end": 7.6
+  },
+  {
+   "w": "no",
+   "start": 7.68,
+   "end": 7.84
+  },
+  {
+   "w": "guarda",
+   "start": 7.92,
+   "end": 8.24
+  },
+  {
+   "w": "todo",
+   "start": 8.32,
+   "end": 8.56
+  },
+  {
+   "w": "igual:",
+   "start": 8.64,
+   "end": 9.36
+  },
+  {
+   "w": "guarda",
+   "start": 9.48,
+   "end": 9.68
+  },
+  {
+   "w": "mejor",
+   "start": 9.76,
+   "end": 10.08
+  },
+  {
+   "w": "lo",
+   "start": 10.16,
+   "end": 10.24
+  },
+  {
+   "w": "que",
+   "start": 10.28,
+   "end": 10.32
+  },
+  {
+   "w": "habla",
+   "start": 10.4,
+   "end": 10.56
+  },
+  {
+   "w": "de",
+   "start": 10.64,
+   "end": 10.72
+  },
+  {
+   "w": "personas.",
+   "start": 10.8,
+   "end": 11.72
+  },
+  {
+   "w": "Para",
+   "start": 12.0,
+   "end": 12.16
+  },
+  {
+   "w": "nuestros",
+   "start": 12.2,
+   "end": 12.48
+  },
+  {
+   "w": "antepasados,",
+   "start": 12.56,
+   "end": 13.36
+  },
+  {
+   "w": "saber",
+   "start": 13.4,
+   "end": 13.68
+  },
+  {
+   "w": "quién",
+   "start": 13.84,
+   "end": 14.0
+  },
+  {
+   "w": "era",
+   "start": 14.08,
+   "end": 14.24
+  },
+  {
+   "w": "confiable,",
+   "start": 14.36,
+   "end": 15.04
+  },
+  {
+   "w": "quién",
+   "start": 15.08,
+   "end": 15.2
+  },
+  {
+   "w": "mentía",
+   "start": 15.28,
+   "end": 15.76
+  },
+  {
+   "w": "y",
+   "start": 15.92,
+   "end": 16.0
+  },
+  {
+   "w": "quién",
+   "start": 16.08,
+   "end": 16.24
+  },
+  {
+   "w": "andaba",
+   "start": 16.32,
+   "end": 16.56
+  },
+  {
+   "w": "con",
+   "start": 16.64,
+   "end": 16.72
+  },
+  {
+   "w": "quién",
+   "start": 16.8,
+   "end": 17.04
+  },
+  {
+   "w": "no",
+   "start": 17.28,
+   "end": 17.44
+  },
+  {
+   "w": "era",
+   "start": 17.52,
+   "end": 17.68
+  },
+  {
+   "w": "entretenimiento:",
+   "start": 17.8,
+   "end": 18.8
+  },
+  {
+   "w": "era",
+   "start": 18.88,
+   "end": 18.96
+  },
+  {
+   "w": "sobrevivir",
+   "start": 19.04,
+   "end": 19.68
+  },
+  {
+   "w": "en",
+   "start": 19.72,
+   "end": 19.76
+  },
+  {
+   "w": "grupo.",
+   "start": 19.84,
+   "end": 20.48
+  },
+  {
+   "w": "Equivocarte",
+   "start": 20.72,
+   "end": 21.28
+  },
+  {
+   "w": "de",
+   "start": 21.36,
+   "end": 21.44
+  },
+  {
+   "w": "persona",
+   "start": 21.64,
+   "end": 21.84
+  },
+  {
+   "w": "podía",
+   "start": 21.92,
+   "end": 22.16
+  },
+  {
+   "w": "costarte",
+   "start": 22.24,
+   "end": 22.64
+  },
+  {
+   "w": "comida,",
+   "start": 22.72,
+   "end": 23.36
+  },
+  {
+   "w": "aliados",
+   "start": 23.48,
+   "end": 24.0
+  },
+  {
+   "w": "o",
+   "start": 24.16,
+   "end": 24.24
+  },
+  {
+   "w": "hasta",
+   "start": 24.32,
+   "end": 24.48
+  },
+  {
+   "w": "la",
+   "start": 24.52,
+   "end": 24.56
+  },
+  {
+   "w": "vida.",
+   "start": 24.64,
+   "end": 25.2
+  },
+  {
+   "w": "Por",
+   "start": 25.44,
+   "end": 25.52
+  },
+  {
+   "w": "eso,",
+   "start": 25.6,
+   "end": 26.0
+  },
+  {
+   "w": "según",
+   "start": 26.08,
+   "end": 26.24
+  },
+  {
+   "w": "el",
+   "start": 26.28,
+   "end": 26.32
+  },
+  {
+   "w": "antropólogo",
+   "start": 26.4,
+   "end": 26.96
+  },
+  {
+   "w": "Robin",
+   "start": 27.04,
+   "end": 27.28
+  },
+  {
+   "w": "Dunbar,",
+   "start": 27.36,
+   "end": 28.16
+  },
+  {
+   "w": "dos",
+   "start": 28.28,
+   "end": 28.4
+  },
+  {
+   "w": "terceras",
+   "start": 28.48,
+   "end": 28.88
+  },
+  {
+   "w": "partes",
+   "start": 28.96,
+   "end": 29.28
+  },
+  {
+   "w": "de",
+   "start": 29.32,
+   "end": 29.36
+  },
+  {
+   "w": "lo",
+   "start": 29.4,
+   "end": 29.44
+  },
+  {
+   "w": "que",
+   "start": 29.48,
+   "end": 29.52
+  },
+  {
+   "w": "platicamos",
+   "start": 29.6,
+   "end": 30.16
+  },
+  {
+   "w": "son",
+   "start": 30.32,
+   "end": 30.48
+  },
+  {
+   "w": "temas",
+   "start": 30.56,
+   "end": 30.8
+  },
+  {
+   "w": "sociales:",
+   "start": 30.88,
+   "end": 31.84
+  },
+  {
+   "w": "hablar",
+   "start": 31.92,
+   "end": 32.24
+  },
+  {
+   "w": "de",
+   "start": 32.32,
+   "end": 32.4
+  },
+  {
+   "w": "otra",
+   "start": 32.48,
+   "end": 32.72
+  },
+  {
+   "w": "gente.",
+   "start": 32.8,
+   "end": 33.2
+  },
+  {
+   "w": "Y",
+   "start": 33.6,
+   "end": 33.68
+  },
+  {
+   "w": "en",
+   "start": 33.72,
+   "end": 33.76
+  },
+  {
+   "w": "un",
+   "start": 33.84,
+   "end": 33.88
+  },
+  {
+   "w": "experimento",
+   "start": 33.92,
+   "end": 34.48
+  },
+  {
+   "w": "de",
+   "start": 34.52,
+   "end": 34.56
+  },
+  {
+   "w": "teléfono",
+   "start": 34.64,
+   "end": 35.04
+  },
+  {
+   "w": "descompuesto,",
+   "start": 35.12,
+   "end": 35.92
+  },
+  {
+   "w": "las",
+   "start": 36.0,
+   "end": 36.08
+  },
+  {
+   "w": "historias",
+   "start": 36.24,
+   "end": 36.48
+  },
+  {
+   "w": "de",
+   "start": 36.56,
+   "end": 36.64
+  },
+  {
+   "w": "chisme",
+   "start": 36.72,
+   "end": 37.04
+  },
+  {
+   "w": "llegaron",
+   "start": 37.12,
+   "end": 37.44
+  },
+  {
+   "w": "al",
+   "start": 37.48,
+   "end": 37.52
+  },
+  {
+   "w": "final",
+   "start": 37.6,
+   "end": 37.84
+  },
+  {
+   "w": "más",
+   "start": 38.0,
+   "end": 38.16
+  },
+  {
+   "w": "completas",
+   "start": 38.24,
+   "end": 38.8
+  },
+  {
+   "w": "y",
+   "start": 38.88,
+   "end": 38.92
+  },
+  {
+   "w": "con",
+   "start": 38.96,
+   "end": 39.2
+  },
+  {
+   "w": "menos",
+   "start": 39.28,
+   "end": 39.44
+  },
+  {
+   "w": "errores",
+   "start": 39.52,
+   "end": 39.92
+  },
+  {
+   "w": "que",
+   "start": 40.16,
+   "end": 40.24
+  },
+  {
+   "w": "las",
+   "start": 40.32,
+   "end": 40.4
+  },
+  {
+   "w": "historias",
+   "start": 40.56,
+   "end": 40.88
+  },
+  {
+   "w": "sin",
+   "start": 40.96,
+   "end": 41.04
+  },
+  {
+   "w": "personas.",
+   "start": 41.12,
+   "end": 41.88
+  },
+  {
+   "w": "Tu",
+   "start": 42.08,
+   "end": 42.24
+  },
+  {
+   "w": "cerebro",
+   "start": 42.28,
+   "end": 42.72
+  },
+  {
+   "w": "marca",
+   "start": 42.88,
+   "end": 43.04
+  },
+  {
+   "w": "el",
+   "start": 43.08,
+   "end": 43.12
+  },
+  {
+   "w": "chisme",
+   "start": 43.2,
+   "end": 43.52
+  },
+  {
+   "w": "como",
+   "start": 43.6,
+   "end": 43.68
+  },
+  {
+   "w": "información",
+   "start": 43.76,
+   "end": 44.24
+  },
+  {
+   "w": "importante",
+   "start": 44.32,
+   "end": 45.04
+  },
+  {
+   "w": "y",
+   "start": 45.28,
+   "end": 45.32
+  },
+  {
+   "w": "lo",
+   "start": 45.36,
+   "end": 45.44
+  },
+  {
+   "w": "guarda",
+   "start": 45.52,
+   "end": 45.76
+  },
+  {
+   "w": "con",
+   "start": 45.84,
+   "end": 46.0
+  },
+  {
+   "w": "lujo",
+   "start": 46.08,
+   "end": 46.4
+  },
+  {
+   "w": "de",
+   "start": 46.44,
+   "end": 46.48
+  },
+  {
+   "w": "detalle:",
+   "start": 46.56,
+   "end": 47.36
+  },
+  {
+   "w": "quién,",
+   "start": 47.44,
+   "end": 48.0
+  },
+  {
+   "w": "con",
+   "start": 48.08,
+   "end": 48.16
+  },
+  {
+   "w": "quién,",
+   "start": 48.24,
+   "end": 48.88
+  },
+  {
+   "w": "dónde",
+   "start": 48.92,
+   "end": 49.28
+  },
+  {
+   "w": "y",
+   "start": 49.44,
+   "end": 49.52
+  },
+  {
+   "w": "qué",
+   "start": 49.6,
+   "end": 49.76
+  },
+  {
+   "w": "cara",
+   "start": 49.84,
+   "end": 50.0
+  },
+  {
+   "w": "puso.",
+   "start": 50.08,
+   "end": 50.48
+  },
+  {
+   "w": "En",
+   "start": 50.96,
+   "end": 51.04
+  },
+  {
+   "w": "cambio,",
+   "start": 51.12,
+   "end": 51.52
+  },
+  {
+   "w": "las",
+   "start": 51.6,
+   "end": 51.68
+  },
+  {
+   "w": "llaves",
+   "start": 51.76,
+   "end": 52.16
+  },
+  {
+   "w": "no",
+   "start": 52.2,
+   "end": 52.24
+  },
+  {
+   "w": "tenían",
+   "start": 52.32,
+   "end": 52.64
+  },
+  {
+   "w": "personas",
+   "start": 52.84,
+   "end": 53.2
+  },
+  {
+   "w": "ni",
+   "start": 53.24,
+   "end": 53.28
+  },
+  {
+   "w": "peligro,",
+   "start": 53.36,
+   "end": 54.0
+  },
+  {
+   "w": "así",
+   "start": 54.08,
+   "end": 54.2
+  },
+  {
+   "w": "que",
+   "start": 54.24,
+   "end": 54.32
+  },
+  {
+   "w": "lo",
+   "start": 54.36,
+   "end": 54.4
+  },
+  {
+   "w": "archivó",
+   "start": 54.52,
+   "end": 54.88
+  },
+  {
+   "w": "como",
+   "start": 55.0,
+   "end": 55.12
+  },
+  {
+   "w": "relleno.",
+   "start": 55.36,
+   "end": 56.08
+  },
+  {
+   "w": "Tu",
+   "start": 56.32,
+   "end": 56.4
+  },
+  {
+   "w": "memoria",
+   "start": 56.48,
+   "end": 56.88
+  },
+  {
+   "w": "no",
+   "start": 56.96,
+   "end": 57.04
+  },
+  {
+   "w": "está",
+   "start": 57.12,
+   "end": 57.32
+  },
+  {
+   "w": "fallando.",
+   "start": 57.36,
+   "end": 58.16
+  },
+  {
+   "w": "Está",
+   "start": 58.28,
+   "end": 58.46
+  },
+  {
+   "w": "haciendo",
+   "start": 58.52,
+   "end": 58.8
+  },
+  {
+   "w": "lo",
+   "start": 58.84,
+   "end": 58.88
+  },
+  {
+   "w": "que",
+   "start": 58.96,
+   "end": 59.04
+  },
+  {
+   "w": "evolucionó",
+   "start": 59.12,
+   "end": 59.84
+  },
+  {
+   "w": "para",
+   "start": 59.92,
+   "end": 60.0
+  },
+  {
+   "w": "hacer:",
+   "start": 60.107,
+   "end": 60.72
+  },
+  {
+   "w": "vigilar",
+   "start": 60.84,
+   "end": 61.28
+  },
+  {
+   "w": "al",
+   "start": 61.36,
+   "end": 61.44
+  },
+  {
+   "w": "grupo.",
+   "start": 61.64,
+   "end": 62.24
+  },
+  {
+   "w": "Las",
+   "start": 62.32,
+   "end": 62.4
+  },
+  {
+   "w": "llaves",
+   "start": 62.48,
+   "end": 62.88
+  },
+  {
+   "w": "eran",
+   "start": 62.92,
+   "end": 63.04
+  },
+  {
+   "w": "opcionales;",
+   "start": 63.12,
+   "end": 64.0
+  },
+  {
+   "w": "el",
+   "start": 64.08,
+   "end": 64.16
+  },
+  {
+   "w": "chisme",
+   "start": 64.24,
+   "end": 64.64
+  },
+  {
+   "w": "era",
+   "start": 64.88,
+   "end": 65.04
+  },
+  {
+   "w": "supervivencia.",
+   "start": 65.12,
+   "end": 66.32
+  }
+ ]
+}
