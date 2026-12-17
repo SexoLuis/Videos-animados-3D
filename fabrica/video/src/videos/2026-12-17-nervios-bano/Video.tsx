@@ -4,22 +4,26 @@
  * intestino que recibe la orden del cerebro (Impacto). Infografías a color: eje cerebro-intestino con cable,
  * nervio vago con etiqueta, mensajeros por un vaso, sala de control en alarma, hormona CRF, gráfica de serotonina,
  * colon con ondas de peristalsis, agua que no alcanza a absorberse, cueva, león, jefe = león, calendario y consultorio.
+ * v2 (pedido del usuario, 17-dic): explicación «superrealista pero cartoon» — torso translúcido con nervio vago, nervio en corte,
+ * vaso con glóbulos y receptores, amígdala, hipotálamo que suelta CRF (41 aminoácidos), pared del colon en capas con células
+ * enterocromafines que liberan serotonina, colon con haustras y peristalsis, gráfica de presión, velocímetros y agua que no se absorbe.
  * Estilo v6: <Realce> + <Caricatura>. Protagonista: Vale (con El Godín de jefe y la Dra. Lupe).
  * Fuentes: Cleveland Clinic, Well+Good (gastroenterólogo), Healthline.
  */
 import React from 'react';
 import { useCurrentFrame } from 'remotion';
-import { Stage, Cam, ip, lin, pop, shake, INK, SW, Video, PlanoDef, Gota } from '../../lib/base';
+import { Stage, Cam, ip, lin, pop, shake, rnd, INK, SW, Video, PlanoDef, Gota } from '../../lib/base';
 import { Persona, REPARTO, Realce } from '../../lib/Reparto';
 import { Hormona } from '../../lib/Utileria';
 import { Consultorio } from '../../lib/Invierno';
-import { Reloj, Comedor, Vela, Plato, SalaControl } from '../../lib/Escenarios';
+import { Reloj, Comedor, Vela, Plato } from '../../lib/Escenarios';
 import { Bano, Parque, Aula } from '../../lib/Escenas2';
 import { Oficina, CalendarioPared } from '../../lib/Lugares';
 import { Cerebro, Intestino, Mensajero, Ojitos, Boquita } from '../../lib/Cuerpo';
 import { Caricatura, Impacto, Callout } from '../../lib/Histologia';
-import { Info, Palomita, Tache, VasoTubo } from '../../lib/Cancer';
+import { Info, Palomita, Tache } from '../../lib/Cancer';
 import { Ejes } from '../../lib/Ciencia';
+import { CerebroReal, CabezaCorte } from '../../lib/Neuro';
 import tiempos from './tiempos.json';
 
 export const TOTAL = 1442;
@@ -93,39 +97,113 @@ const Leon: React.FC<{ x: number; y: number; s?: number; ruge?: number; corre?: 
   );
 };
 
-/** Corte del colon: tubo horizontal con pared muscular; onda = posición de la contracción (0-1); bolo = posición del bolo */
-const Colon: React.FC<{ y?: number; onda: number; bolo: number; agua?: number; absorbe?: number; prisa?: number }> = ({ y = 1180, onda, bolo, agua = 0, absorbe = 1, prisa = 0 }) => {
+/** Degradados y filtros de las láminas «superrealistas pero cartoon» */
+const DefsX: React.FC = () => (
+  <defs>
+    <radialGradient id="nx-piel" cx="40%" cy="30%" r="80%"><stop offset="0" stopColor="#eef9ff" stopOpacity={0.95} /><stop offset="1" stopColor="#8ec8e8" stopOpacity={0.95} /></radialGradient>
+    <linearGradient id="nx-tripa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ffb8c8" /><stop offset="0.5" stopColor="#f07890" /><stop offset="1" stopColor="#b84860" /></linearGradient>
+    <linearGradient id="nx-colon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ffa880" /><stop offset="0.5" stopColor="#e86a5a" /><stop offset="1" stopColor="#a8403a" /></linearGradient>
+    <linearGradient id="nx-mucosa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ffd0dc" /><stop offset="0.5" stopColor="#ffeef2" /><stop offset="1" stopColor="#ffc0cc" /></linearGradient>
+    <linearGradient id="nx-nervioV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff6c0" /><stop offset="0.45" stopColor="#ffd23f" /><stop offset="1" stopColor="#b88010" /></linearGradient>
+    <linearGradient id="nx-sangre" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#b8304a" /><stop offset="0.5" stopColor="#6a0a1a" /><stop offset="1" stopColor="#a8203a" /></linearGradient>
+    <linearGradient id="nx-pared" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ff9aa8" /><stop offset="1" stopColor="#d85a70" /></linearGradient>
+    <linearGradient id="nx-musc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ff7a7a" /><stop offset="1" stopColor="#b8303a" /></linearGradient>
+    <radialGradient id="nx-cer" cx="35%" cy="30%" r="80%"><stop offset="0" stopColor="#ffd8e8" /><stop offset="0.6" stopColor="#f59ac0" /><stop offset="1" stopColor="#c2557f" /></radialGradient>
+    <radialGradient id="nx-bolo" cx="35%" cy="30%" r="75%"><stop offset="0" stopColor="#d8a070" /><stop offset="1" stopColor="#7a4a20" /></radialGradient>
+    <radialGradient id="nx-bola" cx="32%" cy="28%" r="70%"><stop offset="0" stopColor="#fff" stopOpacity={0.95} /><stop offset="0.4" stopColor="#fff" stopOpacity={0} /></radialGradient>
+    <filter id="nx-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16" /></filter>
+    <filter id="nx-blur-s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" /></filter>
+  </defs>
+);
+
+/** Esfera con contorno y brillo especular */
+const Bola: React.FC<{ x: number; y: number; r: number; c: string; w?: number }> = ({ x, y, r, c, w = 4 }) => (
+  <g><circle cx={x} cy={y} r={r} fill={c} stroke={INK} strokeWidth={w} /><circle cx={x} cy={y} r={r} fill="url(#nx-bola)" /></g>
+);
+
+/** Molécula de agua (O rojo, dos H blancos) */
+const H2O: React.FC<{ x: number; y: number; s?: number; o?: number }> = ({ x, y, s = 1, o = 1 }) => (
+  <g transform={`translate(${x},${y}) scale(${s})`} opacity={o}>
+    <Bola x={-17} y={13} r={10} c="#f4f6f8" w={3} /><Bola x={17} y={13} r={10} c="#f4f6f8" w={3} />
+    <Bola x={0} y={0} r={17} c="#ff4a5a" w={4} />
+  </g>
+);
+
+/** Trocito de CRF (cadena de 3 cuentas) */
+const CRFm: React.FC<{ x: number; y: number; s?: number; r?: number; o?: number }> = ({ x, y, s = 1, r = 0, o = 1 }) => (
+  <g transform={`translate(${x},${y}) scale(${s}) rotate(${r})`} opacity={o}>
+    <path d="M-26,8 L0,-8 L26,8" fill="none" stroke={INK} strokeWidth={7} />
+    <Bola x={-26} y={8} r={13} c="#ff5a4a" /><Bola x={0} y={-8} r={13} c="#ff9a3c" /><Bola x={26} y={8} r={13} c="#ff5a4a" />
+  </g>
+);
+
+/** Serotonina: estrellita amarilla brillante */
+const Sero: React.FC<{ x: number; y: number; s?: number; o?: number }> = ({ x, y, s = 1, o = 1 }) => (
+  <g transform={`translate(${x},${y}) scale(${s})`} opacity={o}>
+    <circle r={22} fill="#fff6a0" opacity={0.6} filter="url(#nx-blur-s)" />
+    <path d="M0,-16 L5,-5 L16,0 L5,5 L0,16 L-5,5 L-16,0 L-5,-5 Z" fill="#ffd23f" stroke={INK} strokeWidth={3} />
+  </g>
+);
+
+/** Glóbulo rojo bicóncavo */
+const Globulo: React.FC<{ x: number; y: number; s?: number; r?: number }> = ({ x, y, s = 1, r = 0 }) => (
+  <g transform={`translate(${x},${y}) scale(${s}) rotate(${r})`}>
+    <ellipse rx={42} ry={27} fill="#e8303a" stroke={INK} strokeWidth={4} />
+    <ellipse rx={22} ry={12} fill="#a81a2a" />
+    <ellipse cx={-14} cy={-14} rx={14} ry={5} fill="#fff" opacity={0.5} />
+  </g>
+);
+
+/**
+ * Colon en corte: pared con capa muscular, haustras, mucosa con pliegues, bolo. onda/onda2 = contracciones;
+ * agua 0-1 = moléculas de agua; absorbe 0-1 = cuántas alcanzan a pasar al capilar; prisa 0-1.
+ */
+const Colon: React.FC<{ y?: number; onda: number; bolo: number; agua?: number; absorbe?: number; prisa?: number; doble?: boolean; aguado?: number }> = ({ y = 1180, onda, bolo, agua = 0, absorbe = 1, prisa = 0, doble = false, aguado = 0 }) => {
   const f = useCurrentFrame();
   const R = 210;
-  const ox = -200 + onda * 1500;
-  const rad = (x: number) => R - 90 * Math.exp(-((x - ox) ** 2) / (2 * 70 * 70));
-  const xs = Array.from({ length: 41 }).map((_, i) => -200 + i * 37.5);
-  const top = xs.map((x, i) => `${i ? 'L' : 'M'}${x},${y - rad(x)}`).join(' ');
-  const bot = xs.map((x) => `L${x},${y + rad(x)}`).reverse().join(' ');
+  const ox = -200 + onda * 1500, ox2 = ox - 750;
+  const g = (x: number, o: number) => Math.exp(-((x - o) ** 2) / (2 * 70 * 70));
+  const rad = (x: number) => R - 95 * Math.max(g(x, ox), doble ? g(x, ox2) : 0) + 14 * Math.abs(Math.sin(x / 80));
+  const xs = Array.from({ length: 81 }).map((_, i) => -200 + i * 18.75);
+  const forma = (k: number) => xs.map((x, i) => `${i ? 'L' : 'M'}${x.toFixed(1)},${(y - rad(x) + k).toFixed(1)}`).join(' ') + ' ' + xs.slice().reverse().map((x) => `L${x.toFixed(1)},${(y + rad(x) - k).toFixed(1)}`).join(' ') + ' Z';
   const bx = -100 + bolo * 1300;
   return (
     <g>
-      {/* pared exterior (músculo) */}
-      <path d={`${top} ${bot.replace(/^L/, 'L')} Z`} fill={TRIPAS} {...P} />
-      {xs.filter((_, i) => i % 2 === 0).map((x, i) => <path key={i} d={`M${x},${y - rad(x) + 10} L${x},${y - rad(x) + 50} M${x},${y + rad(x) - 10} L${x},${y + rad(x) - 50}`} stroke="#ff9ab0" strokeWidth={8} strokeLinecap="round" opacity={0.7} />)}
-      {/* luz del tubo */}
-      <path d={xs.map((x, i) => `${i ? 'L' : 'M'}${x},${y - rad(x) + 60}`).join(' ') + ' ' + xs.map((x) => `L${x},${y + rad(x) - 60}`).reverse().join(' ') + ' Z'} fill="#ffd8e0" stroke={INK} strokeWidth={5} />
-      {/* vellosidades */}
-      {xs.map((x, i) => <path key={'v' + i} d={`M${x},${y - rad(x) + 60} q8,18 0,30 M${x},${y + rad(x) - 60} q8,-18 0,-30`} stroke={TRIPA} strokeWidth={10} strokeLinecap="round" fill="none" />)}
+      <DefsX />
+      <ellipse cx={540} cy={y + R + 70} rx={700} ry={40} fill="#000" opacity={0.25} filter="url(#nx-blur-s)" />
+      {/* capilar que recibe el agua */}
+      {agua > 0 && <g>
+        <path d={`M-200,${y - R - 110} Q540,${y - R - 140} 1300,${y - R - 110}`} fill="none" stroke={INK} strokeWidth={46} />
+        <path d={`M-200,${y - R - 110} Q540,${y - R - 140} 1300,${y - R - 110}`} fill="none" stroke="#c8303a" strokeWidth={32} />
+        <path d={`M-200,${y - R - 118} Q540,${y - R - 148} 1300,${y - R - 118}`} fill="none" stroke="#fff" strokeWidth={6} opacity={0.4} />
+      </g>}
+      {/* pared muscular */}
+      <path d={forma(0)} fill="url(#nx-colon)" {...P} />
+      {xs.filter((_, i) => i % 2 === 0).map((x, i) => <path key={i} d={`M${x},${y - rad(x) + 8} L${x + 6},${y - rad(x) + 50} M${x},${y + rad(x) - 8} L${x + 6},${y + rad(x) - 50}`} stroke="#ffc0a0" strokeWidth={5} strokeLinecap="round" opacity={0.75} />)}
+      {/* brillo de la contracción */}
+      {[ox, ...(doble ? [ox2] : [])].map((o, i) => <ellipse key={i} cx={o} cy={y} rx={90} ry={R + 30} fill="#ffd23f" opacity={0.4} filter="url(#nx-blur)" />)}
+      {/* mucosa */}
+      <path d={forma(56)} fill="url(#nx-mucosa)" stroke={INK} strokeWidth={5} />
+      {xs.filter((_, i) => i % 2 === 0).map((x, i) => <path key={'v' + i} d={`M${x},${y - rad(x) + 56} q9,16 0,30 M${x},${y + rad(x) - 56} q9,-16 0,-30`} stroke="#f48aa0" strokeWidth={9} strokeLinecap="round" fill="none" />)}
+      <path d={`M-200,${y - R + 30} Q540,${y - R + 10} 1300,${y - R + 30}`} fill="none" stroke="#fff" strokeWidth={16} opacity={0.35} filter="url(#nx-blur-s)" />
       {/* bolo */}
       <g transform={`translate(${bx},${y})`}>
-        {prisa > 0 && [0, 1, 2].map((k) => <path key={k} d={`M${-130 - k * 40},${-40 + k * 40} l-80,0`} stroke="#fff" strokeWidth={12} strokeLinecap="round" opacity={0.8 * prisa} />)}
-        <ellipse rx={110} ry={80} fill="#a8703a" {...P} />
-        <ellipse cx={-30} cy={-30} rx={40} ry={16} fill="#fff" opacity={0.3} />
+        {prisa > 0 && [0, 1, 2].map((k) => <path key={k} d={`M${-140 - k * 40},${-40 + k * 40} l-90,0`} stroke="#fff" strokeWidth={12} strokeLinecap="round" opacity={0.8 * prisa} />)}
+        <ellipse cx={0} cy={70} rx={100} ry={16} fill="#000" opacity={0.2} />
+        <ellipse rx={110 + aguado * 20} ry={80 - aguado * 14} fill="url(#nx-bolo)" {...P} />
+        <ellipse cx={-34} cy={-34} rx={38} ry={14} fill="#fff" opacity={0.4} />
+        {aguado > 0 && [0, 1, 2].map((k) => <Gota key={k} x={-80 + k * 70} y={60 + Math.sin(f / 4 + k) * 6} s={1.6} o={aguado} />)}
         <Ojitos y={-6} sep={30} r={16} tipo={prisa > 0 ? 'susto' : 'normal'} piel="#a8703a" />
         <Boquita y={34} tipo={prisa > 0 ? 'o' : 'sonrisa'} w={16} />
       </g>
-      {/* agua: gotas que deberían salir por la pared */}
-      {agua > 0 && Array.from({ length: 8 }).map((_, k) => {
-        const u = ((f * 1.4 + k * 11) % 50) / 50;
-        const gx = bx - 140 + k * 40;
-        const sale = absorbe;
-        return <Gota key={k} x={gx - u * 120 * prisa} y={y - 40 + (k % 2) * 60 - u * 230 * sale} s={1.4} o={agua * (1 - u * 0.6)} />;
+      {/* agua: unas pasan al capilar, las demás se van con el bolo */}
+      {agua > 0 && Array.from({ length: 10 }).map((_, k) => {
+        const u = ((f * 1.3 + k * 9) % 50) / 50;
+        const gx = 160 + k * 85;
+        const sube = k / 10 < absorbe;
+        const px = sube ? gx : gx - u * 260 * prisa;
+        const py = sube ? y - 60 - u * (R + 60) : y - 110 + (k % 3) * 110;
+        return <H2O key={k} x={px} y={py} s={1.1} o={agua * (sube ? 1 - u * 0.5 : 1)} />;
       })}
     </g>
   );
@@ -315,25 +393,223 @@ const P6: React.FC = () => { // o la carrera.
   );
 };
 
-/** Eje cerebro-intestino sobre una silueta (fondo azul) */
-const Eje: React.FC<{ cable: number; vago?: number; mens?: number; children?: React.ReactNode }> = ({ cable, vago = 0, mens = 0, children }) => {
+// ======================= láminas de la explicación (v2: «superrealista pero cartoon») =======================
+const vx = (t: number, sd: number) => 540 + sd * (34 + 70 * t + 22 * Math.sin(t * 10));
+const vy = (t: number) => 870 + t * 760;
+const vagoPath = (sd: number, t1 = 1) => Array.from({ length: 41 }).map((_, i) => { const t = (i / 40) * t1; return `${i ? 'L' : 'M'}${vx(t, sd).toFixed(1)},${vy(t).toFixed(1)}`; }).join(' ');
+const RAMAS: [number, number, number, number][] = [[0.36, -1, 470, 1170], [0.36, 1, 600, 1190], [0.58, 1, 640, 1340], [0.8, -1, 440, 1560], [0.84, 1, 620, 1590]];
+const MARCO = 'M390,1740 L390,1500 Q390,1460 430,1460 L650,1460 Q690,1460 690,1500 L690,1760';
+const DELGADO = 'M450,1530 q40,-30 80,0 t80,0 M450,1600 q40,30 80,0 t80,0 M450,1670 q40,-30 80,0 t80,0';
+
+/** Torso translúcido de frente: cerebro real, tronco cerebral, nervio vago con ramas, pulmones, corazón, estómago e intestinos */
+const CuerpoX: React.FC<{ vago?: number; pulso?: number; bc?: number; bi?: number; flecha?: number; alerta?: boolean }> = ({ vago = 0, pulso = 0, bc = 0, bi = 0, flecha = 0, alerta = false }) => {
   const f = useCurrentFrame();
-  const d = 'M540,760 C620,900 460,1000 560,1120 C640,1220 460,1300 540,1420';
   return (
     <g>
-      {/* silueta */}
-      <circle cx={540} cy={720} r={200} fill="#bfe3f5" {...P} />
-      <path d="M300,930 Q540,880 780,930 Q860,1300 760,1800 L320,1800 Q220,1300 300,930 Z" fill="#bfe3f5" {...P} />
-      <Cer x={540} y={700} s={0.75} ojos="feliz" boca="sonrisa" />
-      <Tripa x={540} y={1530} s={0.95} ojos="feliz" mueve={0.5} />
-      {cable > 0 && <>
-        <path d={d} fill="none" stroke={INK} strokeWidth={34} strokeLinecap="round" strokeDasharray={900} strokeDashoffset={900 * (1 - cable)} />
-        <path d={d} fill="none" stroke={NERVIO} strokeWidth={20} strokeLinecap="round" strokeDasharray={900} strokeDashoffset={900 * (1 - cable)} />
-        {cable >= 1 && [0, 1, 2].map((k) => { const u = ((f * 2 + k * 30) % 90) / 90; const yy = 760 + u * 660; return <circle key={k} cx={540 + Math.sin(u * 9) * 60} cy={yy} r={18} fill="#fff" stroke={INK} strokeWidth={4} />; })}
-      </>}
-      {vago > 0 && <Callout x={600} y={1080} tx={830} ty={1230} t="Nervio vago" o={vago} s={1.2} />}
-      {mens > 0 && [0, 1, 2].map((k) => { const u = ((f * 1.2 + k * 33) % 100) / 100; return <Men key={k} x={360 + Math.sin(u * 6 + k) * 20} y={800 + u * 640} s={0.5 * mens} c={['#7ed957', '#ff9a3c', '#6ec8ff'][k]} />; })}
-      {children}
+      <DefsX />
+      <ellipse cx={540} cy={1850} rx={330} ry={40} fill="#000" opacity={0.3} filter="url(#nx-blur-s)" />
+      <path d="M300,960 Q540,900 780,960 Q850,1300 790,1830 L290,1830 Q230,1300 300,960 Z" fill="url(#nx-piel)" {...P} />
+      <rect x={480} y={850} width={120} height={130} fill="url(#nx-piel)" {...P} />
+      <circle cx={540} cy={690} r={205} fill="url(#nx-piel)" {...P} />
+      <ellipse cx={460} cy={570} rx={70} ry={28} fill="#fff" opacity={0.6} filter="url(#nx-blur-s)" />
+      <path d="M340,1000 Q320,1300 340,1700" fill="none" stroke="#fff" strokeWidth={18} opacity={0.35} strokeLinecap="round" />
+      {/* pulmones y corazón */}
+      {[-1, 1].map((sd) => <g key={sd}><ellipse cx={540 + sd * 120} cy={1140} rx={95} ry={150} fill="#ffc0cc" opacity={0.6} stroke="#d88a9a" strokeWidth={5} />
+        {[0, 1, 2].map((k) => <path key={k} d={`M${540 + sd * 70},${1060 + k * 40} q${sd * 40},${20} ${sd * 80},${50}`} fill="none" stroke="#e8a0b0" strokeWidth={5} strokeLinecap="round" />)}</g>)}
+      <g transform={`translate(590,1200) scale(${1 + Math.max(0, Math.sin(f / 4)) * 0.06})`}>
+        <path d="M0,-30 q40,-50 70,0 q10,50 -70,100 q-80,-50 -70,-100 q30,-50 70,0 Z" fill="#e8405a" {...P} strokeWidth={5} />
+        <ellipse cx={-30} cy={-24} rx={16} ry={8} fill="#fff" opacity={0.5} />
+      </g>
+      {/* estómago */}
+      <path d="M600,1270 Q710,1260 710,1350 Q710,1440 590,1430 Q540,1420 560,1380 Q620,1390 630,1350 Q630,1310 590,1300 Z" fill="url(#nx-tripa)" {...P} strokeWidth={5} />
+      {/* intestinos */}
+      {bi > 0 && <ellipse cx={540} cy={1600} rx={250} ry={180} fill={alerta ? '#ff5a4a' : '#ffd23f'} opacity={0.5 * bi * (0.7 + 0.3 * Math.sin(f / 4))} filter="url(#nx-blur)" />}
+      <path d={MARCO} fill="none" stroke={INK} strokeWidth={66} strokeLinecap="round" strokeLinejoin="round" />
+      <path d={MARCO} fill="none" stroke="#e8785a" strokeWidth={52} strokeLinecap="round" strokeLinejoin="round" />
+      <path d={MARCO} fill="none" stroke="#a8403a" strokeWidth={52} strokeLinecap="butt" strokeDasharray="4 34" opacity={0.7} />
+      <path d={MARCO} fill="none" stroke="#fff" strokeOpacity={0.35} strokeWidth={8} strokeLinecap="round" transform="translate(-10,-10)" />
+      <path d={DELGADO} fill="none" stroke={INK} strokeWidth={34} strokeLinecap="round" />
+      <path d={DELGADO} fill="none" stroke="#f48aa0" strokeWidth={22} strokeLinecap="round" />
+      <path d={DELGADO} fill="none" stroke="#fff" strokeWidth={5} strokeLinecap="round" opacity={0.4} transform="translate(-4,-6)" />
+      {/* cerebro y tronco cerebral */}
+      {bc > 0 && <circle cx={540} cy={690} r={210} fill={alerta ? '#ff3a4a' : '#ffd23f'} opacity={0.45 * bc * (0.7 + 0.3 * Math.sin(f / 4))} filter="url(#nx-blur)" />}
+      <CerebroReal x={540} y={675} s={0.42} izq={alerta ? 'alerta' : 'normal'} der={alerta ? 'alerta' : 'normal'} caras={false} ondas={false} sombra={false} />
+      <path d="M540,800 Q548,840 540,880" fill="none" stroke={INK} strokeWidth={42} strokeLinecap="round" />
+      <path d="M540,800 Q548,840 540,880" fill="none" stroke="#f0a0b8" strokeWidth={28} strokeLinecap="round" />
+      {/* nervio vago */}
+      {vago > 0 && [-1, 1].map((sd) => <g key={sd}>
+        <path d={vagoPath(sd, vago)} fill="none" stroke={INK} strokeWidth={22} strokeLinecap="round" strokeLinejoin="round" />
+        <path d={vagoPath(sd, vago)} fill="none" stroke="#ffd23f" strokeWidth={11} strokeLinecap="round" strokeLinejoin="round" />
+        <path d={vagoPath(sd, vago)} fill="none" stroke="#fff" strokeWidth={3} strokeLinecap="round" opacity={0.6} transform={`translate(${-sd * 2},-2)`} />
+        {RAMAS.filter((r) => r[1] === sd && r[0] < vago).map(([t, , bx, by], i) => {
+          const d = `M${vx(t, sd)},${vy(t)} Q${(vx(t, sd) + bx) / 2},${vy(t) - 30} ${bx},${by}`;
+          return <g key={i}><path d={d} fill="none" stroke={INK} strokeWidth={15} strokeLinecap="round" /><path d={d} fill="none" stroke="#ffd23f" strokeWidth={7} strokeLinecap="round" />
+            <circle cx={bx} cy={by} r={12} fill="#ffd23f" stroke={INK} strokeWidth={4} /></g>;
+        })}
+        {pulso > 0 && [0, 1, 2].map((k) => { const t = ((f / 40 + k / 3) % 1) * vago; return <g key={k}><circle cx={vx(t, sd)} cy={vy(t)} r={24} fill="#fff6a0" opacity={0.8 * pulso} filter="url(#nx-blur-s)" /><circle cx={vx(t, sd)} cy={vy(t)} r={8} fill="#fff" opacity={pulso} /></g>; })}
+      </g>)}
+      {/* flecha doble cerebro ⇄ intestino */}
+      {flecha > 0 && <g>
+        <path d="M800,720 C990,960 990,1400 770,1600" fill="none" stroke={INK} strokeWidth={28} strokeLinecap="round" strokeDasharray={1200} strokeDashoffset={1200 * (1 - flecha)} />
+        <path d="M800,720 C990,960 990,1400 770,1600" fill="none" stroke="#fff" strokeWidth={14} strokeLinecap="round" strokeDasharray={1200} strokeDashoffset={1200 * (1 - flecha)} />
+        {flecha >= 1 && <g stroke={INK} strokeWidth={8} fill="#fff" strokeLinejoin="round">
+          <path d="M790,700 L850,720 L812,770 Z" /><path d="M752,1610 L790,1560 L812,1620 Z" />
+        </g>}
+      </g>}
+    </g>
+  );
+};
+
+/** Nervio en primer plano como cable cortado: vaina, fascículos y fibras; pulsos eléctricos */
+const NervioCable: React.FC<{ x?: number; y?: number; s?: number; r?: number }> = ({ x = 540, y = 1150, s = 1, r = -28 }) => {
+  const f = useCurrentFrame();
+  const fas: [number, number, number][] = [[0, 0, 40], [-46, -62, 32], [44, -60, 32], [-50, 54, 34], [46, 60, 32], [0, -108, 24], [0, 110, 24]];
+  return (
+    <g transform={`translate(${x},${y}) scale(${s}) rotate(${r})`}>
+      <DefsX />
+      <rect x={-1000} y={-150} width={1000} height={300} fill="url(#nx-nervioV)" {...P} />
+      {Array.from({ length: 12 }).map((_, k) => <path key={k} d={`M${-980 + k * 82},-148 q24,150 0,296`} fill="none" stroke="#d8a020" strokeWidth={5} opacity={0.55} />)}
+      <rect x={-1000} y={-118} width={1000} height={26} fill="#fff" opacity={0.45} filter="url(#nx-blur-s)" />
+      {/* vasito que acompaña al nervio */}
+      <path d="M-1000,150 L-10,150" stroke={INK} strokeWidth={30} /><path d="M-1000,150 L-10,150" stroke="#e8303a" strokeWidth={18} />
+      {/* pulsos eléctricos */}
+      {[0, 1, 2].map((k) => { const px = -1000 + ((f * 16 + k * 330) % 1000); return <g key={k}><ellipse cx={px} cy={0} rx={50} ry={150} fill="#fff" opacity={0.45} filter="url(#nx-blur-s)" /><path d={`M${px - 30},-60 l30,40 l-20,10 l30,50`} fill="none" stroke="#fff" strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" /></g>; })}
+      {/* corte */}
+      <ellipse cx={0} cy={0} rx={122} ry={152} fill="#fff1c8" {...P} />
+      <ellipse cx={0} cy={0} rx={108} ry={138} fill="#ffe6a0" stroke="#e8b040" strokeWidth={6} />
+      {fas.map(([fx, fy, fr], i) => <g key={i}>
+        <circle cx={fx * 0.8} cy={fy} r={fr} fill="#ffb6a0" stroke="#c86a50" strokeWidth={5} />
+        {Array.from({ length: 6 }).map((_, j) => { const a = (j / 6) * Math.PI * 2 + i; return <circle key={j} cx={fx * 0.8 + Math.cos(a) * fr * 0.5} cy={fy + Math.sin(a) * fr * 0.5} r={fr * 0.18} fill="#fff8f0" stroke="#c86a50" strokeWidth={2} />; })}
+        <circle cx={fx * 0.8 - fr * 0.35} cy={fy - fr * 0.35} r={fr * 0.3} fill="#fff" opacity={0.5} />
+        {(f + i * 5) % 20 < 6 && <circle cx={fx * 0.8} cy={fy} r={fr + 10} fill="#fff6a0" opacity={0.6} filter="url(#nx-blur-s)" />}
+      </g>)}
+      <circle cx={70} cy={0} r={12} fill="#e8303a" stroke={INK} strokeWidth={3} />
+    </g>
+  );
+};
+
+/** Cerebro de perfil (mira a la derecha) con cerebelo, tronco, hipotálamo e hipófisis */
+const CerebroLado: React.FC<{ x: number; y: number; s?: number; h?: number }> = ({ x, y, s = 1, h = 0 }) => {
+  const f = useCurrentFrame();
+  const forma = 'M-300,40 Q-330,-200 -120,-280 Q80,-330 250,-220 Q340,-140 320,20 Q300,110 200,130 Q120,140 60,100 Q0,140 -80,130 Q-260,150 -300,40 Z';
+  return (
+    <g transform={`translate(${x},${y}) scale(${s})`}>
+      <DefsX />
+      <ellipse cx={0} cy={420} rx={300} ry={36} fill="#000" opacity={0.3} filter="url(#nx-blur-s)" />
+      {/* tronco cerebral */}
+      <path d="M20,90 Q50,250 30,400" fill="none" stroke={INK} strokeWidth={84} strokeLinecap="round" />
+      <path d="M20,90 Q50,250 30,400" fill="none" stroke="#f0a0b8" strokeWidth={68} strokeLinecap="round" />
+      <path d="M0,120 Q30,250 14,380" fill="none" stroke="#fff" strokeWidth={10} opacity={0.4} strokeLinecap="round" />
+      {/* cerebelo */}
+      <g transform="translate(-190,150)">
+        <ellipse rx={120} ry={80} fill="#e88ab0" {...P} />
+        {[-40, -14, 12, 38].map((yy) => <path key={yy} d={`M-100,${yy} Q0,${yy - 18} 100,${yy}`} fill="none" stroke="#b04a78" strokeWidth={6} />)}
+      </g>
+      <path d={forma} fill="url(#nx-cer)" {...P} strokeWidth={9} />
+      {['M-250,-80 q40,-60 90,-20 q40,40 90,-10 q50,-50 100,0', 'M-230,10 q50,-40 100,0 q50,40 100,0 q40,-30 90,10', 'M-120,-200 q40,-40 80,0 q40,40 90,-10', 'M120,-160 q40,30 80,-10', 'M160,-40 q40,-40 90,0', 'M-280,-20 q20,-60 60,-90']
+        .map((d, i) => <path key={i} d={d} fill="none" stroke="#b04a78" strokeWidth={9} strokeLinecap="round" />)}
+      <ellipse cx={-120} cy={-210} rx={90} ry={30} fill="#fff" opacity={0.5} filter="url(#nx-blur-s)" />
+      <path d="M220,-180 Q320,-60 280,80" fill="none" stroke="#000" strokeWidth={30} opacity={0.12} filter="url(#nx-blur-s)" />
+      {/* hipotálamo e hipófisis */}
+      <circle cx={100} cy={110} r={70 + Math.sin(f / 4) * 6} fill="#ffb04a" opacity={0.55 * h} filter="url(#nx-blur)" />
+      <path d="M100,120 L96,170" stroke={INK} strokeWidth={14} strokeLinecap="round" /><path d="M100,120 L96,170" stroke="#f0a0b8" strokeWidth={6} />
+      <ellipse cx={100} cy={110} rx={40} ry={26} fill="#ff9a3c" {...P} strokeWidth={5} />
+      <ellipse cx={88} cy={102} rx={12} ry={6} fill="#fff" opacity={0.6} />
+      <Bola x={94} y={186} r={18} c="#ffb0c8" />
+    </g>
+  );
+};
+
+/** Corte de la pared del colon en capas: luz, mucosa con criptas y células enterocromafines, submucosa con vasos, músculo circular y longitudinal */
+const ParedColon: React.FC<{ y0?: number; crf?: number; sero?: number; aprieta?: number; bolo?: number }> = ({ y0 = 900, crf = 0, sero = 0, aprieta = 0, bolo = -1 }) => {
+  const f = useCurrentFrame();
+  const sup = (x: number) => y0 + Math.sin(x / 60) * 10;
+  const top = 'M-300,' + sup(-300) + Array.from({ length: 35 }).map((_, k) => ` L${-300 + k * 50},${sup(-300 + k * 50)}`).join('') + ' L1400,' + (y0 + 900) + ' L-300,' + (y0 + 900) + ' Z';
+  const crip = Array.from({ length: 10 }).map((_, i) => 40 + i * 112);
+  const ap = aprieta * (0.6 + 0.4 * Math.sin(f / 3));
+  return (
+    <g>
+      <DefsX />
+      {/* luz del colon */}
+      <rect x={-300} y={y0 - 500} width={1700} height={520} fill="#ffe8d8" />
+      {[0, 1, 2, 3].map((k) => <ellipse key={k} cx={((k * 300 + f * 2) % 1400) - 150} cy={y0 - 120 - (k % 2) * 140} rx={60} ry={24} fill="#fff" opacity={0.5} />)}
+      {bolo >= 0 && <g transform={`translate(${-150 + bolo * 1350},${y0 - 200})`}><ellipse rx={150} ry={100} fill="url(#nx-bolo)" {...P} /><ellipse cx={-40} cy={-40} rx={50} ry={16} fill="#fff" opacity={0.4} /></g>}
+      {/* mucosa */}
+      <path d={top} fill="url(#nx-pared)" {...P} />
+      {crip.map((cx, i) => <g key={i}>
+        <path d={`M${cx - 30},${sup(cx) - 2} L${cx - 26},${y0 + 230} Q${cx},${y0 + 262} ${cx + 26},${y0 + 230} L${cx + 30},${sup(cx) - 2}`} fill="#ffe8d8" stroke="#b84a60" strokeWidth={5} />
+        {[0, 1, 2, 3].map((k) => <circle key={k} cx={cx - 34} cy={y0 + 40 + k * 50} r={9} fill="#ffc8d4" stroke="#b84a60" strokeWidth={2} />)}
+        {[0, 1, 2, 3].map((k) => <circle key={'d' + k} cx={cx + 34} cy={y0 + 40 + k * 50} r={9} fill="#ffc8d4" stroke="#b84a60" strokeWidth={2} />)}
+        {/* célula enterocromafín */}
+        {i % 2 === 0 && <g transform={`translate(${cx + 40},${y0 + 225})`}>
+          {sero > 0 && <circle r={46} fill="#fff6a0" opacity={0.6 * sero} filter="url(#nx-blur-s)" />}
+          <ellipse rx={28} ry={34} fill="#c8e070" stroke={INK} strokeWidth={4} />
+          {[0, 1, 2, 3, 4].map((k) => <circle key={k} cx={Math.cos(k * 1.3) * 14} cy={Math.sin(k * 1.3) * 18} r={5} fill="#ffd23f" stroke={INK} strokeWidth={1.5} />)}
+          {/* receptor CRF1: copa */}
+          <path d="M-14,-34 q0,-16 14,-16 q14,0 14,16" fill="#9a7ad0" stroke={INK} strokeWidth={4} />
+        </g>}
+      </g>)}
+      {/* submucosa con vasos */}
+      <rect x={-300} y={y0 + 290} width={1700} height={190} fill="#ffd8c0" stroke={INK} strokeWidth={5} />
+      {[[y0 + 350, '#c8303a'], [y0 + 420, '#3a6ad0']].map(([vy0, c], i) => <g key={i}>
+        <path d={`M-300,${vy0} Q100,${(vy0 as number) - 30} 540,${vy0} T1400,${vy0}`} fill="none" stroke={INK} strokeWidth={34} />
+        <path d={`M-300,${vy0} Q100,${(vy0 as number) - 30} 540,${vy0} T1400,${vy0}`} fill="none" stroke={c as string} strokeWidth={22} />
+      </g>)}
+      {/* músculo circular y longitudinal */}
+      <rect x={-300} y={y0 + 480} width={1700} height={170} fill="url(#nx-musc)" stroke={INK} strokeWidth={6} />
+      {Array.from({ length: 42 }).map((_, k) => <path key={k} d={`M${-300 + k * 42},${y0 + 490} q${8 - ap * 6},80 0,150`} fill="none" stroke="#ffa0a0" strokeWidth={6 + ap * 4} opacity={0.6} />)}
+      <rect x={-300} y={y0 + 650} width={1700} height={100} fill="#c03a4a" stroke={INK} strokeWidth={6} />
+      {[0, 1, 2].map((k) => <line key={k} x1={-300} y1={y0 + 675 + k * 25} x2={1400} y2={y0 + 675 + k * 25} stroke="#ff8a8a" strokeWidth={5} opacity={0.6} />)}
+      <rect x={-300} y={y0 + 750} width={1700} height={30} fill="#fff0e0" stroke={INK} strokeWidth={5} />
+      {ap > 0 && <rect x={-300} y={y0 + 480} width={1700} height={270} fill="#ffd23f" opacity={0.25 * ap} />}
+      {/* CRF que sube desde el vaso hasta los receptores */}
+      {crf > 0 && crip.filter((_, i) => i % 2 === 0).map((cx, i) => {
+        const u = Math.min(1, ((f * 0.03 + i * 0.13) % 1.4));
+        return <CRFm key={i} x={cx + 40} y={y0 + 350 - u * 150} s={0.8} r={u * 90} o={crf} />;
+      })}
+      {/* serotonina que baja hacia el músculo */}
+      {sero > 0 && crip.filter((_, i) => i % 2 === 0).map((cx, i) => [0, 1, 2].map((k) => {
+        const u = ((f * 1.6 + k * 18 + i * 7) % 54) / 54;
+        return <Sero key={i + '-' + k} x={cx + 40 + (k - 1) * 26 + Math.sin(u * 7) * 10} y={y0 + 250 + u * 330} s={0.9} o={sero * (1 - u * 0.4)} />;
+      }))}
+    </g>
+  );
+};
+
+/** Velocímetro con aguja (v 0-1) */
+const Velocimetro: React.FC<{ x: number; y: number; s?: number; v: number }> = ({ x, y, s = 1, v }) => {
+  const a = -90 + v * 180;
+  const arco = (a0: number, a1: number) => { const r = 170, p0 = [Math.cos((a0 - 90) * Math.PI / 180) * r, Math.sin((a0 - 90) * Math.PI / 180) * r], p1 = [Math.cos((a1 - 90) * Math.PI / 180) * r, Math.sin((a1 - 90) * Math.PI / 180) * r]; return `M${p0[0]},${p0[1]} A${r},${r} 0 0 1 ${p1[0]},${p1[1]}`; };
+  return (
+    <g transform={`translate(${x},${y}) scale(${s})`}>
+      <ellipse cx={0} cy={60} rx={220} ry={26} fill="#000" opacity={0.25} filter="url(#nx-blur-s)" />
+      <path d="M-220,30 A220,220 0 0 1 220,30 Z" fill="#2a2a3a" {...P} />
+      <path d="M-200,10 A200,200 0 0 1 0,-190" fill="none" stroke="#fff" strokeWidth={8} opacity={0.15} />
+      <path d={arco(-90, -30)} fill="none" stroke="#3fb85a" strokeWidth={30} />
+      <path d={arco(-30, 30)} fill="none" stroke="#ffd23f" strokeWidth={30} />
+      <path d={arco(30, 90)} fill="none" stroke="#ff3a4a" strokeWidth={30} />
+      {Array.from({ length: 9 }).map((_, k) => { const t = (-90 + k * 22.5 - 90) * Math.PI / 180; return <line key={k} x1={Math.cos(t) * 130} y1={Math.sin(t) * 130} x2={Math.cos(t) * 150} y2={Math.sin(t) * 150} stroke="#fff" strokeWidth={6} />; })}
+      <g transform={`rotate(${a})`}>
+        <path d="M-10,0 L0,-150 L10,0 Z" fill="#ff5a4a" stroke={INK} strokeWidth={4} />
+      </g>
+      <Bola x={0} y={0} r={22} c="#c8ccd8" />
+    </g>
+  );
+};
+
+/** Cadena de 41 aminoácidos (el CRF) en hélice */
+const Peptido: React.FC<{ t: number }> = ({ t }) => {
+  const f = useCurrentFrame();
+  const cols = ['#ff5a4a', '#ff9a3c', '#ffd23f', '#7ed957', '#6ec8ff', '#d07aff'];
+  const pts = Array.from({ length: 41 }).map((_, i) => {
+    const u = i / 40, ang = u * Math.PI * 6 + f / 12;
+    return [180 + u * 720, 1150 + Math.sin(ang) * 110 + Math.sin(u * 3) * 60, Math.cos(ang)] as [number, number, number];
+  });
+  const n = Math.round(41 * t);
+  return (
+    <g>
+      <path d={pts.slice(0, n).map(([px, py], i) => `${i ? 'L' : 'M'}${px},${py}`).join(' ')} fill="none" stroke={INK} strokeWidth={10} strokeLinejoin="round" />
+      {pts.slice(0, n).map((p, i) => ({ p, i })).sort((a, b) => a.p[2] - b.p[2]).map(({ p: [px, py, z], i }) => <Bola key={i} x={px} y={py} r={22 + z * 7} c={cols[Math.floor(rnd(i) * 6)]} />)}
     </g>
   );
 };
@@ -341,22 +617,27 @@ const Eje: React.FC<{ cable: number; vago?: number; mens?: number; children?: Re
 const P7: React.FC = () => { // Tu cerebro y tu intestino están conectados
   const f = useCurrentFrame();
   return (
-    <Info c={['#6ec8ff', '#0a2040']} tarjeta={false} s={ip(f, [0, 67], [1.0, 1.05])} cy={1180}>
-      <Eje cable={lin(f, [10, 60], [0, 1])} />
+    <Info c={['#6ec8ff', '#0a2040']} tarjeta={false} s={ip(f, [0, 67], [0.93, 0.88])} cy={1050}>
+      <CuerpoX flecha={lin(f, [8, 45], [0, 1])} bc={1} bi={1} />
+      <Callout x={640} y={640} tx={790} ty={560} t="Cerebro" o={pop(f, 6)} s={1.3} />
+      <Callout x={400} y={1620} tx={290} ty={1760} t="Intestino" o={pop(f, 20)} s={1.25} />
     </Info>
   );
 };
 
 const P8: React.FC = () => { // por un cable directo,
   const f = useCurrentFrame();
+  if (f < 14) return (
+    <Info c={['#6ec8ff', '#0a2040']} tarjeta={false} s={ip(f, [0, 14], [1.0, 4.5])} cy={ip(f, [0, 14], [1180, 930])} cx={ip(f, [0, 14], [540, 580])}>
+      <CuerpoX vago={1} />
+    </Info>
+  );
   return (
-    <Info c={['#ffd04a', '#4a2a08']} tarjeta={false} s={ip(f, [0, 45], [1.0, 1.15])} cy={ip(f, [0, 45], [1180, 1250])}>
-      <Eje cable={1} />
-      {/* enchufes en los extremos */}
-      {[[540, 790], [540, 1400]].map(([px, py], i) => <g key={i} transform={`translate(${px},${py}) scale(${pop(f, 4 + i * 6)})`}>
-        <rect x={-34} y={-24} width={68} height={48} rx={10} fill="#3a3a4a" {...P} strokeWidth={5} />
-        <circle r={60 + Math.sin(f / 3) * 6} fill={NERVIO} opacity={0.25} />
-      </g>)}
+    <Info c={['#ffd04a', '#4a2a08']} tarjeta={false} s={ip(f, [14, 45], [1.5, 1.08])} cy={1150}>
+      <NervioCable x={720} y={1080} s={1.15} />
+      <Callout x={720} y={1080} tx={800} ty={800} t="Fibras" o={pop(f, 20)} s={1.3} />
+      <Callout x={345} y={1290} tx={430} ty={1600} t="Vaina" o={pop(f, 28)} s={1.3} />
+      <Impacto x={720} y={1080} t={(f - 14) / 14} r={420} c="#fff" />
     </Info>
   );
 };
@@ -364,45 +645,72 @@ const P8: React.FC = () => { // por un cable directo,
 const P9: React.FC = () => { // el nervio vago,
   const f = useCurrentFrame();
   return (
-    <Info c={['#ffb070', '#3a1408']} tarjeta={false} s={ip(f, [0, 40], [1.1, 1.0])} cy={1180}>
-      <Eje cable={1} vago={pop(f, 4)} />
+    <Info c={['#ffb070', '#3a1408']} tarjeta={false} s={ip(f, [0, 41], [0.93, 0.9])} cy={1050}>
+      <CuerpoX vago={lin(f, [0, 28], [0.1, 1])} pulso={1} />
+      <Callout x={vx(0.5, -1)} y={vy(0.5)} tx={340} ty={1340} t="Nervio vago" o={pop(f, 6)} s={1.3} />
+      <Callout x={545} y={850} tx={700} ty={820} t="Tronco" o={pop(f, 14)} s={1.2} />
     </Info>
   );
 };
 
 const P10: React.FC = () => { // y por mensajeros químicos.
   const f = useCurrentFrame();
+  const baja = lin(f, [20, 50], [0, 1]);
   return (
-    <Info c={['#ff8a8a', '#3a0a10']} tarjeta={false}>
-      <VasoTubo y={1150} ancho={1} x0={-300} x1={1380} />
-      {[0, 1, 2, 3].map((k) => <Men key={k} x={((f * 6 + k * 290) % 1400) - 160} y={1150 + (k % 2 ? 40 : -40)} s={0.75 * pop(f, k * 4)} c={['#7ed957', '#ff9a3c', '#6ec8ff', '#d07aff'][k]} />)}
-      <Callout x={540} y={1110} tx={640} ty={1520} t="Mensajeros" o={pop(f, 20)} s={1.2} />
+    <Info c={['#ff8a8a', '#3a0a10']} tarjeta={false} s={ip(f, [0, 55], [1.08, 1.0])} cy={1150}>
+      <DefsX />
+      {/* tejido del intestino abajo */}
+      <rect x={-300} y={1400} width={1700} height={700} fill="url(#nx-pared)" stroke={INK} strokeWidth={6} />
+      {[200, 480, 760].map((cx, i) => <g key={i} transform={`translate(${cx},1600)`}>
+        <ellipse rx={120} ry={95} fill="#c8e070" {...P} /><ellipse cx={-40} cy={-40} rx={40} ry={16} fill="#fff" opacity={0.5} />
+        <circle cx={10} cy={10} r={30} fill="#8a9a40" stroke={INK} strokeWidth={4} />
+        <path d="M-24,-94 q0,-30 24,-30 q24,0 24,30" fill="#9a7ad0" stroke={INK} strokeWidth={5} />
+      </g>)}
+      {/* vaso sanguíneo en corte */}
+      <rect x={-300} y={880} width={1700} height={470} fill="#e8707a" stroke={INK} strokeWidth={7} />
+      {Array.from({ length: 22 }).map((_, k) => <ellipse key={k} cx={-280 + k * 80} cy={950} rx={36} ry={12} fill="#f8a0a8" stroke="#b84a60" strokeWidth={3} />)}
+      {Array.from({ length: 22 }).map((_, k) => <ellipse key={'b' + k} cx={-260 + k * 80} cy={1280} rx={36} ry={12} fill="#f8a0a8" stroke="#b84a60" strokeWidth={3} />)}
+      <rect x={-300} y={970} width={1700} height={290} fill="url(#nx-sangre)" stroke={INK} strokeWidth={5} />
+      <rect x={-300} y={985} width={1700} height={22} fill="#fff" opacity={0.18} />
+      {Array.from({ length: 9 }).map((_, k) => <Globulo key={k} x={((f * 8 + k * 190) % 1700) - 300} y={1030 + rnd(k) * 190} s={1} r={rnd(k + 3) * 60 - 30} />)}
+      {[0, 1, 2].map((k) => <Men key={k} x={((f * 5 + k * 380) % 1500) - 200} y={1120} s={0.8} c={['#7ed957', '#ff9a3c', '#6ec8ff'][k]} />)}
+      {/* uno sale del vaso y se acopla al receptor */}
+      <Men x={ip(baja, [0, 1], [480, 480])} y={ip(baja, [0, 1], [1120, 1440])} s={0.8} c="#d07aff" />
+      {baja >= 1 && <circle cx={480} cy={1500} r={90} fill="#fff6a0" opacity={0.5} filter="url(#nx-blur-s)" />}
+      <Callout x={120} y={1060} tx={150} ty={720} t="Sangre" o={pop(f, 4)} s={1.25} />
+      <Callout x={790} y={1480} tx={760} ty={1700} t="Receptor" o={pop(f, 34)} s={1.25} />
     </Info>
   );
 };
 
 const P11: React.FC = () => { // Ante el peligro,
   const f = useCurrentFrame();
-  const [sx, sy] = shake(f, 6);
   return (
-    <Stage colores={['#ff5a4a', '#2a0808']} bokeh={false}>
-      <Cam cx={540 + sx} cy={1100 + sy} s={ip(f, [0, 30], [1.0, 1.15])}>
-        <SalaControl modo={0} palanca={1}>
-          <Cer x={540} y={1250} s={1.1} ojos="susto" boca="o" audifonos />
-        </SalaControl>
-      </Cam>
-    </Stage>
+    <Info c={['#ff5a4a', '#2a0808']} tarjeta={false} s={ip(f, [0, 30], [1.0, 1.25])} cx={ip(f, [0, 30], [540, 600])} cy={ip(f, [0, 30], [1150, 1220])}>
+      <DefsX />
+      <CabezaCorte x={540} y={1250} s={1.7} />
+      <circle cx={642} cy={1267} r={80 + Math.sin(f / 2) * 12} fill="#ff2a3a" opacity={0.8} filter="url(#nx-blur)" />
+      <ellipse cx={642} cy={1267} rx={30} ry={22} fill="#ff5a5a" stroke={INK} strokeWidth={5} />
+      {Array.from({ length: 8 }).map((_, k) => { const a = (k / 8) * Math.PI * 2, r0 = 60 + ((f * 4) % 40); return <line key={k} x1={642 + Math.cos(a) * r0} y1={1267 + Math.sin(a) * r0} x2={642 + Math.cos(a) * (r0 + 40)} y2={1267 + Math.sin(a) * (r0 + 40)} stroke="#fff" strokeWidth={8} strokeLinecap="round" opacity={0.8} />; })}
+      <Callout x={642} y={1267} tx={760} ty={1560} t="Amígdala" o={pop(f, 4)} s={1.1} />
+    </Info>
   );
 };
 
 const P12: React.FC = () => { // tu cerebro suelta una hormona del estrés
   const f = useCurrentFrame();
-  const sale = lin(f, [10, 55], [0, 1]);
   return (
-    <Info c={['#d07aff', '#1a0a30']} tarjeta={false} s={ip(f, [0, 62], [1.0, 1.1])} cy={1150}>
-      <Cer x={540} y={850} s={1.2} ojos="enojo" boca="grande" />
-      <Hormona x={ip(sale, [0, 1], [540, 540])} y={ip(sale, [0, 1], [950, 1430])} s={1.2 * pop(f, 10)} c="#ff5a4a" acc="casco" ojos="enojo" boca="grande" baila={0.5} />
-      {[0, 1, 2].map((k) => <path key={k} d={`M${470 + k * 70},${1000 + ((f * 5 + k * 20) % 80)} l0,60`} stroke="#fff" strokeWidth={10} strokeLinecap="round" opacity={0.6} />)}
+    <Info c={['#d07aff', '#1a0a30']} tarjeta={false} s={ip(f, [0, 62], [1.0, 1.06])} cx={ip(f, [0, 62], [540, 580])} cy={1150}>
+      <CerebroLado x={500} y={1150} s={1.3} h={lin(f, [4, 20], [0, 1])} />
+      {/* CRF que sale del hipotálamo y baja por la sangre */}
+      <path d="M630,1310 Q700,1550 640,1950" fill="none" stroke={INK} strokeWidth={46} strokeLinecap="round" />
+      <path d="M630,1310 Q700,1550 640,1950" fill="none" stroke="#c8303a" strokeWidth={32} strokeLinecap="round" />
+      {Array.from({ length: 6 }).map((_, k) => {
+        const u = ((f * 1.4 + k * 14) % 84) / 84;
+        const px = 630 + 70 * 2 * u * (1 - u) * 1.2 + (640 - 630) * u * u, py = 1310 + u * 640;
+        return <CRFm key={k} x={px} y={py} s={0.75 * Math.min(1, f / 10)} r={u * 200} />;
+      })}
+      <Callout x={630} y={1293} tx={430} ty={1560} t="Hipotálamo" o={pop(f, 8)} s={1.2} />
     </Info>
   );
 };
@@ -410,37 +718,46 @@ const P12: React.FC = () => { // tu cerebro suelta una hormona del estrés
 const P13: React.FC = () => { // llamada CRF.
   const f = useCurrentFrame();
   return (
-    <Info c={['#ff7a5a', '#3a0a08']} tarjeta={false} s={ip(f, [0, 60], [1.2, 1.0])} cy={1150}>
-      <Hormona x={540} y={1200} s={2.2} c="#ff5a4a" acc="casco" ojos="enojo" boca="grande" baila={0.3} brazos={[-60, 60]} />
-      <Callout x={600} y={1240} tx={760} ty={1600} t="CRF" o={pop(f, 8)} s={1.6} />
-      <Impacto x={540} y={1200} t={f / 14} r={380} c="#ffd23f" />
+    <Info c={['#ff7a5a', '#3a0a08']} tarjeta={false} s={ip(f, [0, 60], [1.25, 1.0])} cy={1150}>
+      <DefsX />
+      <Peptido t={lin(f, [0, 30], [0.15, 1])} />
+      <Hormona x={210} y={1420} s={0.8} c="#ff5a4a" acc="casco" ojos="enojo" boca="grande" baila={0.4} brazos={[-50, 40]} />
+      <Callout x={540} y={1120} tx={560} ty={760} t="CRF" o={pop(f, 6)} s={1.5} />
+      <Callout x={850} y={1220} tx={700} ty={1640} t="41 aminoácidos" o={pop(f, 30)} s={1.1} />
+      <Impacto x={540} y={1150} t={f / 14} r={420} c="#ffd23f" />
     </Info>
   );
 };
 
 const P14: React.FC = () => { // En el intestino,
   const f = useCurrentFrame();
+  if (f < 16) return (
+    <Info c={['#6ec8ff', '#0a2040']} tarjeta={false} s={ip(f, [0, 16], [1.0, 5.0])} cx={ip(f, [0, 16], [540, 690])} cy={ip(f, [0, 16], [1180, 1600])}>
+      <CuerpoX bi={1} alerta />
+    </Info>
+  );
   return (
-    <Info c={['#ff9ab0', '#3a0a1a']} tarjeta={false} s={ip(f, [0, 34], [2.4, 1.0])} cy={1250}>
-      <Tripa x={540} y={1250} s={2.0} ojos="normal" mueve={1} />
-      <Hormona x={300} y={1000} s={0.8} c="#ff5a4a" acc="casco" ojos="enojo" boca="grande" baila={1} />
-      <Impacto x={540} y={1250} t={(f - 16) / 14} r={420} c="#fff" />
+    <Info c={['#ff9ab0', '#3a0a1a']} tarjeta={false} s={ip(f, [16, 34], [1.6, 1.0])} cy={1120}>
+      <ParedColon y0={980} bolo={0.45} />
+      <Impacto x={540} y={1100} t={(f - 16) / 12} r={460} c="#fff" />
     </Info>
   );
 };
 
 const P15: React.FC = () => { // esa hormona hace subir la serotonina,
   const f = useCurrentFrame();
-  const h = lin(f, [10, 60], [0.15, 0.95]);
+  const h = lin(f, [20, 65], [0.15, 0.95]);
   return (
-    <Info c={['#7ad8d0', '#0a2a28']} tarjeta={false} s={ip(f, [0, 73], [1.0, 1.05])}>
-      <Ejes x={200} y={1600} w={680} h={760} />
-      <rect x={300} y={1600 - 700 * 0.2} width={180} height={700 * 0.2} rx={14} fill="#9aa8c8" {...P} />
-      <rect x={600} y={1600 - 700 * h} width={180} height={700 * h} rx={14} fill="#ffd23f" {...P} />
-      <rect x={620} y={1600 - 700 * h + 14} width={30} height={Math.max(0, 700 * h - 30)} rx={10} fill="#fff" opacity={0.4} />
-      <path d={`M690,${1560 - 700 * h} l0,-80 m-40,40 l40,-40 l40,40`} fill="none" stroke="#fff" strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" opacity={h > 0.5 ? 1 : 0} />
-      <Callout x={690} y={1600 - 700 * h + 40} tx={830} ty={1700} t="Serotonina" o={pop(f, 30)} s={1.1} />
-      <Hormona x={390} y={760} s={0.7} c="#ff5a4a" acc="casco" ojos="feliz" boca="grande" baila={1} />
+    <Info c={['#ff9ab0', '#3a0a1a']} tarjeta={false} s={ip(f, [0, 73], [1.0, 1.05])} cy={1120}>
+      <ParedColon y0={980} crf={1} sero={lin(f, [14, 34], [0, 1])} />
+      {/* mini gráfica en la luz del colon */}
+      <rect x={640} y={630} width={380} height={270} rx={30} fill="#fffaf0" {...P} />
+      <Ejes x={700} y={870} w={280} h={200} grid={0} />
+      <rect x={740} y={870 - 190 * 0.2} width={80} height={190 * 0.2} rx={10} fill="#9aa8c8" {...P} strokeWidth={4} />
+      <rect x={870} y={870 - 190 * h} width={80} height={190 * h} rx={10} fill="#ffd23f" {...P} strokeWidth={4} />
+      <path d={`M910,${845 - 190 * h} l0,-40 m-22,22 l22,-22 l22,22`} fill="none" stroke={INK} strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" opacity={h > 0.5 ? 1 : 0} />
+      <Callout x={528} y={1205} tx={390} ty={700} t="Célula EC" o={pop(f, 6)} s={1.2} />
+      <Callout x={540} y={1380} tx={420} ty={1700} t="Serotonina" o={pop(f, 30)} s={1.25} />
     </Info>
   );
 };
@@ -448,19 +765,26 @@ const P15: React.FC = () => { // esa hormona hace subir la serotonina,
 const P16: React.FC = () => { // y el colon empieza a apretar
   const f = useCurrentFrame();
   return (
-    <Info c={['#ff9a8a', '#3a0a10']} tarjeta={false} s={ip(f, [0, 54], [1.1, 1.0])} cy={1150}>
-      <Colon y={1150} onda={lin(f, [0, 54], [0.1, 0.5])} bolo={lin(f, [0, 54], [0.3, 0.5])} />
-      <Callout x={200} y={960} tx={240} ty={1520} t="Colon" o={pop(f, 4)} s={1.2} />
+    <Info c={['#ff9a8a', '#3a0a10']} tarjeta={false} s={ip(f, [0, 54], [1.1, 1.0])} cy={1180}>
+      <Colon y={1180} onda={lin(f, [0, 54], [0.1, 0.5])} bolo={lin(f, [0, 54], [0.3, 0.5])} />
+      {[0, 1, 2].map((k) => <Sero key={k} x={((k * 330 + f * 3) % 1000) + 40} y={1480 + (k % 2) * 40} s={0.9} />)}
+      <Callout x={200} y={980} tx={230} ty={720} t="Músculo" o={pop(f, 4)} s={1.2} />
+      <Callout x={720} y={1260} tx={820} ty={1660} t="Colon" o={pop(f, 16)} s={1.1} />
     </Info>
   );
 };
 
 const P17: React.FC = () => { // y a empujar como loco.
   const f = useCurrentFrame();
-  const [sx, sy] = shake(f, 5);
+  const [sx, sy] = shake(f, 3);
+  const prog = lin(f, [0, 52], [0.05, 1]);
+  const pts = Array.from({ length: 70 }).map((_, i) => { const u = i / 69; const v = Math.pow(Math.max(0, Math.sin(u * Math.PI * 8)), 6); return [220 + u * 640, 960 - 20 - v * 170] as [number, number]; });
   return (
-    <Info c={['#ffb04a', '#4a1a08']} tarjeta={false} s={1.05} cx={540 + sx} cy={1150 + sy}>
-      <Colon y={1150} onda={((f * 0.03) % 1)} bolo={lin(f, [0, 52], [0.3, 0.95])} prisa={1} />
+    <Info c={['#ffb04a', '#4a1a08']} tarjeta={false} s={1.05} cx={540 + sx} cy={1180 + sy}>
+      <Colon y={1300} onda={(f * 0.03) % 1} bolo={lin(f, [0, 52], [0.3, 0.95])} prisa={1} doble />
+      <rect x={160} y={690} width={760} height={300} rx={30} fill="#fffaf0" {...P} />
+      <Ejes x={220} y={960} w={640} h={220} grid={0} />
+      <path d={pts.filter((_, i) => i / 69 <= prog).map(([px, py], i) => `${i ? 'L' : 'M'}${px},${py}`).join(' ')} fill="none" stroke="#ff3a4a" strokeWidth={8} strokeLinejoin="round" strokeLinecap="round" />
     </Info>
   );
 };
@@ -468,24 +792,29 @@ const P17: React.FC = () => { // y a empujar como loco.
 const P18: React.FC = () => { // Con tanta prisa,
   const f = useCurrentFrame();
   return (
-    <Stage colores={['#6ec8ff', '#0a2040']} bokeh={false}>
-      <Cam cx={540} cy={1100} s={ip(f, [0, 33], [1.0, 1.15])}>
-        <Oficina mesaY={1500}>
-          <Reloj x={540} y={950} r={220} hora={f * 0.6} cara ojos="normal" />
-          {[0, 1, 2, 3].map((k) => <path key={k} d={`M${200 + k * 230},${1300} q30,-40 60,0`} fill="none" stroke="#fff" strokeWidth={10} strokeLinecap="round" opacity={0.5 + 0.5 * Math.sin(f / 2 + k)} />)}
-        </Oficina>
-      </Cam>
-    </Stage>
+    <Info c={['#6ec8ff', '#0a2040']} tarjeta={false} s={ip(f, [0, 33], [1.05, 1.0])} cy={1150}>
+      <DefsX />
+      <Velocimetro x={290} y={1020} s={0.95} v={0.22 + Math.sin(f / 8) * 0.02} />
+      <Velocimetro x={790} y={1020} s={0.95} v={ip(f, [0, 18], [0.3, 0.92]) + Math.sin(f / 2) * 0.03} />
+      {[[290, 2], [790, 12]].map(([cx, vel], i) => <g key={i}>
+        <rect x={cx - 200} y={1360} width={400} height={110} rx={55} fill="#e8785a" {...P} />
+        <rect x={cx - 180} y={1380} width={360} height={70} rx={35} fill="#ffe8ee" stroke={INK} strokeWidth={4} />
+        <ellipse cx={cx - 140 + ((f * vel) % 280)} cy={1415} rx={36} ry={26} fill="url(#nx-bolo)" stroke={INK} strokeWidth={4} />
+      </g>)}
+      <Callout x={120} y={1415} tx={170} ty={1620} t="Normal" o={pop(f, 4)} s={1.25} />
+      <Callout x={960} y={1415} tx={910} ty={1620} t="Estrés" o={pop(f, 8)} s={1.25} />
+    </Info>
   );
 };
 
 const P19: React.FC = () => { // no alcanza a absorber el agua,
   const f = useCurrentFrame();
   return (
-    <Info c={['#5ab0ff', '#08203a']} tarjeta={false} s={ip(f, [0, 52], [1.05, 1.15])} cy={1150}>
-      <Colon y={1150} onda={0.9} bolo={lin(f, [0, 52], [0.2, 0.7])} agua={1} absorbe={0.25} prisa={1} />
-      <Tache x={860} y={800} s={1.6 * pop(f, 22)} />
-      <Callout x={420} y={1100} tx={240} ty={1560} t="Agua" o={pop(f, 6)} s={1.2} />
+    <Info c={['#5ab0ff', '#08203a']} tarjeta={false} s={ip(f, [0, 52], [1.05, 1.12])} cy={1200}>
+      <Colon y={1280} onda={0.9} bolo={lin(f, [0, 52], [0.2, 0.7])} agua={1} absorbe={0.2} prisa={1} aguado={lin(f, [10, 45], [0, 1])} />
+      <Tache x={900} y={820} s={1.3 * pop(f, 22)} />
+      <Callout x={540} y={1180} tx={330} ty={1640} t="Agua" o={pop(f, 6)} s={1.3} />
+      <Callout x={320} y={862} tx={420} ty={760} t="Capilar" o={pop(f, 14)} s={1.25} />
     </Info>
   );
 };
