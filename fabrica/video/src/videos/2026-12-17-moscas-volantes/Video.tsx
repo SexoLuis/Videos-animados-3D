@@ -6,6 +6,9 @@
  * grumos que se juntan, rayos de luz y sombra en la retina, cine con mosca frente al proyector, ojo que gira y los
  * grumos que lo siguen con retraso, red de mariposas, cielo azul y pared blanca, señales de alarma (muchas, destellos,
  * cortina) y consultorio de la Dra. Lupe.
+ * v2 (pedido del usuario, 17-dic): explicación «superrealista pero cartoon» — ojo en corte con córnea, cristalino, cuerpo ciliar,
+ * retina con vasos y mácula; malla de colágeno con ácido hialurónico y agua; 20 vs 70 años; fibras que se amontonan;
+ * corte de la retina con conos y bastones a la sombra del grumo; corrientes en el gel; músculos que giran el ojo.
  * Estilo v6: <Realce> + <Caricatura>. Protagonista: Don Chema (con la Dra. Lupe).
  * Fuentes: Mayo Clinic, Yale Medicine, StatPearls (NCBI).
  */
@@ -281,14 +284,227 @@ const P3: React.FC = () => { // cada vez que intentas mirarlas.
   );
 };
 
+// ======================= láminas de la explicación (v2: «superrealista pero cartoon») =======================
+const DefsO: React.FC = () => (
+  <defs>
+    <radialGradient id="mo-esc" cx="35%" cy="30%" r="80%"><stop offset="0" stopColor="#ffffff" /><stop offset="0.7" stopColor="#fbeee8" /><stop offset="1" stopColor="#e8c8c0" /></radialGradient>
+    <radialGradient id="mo-vit" cx="40%" cy="40%" r="70%"><stop offset="0" stopColor="#f2fbff" stopOpacity={0.95} /><stop offset="1" stopColor="#9ed6f2" stopOpacity={0.95} /></radialGradient>
+    <radialGradient id="mo-lente" cx="35%" cy="30%" r="80%"><stop offset="0" stopColor="#ffffff" /><stop offset="1" stopColor="#a8d8f8" /></radialGradient>
+    <linearGradient id="mo-cornea" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#e8f6ff" stopOpacity={0.9} /><stop offset="1" stopColor="#bfe4fb" stopOpacity={0.6} /></linearGradient>
+    <linearGradient id="mo-nervio" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff0c0" /><stop offset="0.5" stopColor="#f6c08a" /><stop offset="1" stopColor="#c88a50" /></linearGradient>
+    <linearGradient id="mo-musc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ff8a8a" /><stop offset="1" stopColor="#b8303a" /></linearGradient>
+    <linearGradient id="mo-fibra" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff8d8" /><stop offset="0.5" stopColor="#f4dc90" /><stop offset="1" stopColor="#c8a850" /></linearGradient>
+    <radialGradient id="mo-bola" cx="32%" cy="28%" r="70%"><stop offset="0" stopColor="#fff" stopOpacity={0.95} /><stop offset="0.4" stopColor="#fff" stopOpacity={0} /></radialGradient>
+    <filter id="mo-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16" /></filter>
+    <filter id="mo-blur-s" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" /></filter>
+  </defs>
+);
+
+const BolaO: React.FC<{ x: number; y: number; r: number; c: string; w?: number }> = ({ x, y, r, c, w = 3 }) => (
+  <g><circle cx={x} cy={y} r={r} fill={c} stroke={INK} strokeWidth={w} /><circle cx={x} cy={y} r={r} fill="url(#mo-bola)" /></g>
+);
+const Agua: React.FC<{ x: number; y: number; s?: number; o?: number }> = ({ x, y, s = 1, o = 1 }) => (
+  <g transform={`translate(${x},${y}) scale(${s})`} opacity={o}>
+    <BolaO x={-15} y={12} r={9} c="#f4f6f8" /><BolaO x={15} y={12} r={9} c="#f4f6f8" /><BolaO x={0} y={0} r={15} c="#4a9aff" w={4} />
+  </g>
+);
+
+/**
+ * Ojo en corte, realista-cartoon (luz por la izquierda): esclera, coroides, retina con vasos y mácula, nervio óptico,
+ * córnea, iris, cuerpo ciliar, cristalino, vítreo con fibras. llenado 0-1; aguado 0-1 (lagunas + se encoge y se despega);
+ * grumos 0-1; luz 0-1; sombra 0-1; giro/lag en grados; musculo = músculos rectos; corrientes = remolinos en el gel.
+ */
+const OjoReal: React.FC<{ cx?: number; cy?: number; s?: number; llenado?: number; aguado?: number; fibras?: number; grumos?: number; luz?: number; sombra?: number; giro?: number; lag?: number; musculo?: boolean; corrientes?: number; brilloVit?: number; caras?: boolean }> =
+  ({ cx = 540, cy = 1150, s = 1, llenado = 1, aguado = 0, fibras = 1, grumos = 0, luz = 0, sombra = 0, giro = 0, lag = 0, musculo = false, corrientes = 0, brilloVit = 0, caras = true }) => {
+  const f = useCurrentFrame();
+  const R = 360;
+  const arc = (r: number, a0: number, a1: number) => `M${r * Math.cos(a0)},${r * Math.sin(a0)} A${r},${r} 0 0 1 ${r * Math.cos(a1)},${r * Math.sin(a1)}`;
+  const vr = (R - 52) * (1 - 0.14 * aguado) * (0.3 + 0.7 * llenado);
+  const gp: [number, number, number][] = [[-70, -90, 0.9], [60, 40, 1.05], [-10, 130, 0.8], [120, -130, 0.7]];
+  const a = ((giro - lag) * Math.PI) / 180;
+  return (
+    <g transform={`translate(${cx},${cy}) scale(${s})`}>
+      <DefsO />
+      <ellipse cx={20} cy={R + 70} rx={R + 40} ry={40} fill="#000" opacity={0.3} filter="url(#mo-blur-s)" />
+      <g transform={`rotate(${giro})`}>
+        {/* músculos rectos */}
+        {musculo && [-1, 1].map((sd) => <g key={sd}>
+          <path d={`M${-40},${sd * (R - 6)} Q${R * 0.6},${sd * (R + 40)} ${R + 260},${sd * (R * 0.5)} L${R + 260},${sd * (R * 0.5 - 70)} Q${R * 0.6},${sd * (R - 40)} ${40},${sd * (R - 30)} Z`} fill="url(#mo-musc)" {...P} />
+          {[0, 1, 2, 3, 4, 5].map((k) => <path key={k} d={`M${60 + k * 90},${sd * (R - 10 + k * 4)} l60,${sd * 6}`} stroke="#ffb0b0" strokeWidth={6} strokeLinecap="round" opacity={0.7} />)}
+        </g>)}
+        {/* nervio óptico */}
+        <path d={`M${R - 20},-58 Q${R + 120},-66 ${R + 230},-40 L${R + 230},48 Q${R + 120},70 ${R - 20},58 Z`} fill="url(#mo-nervio)" {...P} />
+        <path d={`M${R - 10},0 L${R + 230},4`} stroke="#d8303a" strokeWidth={8} />
+        <path d={`M${R},-30 Q${R + 120},-40 ${R + 220},-22`} fill="none" stroke="#fff" strokeWidth={6} opacity={0.5} />
+        {/* esclera */}
+        <circle r={R} fill="url(#mo-esc)" {...P} />
+        {/* coroides y retina */}
+        <path d={arc(R - 16, -1.28, 1.28)} fill="none" stroke="#a8304a" strokeWidth={16} />
+        <path d={arc(R - 34, -1.24, 1.24)} fill="none" stroke="#f47896" strokeWidth={24} />
+        <path d={arc(R - 40, -1.2, 1.2)} fill="none" stroke="#ffb0c4" strokeWidth={6} />
+        {/* vasos de la retina desde el disco óptico */}
+        {[-0.9, -0.45, 0.4, 0.85].map((an, i) => <path key={i} d={`M${R - 36},6 Q${(R - 40) * Math.cos(an / 2)},${(R - 40) * Math.sin(an / 2)} ${(R - 38) * Math.cos(an)},${(R - 38) * Math.sin(an)}`} fill="none" stroke="#c8203a" strokeWidth={i % 2 ? 5 : 7} strokeLinecap="round" />)}
+        <circle cx={R - 36} cy={6} r={16} fill="#ffe0a0" stroke={INK} strokeWidth={3} />
+        <ellipse cx={R - 38} cy={-34} rx={9} ry={20} fill="#e8a020" stroke={INK} strokeWidth={2} />
+        <path d={`M${-R + 80},${-R + 40} A${R},${R} 0 0 1 ${R * 0.2},${-R + 8}`} fill="none" stroke="#fff" strokeWidth={22} opacity={0.6} filter="url(#mo-blur-s)" />
+        {/* vítreo */}
+        {brilloVit > 0 && <circle cx={-20 * aguado} cy={0} r={vr + 30} fill="#bfefff" opacity={0.6 * brilloVit * (0.7 + 0.3 * Math.sin(f / 4))} filter="url(#mo-blur)" />}
+        <circle cx={-24 * aguado} cy={0} r={vr} fill="url(#mo-vit)" stroke="#6aa8cc" strokeWidth={5} strokeDasharray={aguado > 0.3 ? '20 12' : undefined} />
+        <ellipse cx={-vr * 0.35} cy={-vr * 0.5} rx={vr * 0.28} ry={vr * 0.08} fill="#fff" opacity={0.7} />
+        {/* lagunas de líquido */}
+        {aguado > 0 && [[-60, 60, 90], [90, -40, 70], [20, -150, 55]].map(([lx, ly, lr], i) => <g key={i} opacity={Math.min(1, aguado * 1.6)}>
+          <ellipse cx={lx} cy={ly + Math.sin(f / 8 + i) * 6} rx={lr * aguado} ry={lr * 0.7 * aguado} fill="#7ac8f8" opacity={0.55} stroke="#3a8ac8" strokeWidth={4} />
+          <path d={`M${lx - lr * 0.5 * aguado},${ly} q${lr * 0.25 * aguado},-10 ${lr * 0.5 * aguado},0 t${lr * 0.5 * aguado},0`} fill="none" stroke="#fff" strokeWidth={4} opacity={0.7} />
+        </g>)}
+        {/* fibras de colágeno */}
+        {fibras > 0 && Array.from({ length: 10 }).map((_, i) => {
+          const y0 = -vr * 0.72 + i * vr * 0.16;
+          const k = grumos;
+          const d = `M${-vr * 0.6},${y0} C${-vr * 0.2},${y0 - 30 + k * 60 + Math.sin(f / 15 + i) * 8} ${vr * 0.2},${y0 + 30 - k * 60} ${vr * 0.6},${y0}`;
+          return <g key={i} opacity={fibras * llenado * (1 - k * 0.8)}><path d={d} fill="none" stroke="#c8a850" strokeWidth={7} strokeLinecap="round" /><path d={d} fill="none" stroke="#fff6c8" strokeWidth={3} strokeLinecap="round" /></g>;
+        })}
+        {/* corrientes */}
+        {corrientes > 0 && [0, 1, 2].map((k) => { const r0 = 80 + k * 70; const a0 = f / 14 + k * 2; return <path key={k} d={`M${r0 * Math.cos(a0)},${r0 * Math.sin(a0)} A${r0},${r0} 0 0 1 ${r0 * Math.cos(a0 + 1.3)},${r0 * Math.sin(a0 + 1.3)}`} fill="none" stroke="#fff" strokeWidth={8} strokeLinecap="round" opacity={0.6 * corrientes} />; })}
+        {/* cámara anterior, córnea, iris, cuerpo ciliar, zónula y cristalino */}
+        <path d={`M${-R + 40},-150 Q${-R - 70},0 ${-R + 40},150 Z`} fill="url(#mo-cornea)" {...P} strokeWidth={5} />
+        <path d={`M${-R - 10},-90 Q${-R - 40},0 ${-R - 10},90`} fill="none" stroke="#fff" strokeWidth={8} opacity={0.8} strokeLinecap="round" />
+        {[-1, 1].map((sd) => <g key={sd}>
+          <ellipse cx={-R + 110} cy={sd * 170} rx={44} ry={30} fill="#9a5a4a" {...P} strokeWidth={4} />
+          {[0, 1, 2].map((k) => <ellipse key={k} cx={-R + 82 + k * 26} cy={sd * 150} rx={10} ry={16} fill="#b8705a" stroke={INK} strokeWidth={2} />)}
+          <rect x={-R + 42} y={sd > 0 ? 60 : -160} width={22} height={100} rx={8} fill="#6b8a40" stroke={INK} strokeWidth={4} />
+          {[0, 1, 2, 3].map((k) => <line key={k} x1={-R + 96 + k * 8} y1={sd * 150} x2={-R + 100 + k * 4} y2={sd * 112} stroke="#fff" strokeWidth={2} opacity={0.8} />)}
+        </g>)}
+        <ellipse cx={-R + 105} cy={0} rx={46} ry={118} fill="url(#mo-lente)" {...P} strokeWidth={5} />
+        <ellipse cx={-R + 92} cy={-52} rx={11} ry={32} fill="#fff" opacity={0.9} />
+      </g>
+      {/* luz */}
+      {luz > 0 && [-100, -50, 0, 50, 100].map((yy, i) => {
+        const d = `M${-R - 460},${yy} L${-R + 105},${yy * 0.95} L${R - 40},${-30}`;
+        return <g key={i} opacity={luz}>
+          <path d={d} fill="none" stroke="#ffd23f" strokeWidth={26} strokeLinecap="round" opacity={0.25} />
+          <path d={d} fill="none" stroke="#ffe27a" strokeWidth={8} strokeLinecap="round" strokeDasharray="34 16" strokeDashoffset={-f * 4} />
+        </g>;
+      })}
+      {luz > 0 && <circle cx={R - 40} cy={-30} r={40} fill="#fff6a0" opacity={0.7 * luz} filter="url(#mo-blur-s)" />}
+      {/* grumos */}
+      {grumos > 0 && gp.map(([gx, gy, gs], i) => {
+        const px = gx * Math.cos(a) - gy * Math.sin(a), py = gx * Math.sin(a) + gy * Math.cos(a);
+        return <g key={i}>
+          {lag !== 0 && [1, 2].map((k) => { const ak = ((giro - lag * (1 + k * 0.6)) * Math.PI) / 180; return <Grumo key={k} x={gx * Math.cos(ak) - gy * Math.sin(ak)} y={gx * Math.sin(ak) + gy * Math.cos(ak)} s={gs * grumos} r={i * 40} seed={i} cara={false} o={0.25 / k} />; })}
+          <Grumo x={px + Math.sin(f / 15 + i) * 14} y={py + Math.cos(f / 18 + i) * 14} s={gs * grumos} r={i * 40} seed={i} cara={caras} />
+        </g>;
+      })}
+      {sombra > 0 && [-90, -30, 50].map((sy, i) => <ellipse key={i} cx={R - 42} cy={sy} rx={16} ry={40 - i * 6} fill="#2a2030" opacity={0.8 * sombra} />)}
+    </g>
+  );
+};
+
+/**
+ * Lámina microscópica del vítreo: fibrillas de colágeno con bandas, ácido hialurónico en espiral y agua.
+ * junta 0-1: el hialurónico se suelta y las fibrillas se amontonan en grumos con carita.
+ */
+const MallaColageno: React.FC<{ junta?: number }> = ({ junta = 0 }) => {
+  const f = useCurrentFrame();
+  const centros: [number, number][] = [[300, 900], [760, 1150], [380, 1450]];
+  const fib = Array.from({ length: 12 }).map((_, i) => {
+    const c = centros[i % 3];
+    const x0 = 120 + rnd(i) * 840, y0 = 640 + rnd(i + 30) * 1050, ang0 = (rnd(i + 7) - 0.5) * 120;
+    const x = x0 + (c[0] + (rnd(i + 3) - 0.5) * 90 - x0) * junta, y = y0 + (c[1] + (rnd(i + 5) - 0.5) * 110 - y0) * junta;
+    const ang = ang0 * (1 - junta) + ((i % 3) * 25 + (rnd(i + 9) - 0.5) * 70) * junta;
+    const sc = 1 - 0.35 * junta;
+    return { x, y, ang, i, sc };
+  });
+  return (
+    <g>
+      <DefsO />
+      <rect x={-400} y={-300} width={1880} height={2600} fill="#cfeefc" />
+      <rect x={-400} y={-300} width={1880} height={2600} fill="url(#mo-vit)" opacity={0.6} />
+      {/* agua: muchas moléculas */}
+      {Array.from({ length: 22 }).map((_, k) => <Agua key={k} x={80 + rnd(k + 60) * 920 + Math.sin(f / 6 + k) * 8} y={620 + rnd(k + 90) * 1080 + Math.cos(f / 7 + k) * 8} s={0.9} o={0.85} />)}
+      {/* ácido hialurónico (espirales azules) */}
+      {Array.from({ length: 7 }).map((_, k) => {
+        const hx = 160 + rnd(k + 11) * 760, hy = 700 + rnd(k + 13) * 950;
+        const d = Array.from({ length: 30 }).map((_, j) => `${j ? 'L' : 'M'}${hx + j * 10 - 150 + Math.cos(j * 0.9 + f / 6) * 18},${hy + Math.sin(j * 0.9 + f / 6) * 18 + j * 2}`).join(' ');
+        return <g key={k} opacity={1 - junta * 0.85}><path d={d} fill="none" stroke={INK} strokeWidth={11} strokeLinecap="round" /><path d={d} fill="none" stroke="#7a9aff" strokeWidth={6} strokeLinecap="round" /></g>;
+      })}
+      {/* fibrillas de colágeno */}
+      {junta > 0.4 && centros.map(([gx, gy], k) => <ellipse key={'n' + k} cx={gx} cy={gy} rx={170} ry={120} fill="#8a8a9a" opacity={0.45 * (junta - 0.4) / 0.6} stroke={INK} strokeWidth={5} strokeOpacity={(junta - 0.4) / 0.6} />)}
+      {fib.map(({ x, y, ang, i, sc }) => <g key={i} transform={`translate(${x},${y}) rotate(${ang}) scale(${sc})`}>
+        <rect x={-180} y={-16} width={360} height={32} rx={16} fill="url(#mo-fibra)" stroke={INK} strokeWidth={5} />
+        {Array.from({ length: 11 }).map((_, j) => <line key={j} x1={-160 + j * 32} y1={-13} x2={-160 + j * 32} y2={13} stroke="#b8943a" strokeWidth={5} />)}
+        <rect x={-170} y={-11} width={340} height={6} rx={3} fill="#fff" opacity={0.6} />
+      </g>)}
+      {/* grumos ya formados */}
+      {junta > 0.75 && centros.map(([gx, gy], k) => <g key={k} transform={`translate(${gx},${gy}) scale(${pop(Math.round((junta - 0.75) * 120), 0)})`}>
+        <circle r={130} fill="#6a6a7a" opacity={0.2} filter="url(#mo-blur)" />
+        <circle cx={-20} cy={0} r={14} fill="#fff" stroke={INK} strokeWidth={4} /><circle cx={20} cy={0} r={14} fill="#fff" stroke={INK} strokeWidth={4} />
+        <circle cx={-18} cy={2} r={7} fill={INK} /><circle cx={22} cy={2} r={7} fill={INK} />
+        <path d="M-12,26 Q0,34 12,26" fill="none" stroke={INK} strokeWidth={5} strokeLinecap="round" />
+      </g>)}
+    </g>
+  );
+};
+
+/** Corte de la retina en capas (luz desde arriba): vítreo con un grumo, células ganglionares, bipolares, conos y bastones, epitelio y coroides */
+const RetinaCapas: React.FC<{ sombra: number; luz?: number }> = ({ sombra, luz = 1 }) => {
+  const f = useCurrentFrame();
+  const y0 = 1050;
+  const gx = 520 + Math.sin(f / 14) * 30;
+  const sx0 = gx - 170, sx1 = gx + 170;
+  return (
+    <g>
+      <DefsO />
+      <rect x={-400} y={-300} width={1880} height={y0 + 300} fill="#cfeefc" />
+      <rect x={-400} y={-300} width={1880} height={y0 + 300} fill="url(#mo-vit)" opacity={0.6} />
+      {/* rayos de luz */}
+      {luz > 0 && Array.from({ length: 9 }).map((_, k) => {
+        const x = 40 + k * 125, tapa = x > sx0 && x < sx1;
+        const y1 = tapa ? 780 : y0;
+        return <g key={k} opacity={luz}><line x1={x - 100} y1={420} x2={x} y2={y1} stroke="#ffd23f" strokeWidth={26} opacity={0.25} /><line x1={x - 100} y1={420} x2={x} y2={y1} stroke="#ffe27a" strokeWidth={8} strokeDasharray="30 14" strokeDashoffset={-f * 4} /></g>;
+      })}
+      <Grumo x={gx} y={760} s={2.2} seed={2} susto />
+      {/* capas */}
+      <rect x={-400} y={y0} width={1880} height={20} fill="#fff" stroke={INK} strokeWidth={5} />
+      <rect x={-400} y={y0 + 20} width={1880} height={140} fill="#ffd0dc" stroke={INK} strokeWidth={4} />
+      {Array.from({ length: 12 }).map((_, k) => <BolaO key={k} x={-20 + k * 100} y={y0 + 70} r={30} c="#ff9ab8" />)}
+      {Array.from({ length: 16 }).map((_, k) => <ellipse key={'b' + k} cx={-10 + k * 72} cy={y0 + 130} rx={18} ry={24} fill="#d8a0ff" stroke={INK} strokeWidth={3} />)}
+      {/* fotorreceptores */}
+      <rect x={-400} y={y0 + 160} width={1880} height={240} fill="#ffe8f0" stroke={INK} strokeWidth={4} />
+      {Array.from({ length: 34 }).map((_, k) => {
+        const x = -20 + k * 34, cono = k % 4 === 0;
+        const osc = x > sx0 && x < sx1 ? sombra : 0;
+        return <g key={k}>
+          {cono ? <path d={`M${x - 14},${y0 + 390} L${x - 14},${y0 + 270} L${x},${y0 + 230} L${x + 14},${y0 + 270} L${x + 14},${y0 + 390} Z`} fill="#7ed957" stroke={INK} strokeWidth={3} />
+            : <rect x={x - 9} y={y0 + 180} width={18} height={210} rx={8} fill="#6ec8ff" stroke={INK} strokeWidth={3} />}
+          {osc === 0 && (f + k * 3) % 16 < 5 && <circle cx={x} cy={y0 + 200} r={10} fill="#fff6a0" opacity={0.9} />}
+        </g>;
+      })}
+      <rect x={sx0} y={y0 + 20} width={sx1 - sx0} height={380} fill="#1a1020" opacity={0.55 * sombra} />
+      {/* epitelio pigmentario y coroides */}
+      <rect x={-400} y={y0 + 400} width={1880} height={60} fill="#5a3020" stroke={INK} strokeWidth={4} />
+      <rect x={-400} y={y0 + 460} width={1880} height={400} fill="#a8304a" stroke={INK} strokeWidth={4} />
+      {[0, 1, 2].map((k) => <path key={k} d={`M-400,${y0 + 520 + k * 90} Q540,${y0 + 490 + k * 90} 1480,${y0 + 520 + k * 90}`} fill="none" stroke="#e8505a" strokeWidth={22} />)}
+    </g>
+  );
+};
+
 const P4: React.FC = () => { // Tu ojo está relleno de un gel transparente,
   const f = useCurrentFrame();
+  if (f < 14) return (
+    <Stage colores={['#ffb070', '#3a1408']} bokeh={false}>
+      <Cam cx={540} cy={1150} s={ip(f, [0, 14], [1.0, 4.0])}>
+        <OjoFrente x={540} y={1250} s={1.25} entre={0.05} iris="#6b8a40" rayos={false} piel="#f0c8a0" pielS="#d8a47c" />
+      </Cam>
+    </Stage>
+  );
   return (
-    <Info c={['#7ad0ff', '#0a2040']} tarjeta={false} s={ip(f, [0, 80], [1.0, 1.08])}>
-      <OjoGlobo aguado={0} fibras={0} />
-      {/* el gel «llena» el ojo */}
-      <circle cx={540} cy={1150} r={332 * lin(f, [5, 40], [0, 1])} fill="#9ad8ff" opacity={0.35} />
-      {[0, 1, 2, 3].map((k) => { const u = ((f * 1.2 + k * 25) % 100) / 100; return <circle key={k} cx={420 + k * 70} cy={1300 - u * 300} r={12} fill="#fff" opacity={0.6 * (1 - u)} stroke={INK} strokeWidth={2} />; })}
+    <Info c={['#7ad0ff', '#0a2040']} tarjeta={false} s={ip(f, [14, 80], [1.15, 1.0])} cy={1150}>
+      <OjoReal llenado={lin(f, [16, 55], [0, 1])} fibras={0} brilloVit={lin(f, [40, 60], [0, 1])} />
+      <Callout x={160} y={1150} tx={200} ty={760} t="Córnea" o={pop(f, 20)} s={1.15} />
+      <Callout x={285} y={1080} tx={300} ty={1690} t="Cristalino" o={pop(f, 30)} s={1.15} />
+      <Callout x={880} y={1250} tx={800} ty={1700} t="Retina" o={pop(f, 40)} s={1.15} />
+      <Callout x={560} y={1060} tx={700} ty={720} t="Gel" o={pop(f, 50)} s={1.5} />
+      <Impacto x={540} y={1150} t={(f - 14) / 12} r={460} c="#fff" />
     </Info>
   );
 };
@@ -296,32 +512,103 @@ const P4: React.FC = () => { // Tu ojo está relleno de un gel transparente,
 const P5: React.FC = () => { // el vítreo,
   const f = useCurrentFrame();
   return (
-    <Stage colores={['#ffd04a', '#4a2a08']} bokeh={false}>
-      <Cam cx={540} cy={1150} s={ip(f, [0, 29], [1.1, 1.0])}>
-        <Laboratorio>
-          <Gelatina x={540} y={1400} s={1.1 * pop(f, 0)} />
-        </Laboratorio>
-      </Cam>
-      <Callout x={620} y={1250} tx={780} ty={1640} t="Vítreo" o={pop(f, 4)} s={1.4} />
-    </Stage>
+    <Info c={['#ffd04a', '#4a2a08']} tarjeta={false} s={ip(f, [0, 29], [1.0, 1.12])} cy={1150}>
+      <OjoReal fibras={0.4} brilloVit={1} />
+      <Callout x={560} y={1150} tx={680} ty={720} t="Vítreo" o={pop(f, 2)} s={1.6} />
+      <g transform="translate(820,1640) scale(0.32)"><Gelatina x={0} y={0} s={1} cara={false} /></g>
+    </Info>
   );
 };
 
 const P6: React.FC = () => { // hecho de agua y fibras de colágeno.
   const f = useCurrentFrame();
   return (
-    <Info c={['#6ec8ff', '#0a2a4a']} tarjeta={false} s={ip(f, [0, 74], [1.0, 1.1])} cy={1150}>
-      <circle cx={540} cy={1150} r={420} fill={GEL} {...P} />
-      {Array.from({ length: 7 }).map((_, i) => {
-        const y0 = 880 + i * 90;
-        const d = `M180,${y0} C380,${y0 - 60 + Math.sin(f / 10 + i) * 20} 700,${y0 + 60} 900,${y0}`;
-        return <g key={i}><path d={d} fill="none" stroke={INK} strokeWidth={16} strokeLinecap="round" strokeDasharray={900} strokeDashoffset={900 * (1 - lin(f, [20 + i * 3, 50 + i * 3], [0, 1]))} />
-          <path d={d} fill="none" stroke={COLA} strokeWidth={8} strokeLinecap="round" strokeDasharray={900} strokeDashoffset={900 * (1 - lin(f, [20 + i * 3, 50 + i * 3], [0, 1]))} /></g>;
-      })}
-      {[0, 1, 2, 3, 4].map((k) => <Gota key={k} x={300 + k * 120} y={950 + (k % 2) * 380 + Math.sin(f / 6 + k) * 10} s={2.6 * pop(f, k * 3)} />)}
-      <circle cx={540} cy={1150} r={420} fill="none" stroke={INK} strokeWidth={14} />
-      <Callout x={320} y={950} tx={220} ty={1650} t="Agua" o={pop(f, 6)} s={1.1} />
-      <Callout x={760} y={1300} tx={800} ty={1700} t="Colágeno" o={pop(f, 34)} s={1.1} />
+    <Info c={['#6ec8ff', '#0a2a4a']} tarjeta={false} s={ip(f, [0, 74], [1.25, 1.0])} cy={1150}>
+      <MallaColageno junta={0} />
+      <Impacto x={540} y={1150} t={f / 12} r={460} c="#fff" />
+      <Callout x={500} y={1290} tx={560} ty={1700} t="99 % agua" o={pop(f, 6)} s={1.3} />
+      <Callout x={600} y={980} tx={700} ty={700} t="Colágeno" o={pop(f, 34)} s={1.3} />
+      <Callout x={330} y={1060} tx={380} ty={830} t="Ácido hialurónico" o={pop(f, 52)} s={1.05} />
+    </Info>
+  );
+};
+
+const P8: React.FC = () => { // ese gel se vuelve más aguado y se encoge,
+  const f = useCurrentFrame();
+  const d = lin(f, [5, 70], [0, 1]);
+  return (
+    <Info c={['#7ad8d0', '#0a2a28']} tarjeta={false} s={1.0} cy={1150}>
+      <OjoReal cx={500} cy={880} s={0.6} aguado={0} />
+      <OjoReal cx={500} cy={1430} s={0.6} aguado={d} fibras={1 - d * 0.5} />
+      <Callout x={320} y={750} tx={330} ty={650} t="20 años" o={pop(f, 2)} s={1.2} />
+      <Callout x={320} y={1560} tx={330} ty={1720} t="70 años" o={pop(f, 10)} s={1.2} />
+      <Callout x={530} y={1460} tx={760} ty={1150} t="Líquido" o={pop(f, 40)} s={1.15} />
+      <path d="M990,960 Q1040,1150 990,1340" fill="none" stroke="#fff" strokeWidth={12} strokeLinecap="round" opacity={0.8} />
+      <path d="M970,1300 l20,40 l30,-34" fill="none" stroke="#fff" strokeWidth={12} strokeLinecap="round" strokeLinejoin="round" opacity={0.8} />
+    </Info>
+  );
+};
+
+const P9: React.FC = () => { // y las fibras se juntan en grumitos.
+  const f = useCurrentFrame();
+  return (
+    <Info c={['#ffd070', '#4a2a08']} tarjeta={false} s={ip(f, [0, 77], [1.0, 1.08])} cy={1150}>
+      <MallaColageno junta={lin(f, [4, 60], [0, 1])} />
+      <Callout x={330} y={850} tx={620} ty={700} t="Grumos" o={pop(f, 56)} s={1.4} />
+    </Info>
+  );
+};
+
+const P10: React.FC = () => { // Cuando entra la luz,
+  const f = useCurrentFrame();
+  return (
+    <Info c={['#ffe27a', '#4a3a08']} tarjeta={false} s={ip(f, [0, 41], [1.0, 1.05])} cy={1150}>
+      <OjoReal aguado={0.7} fibras={0.3} grumos={1} luz={lin(f, [0, 18], [0, 1])} />
+      <g transform="translate(90,760)"><circle r={130} fill="#ffe27a" opacity={0.3} filter="url(#mo-blur)" /><circle r={66 + Math.sin(f / 4) * 6} fill="#ffe27a" {...P} /><circle cx={-20} cy={-20} r={18} fill="#fff" opacity={0.7} /></g>
+      <Callout x={285} y={1060} tx={330} ty={1690} t="Cristalino" o={pop(f, 8)} s={1.15} />
+      <Callout x={860} y={1120} tx={760} ty={720} t="Mácula" o={pop(f, 22)} s={1.15} />
+    </Info>
+  );
+};
+
+const P11: React.FC = () => { // esos grumos proyectan su sombra sobre la retina,
+  const f = useCurrentFrame();
+  if (f < 14) return (
+    <Info c={['#8ad0ff', '#0a2040']} tarjeta={false} s={ip(f, [0, 14], [1.0, 4.2])} cx={ip(f, [0, 14], [540, 880])} cy={1150}>
+      <OjoReal aguado={0.7} fibras={0.3} grumos={1} luz={1} sombra={1} />
+    </Info>
+  );
+  return (
+    <Info c={['#8ad0ff', '#0a2040']} tarjeta={false} s={ip(f, [14, 84], [1.25, 1.0])} cy={1150}>
+      <RetinaCapas sombra={lin(f, [18, 45], [0, 1])} />
+      <Impacto x={540} y={1150} t={(f - 14) / 12} r={460} c="#fff" />
+      <Callout x={520} y={1300} tx={700} ty={720} t="Sombra" o={pop(f, 40)} s={1.3} />
+      <Callout x={850} y={1380} tx={640} ty={1660} t="Conos y bastones" o={pop(f, 24)} s={1.1} />
+      <Callout x={200} y={1080} tx={230} ty={880} t="Retina" o={pop(f, 16)} s={1.2} />
+    </Info>
+  );
+};
+
+const P13: React.FC = () => { // Y como flotan dentro del gel,
+  const f = useCurrentFrame();
+  return (
+    <Info c={['#7ad0ff', '#0a2040']} tarjeta={false} s={ip(f, [0, 57], [1.12, 1.0])} cy={1150}>
+      <OjoReal aguado={0.7} fibras={0.2} grumos={1.15} corrientes={1} />
+      <Callout x={600} y={1190} tx={560} ty={1700} t="Gel líquido" o={pop(f, 10)} s={1.2} />
+    </Info>
+  );
+};
+
+const P14: React.FC = () => { // cuando mueves el ojo, se mueven con él:
+  const f = useCurrentFrame();
+  const giro = Math.sin(f / 10) * 30;
+  const giroAtras = Math.sin((f - 9) / 10) * 30;
+  return (
+    <Info c={['#ff9ab0', '#3a0a1a']} tarjeta={false} s={0.92} cy={1150}>
+      <OjoReal aguado={0.7} fibras={0.2} grumos={1.1} giro={giro} lag={giro - giroAtras} musculo />
+      <path d={`M${540 - 430},${1150 - 330} A560,560 0 0 1 ${540 + 430},${1150 - 330}`} fill="none" stroke="#fff" strokeWidth={14} strokeLinecap="round" opacity={0.75} />
+      <path d={`M${540 + 430},${1150 - 330} l-14,-52 M${540 + 430},${1150 - 330} l-54,-4`} stroke="#fff" strokeWidth={14} strokeLinecap="round" opacity={0.75} />
+      <Callout x={760} y={1500} tx={620} ty={1760} t="Músculo" o={pop(f, 8)} s={1.2} />
     </Info>
   );
 };
@@ -341,51 +628,6 @@ const P7: React.FC = () => { // Con los años,
   );
 };
 
-const P8: React.FC = () => { // ese gel se vuelve más aguado y se encoge,
-  const f = useCurrentFrame();
-  const d = lin(f, [5, 75], [0, 1]);
-  return (
-    <Info c={['#7ad8d0', '#0a2a28']} tarjeta={false} s={1.0}>
-      <Gelatina x={300} y={1150} s={0.75} derrite={0} />
-      <path d="M520,1030 l100,0 m-30,-30 l30,30 l-30,30" fill="none" stroke="#fff" strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" />
-      <Gelatina x={800} y={1150} s={0.75} derrite={d} />
-      <g transform="translate(540,1460) scale(0.42)"><OjoGlobo cx={0} cy={0} aguado={d} fibras={0.5} caras={false} /></g>
-      <Palomita x={300} y={720} s={1.0 * pop(f, 4)} />
-      <Tache x={800} y={720} s={1.0 * pop(f, 50)} />
-    </Info>
-  );
-};
-
-const P9: React.FC = () => { // y las fibras se juntan en grumitos.
-  const f = useCurrentFrame();
-  return (
-    <Info c={['#ffd070', '#4a2a08']} tarjeta={false} s={ip(f, [0, 77], [1.15, 1.0])}>
-      <OjoGlobo aguado={0.7} fibras={1} grumos={lin(f, [5, 50], [0.1, 1])} />
-      <Callout x={480} y={1070} tx={260} ty={1700} t="Grumos" o={pop(f, 50)} s={1.2} />
-    </Info>
-  );
-};
-
-const P10: React.FC = () => { // Cuando entra la luz,
-  const f = useCurrentFrame();
-  return (
-    <Info c={['#ffe27a', '#4a3a08']} tarjeta={false} s={ip(f, [0, 41], [1.0, 1.05])}>
-      <OjoGlobo aguado={0.7} fibras={0.3} grumos={1} luz={lin(f, [0, 20], [0, 1])} />
-      <g transform="translate(110,760)"><circle r={70 + Math.sin(f / 4) * 6} fill="#ffe27a" {...P} /><circle r={130} fill="#ffe27a" opacity={0.25} /></g>
-    </Info>
-  );
-};
-
-const P11: React.FC = () => { // esos grumos proyectan su sombra sobre la retina,
-  const f = useCurrentFrame();
-  return (
-    <Info c={['#8ad0ff', '#0a2040']} tarjeta={false} s={ip(f, [0, 84], [1.0, 1.35])} cx={ip(f, [0, 84], [540, 700])}>
-      <OjoGlobo aguado={0.7} fibras={0.3} grumos={1} luz={1} sombra={lin(f, [10, 40], [0, 1])} />
-      <Callout x={900} y={1100} tx={720} ty={1430} t="Retina" o={pop(f, 40)} s={1.2} />
-    </Info>
-  );
-};
-
 const P12: React.FC = () => { // como una mosca frente a un proyector.
   const f = useCurrentFrame();
   return (
@@ -396,29 +638,6 @@ const P12: React.FC = () => { // como una mosca frente a un proyector.
         </Cine>
       </Cam>
     </Stage>
-  );
-};
-
-const P13: React.FC = () => { // Y como flotan dentro del gel,
-  const f = useCurrentFrame();
-  return (
-    <Info c={['#7ad0ff', '#0a2040']} tarjeta={false} s={ip(f, [0, 57], [1.1, 1.0])}>
-      <OjoGlobo aguado={0.7} fibras={0.2} grumos={1.2} />
-      {[0, 1, 2].map((k) => { const u = ((f + k * 19) % 57) / 57; return <path key={k} d={`M${380 + k * 130},${1000 + Math.sin(u * 6) * 20} q20,-20 40,0 q20,20 40,0`} fill="none" stroke="#fff" strokeWidth={8} strokeLinecap="round" opacity={0.6} />; })}
-    </Info>
-  );
-};
-
-const P14: React.FC = () => { // cuando mueves el ojo, se mueven con él:
-  const f = useCurrentFrame();
-  const giro = Math.sin(f / 10) * 35;
-  const giroAtras = Math.sin((f - 8) / 10) * 35;
-  return (
-    <Info c={['#ff9ab0', '#3a0a1a']} tarjeta={false} s={1.0}>
-      <OjoGlobo aguado={0.7} fibras={0.2} grumos={1.1} giro={giro} lag={giro - giroAtras} />
-      <path d={`M${540 - 450},${1150 - 300} A520,520 0 0 1 ${540 + 450},${1150 - 300}`} fill="none" stroke="#fff" strokeWidth={14} strokeLinecap="round" opacity={0.7} />
-      <path d={`M${540 + 450},${1150 - 300} l-10,-50 M${540 + 450},${1150 - 300} l-50,-6`} stroke="#fff" strokeWidth={14} strokeLinecap="round" opacity={0.7} />
-    </Info>
   );
 };
 
