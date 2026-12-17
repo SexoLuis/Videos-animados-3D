@@ -26,6 +26,28 @@ más brillo, sombra y contorno en el reparto) y `<Caricatura>` (de `lib/Histolog
 como láminas caricaturescas con las piezas de `lib/Histologia.tsx` (CortePiel, MacrofagoR, TintaR, VasoLinfatico, GanglioR, Callout,
 Impacto…): fondo gris con cuadrícula, contorno de tinta grueso, sombras de corte, brillos y etiquetas con línea guía, **sin «FIG.»**.
 Referencia: `videos/2026-12-12-tatuaje-defensas/Video.tsx`.
+## LOS DOS VIDEOS DIARIOS VAN CON EXPLICACIÓN DETALLADA (regla del usuario, 17-dic-2026; obligatoria)
+Los **2** videos de cada día (no solo uno) llevan la explicación con nivel «superrealista pero cartoon» desde la primera
+versión, sin esperar a que el usuario la pida. Referencias: `videos/2026-12-17-moscas-volantes` (v2: `OjoReal`,
+`MallaColageno`, `RetinaCapas`) y `videos/2026-12-17-nervios-bano` (v2: `CuerpoX`, `NervioCable`, `CerebroLado`,
+`ParedColon`, `Colon` con haustras, `Velocimetro`). Cada plano de la explicación debe tener:
+- **Anatomía real con capas y partes nombradas**: órganos en corte con sus estructuras (p. ej. ojo: córnea, iris, cuerpo
+  ciliar, cristalino, vítreo, retina con vasos y mácula, nervio óptico; colon: mucosa con criptas, submucosa con vasos,
+  músculo circular y longitudinal), y **zoom hasta el nivel celular o molecular** (células, receptores, fibras,
+  moléculas: agua, péptidos, neurotransmisores) cuando el guion lo menciona.
+- **Volumen**: degradados (`radialGradient`/`linearGradient`), brillos especulares, sombra proyectada con desenfoque,
+  halos de luz en lo que se activa, contorno de tinta y caritas pequeñas.
+- **Datos reales a la vista**: 2-4 etiquetas `Callout` por lámina (nombres anatómicos, cifras verificadas como
+  «99 % agua» o «41 aminoácidos»), gráficas con ejes, comparaciones lado a lado (normal vs. problema, joven vs. mayor),
+  velocímetros o contadores. Todo dato extra se verifica y su URL va a `fuentes.md`.
+- **Movimiento con sentido**: pulsos que recorren nervios, moléculas que viajan y se acoplan a receptores, ondas de
+  contracción, cosas que se amontonan, se derriten o se encogen; zoom extremo cada vez que se «entra» a otra escala.
+- **Encuadre seguro**: la cámara es `translate(540,960) scale(s) translate(-cx,-cy)`, así que en pantalla
+  y = 960 + (y_mundo − cy)·s. Nada importante arriba de y≈440 (subtítulos) ni abajo de y≈1700 (marca); las etiquetas
+  `Callout` escriben hacia el lado de `tx` respecto a `x`, así que se verifica que el texto no se corte en los bordes.
+- Antes del render final, genera una **hoja de contacto solo de la explicación** (`node stills.mjs` con fotogramas de
+  esos planos) y revísala además de la hoja normal.
+
 ## Receta «ilustrativa» (aprobada por el usuario el 13-dic-2026; usar SIEMPRE)
 Referencias: `videos/2026-12-13-astigmatismo`, `-pelo-embarazo`, `-nauseas-embarazo`, `-tronarse-dedos` (versiones rehechas).
 1. **Gancho con zoom extremo (0-3 s):** el primer plano muestra al personaje en su situación y la cámara hace un
