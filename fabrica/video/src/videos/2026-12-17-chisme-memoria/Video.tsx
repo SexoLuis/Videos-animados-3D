@@ -6,6 +6,7 @@
  * mentía, andaba con quién), red social del grupo, león; antropólogo con libreta, pastel de 2/3, burbujas con personas,
  * teléfono descompuesto (cadena de 5 con tarjetas que pierden piezas), barras de errores, hipocampo con sinapsis fuertes,
  * tarjeta de recuerdo (quién, con quién, dónde, qué cara), llaves al cajón de relleno, cerebro con binoculares y remate.
+ * v2 (pedido del usuario): en «antepasados» (12-25 s) el reparto va de cavernícola: ropa de piel con manchas, greñas, barba y hueso en el pelo.
  * Estilo v6: <Realce> + <Caricatura>. Protagonista: el barbudo (con Sofi, Doña Rosa, Don Chema de antropólogo y la Dra. Lupe).
  * Fuentes: Dunbar et al. 1997 (Human Nature), revisión 2025 (Language and Cognition), Mesoudi, Whiten y Dunbar 2006 (BJP).
  */
@@ -13,7 +14,7 @@ import React from 'react';
 import { useCurrentFrame } from 'remotion';
 import { Stage, Cam, ip, lin, pop, shake, rnd, mix, INK, SW, Video, PlanoDef, Gota } from '../../lib/base';
 import { Barbudo } from '../../lib/Barbudo';
-import { Persona, CabezaPersona, REPARTO, Realce } from '../../lib/Reparto';
+import { Persona, CabezaPersona, REPARTO, Realce, Rasgos } from '../../lib/Reparto';
 import { Cifra } from '../../lib/Utileria';
 import { Sala, Sillon, Consultorio } from '../../lib/Invierno';
 import { Reloj, Comedor, Vela } from '../../lib/Escenarios';
@@ -32,6 +33,12 @@ type Br = { e: [number, number]; m: [number, number]; mano?: 'abierta' | 'puño'
 const abajoI: Br = { e: [-230, 200], m: [-200, 380] };
 const abajoD: Br = { e: [230, 200], m: [200, 380] };
 const ORO = '#ffd23f';
+
+// Antepasados (pedido del usuario): mismo reparto con ropa de piel, greñas y hueso en el pelo
+const cav = (r: Rasgos, o: Partial<Rasgos> = {}): Rasgos => ({ ...r, ropa: 'piel', manga: 'ninguna', color: '#d8a050', colorS: '#8a5a2a', peinado: r.peinado === 'calvo' ? 'calvo' : 'greñas', lentes: false, lentesPasta: undefined, extras: ['hueso'], ...o });
+const BARB_C: Rasgos = cav({ nombre: 'Barbudo', piel: '#f1b38a', pielS: '#dc9670', cachete: '#f0857f', peinado: 'greñas', pelo: '#1d191a', peloBrillo: '#4a3a3a', ropa: 'piel', color: '#d8a050', colorS: '#8a5a2a', manga: 'ninguna', iris: '#6b3a20' } as Rasgos, { barba: '#1d191a' });
+const SOFI_C = cav(SOFI, { color: '#c8884a', colorS: '#6a3a1a' }), ROSA_C = cav(ROSA, { color: '#b89a6a', colorS: '#5a4a2a' }), CHEMA_C = cav(CHEMA, { barba: '#f4f4f4', bigote: undefined });
+const LEO_C = cav(LEO, { barba: '#241a16' }), VALE_C = cav(VALE, { color: '#e0b060', colorS: '#7a4a1a' }), GODIN_C = cav(GODIN, { barba: '#3a2a1e', color: '#a8784a', colorS: '#4a2a14' });
 
 // ======================= piezas comunes (copiadas de 2026-12-17-nervios-bano) =======================
 /** León caricatura de perfil (mira a la derecha); ruge = abre la boca */
@@ -180,7 +187,7 @@ const Llaves: React.FC<{ x: number; y: number; s?: number; r?: number; gris?: nu
 };
 
 /** Carita del reparto en miniatura */
-const Carita: React.FC<{ r: typeof SOFI; x: number; y: number; s?: number; boca?: 'sonrisa' | 'o' | 'grande' | 'dientes' | 'culpable' | 'ondulada'; cejas?: 'normal' | 'arriba' | 'picaro' | 'enojo' | 'preocupado'; mira?: [number, number] }> = ({ r, x, y, s = 0.3, boca = 'sonrisa', cejas = 'normal', mira = [0, 0] }) => (
+const Carita: React.FC<{ r: Rasgos; x: number; y: number; s?: number; boca?: 'sonrisa' | 'o' | 'grande' | 'dientes' | 'culpable' | 'ondulada'; cejas?: 'normal' | 'arriba' | 'picaro' | 'enojo' | 'preocupado'; mira?: [number, number] }> = ({ r, x, y, s = 0.3, boca = 'sonrisa', cejas = 'normal', mira = [0, 0] }) => (
   <g transform={`translate(${x},${y}) scale(${s})`}><CabezaPersona r={r} boca={boca} cejas={cejas} mira={mira} /></g>
 );
 
@@ -352,9 +359,9 @@ const Cadena: React.FC<{ y: number; t: number; chisme: boolean; o?: number }> = 
 };
 
 /** Red social del grupo: líneas entre caritas */
-const Red: React.FC<{ cx: number; cy: number; R?: number; t: number; rojo?: number }> = ({ cx, cy, R = 300, t, rojo = -1 }) => {
+const Red: React.FC<{ cx: number; cy: number; R?: number; t: number; rojo?: number; cueva?: boolean }> = ({ cx, cy, R = 300, t, rojo = -1, cueva = false }) => {
   const f = useCurrentFrame();
-  const caras = [SOFI, LEO, ROSA, VALE, GODIN, CHEMA];
+  const caras = cueva ? [SOFI_C, LEO_C, ROSA_C, VALE_C, GODIN_C, CHEMA_C] : [SOFI, LEO, ROSA, VALE, GODIN, CHEMA];
   const pts = caras.map((_, i) => [cx + Math.cos(i / 6 * Math.PI * 2 - 1.57) * R, cy + Math.sin(i / 6 * Math.PI * 2 - 1.57) * R]);
   const pares: [number, number][] = [[0, 1], [0, 2], [1, 3], [2, 4], [3, 5], [4, 5], [0, 3], [1, 4], [2, 5]];
   return (
@@ -363,7 +370,7 @@ const Red: React.FC<{ cx: number; cy: number; R?: number; t: number; rojo?: numb
         <line x1={pts[a][0]} y1={pts[a][1]} x2={pts[b][0]} y2={pts[b][1]} stroke={k === rojo ? '#ff3a4a' : '#fff'} strokeWidth={10} strokeLinecap="round" opacity={0.85} />
         <circle cx={pts[a][0] + (pts[b][0] - pts[a][0]) * ((f / 30 + k * 0.2) % 1)} cy={pts[a][1] + (pts[b][1] - pts[a][1]) * ((f / 30 + k * 0.2) % 1)} r={9} fill={ORO} stroke={INK} strokeWidth={3} />
       </g>; })}
-      {caras.map((r, i) => <g key={i}><circle cx={pts[i][0]} cy={pts[i][1]} r={78} fill="#fff" stroke={INK} strokeWidth={6} /><Carita r={r} x={pts[i][0]} y={pts[i][1] + 28} s={0.3} /></g>)}
+      {caras.map((r, i) => <g key={i}><circle cx={pts[i][0]} cy={pts[i][1]} r={78} fill={cueva ? '#f0d0a0' : '#fff'} stroke={INK} strokeWidth={6} /><Carita r={r} x={pts[i][0]} y={pts[i][1] + 28} s={cueva ? 0.27 : 0.3} /></g>)}
     </g>
   );
 };
@@ -477,9 +484,9 @@ const P6: React.FC = () => { // Para nuestros antepasados,
     <Stage colores={['#ff9a4a', '#3a1408']} bokeh={false}>
       <Cam cx={540} cy={1150} s={ip(f, [0, 42], [1.2, 1.0])}>
         <Cueva>
-          <Persona r={CHEMA} x={250} y={1300} s={0.62} cabeza={{ boca: 'sonrisa', cejas: 'normal', mira: [1, 0.3] }} brazoI={abajoI} brazoD={{ e: [200, 140], m: [300, 260], mano: 'abierta' }} />
-          <Persona r={ROSA} x={830} y={1300} s={0.62} cabeza={{ boca: 'sonrisa', cejas: 'normal', mira: [-1, 0.3] }} brazoI={{ e: [-200, 140], m: [-300, 260], mano: 'abierta' }} brazoD={abajoD} />
-          <Barbudo x={540} y={1240} s={0.6} cabeza={{ boca: 'grande', cejas: 'arriba', mira: [0, 0.5] }} brazoI={abajoI} brazoD={abajoD} />
+          <Persona r={CHEMA_C} x={250} y={1300} s={0.62} cabeza={{ boca: 'sonrisa', cejas: 'normal', mira: [1, 0.3] }} brazoI={abajoI} brazoD={{ e: [200, 140], m: [300, 260], mano: 'abierta' }} />
+          <Persona r={ROSA_C} x={830} y={1300} s={0.62} cabeza={{ boca: 'sonrisa', cejas: 'normal', mira: [-1, 0.3] }} brazoI={{ e: [-200, 140], m: [-300, 260], mano: 'abierta' }} brazoD={abajoD} />
+          <Persona r={BARB_C} x={540} y={1240} s={0.6} cabeza={{ boca: 'grande', cejas: 'arriba', mira: [0, 0.5] }} brazoI={abajoI} brazoD={abajoD} />
         </Cueva>
       </Cam>
     </Stage>
@@ -492,9 +499,9 @@ const P7: React.FC = () => { // saber quién era confiable,
     <Stage colores={['#8ad87a', '#0a3010']} bokeh={false}>
       <Cam cx={540} cy={1150} s={ip(f, [0, 51], [1.0, 1.1])}>
         <Cueva>
-          <Persona r={LEO} x={330} y={1280} s={0.7} cabeza={{ boca: 'sonrisa', cejas: 'normal', mira: [1, 0] }} brazoI={abajoI} brazoD={{ e: [220, 60], m: [340, 100], mano: 'abierta' }} />
+          <Persona r={LEO_C} x={330} y={1280} s={0.7} cabeza={{ boca: 'sonrisa', cejas: 'normal', mira: [1, 0] }} brazoI={abajoI} brazoD={{ e: [220, 60], m: [340, 100], mano: 'abierta' }} />
           <Carne x={ip(f, [4, 30], [440, 620])} y={1160} s={0.8} r={-10} />
-          <Persona r={VALE} x={790} y={1280} s={0.7} cabeza={{ boca: 'grande', cejas: 'arriba', mira: [-1, 0] }} brazoI={{ e: [-220, 60], m: [-330, 100], mano: 'abierta' }} brazoD={abajoD} />
+          <Persona r={VALE_C} x={790} y={1280} s={0.7} cabeza={{ boca: 'grande', cejas: 'arriba', mira: [-1, 0] }} brazoI={{ e: [-220, 60], m: [-330, 100], mano: 'abierta' }} brazoD={abajoD} />
           <Palomita x={330} y={830} s={1.3 * pop(f, 26)} />
         </Cueva>
       </Cam>
@@ -508,7 +515,7 @@ const P8: React.FC = () => { // quién mentía
     <Stage colores={['#ff6a5a', '#3a0808']} bokeh={false}>
       <Cam cx={540} cy={1150} s={ip(f, [0, 25], [1.15, 1.25])}>
         <Cueva>
-          <Persona r={GODIN} x={540} y={1280} s={0.8} cabeza={{ boca: 'culpable', cejas: 'picaro', mira: [-1, 0] }} brazoI={{ e: [-220, 100], m: [-300, 0], mano: 'abierta' }} brazoD={{ e: [160, 260], m: [260, 330], mano: 'puño' }} />
+          <Persona r={GODIN_C} x={540} y={1280} s={0.8} cabeza={{ boca: 'culpable', cejas: 'picaro', mira: [-1, 0] }} brazoI={{ e: [-220, 100], m: [-300, 0], mano: 'abierta' }} brazoD={{ e: [160, 260], m: [260, 330], mano: 'puño' }} />
           <Carne x={830} y={1620} s={0.7} r={20} />
           {/* nariz que crece (sin texto) */}
           <Tache x={830} y={860} s={1.2 * pop(f, 6)} />
@@ -524,12 +531,12 @@ const P9: React.FC = () => { // y quién andaba con quién
     <Stage colores={['#ff7aa8', '#3a0a1a']} bokeh={false}>
       <Cam cx={540} cy={1150} s={ip(f, [0, 40], [1.0, 1.08])}>
         <Cueva>
-          <Persona r={LEO} x={420} y={1300} s={0.68} cabeza={{ boca: 'sonrisa', cejas: 'normal', mira: [1, 0], rubor: 1 }} brazoI={abajoI} brazoD={{ e: [180, 220], m: [260, 330], mano: 'abierta' }} />
-          <Persona r={VALE} x={680} y={1300} s={0.68} cabeza={{ boca: 'sonrisa', cejas: 'normal', mira: [-1, 0], rubor: 1 }} brazoI={{ e: [-180, 220], m: [-260, 330], mano: 'abierta' }} brazoD={abajoD} />
+          <Persona r={LEO_C} x={420} y={1300} s={0.68} cabeza={{ boca: 'sonrisa', cejas: 'normal', mira: [1, 0], rubor: 1 }} brazoI={abajoI} brazoD={{ e: [180, 220], m: [260, 330], mano: 'abierta' }} />
+          <Persona r={VALE_C} x={680} y={1300} s={0.68} cabeza={{ boca: 'sonrisa', cejas: 'normal', mira: [-1, 0], rubor: 1 }} brazoI={{ e: [-180, 220], m: [-260, 330], mano: 'abierta' }} brazoD={abajoD} />
           {[0, 1, 2].map((k) => <Icono key={k} t="corazon" x={500 + k * 60} y={880 - ((f * 2 + k * 20) % 60)} s={1.1} />)}
           {/* fisgones */}
-          <g transform="translate(110,1180)"><Carita r={ROSA} x={0} y={0} s={0.45} boca="o" cejas="arriba" mira={[1, 0]} /></g>
-          <g transform="translate(990,1180)"><Carita r={CHEMA} x={0} y={0} s={0.45} boca="o" cejas="arriba" mira={[-1, 0]} /></g>
+          <g transform="translate(110,1180)"><Carita r={ROSA_C} x={0} y={0} s={0.45} boca="o" cejas="arriba" mira={[1, 0]} /></g>
+          <g transform="translate(990,1180)"><Carita r={CHEMA_C} x={0} y={0} s={0.45} boca="o" cejas="arriba" mira={[-1, 0]} /></g>
         </Cueva>
       </Cam>
     </Stage>
@@ -555,7 +562,7 @@ const P11: React.FC = () => { // era sobrevivir en grupo.
   return (
     <Info c={['#ffb04a', '#4a1a08']} tarjeta={false} s={ip(f, [0, 56], [1.1, 1.0])} cy={1080}>
       <DefsX />
-      <Red cx={540} cy={1150} R={330} t={lin(f, [0, 40], [0, 1])} />
+      <Red cx={540} cy={1150} R={330} t={lin(f, [0, 40], [0, 1])} cueva />
       <g transform="translate(540,1150)"><circle r={90 + Math.sin(f / 3) * 8} fill="#ffb04a" opacity={0.4} filter="url(#nx-blur)" /><path d={`M-50,20 Q-60,-40 -10,${-90 + Math.sin(f / 2) * 8} Q0,-40 10,${-110 + Math.cos(f / 2) * 8} Q60,-40 50,20 Z`} fill="#ff7a2a" {...P} /><path d="M-24,20 Q-28,-20 0,-50 Q28,-20 24,20 Z" fill="#ffe27a" /></g>
     </Info>
   );
@@ -566,8 +573,8 @@ const P12: React.FC = () => { // Equivocarte de persona
   return (
     <Info c={['#ff7a5a', '#3a0a08']} tarjeta={false} s={1.0}>
       <DefsX />
-      <Red cx={540} cy={1150} R={330} t={1} rojo={6} />
-      <Barbudo x={540} y={1250} s={0.45} cabeza={{ boca: 'ondulada', cejas: 'preocupado', mira: [Math.sin(f / 6), -0.5] }} brazoI={abajoI} brazoD={abajoD} />
+      <Red cx={540} cy={1150} R={330} t={1} rojo={6} cueva />
+      <Persona r={BARB_C} x={540} y={1250} s={0.45} cabeza={{ boca: 'ondulada', cejas: 'preocupado', mira: [Math.sin(f / 6), -0.5] }} brazoI={abajoI} brazoD={abajoD} />
       <Tache x={850} y={760} s={1.3 * pop(f, 20)} />
     </Info>
   );
@@ -579,9 +586,9 @@ const P13: React.FC = () => { // podía costarte comida,
     <Stage colores={['#ff9a4a', '#3a1408']} bokeh={false}>
       <Cam cx={540} cy={1150} s={1.05}>
         <Cueva>
-          <Barbudo x={330} y={1280} s={0.68} cabeza={{ boca: 'triste', cejas: 'preocupado', mira: [1, 0] }} brazoI={abajoI} brazoD={{ e: [220, 60], m: [330, 20], mano: 'abierta' }} />
+          <Persona r={BARB_C} x={330} y={1280} s={0.68} cabeza={{ boca: 'triste', cejas: 'preocupado', mira: [1, 0] }} brazoI={abajoI} brazoD={{ e: [220, 60], m: [330, 20], mano: 'abierta' }} />
           <Carne x={ip(f, [0, 30], [560, 900])} y={1180} s={0.75} r={f * 2} />
-          <Persona r={GODIN} x={ip(f, [0, 30], [720, 960])} y={1300} s={0.66} inclina={10} cabeza={{ boca: 'culpable', cejas: 'picaro', mira: [-1, 0] }} brazoI={abajoI} brazoD={abajoD} />
+          <Persona r={GODIN_C} x={ip(f, [0, 30], [720, 960])} y={1300} s={0.66} inclina={10} cabeza={{ boca: 'culpable', cejas: 'picaro', mira: [-1, 0] }} brazoI={abajoI} brazoD={abajoD} />
         </Cueva>
       </Cam>
     </Stage>
@@ -594,9 +601,9 @@ const P14: React.FC = () => { // aliados
     <Stage colores={['#9a7ad8', '#1a1030']} bokeh={false}>
       <Cam cx={540} cy={1150} s={1.05}>
         <Cueva>
-          <Barbudo x={330} y={1280} s={0.68} cabeza={{ boca: 'triste', cejas: 'preocupado', mira: [1, 0] }} brazoI={abajoI} brazoD={abajoD} />
-          <Persona r={LEO} x={ip(f, [0, 20], [640, 900])} y={1300} s={0.62} cabeza={{ boca: 'plana', cejas: 'enojo', mira: [-1, 0] }} brazoI={abajoI} brazoD={abajoD} />
-          <Persona r={VALE} x={ip(f, [0, 20], [800, 1060])} y={1300} s={0.62} cabeza={{ boca: 'plana', cejas: 'enojo', mira: [-1, 0] }} brazoI={abajoI} brazoD={abajoD} />
+          <Persona r={BARB_C} x={330} y={1280} s={0.68} cabeza={{ boca: 'triste', cejas: 'preocupado', mira: [1, 0] }} brazoI={abajoI} brazoD={abajoD} />
+          <Persona r={LEO_C} x={ip(f, [0, 20], [640, 900])} y={1300} s={0.62} cabeza={{ boca: 'plana', cejas: 'enojo', mira: [-1, 0] }} brazoI={abajoI} brazoD={abajoD} />
+          <Persona r={VALE_C} x={ip(f, [0, 20], [800, 1060])} y={1300} s={0.62} cabeza={{ boca: 'plana', cejas: 'enojo', mira: [-1, 0] }} brazoI={abajoI} brazoD={abajoD} />
         </Cueva>
       </Cam>
     </Stage>
@@ -610,7 +617,7 @@ const P15: React.FC = () => { // o hasta la vida.
       <Cam cx={540} cy={1180} s={ip(f, [0, 38], [1.0, 1.12])}>
         <Cueva>
           <Leon x={ip(f, [0, 38], [-80, 220])} y={1500} s={0.8} ruge={0.6 + 0.4 * Math.sin(f / 3)} corre={1} />
-          <Barbudo x={800} y={1250} s={0.62} inclina={10} cabeza={{ boca: 'abierta', cejas: 'arriba', mira: [-1, 0], sudor: 1 }} brazoI={{ e: [-200, 0], m: [-120, -140], mano: 'abierta' }} brazoD={{ e: [200, 0], m: [120, -140], mano: 'abierta' }} />
+          <Persona r={BARB_C} x={800} y={1250} s={0.62} inclina={10} cabeza={{ boca: 'abierta', cejas: 'arriba', mira: [-1, 0], sudor: 1 }} brazoI={{ e: [-200, 0], m: [-120, -140], mano: 'abierta' }} brazoD={{ e: [200, 0], m: [120, -140], mano: 'abierta' }} />
         </Cueva>
       </Cam>
     </Stage>

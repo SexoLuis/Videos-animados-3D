@@ -48,6 +48,11 @@ versión, sin esperar a que el usuario la pida. Referencias: `videos/2026-12-17-
 - Antes del render final, genera una **hoja de contacto solo de la explicación** (`node stills.mjs` con fotogramas de
   esos planos) y revísala además de la hoja normal.
 
+**Vestuario según la época (pedido del usuario, 17-dic-2026):** si la voz habla de antepasados, prehistoria o
+evolución, el reparto cambia a cavernícola en esos planos: `ropa: 'piel'` (piel con manchas, un hombro), `peinado: 'greñas'`,
+`barba` y `extras: ['hueso']` (ya en `lib/Reparto.tsx`; ejemplo: `cav()` en `videos/2026-12-17-chisme-memoria`).
+Lo mismo con otras épocas o lugares: el vestuario y el peinado acompañan lo que se dice.
+
 ## Receta «ilustrativa» (aprobada por el usuario el 13-dic-2026; usar SIEMPRE)
 Referencias: `videos/2026-12-13-astigmatismo`, `-pelo-embarazo`, `-nauseas-embarazo`, `-tronarse-dedos` (versiones rehechas).
 1. **Gancho con zoom extremo (0-3 s):** el primer plano muestra al personaje en su situación y la cámara hace un
