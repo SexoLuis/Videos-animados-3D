@@ -1,0 +1,17 @@
+  0.00-  3.44  Tu sudor de nervios huele peor porque sale de otra glándula.
+  3.84-  6.24  Pero lo raro es que no es más sudor:
+  6.32-  7.60  es otro sudor.
+  8.16-  9.92  Tienes dos tipos de glándulas.
+ 10.32- 14.72  Las ecrinas están por todo el cuerpo y sueltan agua salada para enfriarte.
+ 14.88- 16.04  Casi no huelen.
+ 16.32- 20.72  Las apocrinas viven en las axilas y en la ingle, pegadas a los pelos.
+ 20.96- 24.00  Esas se encienden con el estrés, no con el calor.
+ 24.40- 26.32  Y su sudor es más espeso:
+ 26.40- 28.16  trae grasas y proteínas.
+ 28.40- 30.76  Las bacterias de tu piel lo encuentran y dicen:
+ 30.88- 31.68  ¡banquete!
+ 32.08- 34.64  Se lo comen y lo convierten en ese olor agrio.
+ 35.12- 37.44  O sea, el sudor de calor es agua.
+ 37.76- 40.16  El de nervios es comida para bacterias.
+ 40.56- 45.04  Por eso, en la junta con tu jefe, tu axila también presenta su reporte.
+(tiempos exactos de ElevenLabs)

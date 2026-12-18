@@ -6,3 +6,5 @@ pies a queso, moscas volantes, nariz que sangra en invierno, tripas que rugen, p
 Cola restante sin voz (2 guiones): 05-ejercicio-nervio-vago, 06-centenarios-bilis.
 17-dic tarea diaria: nervios-bano (342) y moscas-volantes (347). Total del día: 688 créditos; quedan 23 433.
 Ideas aún sin usar: doble chorro, tripas que rugen, pie dormido, sudor de estrés.
+18-dic tarea diaria: sudor-nervios (328) y pie-dormido (334). Total del día: 662 créditos; quedan 22 245.
+Ideas aún sin usar: doble chorro, tripas que rugen.

@@ -1,0 +1,13 @@
+  0.00-  3.52  Cuando se te duerme el pie, lo que se apaga es un nervio.
+  3.76-  8.16  Pero lo raro es por qué, al despertar, pica como mil agujas.
+  8.80- 12.48  Tus nervios son cables que llevan mensajes del pie al cerebro.
+ 12.96- 20.72  Cuando te sientas encima o cruzas las piernas mucho rato, la presión aplasta el cable y le corta la sangre que lo alimenta.
+ 20.80- 25.92  Sin oxígeno, el nervio deja de mandar señales, y tu cerebro deja de sentir el pie.
+ 26.16- 27.44  Por eso parece de trapo.
+ 28.08- 34.56  Al moverte, la sangre regresa de golpe, y el nervio, confundido, dispara un montón de señales a la vez.
+ 34.80- 36.16  Esos son los piquetes.
+ 36.56- 38.48  Es normal y se quita en minutos.
+ 38.88- 42.24  Si te pasa seguido o sin razón, ve al médico.
+ 42.32- 44.00  Y no camines todavía:
+ 44.08- 45.84  tu pie sigue reiniciando.
+(tiempos exactos de ElevenLabs)
