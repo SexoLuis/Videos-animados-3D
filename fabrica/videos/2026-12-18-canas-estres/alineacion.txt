@@ -1,17 +1,21 @@
-  0.00-  2.04  ¿El estrés te puede sacar canas?
-  2.32-  4.72  Sí… pero no de la noche a la mañana.
-  5.20- 10.40  Cada pelo nace en un folículo, una pequeña fábrica con pintores que le ponen color.
- 10.64- 15.04  Esos pintores salen de una reserva de células madre que vive en la raíz.
- 15.28- 16.88  Ahora llega el estrés:
- 16.96- 19.92  tu jefe, tu ex, tu tarjeta de crédito.
- 20.16- 25.76  Tu cerebro entra en modo pánico, y los nervios que llegan a cada folículo sueltan noradrenalina.
- 26.16- 32.48  Un estudio de Harvard en ratones vio que esa noradrenalina pone a las células madre a trabajar como locas:
- 32.52- 35.36  se gastan todas de golpe, y ya no queda quién pinte.
- 35.68- 37.68  El pelo nuevo sale blanco.
- 37.92- 39.28  Pero hay buenas noticias.
- 39.44- 46.52  Un estudio de Columbia midió pelos de catorce personas y vio que algunas canas recuperaron su color cuando bajó el estrés.
- 46.72- 50.72  A un voluntario, unas vacaciones le devolvieron el color a cinco canas.
- 51.12- 51.84  Eso sí:
- 51.92- 55.00  con la edad, la mayoría de las canas ya no regresan.
- 55.20- 61.28  O sea, si tu jefe te saca canas… técnicamente, tus vacaciones son un tratamiento médico.
+  0.00-  2.08  ¿El estrés te puede sacar canas?
+  2.40-  5.04  Sí… pero no de la noche a la mañana.
+  5.28-  7.92  El pelo que ya tienes no cambia de color:
+  8.04-  8.80  está muerto.
+  9.20- 11.88  La cana tiene que nacer desde la raíz.
+ 12.16- 17.36  Cada pelo nace en un folículo, una pequeña fábrica con pintores que le ponen color:
+ 17.44- 18.24  la melanina.
+ 18.72- 23.08  Esos pintores salen de una reserva de células madre que vive en la raíz.
+ 23.36- 25.04  Ahora llega el estrés:
+ 25.08- 28.00  tu jefe, tu ex, tu tarjeta de crédito.
+ 28.24- 34.20  Tu cerebro entra en modo pánico, y los nervios que llegan a cada folículo sueltan noradrenalina.
+ 34.48- 40.80  Un estudio de Harvard en ratones vio que esa noradrenalina pone a las células madre a trabajar como locas:
+ 40.84- 43.68  se gastan todas de golpe, y ya no queda quién pinte.
+ 44.08- 45.92  El pelo nuevo sale blanco.
+ 46.56- 48.16  Pero hay buenas noticias.
+ 48.56- 55.36  Un estudio de Columbia midió pelos de catorce personas y vio que algunas canas recuperaron su color cuando bajó el estrés.
+ 55.84- 60.24  A un voluntario, unas vacaciones le devolvieron el color a cinco canas.
+ 60.48- 61.36  Eso sí:
+ 61.44- 64.52  con la edad, la mayoría de las canas ya no regresan.
+ 64.72- 70.40  O sea, si tu jefe te saca canas… técnicamente, tus vacaciones son un tratamiento médico.
 (tiempos exactos de ElevenLabs)

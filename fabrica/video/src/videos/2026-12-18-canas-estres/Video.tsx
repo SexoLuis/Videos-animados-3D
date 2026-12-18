@@ -1,5 +1,5 @@
 /**
- * ¿El estrés te puede sacar canas? (2026-12-18, pedido del usuario: guion humorístico con la pregunta como gancho) — 61,3 s + remate
+ * ¿El estrés te puede sacar canas? (2026-12-18, pedido del usuario: guion humorístico con la pregunta como gancho) — v2 a 1:10 (70,4 s de voz; añade «el pelo que ya tienes está muerto» y «la melanina»)
  * Explicación «superrealista pero cartoon»: folículo en corte (epidermis, dermis, bulbo, tallo), melanocitos como pintores
  * con boina y brocha, células madre de melanocito durmiendo en literas en la «bodega» (protuberancia); nervio simpático que
  * suelta noradrenalina → las células madre trabajan como locas y se agotan (Zhang et al., Nature 2020, ratones) → pelo
@@ -21,7 +21,7 @@ import { Info, Palomita, Tache } from '../../lib/Cancer';
 import { Ejes } from '../../lib/Ciencia';
 import tiempos from './tiempos.json';
 
-export const TOTAL = 1892;
+export const TOTAL = 2130;
 const P = { stroke: INK, strokeWidth: SW, strokeLinejoin: 'round' as const };
 const mixC = (a: string, b: string, t: number) => {
   const pa = [1, 3, 5].map((i) => parseInt(a.slice(i, i + 2), 16)), pb = [1, 3, 5].map((i) => parseInt(b.slice(i, i + 2), 16));
@@ -255,7 +255,7 @@ const P2: React.FC = () => { // Sí… pero no de la noche a la mañana.
           <Cobija y={1320} c="#c86a9a" />
           {!dia && <Zzz x={760} y={880} s={1.2} />}
           {dia && <Tache x={830} y={780} s={pop(f, 50)} />}
-          <Cifra x={250} y={1040} texto={dia ? '8:00' : '23:00'} s={0.7} />
+          <Cifra x={340} y={1040} texto={dia ? '8:00' : '23:00'} s={0.6} />
         </Recamara>
       </Cam>
     </Stage>
@@ -280,6 +280,7 @@ const P4: React.FC = () => { // una pequeña fábrica con pintores que le ponen 
     <Info c={['#ffd04a', '#4a2a08']} tarjeta={false} s={ip(f, [0, 14, 96], [1, 1.7, 1.8])} cx={FX} cy={ip(f, [0, 14], [1060, 1360])}>
       <Foliculo pintores={pop(f, 4)} reserva={0} />
       <Callout x={FX - 150} y={BY - 70} tx={620} ty={1250} t="Melanocitos" o={pop(f, 20)} s={0.7} />
+      <Callout x={FX} y={BY - 200} tx={660} ty={1170} t="Melanina" o={pop(f, 90)} s={0.7} />
     </Info>
   );
 };
@@ -494,7 +495,7 @@ const P21: React.FC = () => { // A un voluntario, unas vacaciones le devolvieron
           <Persona r={VALE_PLAYA(0)} x={540} y={1150} s={0.85} cabeza={{ boca: 'grande', cejas: 'arriba', mira: [0, 0] }} brazoI={{ e: [-250, 0], m: [-300, -180], mano: 'abierta' }} brazoD={{ e: [250, 0], m: [300, -180], mano: 'abierta' }} />
           <LentesSol x={540} y={1150} s={0.85} />
           {Array.from({ length: 5 }).map((_, i) => { const a = -110 + i * 55; return <path key={i} d={`M${540 + a * 0.85},${1150 - 0.85 * (350 - Math.abs(a) * 0.3)} q12,-34 22,-8`} fill="none" stroke={i < n ? CAFE : BLANCO} strokeWidth={10} strokeLinecap="round" />; })}
-          <Cifra x={820} y={700} texto={String(n)} s={0.8} />
+          <Cifra x={760} y={720} texto={String(n)} s={0.7} />
         </Playa>
       </Cam>
     </Stage>
@@ -564,14 +565,55 @@ const P24: React.FC = () => { // técnicamente, tus vacaciones son un tratamient
   );
 };
 
+/** Pelo «muerto» con ojos de X, aureola y florecitas: el tallo ya no cambia de color */
+const PeloMuerto: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => {
+  const f = useCurrentFrame();
+  return (
+    <g transform={`translate(${x},${y}) scale(${s})`}>
+      <ellipse cx={0} cy={330} rx={240} ry={30} fill="#000" opacity={0.25} />
+      <path d="M0,320 C-60,180 80,60 0,-80 C-60,-200 40,-280 10,-340" fill="none" stroke={INK} strokeWidth={70} strokeLinecap="round" />
+      <path d="M0,320 C-60,180 80,60 0,-80 C-60,-200 40,-280 10,-340" fill="none" stroke={CAFE} strokeWidth={54} strokeLinecap="round" />
+      <path d="M-14,300 C-70,170 66,60 -14,-80" fill="none" stroke="#fff" strokeWidth={8} opacity={0.3} strokeLinecap="round" />
+      {/* escamas de cutícula */}
+      {Array.from({ length: 8 }).map((_, i) => <path key={i} d={`M-20,${260 - i * 70} q20,-14 40,0`} fill="none" stroke="#2a180e" strokeWidth={5} />)}
+      <g transform="translate(10,40)">
+        <path d="M-50,-20 l24,24 M-26,-20 l-24,24 M26,-20 l24,24 M50,-20 l-24,24" stroke="#fff" strokeWidth={9} strokeLinecap="round" />
+        <path d="M-24,40 q24,-14 48,0" fill="none" stroke="#fff" strokeWidth={7} strokeLinecap="round" />
+      </g>
+      <ellipse cx={10} cy={-380 + Math.sin(f / 8) * 6} rx={70} ry={16} fill="none" stroke="#ffd23f" strokeWidth={10} />
+      {[-160, 160].map((dx, i) => <g key={i} transform={`translate(${dx},300)`}><line x1={0} y1={0} x2={0} y2={-80} stroke="#2f7a3a" strokeWidth={8} />{[0, 72, 144, 216, 288].map((a) => <ellipse key={a} cx={0} cy={-100} rx={14} ry={24} fill="#fff" stroke={INK} strokeWidth={3} transform={`rotate(${a},0,-80)`} />)}<circle cx={0} cy={-80} r={12} fill="#ffd23f" stroke={INK} strokeWidth={3} /></g>)}
+    </g>
+  );
+};
+const PZ1: React.FC = () => { // El pelo que ya tienes no cambia de color: está muerto.
+  const f = useCurrentFrame();
+  return (
+    <Info c={['#5a6a9a', '#0b0e1e']} tarjeta={false} s={ip(f, [0, 118], [1.05, 1.15])} cy={1080}>
+      <PeloMuerto x={540} y={1100} s={1.2 * pop(f, 0)} />
+      <Callout x={560} y={900} tx={720} ty={720} t="Queratina" o={pop(f, 30)} s={1.2} />
+      <Tache x={250} y={760} s={pop(f, 60)} />
+    </Info>
+  );
+};
+const PZ2: React.FC = () => { // La cana tiene que nacer desde la raíz.
+  const f = useCurrentFrame();
+  return (
+    <Info c={['#6ec8ff', '#0a2040']} tarjeta={false} s={ip(f, [0, 89], [1.15, 1.0])} cy={1060}>
+      <Foliculo pintores={0} reserva={0} blanco={1} crece={lin(f, [0, 80], [0.1, 1.2])} />
+      {[0, 1, 2].map((k) => <path key={k} d={`M${FX - 40},${BY - 140 - k * 80} l40,-40 l40,40`} fill="none" stroke="#fff" strokeWidth={10} strokeLinecap="round" strokeLinejoin="round" opacity={0.4 + 0.6 * Math.abs(Math.sin(f / 6 - k))} />)}
+      <Callout x={FX} y={BY} tx={300} ty={1560} t="Raíz" o={pop(f, 10)} s={1.3} />
+    </Info>
+  );
+};
+
 // cortes justo antes de cada trozo de frase (tiempos × 30 − 2)
 const PLANOS: PlanoDef[] = [
-  [0, P1], [68, P2, 'destello'], [154, P3, 'zoom'], [221, P4, 'zoom'], [317, P5, 'empuje'], [456, P6, 'destello'],
-  [507, P7, 'barrido'], [532, P8, 'barrido'], [553, P9, 'barrido'], [603, P10, 'zoom'], [666, P11, 'iris'], [730, P12, 'zoom'],
-  [783, P13, 'barrido'], [838, P14, 'zoom'], [974, P15, 'destello'], [1025, P16, 'fundido'], [1068, P17, 'empuje'], [1136, P18, 'destello'],
-  [1181, P19, 'barrido'], [1282, P20, 'barrido'], [1400, P21, 'iris'], [1532, P22, 'barrido'], [1654, P23, 'destello'], [1735, P24, 'barrido'],
+  [0, P1], [70, P2, 'destello'], [156, PZ1, 'barrido'], [274, PZ2, 'zoom'], [363, P3, 'barrido'], [432, P4, 'zoom'], [560, P5, 'empuje'], [699, P6, 'destello'],
+  [750, P7, 'barrido'], [776, P8, 'barrido'], [798, P9, 'barrido'], [845, P10, 'zoom'], [911, P11, 'iris'], [972, P12, 'zoom'],
+  [1032, P13, 'barrido'], [1088, P14, 'zoom'], [1223, P15, 'destello'], [1271, P16, 'fundido'], [1320, P17, 'empuje'], [1395, P18, 'destello'],
+  [1455, P19, 'barrido'], [1553, P20, 'barrido'], [1673, P21, 'iris'], [1812, P22, 'barrido'], [1940, P23, 'destello'], [2018, P24, 'barrido'],
 ];
-const CLAVES = ['canas?', 'mañana.', 'folículo,', 'pintores', 'madre', 'estrés:', 'jefe,', 'ex,', 'crédito.', 'pánico,', 'noradrenalina.', 'ratones', 'locas:', 'golpe,', 'pinte.', 'blanco.', 'noticias.', 'catorce', 'recuperaron', 'vacaciones', 'regresan.', 'médico.'];
+const CLAVES = ['canas?', 'mañana.', 'muerto.', 'raíz.', 'melanina.', 'folículo,', 'pintores', 'madre', 'estrés:', 'jefe,', 'ex,', 'crédito.', 'pánico,', 'noradrenalina.', 'ratones', 'locas:', 'golpe,', 'pinte.', 'blanco.', 'noticias.', 'catorce', 'recuperaron', 'vacaciones', 'regresan.', 'médico.'];
 
 export const Componente: React.FC = () => (
   <Realce>

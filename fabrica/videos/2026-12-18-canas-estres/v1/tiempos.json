@@ -1,0 +1,865 @@
+{
+ "duracion": 61.23102,
+ "palabras": [
+  {
+   "w": "¿El",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "estrés",
+   "start": 0.28,
+   "end": 0.56
+  },
+  {
+   "w": "te",
+   "start": 0.6,
+   "end": 0.64
+  },
+  {
+   "w": "puede",
+   "start": 0.72,
+   "end": 0.88
+  },
+  {
+   "w": "sacar",
+   "start": 0.96,
+   "end": 1.2
+  },
+  {
+   "w": "canas?",
+   "start": 1.28,
+   "end": 2.04
+  },
+  {
+   "w": "Sí…",
+   "start": 2.32,
+   "end": 3.04
+  },
+  {
+   "w": "pero",
+   "start": 3.12,
+   "end": 3.28
+  },
+  {
+   "w": "no",
+   "start": 3.52,
+   "end": 3.6
+  },
+  {
+   "w": "de",
+   "start": 3.68,
+   "end": 3.76
+  },
+  {
+   "w": "la",
+   "start": 3.8,
+   "end": 3.84
+  },
+  {
+   "w": "noche",
+   "start": 3.92,
+   "end": 4.08
+  },
+  {
+   "w": "a",
+   "start": 4.12,
+   "end": 4.16
+  },
+  {
+   "w": "la",
+   "start": 4.2,
+   "end": 4.24
+  },
+  {
+   "w": "mañana.",
+   "start": 4.32,
+   "end": 4.72
+  },
+  {
+   "w": "Cada",
+   "start": 5.2,
+   "end": 5.36
+  },
+  {
+   "w": "pelo",
+   "start": 5.52,
+   "end": 5.76
+  },
+  {
+   "w": "nace",
+   "start": 5.92,
+   "end": 6.16
+  },
+  {
+   "w": "en",
+   "start": 6.24,
+   "end": 6.32
+  },
+  {
+   "w": "un",
+   "start": 6.36,
+   "end": 6.4
+  },
+  {
+   "w": "folículo,",
+   "start": 6.56,
+   "end": 7.36
+  },
+  {
+   "w": "una",
+   "start": 7.44,
+   "end": 7.52
+  },
+  {
+   "w": "pequeña",
+   "start": 7.6,
+   "end": 8.0
+  },
+  {
+   "w": "fábrica",
+   "start": 8.08,
+   "end": 8.48
+  },
+  {
+   "w": "con",
+   "start": 8.56,
+   "end": 8.72
+  },
+  {
+   "w": "pintores",
+   "start": 8.8,
+   "end": 9.28
+  },
+  {
+   "w": "que",
+   "start": 9.32,
+   "end": 9.36
+  },
+  {
+   "w": "le",
+   "start": 9.44,
+   "end": 9.48
+  },
+  {
+   "w": "ponen",
+   "start": 9.52,
+   "end": 9.76
+  },
+  {
+   "w": "color.",
+   "start": 9.96,
+   "end": 10.4
+  },
+  {
+   "w": "Esos",
+   "start": 10.64,
+   "end": 10.88
+  },
+  {
+   "w": "pintores",
+   "start": 10.96,
+   "end": 11.44
+  },
+  {
+   "w": "salen",
+   "start": 11.52,
+   "end": 11.76
+  },
+  {
+   "w": "de",
+   "start": 11.84,
+   "end": 11.88
+  },
+  {
+   "w": "una",
+   "start": 11.92,
+   "end": 12.08
+  },
+  {
+   "w": "reserva",
+   "start": 12.16,
+   "end": 12.56
+  },
+  {
+   "w": "de",
+   "start": 12.64,
+   "end": 12.72
+  },
+  {
+   "w": "células",
+   "start": 12.8,
+   "end": 13.2
+  },
+  {
+   "w": "madre",
+   "start": 13.28,
+   "end": 13.6
+  },
+  {
+   "w": "que",
+   "start": 13.68,
+   "end": 13.76
+  },
+  {
+   "w": "vive",
+   "start": 13.84,
+   "end": 14.0
+  },
+  {
+   "w": "en",
+   "start": 14.08,
+   "end": 14.16
+  },
+  {
+   "w": "la",
+   "start": 14.2,
+   "end": 14.24
+  },
+  {
+   "w": "raíz.",
+   "start": 14.32,
+   "end": 15.04
+  },
+  {
+   "w": "Ahora",
+   "start": 15.28,
+   "end": 15.6
+  },
+  {
+   "w": "llega",
+   "start": 15.76,
+   "end": 15.96
+  },
+  {
+   "w": "el",
+   "start": 16.0,
+   "end": 16.04
+  },
+  {
+   "w": "estrés:",
+   "start": 16.08,
+   "end": 16.88
+  },
+  {
+   "w": "tu",
+   "start": 16.96,
+   "end": 17.04
+  },
+  {
+   "w": "jefe,",
+   "start": 17.12,
+   "end": 17.76
+  },
+  {
+   "w": "tu",
+   "start": 17.84,
+   "end": 17.92
+  },
+  {
+   "w": "ex,",
+   "start": 18.0,
+   "end": 18.48
+  },
+  {
+   "w": "tu",
+   "start": 18.52,
+   "end": 18.56
+  },
+  {
+   "w": "tarjeta",
+   "start": 18.64,
+   "end": 18.96
+  },
+  {
+   "w": "de",
+   "start": 19.04,
+   "end": 19.12
+  },
+  {
+   "w": "crédito.",
+   "start": 19.2,
+   "end": 19.92
+  },
+  {
+   "w": "Tu",
+   "start": 20.16,
+   "end": 20.24
+  },
+  {
+   "w": "cerebro",
+   "start": 20.28,
+   "end": 20.64
+  },
+  {
+   "w": "entra",
+   "start": 20.72,
+   "end": 20.96
+  },
+  {
+   "w": "en",
+   "start": 21.04,
+   "end": 21.12
+  },
+  {
+   "w": "modo",
+   "start": 21.2,
+   "end": 21.44
+  },
+  {
+   "w": "pánico,",
+   "start": 21.6,
+   "end": 22.24
+  },
+  {
+   "w": "y",
+   "start": 22.28,
+   "end": 22.32
+  },
+  {
+   "w": "los",
+   "start": 22.4,
+   "end": 22.48
+  },
+  {
+   "w": "nervios",
+   "start": 22.56,
+   "end": 22.96
+  },
+  {
+   "w": "que",
+   "start": 23.0,
+   "end": 23.04
+  },
+  {
+   "w": "llegan",
+   "start": 23.12,
+   "end": 23.36
+  },
+  {
+   "w": "a",
+   "start": 23.4,
+   "end": 23.44
+  },
+  {
+   "w": "cada",
+   "start": 23.52,
+   "end": 23.76
+  },
+  {
+   "w": "folículo",
+   "start": 23.84,
+   "end": 24.32
+  },
+  {
+   "w": "sueltan",
+   "start": 24.4,
+   "end": 24.8
+  },
+  {
+   "w": "noradrenalina.",
+   "start": 24.88,
+   "end": 25.76
+  },
+  {
+   "w": "Un",
+   "start": 26.16,
+   "end": 26.24
+  },
+  {
+   "w": "estudio",
+   "start": 26.32,
+   "end": 26.64
+  },
+  {
+   "w": "de",
+   "start": 26.72,
+   "end": 26.8
+  },
+  {
+   "w": "Harvard",
+   "start": 26.88,
+   "end": 27.2
+  },
+  {
+   "w": "en",
+   "start": 27.28,
+   "end": 27.36
+  },
+  {
+   "w": "ratones",
+   "start": 27.48,
+   "end": 27.92
+  },
+  {
+   "w": "vio",
+   "start": 28.0,
+   "end": 28.16
+  },
+  {
+   "w": "que",
+   "start": 28.24,
+   "end": 28.4
+  },
+  {
+   "w": "esa",
+   "start": 28.52,
+   "end": 28.64
+  },
+  {
+   "w": "noradrenalina",
+   "start": 28.72,
+   "end": 29.52
+  },
+  {
+   "w": "pone",
+   "start": 29.68,
+   "end": 29.84
+  },
+  {
+   "w": "a",
+   "start": 29.88,
+   "end": 29.92
+  },
+  {
+   "w": "las",
+   "start": 30.0,
+   "end": 30.08
+  },
+  {
+   "w": "células",
+   "start": 30.12,
+   "end": 30.48
+  },
+  {
+   "w": "madre",
+   "start": 30.56,
+   "end": 30.8
+  },
+  {
+   "w": "a",
+   "start": 30.84,
+   "end": 30.88
+  },
+  {
+   "w": "trabajar",
+   "start": 30.96,
+   "end": 31.36
+  },
+  {
+   "w": "como",
+   "start": 31.44,
+   "end": 31.68
+  },
+  {
+   "w": "locas:",
+   "start": 31.76,
+   "end": 32.48
+  },
+  {
+   "w": "se",
+   "start": 32.52,
+   "end": 32.56
+  },
+  {
+   "w": "gastan",
+   "start": 32.64,
+   "end": 32.96
+  },
+  {
+   "w": "todas",
+   "start": 33.12,
+   "end": 33.36
+  },
+  {
+   "w": "de",
+   "start": 33.44,
+   "end": 33.52
+  },
+  {
+   "w": "golpe,",
+   "start": 33.56,
+   "end": 34.08
+  },
+  {
+   "w": "y",
+   "start": 34.12,
+   "end": 34.16
+  },
+  {
+   "w": "ya",
+   "start": 34.24,
+   "end": 34.32
+  },
+  {
+   "w": "no",
+   "start": 34.4,
+   "end": 34.48
+  },
+  {
+   "w": "queda",
+   "start": 34.56,
+   "end": 34.64
+  },
+  {
+   "w": "quién",
+   "start": 34.72,
+   "end": 34.88
+  },
+  {
+   "w": "pinte.",
+   "start": 34.96,
+   "end": 35.36
+  },
+  {
+   "w": "El",
+   "start": 35.68,
+   "end": 35.76
+  },
+  {
+   "w": "pelo",
+   "start": 35.92,
+   "end": 36.08
+  },
+  {
+   "w": "nuevo",
+   "start": 36.16,
+   "end": 36.48
+  },
+  {
+   "w": "sale",
+   "start": 36.72,
+   "end": 36.96
+  },
+  {
+   "w": "blanco.",
+   "start": 37.04,
+   "end": 37.68
+  },
+  {
+   "w": "Pero",
+   "start": 37.92,
+   "end": 38.08
+  },
+  {
+   "w": "hay",
+   "start": 38.16,
+   "end": 38.24
+  },
+  {
+   "w": "buenas",
+   "start": 38.28,
+   "end": 38.48
+  },
+  {
+   "w": "noticias.",
+   "start": 38.56,
+   "end": 39.28
+  },
+  {
+   "w": "Un",
+   "start": 39.44,
+   "end": 39.52
+  },
+  {
+   "w": "estudio",
+   "start": 39.6,
+   "end": 39.92
+  },
+  {
+   "w": "de",
+   "start": 40.0,
+   "end": 40.08
+  },
+  {
+   "w": "Columbia",
+   "start": 40.16,
+   "end": 40.64
+  },
+  {
+   "w": "midió",
+   "start": 40.76,
+   "end": 40.96
+  },
+  {
+   "w": "pelos",
+   "start": 41.04,
+   "end": 41.28
+  },
+  {
+   "w": "de",
+   "start": 41.36,
+   "end": 41.44
+  },
+  {
+   "w": "catorce",
+   "start": 41.52,
+   "end": 42.0
+  },
+  {
+   "w": "personas",
+   "start": 42.08,
+   "end": 42.64
+  },
+  {
+   "w": "y",
+   "start": 42.8,
+   "end": 42.84
+  },
+  {
+   "w": "vio",
+   "start": 42.88,
+   "end": 43.04
+  },
+  {
+   "w": "que",
+   "start": 43.08,
+   "end": 43.12
+  },
+  {
+   "w": "algunas",
+   "start": 43.2,
+   "end": 43.6
+  },
+  {
+   "w": "canas",
+   "start": 43.72,
+   "end": 43.92
+  },
+  {
+   "w": "recuperaron",
+   "start": 44.0,
+   "end": 44.64
+  },
+  {
+   "w": "su",
+   "start": 44.68,
+   "end": 44.72
+  },
+  {
+   "w": "color",
+   "start": 44.8,
+   "end": 45.12
+  },
+  {
+   "w": "cuando",
+   "start": 45.2,
+   "end": 45.44
+  },
+  {
+   "w": "bajó",
+   "start": 45.48,
+   "end": 45.72
+  },
+  {
+   "w": "el",
+   "start": 45.76,
+   "end": 45.84
+  },
+  {
+   "w": "estrés.",
+   "start": 45.96,
+   "end": 46.52
+  },
+  {
+   "w": "A",
+   "start": 46.72,
+   "end": 46.8
+  },
+  {
+   "w": "un",
+   "start": 46.88,
+   "end": 46.92
+  },
+  {
+   "w": "voluntario,",
+   "start": 46.96,
+   "end": 47.68
+  },
+  {
+   "w": "unas",
+   "start": 47.8,
+   "end": 47.92
+  },
+  {
+   "w": "vacaciones",
+   "start": 48.0,
+   "end": 48.48
+  },
+  {
+   "w": "le",
+   "start": 48.52,
+   "end": 48.56
+  },
+  {
+   "w": "devolvieron",
+   "start": 48.64,
+   "end": 49.12
+  },
+  {
+   "w": "el",
+   "start": 49.16,
+   "end": 49.2
+  },
+  {
+   "w": "color",
+   "start": 49.28,
+   "end": 49.52
+  },
+  {
+   "w": "a",
+   "start": 49.6,
+   "end": 49.68
+  },
+  {
+   "w": "cinco",
+   "start": 49.84,
+   "end": 50.16
+  },
+  {
+   "w": "canas.",
+   "start": 50.24,
+   "end": 50.72
+  },
+  {
+   "w": "Eso",
+   "start": 51.12,
+   "end": 51.36
+  },
+  {
+   "w": "sí:",
+   "start": 51.4,
+   "end": 51.84
+  },
+  {
+   "w": "con",
+   "start": 51.92,
+   "end": 52.0
+  },
+  {
+   "w": "la",
+   "start": 52.08,
+   "end": 52.12
+  },
+  {
+   "w": "edad,",
+   "start": 52.16,
+   "end": 52.64
+  },
+  {
+   "w": "la",
+   "start": 52.68,
+   "end": 52.72
+  },
+  {
+   "w": "mayoría",
+   "start": 52.8,
+   "end": 53.2
+  },
+  {
+   "w": "de",
+   "start": 53.24,
+   "end": 53.28
+  },
+  {
+   "w": "las",
+   "start": 53.36,
+   "end": 53.44
+  },
+  {
+   "w": "canas",
+   "start": 53.52,
+   "end": 53.84
+  },
+  {
+   "w": "ya",
+   "start": 53.92,
+   "end": 54.08
+  },
+  {
+   "w": "no",
+   "start": 54.16,
+   "end": 54.24
+  },
+  {
+   "w": "regresan.",
+   "start": 54.32,
+   "end": 55.0
+  },
+  {
+   "w": "O",
+   "start": 55.2,
+   "end": 55.28
+  },
+  {
+   "w": "sea,",
+   "start": 55.36,
+   "end": 55.84
+  },
+  {
+   "w": "si",
+   "start": 55.92,
+   "end": 56.0
+  },
+  {
+   "w": "tu",
+   "start": 56.08,
+   "end": 56.16
+  },
+  {
+   "w": "jefe",
+   "start": 56.24,
+   "end": 56.48
+  },
+  {
+   "w": "te",
+   "start": 56.56,
+   "end": 56.64
+  },
+  {
+   "w": "saca",
+   "start": 56.68,
+   "end": 56.88
+  },
+  {
+   "w": "canas…",
+   "start": 56.96,
+   "end": 57.84
+  },
+  {
+   "w": "técnicamente,",
+   "start": 57.893,
+   "end": 58.72
+  },
+  {
+   "w": "tus",
+   "start": 58.773,
+   "end": 58.88
+  },
+  {
+   "w": "vacaciones",
+   "start": 58.96,
+   "end": 59.52
+  },
+  {
+   "w": "son",
+   "start": 59.68,
+   "end": 59.84
+  },
+  {
+   "w": "un",
+   "start": 59.88,
+   "end": 59.92
+  },
+  {
+   "w": "tratamiento",
+   "start": 59.96,
+   "end": 60.48
+  },
+  {
+   "w": "médico.",
+   "start": 60.56,
+   "end": 61.28
+  }
+ ]
+}
