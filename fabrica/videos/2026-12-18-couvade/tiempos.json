@@ -1,0 +1,1085 @@
+{
+ "duracion": 81.397551,
+ "palabras": [
+  {
+   "w": "¿Y",
+   "start": 0.0,
+   "end": 0.08
+  },
+  {
+   "w": "si",
+   "start": 0.12,
+   "end": 0.16
+  },
+  {
+   "w": "te",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "w": "dijera",
+   "start": 0.36,
+   "end": 0.72
+  },
+  {
+   "w": "que",
+   "start": 0.76,
+   "end": 0.8
+  },
+  {
+   "w": "hay",
+   "start": 0.88,
+   "end": 0.96
+  },
+  {
+   "w": "hombres",
+   "start": 1.067,
+   "end": 1.28
+  },
+  {
+   "w": "que",
+   "start": 1.36,
+   "end": 1.4
+  },
+  {
+   "w": "sienten",
+   "start": 1.44,
+   "end": 1.84
+  },
+  {
+   "w": "náuseas,",
+   "start": 1.92,
+   "end": 2.8
+  },
+  {
+   "w": "tienen",
+   "start": 2.88,
+   "end": 3.04
+  },
+  {
+   "w": "antojos,",
+   "start": 3.28,
+   "end": 4.0
+  },
+  {
+   "w": "engordan",
+   "start": 4.16,
+   "end": 4.8
+  },
+  {
+   "w": "y",
+   "start": 4.88,
+   "end": 4.96
+  },
+  {
+   "w": "hasta",
+   "start": 5.0,
+   "end": 5.28
+  },
+  {
+   "w": "desarrollan",
+   "start": 5.36,
+   "end": 5.84
+  },
+  {
+   "w": "barriga…",
+   "start": 5.92,
+   "end": 6.88
+  },
+  {
+   "w": "¡cuando",
+   "start": 6.907,
+   "end": 7.12
+  },
+  {
+   "w": "la",
+   "start": 7.2,
+   "end": 7.28
+  },
+  {
+   "w": "embarazada",
+   "start": 7.36,
+   "end": 8.0
+  },
+  {
+   "w": "es",
+   "start": 8.08,
+   "end": 8.24
+  },
+  {
+   "w": "su",
+   "start": 8.28,
+   "end": 8.32
+  },
+  {
+   "w": "pareja!",
+   "start": 8.48,
+   "end": 9.12
+  },
+  {
+   "w": "No,",
+   "start": 9.84,
+   "end": 10.24
+  },
+  {
+   "w": "no",
+   "start": 10.32,
+   "end": 10.4
+  },
+  {
+   "w": "es",
+   "start": 10.48,
+   "end": 10.56
+  },
+  {
+   "w": "que",
+   "start": 10.6,
+   "end": 10.64
+  },
+  {
+   "w": "estén",
+   "start": 10.72,
+   "end": 10.88
+  },
+  {
+   "w": "compitiendo",
+   "start": 11.0,
+   "end": 11.44
+  },
+  {
+   "w": "por",
+   "start": 11.52,
+   "end": 11.6
+  },
+  {
+   "w": "quién",
+   "start": 11.76,
+   "end": 12.0
+  },
+  {
+   "w": "sufre",
+   "start": 12.08,
+   "end": 12.32
+  },
+  {
+   "w": "más",
+   "start": 12.4,
+   "end": 12.48
+  },
+  {
+   "w": "durante",
+   "start": 12.56,
+   "end": 12.8
+  },
+  {
+   "w": "el",
+   "start": 12.84,
+   "end": 12.88
+  },
+  {
+   "w": "embarazo.",
+   "start": 12.96,
+   "end": 13.72
+  },
+  {
+   "w": "Lo",
+   "start": 14.0,
+   "end": 14.08
+  },
+  {
+   "w": "curioso",
+   "start": 14.16,
+   "end": 14.56
+  },
+  {
+   "w": "es",
+   "start": 14.72,
+   "end": 14.8
+  },
+  {
+   "w": "que",
+   "start": 14.88,
+   "end": 15.04
+  },
+  {
+   "w": "esto",
+   "start": 15.2,
+   "end": 15.36
+  },
+  {
+   "w": "tiene",
+   "start": 15.44,
+   "end": 15.6
+  },
+  {
+   "w": "una",
+   "start": 15.68,
+   "end": 15.76
+  },
+  {
+   "w": "explicación",
+   "start": 15.88,
+   "end": 16.48
+  },
+  {
+   "w": "y",
+   "start": 16.72,
+   "end": 16.76
+  },
+  {
+   "w": "se",
+   "start": 16.8,
+   "end": 16.88
+  },
+  {
+   "w": "conoce",
+   "start": 16.96,
+   "end": 17.28
+  },
+  {
+   "w": "como",
+   "start": 17.36,
+   "end": 17.6
+  },
+  {
+   "w": "síndrome",
+   "start": 17.76,
+   "end": 18.24
+  },
+  {
+   "w": "de",
+   "start": 18.28,
+   "end": 18.32
+  },
+  {
+   "w": "Couvade.",
+   "start": 18.4,
+   "end": 19.52
+  },
+  {
+   "w": "Algunos",
+   "start": 19.6,
+   "end": 19.84
+  },
+  {
+   "w": "futuros",
+   "start": 19.92,
+   "end": 20.24
+  },
+  {
+   "w": "papás",
+   "start": 20.32,
+   "end": 20.72
+  },
+  {
+   "w": "comienzan",
+   "start": 20.8,
+   "end": 21.2
+  },
+  {
+   "w": "a",
+   "start": 21.227,
+   "end": 21.253
+  },
+  {
+   "w": "experimentar",
+   "start": 21.28,
+   "end": 21.84
+  },
+  {
+   "w": "síntomas",
+   "start": 21.92,
+   "end": 22.48
+  },
+  {
+   "w": "muy",
+   "start": 22.56,
+   "end": 22.8
+  },
+  {
+   "w": "parecidos",
+   "start": 22.88,
+   "end": 23.36
+  },
+  {
+   "w": "a",
+   "start": 23.4,
+   "end": 23.44
+  },
+  {
+   "w": "los",
+   "start": 23.52,
+   "end": 23.6
+  },
+  {
+   "w": "del",
+   "start": 23.68,
+   "end": 23.76
+  },
+  {
+   "w": "embarazo.",
+   "start": 23.8,
+   "end": 24.64
+  },
+  {
+   "w": "Y",
+   "start": 24.68,
+   "end": 24.72
+  },
+  {
+   "w": "aunque",
+   "start": 24.76,
+   "end": 24.96
+  },
+  {
+   "w": "parezca",
+   "start": 25.04,
+   "end": 25.28
+  },
+  {
+   "w": "una",
+   "start": 25.36,
+   "end": 25.44
+  },
+  {
+   "w": "broma,",
+   "start": 25.52,
+   "end": 26.0
+  },
+  {
+   "w": "es",
+   "start": 26.08,
+   "end": 26.16
+  },
+  {
+   "w": "algo",
+   "start": 26.28,
+   "end": 26.4
+  },
+  {
+   "w": "que",
+   "start": 26.48,
+   "end": 26.64
+  },
+  {
+   "w": "realmente",
+   "start": 26.8,
+   "end": 27.2
+  },
+  {
+   "w": "ocurre.",
+   "start": 27.28,
+   "end": 28.08
+  },
+  {
+   "w": "Pueden",
+   "start": 28.12,
+   "end": 28.32
+  },
+  {
+   "w": "sentir",
+   "start": 28.4,
+   "end": 28.8
+  },
+  {
+   "w": "náuseas,",
+   "start": 28.84,
+   "end": 29.6
+  },
+  {
+   "w": "mareos,",
+   "start": 29.8,
+   "end": 30.48
+  },
+  {
+   "w": "cansancio,",
+   "start": 30.587,
+   "end": 31.44
+  },
+  {
+   "w": "dolor",
+   "start": 31.52,
+   "end": 31.68
+  },
+  {
+   "w": "de",
+   "start": 31.72,
+   "end": 31.76
+  },
+  {
+   "w": "espalda,",
+   "start": 31.84,
+   "end": 32.64
+  },
+  {
+   "w": "cambios",
+   "start": 32.68,
+   "end": 32.96
+  },
+  {
+   "w": "de",
+   "start": 33.04,
+   "end": 33.12
+  },
+  {
+   "w": "humor,",
+   "start": 33.2,
+   "end": 33.68
+  },
+  {
+   "w": "aumento",
+   "start": 33.72,
+   "end": 34.16
+  },
+  {
+   "w": "del",
+   "start": 34.24,
+   "end": 34.32
+  },
+  {
+   "w": "apetito",
+   "start": 34.4,
+   "end": 34.88
+  },
+  {
+   "w": "e",
+   "start": 35.12,
+   "end": 35.2
+  },
+  {
+   "w": "incluso",
+   "start": 35.28,
+   "end": 35.84
+  },
+  {
+   "w": "subir",
+   "start": 35.96,
+   "end": 36.24
+  },
+  {
+   "w": "de",
+   "start": 36.32,
+   "end": 36.4
+  },
+  {
+   "w": "peso.",
+   "start": 36.52,
+   "end": 37.28
+  },
+  {
+   "w": "Pero",
+   "start": 37.32,
+   "end": 37.52
+  },
+  {
+   "w": "¿cómo",
+   "start": 37.84,
+   "end": 38.08
+  },
+  {
+   "w": "es",
+   "start": 38.16,
+   "end": 38.24
+  },
+  {
+   "w": "posible",
+   "start": 38.36,
+   "end": 38.64
+  },
+  {
+   "w": "que",
+   "start": 38.68,
+   "end": 38.72
+  },
+  {
+   "w": "el",
+   "start": 38.8,
+   "end": 38.88
+  },
+  {
+   "w": "cuerpo",
+   "start": 38.96,
+   "end": 39.2
+  },
+  {
+   "w": "del",
+   "start": 39.28,
+   "end": 39.36
+  },
+  {
+   "w": "hombre",
+   "start": 39.4,
+   "end": 39.68
+  },
+  {
+   "w": "reaccione",
+   "start": 39.72,
+   "end": 40.16
+  },
+  {
+   "w": "así",
+   "start": 40.24,
+   "end": 40.48
+  },
+  {
+   "w": "si",
+   "start": 40.56,
+   "end": 40.64
+  },
+  {
+   "w": "no",
+   "start": 40.72,
+   "end": 40.8
+  },
+  {
+   "w": "lleva",
+   "start": 40.853,
+   "end": 41.04
+  },
+  {
+   "w": "un",
+   "start": 41.08,
+   "end": 41.12
+  },
+  {
+   "w": "bebé",
+   "start": 41.2,
+   "end": 41.36
+  },
+  {
+   "w": "dentro?",
+   "start": 41.48,
+   "end": 42.32
+  },
+  {
+   "w": "La",
+   "start": 42.36,
+   "end": 42.4
+  },
+  {
+   "w": "explicación",
+   "start": 42.48,
+   "end": 43.12
+  },
+  {
+   "w": "no",
+   "start": 43.2,
+   "end": 43.28
+  },
+  {
+   "w": "está",
+   "start": 43.4,
+   "end": 43.6
+  },
+  {
+   "w": "del",
+   "start": 43.64,
+   "end": 43.68
+  },
+  {
+   "w": "todo",
+   "start": 43.84,
+   "end": 44.0
+  },
+  {
+   "w": "clara,",
+   "start": 44.08,
+   "end": 44.64
+  },
+  {
+   "w": "pero",
+   "start": 44.68,
+   "end": 44.8
+  },
+  {
+   "w": "los",
+   "start": 44.88,
+   "end": 44.96
+  },
+  {
+   "w": "investigadores",
+   "start": 45.08,
+   "end": 45.76
+  },
+  {
+   "w": "han",
+   "start": 45.84,
+   "end": 45.92
+  },
+  {
+   "w": "encontrado",
+   "start": 46.0,
+   "end": 46.48
+  },
+  {
+   "w": "cambios",
+   "start": 46.52,
+   "end": 46.88
+  },
+  {
+   "w": "hormonales",
+   "start": 46.92,
+   "end": 47.44
+  },
+  {
+   "w": "en",
+   "start": 47.48,
+   "end": 47.52
+  },
+  {
+   "w": "algunos",
+   "start": 47.6,
+   "end": 48.0
+  },
+  {
+   "w": "futuros",
+   "start": 48.04,
+   "end": 48.4
+  },
+  {
+   "w": "padres.",
+   "start": 48.48,
+   "end": 49.28
+  },
+  {
+   "w": "Por",
+   "start": 49.32,
+   "end": 49.36
+  },
+  {
+   "w": "ejemplo,",
+   "start": 49.44,
+   "end": 50.0
+  },
+  {
+   "w": "variaciones",
+   "start": 50.08,
+   "end": 50.64
+  },
+  {
+   "w": "en",
+   "start": 50.68,
+   "end": 50.72
+  },
+  {
+   "w": "la",
+   "start": 50.8,
+   "end": 50.84
+  },
+  {
+   "w": "testosterona,",
+   "start": 50.88,
+   "end": 51.84
+  },
+  {
+   "w": "la",
+   "start": 51.88,
+   "end": 51.92
+  },
+  {
+   "w": "prolactina",
+   "start": 52.0,
+   "end": 52.64
+  },
+  {
+   "w": "y",
+   "start": 52.72,
+   "end": 52.8
+  },
+  {
+   "w": "el",
+   "start": 52.84,
+   "end": 52.88
+  },
+  {
+   "w": "cortisol,",
+   "start": 52.96,
+   "end": 53.92
+  },
+  {
+   "w": "hormonas",
+   "start": 53.96,
+   "end": 54.32
+  },
+  {
+   "w": "relacionadas",
+   "start": 54.4,
+   "end": 54.96
+  },
+  {
+   "w": "con",
+   "start": 55.0,
+   "end": 55.04
+  },
+  {
+   "w": "el",
+   "start": 55.12,
+   "end": 55.2
+  },
+  {
+   "w": "comportamiento,",
+   "start": 55.28,
+   "end": 56.24
+  },
+  {
+   "w": "el",
+   "start": 56.28,
+   "end": 56.32
+  },
+  {
+   "w": "estrés",
+   "start": 56.4,
+   "end": 56.96
+  },
+  {
+   "w": "y",
+   "start": 57.0,
+   "end": 57.04
+  },
+  {
+   "w": "la",
+   "start": 57.08,
+   "end": 57.12
+  },
+  {
+   "w": "adaptación",
+   "start": 57.2,
+   "end": 57.76
+  },
+  {
+   "w": "a",
+   "start": 57.8,
+   "end": 57.84
+  },
+  {
+   "w": "la",
+   "start": 57.88,
+   "end": 57.92
+  },
+  {
+   "w": "paternidad.",
+   "start": 58.0,
+   "end": 59.12
+  },
+  {
+   "w": "Además,",
+   "start": 59.2,
+   "end": 59.84
+  },
+  {
+   "w": "la",
+   "start": 59.88,
+   "end": 59.92
+  },
+  {
+   "w": "ansiedad,",
+   "start": 60.0,
+   "end": 60.8
+  },
+  {
+   "w": "la",
+   "start": 60.84,
+   "end": 60.88
+  },
+  {
+   "w": "empatía",
+   "start": 61.0,
+   "end": 61.52
+  },
+  {
+   "w": "y",
+   "start": 61.6,
+   "end": 61.68
+  },
+  {
+   "w": "los",
+   "start": 61.76,
+   "end": 61.84
+  },
+  {
+   "w": "cambios",
+   "start": 61.92,
+   "end": 62.24
+  },
+  {
+   "w": "en",
+   "start": 62.32,
+   "end": 62.4
+  },
+  {
+   "w": "la",
+   "start": 62.44,
+   "end": 62.48
+  },
+  {
+   "w": "rutina",
+   "start": 62.6,
+   "end": 62.88
+  },
+  {
+   "w": "durante",
+   "start": 62.96,
+   "end": 63.2
+  },
+  {
+   "w": "el",
+   "start": 63.24,
+   "end": 63.28
+  },
+  {
+   "w": "embarazo",
+   "start": 63.36,
+   "end": 63.76
+  },
+  {
+   "w": "también",
+   "start": 63.92,
+   "end": 64.4
+  },
+  {
+   "w": "pueden",
+   "start": 64.48,
+   "end": 64.72
+  },
+  {
+   "w": "influir.",
+   "start": 64.76,
+   "end": 65.76
+  },
+  {
+   "w": "Y",
+   "start": 65.8,
+   "end": 65.84
+  },
+  {
+   "w": "lo",
+   "start": 65.92,
+   "end": 66.0
+  },
+  {
+   "w": "más",
+   "start": 66.08,
+   "end": 66.24
+  },
+  {
+   "w": "curioso",
+   "start": 66.32,
+   "end": 66.8
+  },
+  {
+   "w": "es",
+   "start": 66.88,
+   "end": 66.96
+  },
+  {
+   "w": "que",
+   "start": 67.04,
+   "end": 67.12
+  },
+  {
+   "w": "algunos",
+   "start": 67.2,
+   "end": 67.52
+  },
+  {
+   "w": "hombres",
+   "start": 67.6,
+   "end": 67.92
+  },
+  {
+   "w": "empiezan",
+   "start": 68.0,
+   "end": 68.32
+  },
+  {
+   "w": "a",
+   "start": 68.347,
+   "end": 68.373
+  },
+  {
+   "w": "experimentar",
+   "start": 68.4,
+   "end": 68.96
+  },
+  {
+   "w": "estos",
+   "start": 69.08,
+   "end": 69.28
+  },
+  {
+   "w": "síntomas",
+   "start": 69.32,
+   "end": 69.76
+  },
+  {
+   "w": "durante",
+   "start": 69.84,
+   "end": 70.08
+  },
+  {
+   "w": "el",
+   "start": 70.12,
+   "end": 70.16
+  },
+  {
+   "w": "embarazo",
+   "start": 70.24,
+   "end": 70.64
+  },
+  {
+   "w": "de",
+   "start": 70.68,
+   "end": 70.72
+  },
+  {
+   "w": "su",
+   "start": 70.8,
+   "end": 70.88
+  },
+  {
+   "w": "pareja",
+   "start": 70.96,
+   "end": 71.28
+  },
+  {
+   "w": "y",
+   "start": 71.68,
+   "end": 71.76
+  },
+  {
+   "w": "pueden",
+   "start": 71.8,
+   "end": 72.08
+  },
+  {
+   "w": "desaparecer",
+   "start": 72.16,
+   "end": 72.88
+  },
+  {
+   "w": "después",
+   "start": 72.96,
+   "end": 73.36
+  },
+  {
+   "w": "del",
+   "start": 73.44,
+   "end": 73.52
+  },
+  {
+   "w": "nacimiento",
+   "start": 73.56,
+   "end": 74.08
+  },
+  {
+   "w": "del",
+   "start": 74.16,
+   "end": 74.24
+  },
+  {
+   "w": "bebé.",
+   "start": 74.32,
+   "end": 75.12
+  },
+  {
+   "w": "Así",
+   "start": 75.2,
+   "end": 75.36
+  },
+  {
+   "w": "que",
+   "start": 75.44,
+   "end": 75.52
+  },
+  {
+   "w": "sí,",
+   "start": 75.6,
+   "end": 76.08
+  },
+  {
+   "w": "hay",
+   "start": 76.16,
+   "end": 76.24
+  },
+  {
+   "w": "futuros",
+   "start": 76.32,
+   "end": 76.72
+  },
+  {
+   "w": "papás",
+   "start": 76.8,
+   "end": 77.12
+  },
+  {
+   "w": "que",
+   "start": 77.2,
+   "end": 77.28
+  },
+  {
+   "w": "empiezan",
+   "start": 77.36,
+   "end": 77.68
+  },
+  {
+   "w": "a",
+   "start": 77.72,
+   "end": 77.76
+  },
+  {
+   "w": "vivir",
+   "start": 77.8,
+   "end": 78.0
+  },
+  {
+   "w": "el",
+   "start": 78.08,
+   "end": 78.16
+  },
+  {
+   "w": "embarazo",
+   "start": 78.24,
+   "end": 78.72
+  },
+  {
+   "w": "incluso",
+   "start": 78.8,
+   "end": 79.36
+  },
+  {
+   "w": "antes",
+   "start": 79.44,
+   "end": 79.84
+  },
+  {
+   "w": "de",
+   "start": 79.88,
+   "end": 79.92
+  },
+  {
+   "w": "tener",
+   "start": 80.0,
+   "end": 80.24
+  },
+  {
+   "w": "al",
+   "start": 80.28,
+   "end": 80.32
+  },
+  {
+   "w": "bebé",
+   "start": 80.4,
+   "end": 80.6
+  },
+  {
+   "w": "en",
+   "start": 80.64,
+   "end": 80.72
+  },
+  {
+   "w": "brazos.",
+   "start": 80.76,
+   "end": 81.44
+  }
+ ]
+}
