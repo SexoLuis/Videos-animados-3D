@@ -6,3 +6,5 @@
 - «Age, alcohol metabolism and liver disease» (con la edad bajan el agua corporal, la masa magra y la actividad de las enzimas del hígado): https://pubmed.ncbi.nlm.nih.gov/18090653/
 - Cleveland Clinic, cómo cambia la tolerancia al alcohol con la edad: https://health.clevelandclinic.org/why-youll-feel-alcohols-effects-more-after-age-65
 - The Conversation, qué pasa en el cuerpo con la cruda: https://theconversation.com/got-a-hangover-heres-whats-happening-in-your-body-51027
+- (v2) NIAAA, hoja informativa sobre la cruda (el alcohol hace orinar más y deshidrata; el acetaldehído es tóxico): https://www.niaaa.nih.gov/sites/default/files/publications/hangover_fact_sheet.pdf
+- (v2) Revisión «The Role of Alcohol Metabolism in the Pathology of Alcohol Hangover» (alcohol → acetaldehído → acetato): https://pmc.ncbi.nlm.nih.gov/articles/PMC7692803/

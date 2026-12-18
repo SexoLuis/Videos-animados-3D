@@ -1,14 +1,20 @@
   0.00-  2.48  La cruda no empeora con los años:
-  2.56-  4.64  los estudios dicen lo contrario.
-  4.69-  8.48  Pero lo raro es que a los cuarenta juras que te pega el doble.
-  8.80- 12.48  Con la edad, tu cuerpo tiene menos agua y menos músculo.
- 12.56- 16.16  Así que las mismas copas dejan más alcohol en tu sangre.
- 16.24- 18.96  Además, tu hígado lo procesa más lento:
- 19.04- 21.52  sus enzimas ya no trabajan tan rápido.
- 21.56- 28.88  Aun así, un estudio con más de cincuenta mil daneses encontró que las crudas fuertes son menos frecuentes con la edad.
- 28.92- 32.88  Y otro en los Países Bajos vio que también se sienten menos intensas.
- 33.28- 34.00  ¿Por qué?
- 34.32- 37.76  Los mayores suelen tomar menos y tienen más experiencia.
- 38.00- 43.68  O sea, a los veinte la cruda era peor… pero te la curabas durmiendo hasta las tres de la tarde.
- 43.72- 46.48  A los cuarenta, tienes junta a las nueve.
+  2.56-  4.40  los estudios dicen lo contrario.
+  4.64-  8.64  Pero entonces, ¿por qué a los cuarenta juras que te pega el doble?
+  8.72- 10.96  Imagina tu cuerpo como una alberca.
+ 11.00- 13.28  A los veinte está llena de agua;
+ 13.31- 17.04  a los cuarenta, un poco más vacía, y con menos músculo.
+ 17.12- 20.80  Así que la misma cerveza queda más concentrada en tu sangre.
+ 20.93- 24.40  Luego entra tu hígado, el que lava los platos de la fiesta.
+ 24.48- 32.56  Sus enzimas convierten el alcohol en acetaldehído, una sustancia tóxica que te revuelve el estómago, y después en algo inofensivo.
+ 32.64- 35.92  Con los años, ese lavaplatos trabaja más lento.
+ 35.96- 39.68  Y encima, el alcohol te hace ir al baño una y otra vez:
+ 39.76- 40.96  te deshidrata.
+ 41.04- 45.28  Por eso amaneces con la boca seca y la cabeza a punto de explotar.
+ 45.32- 52.48  Aun así, un estudio con más de cincuenta mil daneses encontró que las crudas fuertes son menos frecuentes con la edad.
+ 52.56- 56.80  Y otro en los Países Bajos vio que también se sienten menos intensas.
+ 56.85- 57.48  ¿Por qué?
+ 57.76- 61.20  Los mayores suelen tomar menos y tienen más experiencia.
+ 61.44- 67.04  O sea, a los veinte la cruda era peor… pero te la curabas durmiendo hasta las tres de la tarde.
+ 67.08- 69.44  A los cuarenta, tienes junta a las nueve.
 (tiempos exactos de ElevenLabs)
