@@ -9,7 +9,7 @@ import { INK, SW, Gota } from './base';
 import type { CabezaProps } from './Barbudo';
 
 export type Peinado = 'afro' | 'calvo' | 'coleta' | 'gorra' | 'chongo' | 'raya' | 'copete' | 'greñas';
-export type Ropa = 'playera' | 'bata' | 'tirantes' | 'sueter' | 'camisa' | 'mandil' | 'albornoz' | 'sudadera' | 'piel';
+export type Ropa = 'playera' | 'bata' | 'tirantes' | 'sueter' | 'camisa' | 'mandil' | 'albornoz' | 'sudadera' | 'piel' | 'saco' | 'vestido' | 'navideno' | 'chamarra';
 export type Extra = 'aretes' | 'aros' | 'perlas' | 'collar' | 'gafete' | 'cordon' | 'pluma' | 'reloj' | 'smartwatch' | 'audifonos' | 'mochila' | 'curita' | 'coderas' | 'cadena' | 'cuchara' | 'hueso' | 'colmillo';
 export interface Rasgos {
   nombre: string;
@@ -372,6 +372,7 @@ export const BrazoPersona: React.FC<{ r: Rasgos; s: [number, number]; e: [number
 /** Torso según el tipo de ropa (hombros en y=0) */
 export const TorsoPersona: React.FC<{ r: Rasgos; panza?: number; alto?: number }> = ({ r, panza = 0, alto = 430 }) => {
   const realce = useRealce();
+  const f = useCurrentFrame();
   const p = panza * 90;
   const P = { stroke: INK, strokeWidth: SW, strokeLinejoin: 'round' as const };
   const cuerpo = `M-170,40 Q-168,-6 -108,-10 L108,-10 Q168,-6 170,40 Q${186 + p},${alto * 0.6} 186,${alto} L-186,${alto} Q${-186 - p},${alto * 0.6} -170,40 Z`;
@@ -458,6 +459,69 @@ export const TorsoPersona: React.FC<{ r: Rasgos; panza?: number; alto?: number }
               <path d={`M-90,${alto * 0.22} L-60,-6 M90,${alto * 0.22} L60,-6`} stroke={r.color2} strokeWidth={14} />
               <rect x={-60} y={alto * 0.55} width={120} height={70} rx={10} fill="none" stroke="#d8ccb0" strokeWidth={6} />
               {[[-70, 0.4], [40, 0.7], [-20, 0.85], [90, 0.45]].map(([x, k], i) => <circle key={i} cx={x} cy={alto * k} r={9} fill="#e05a8a" opacity={0.6} />)}
+            </g>
+          )}
+          {r.ropa === 'saco' && (
+            <g>
+              {/* saco de fiesta: camisa blanca, corbata (accesorio = color), solapas (colorS), pañuelo (color2) y botones */}
+              <path d={`M-58,-10 L0,${alto * 0.5} L58,-10 Z`} fill="#f8f8fa" {...P} strokeWidth={4} />
+              <path d={`M-12,8 L12,8 L22,${alto * 0.4} L0,${alto * 0.5} L-22,${alto * 0.4} Z`} fill={r.accesorio ?? '#d0404a'} {...P} strokeWidth={4} />
+              <path d={`M-4,30 L4,30 L10,${alto * 0.36}`} stroke="#fff" strokeWidth={4} opacity={0.35} fill="none" />
+              <path d="M-16,-6 L16,-6 L12,14 L-12,14 Z" fill={r.accesorio ?? '#d0404a'} {...P} strokeWidth={4} />
+              <path d={`M-60,-10 L-4,${alto * 0.52} L-60,${alto * 0.36} L-96,${alto * 0.16} L-80,${alto * 0.06} Z`} fill={r.colorS} {...P} strokeWidth={5} />
+              <path d={`M60,-10 L4,${alto * 0.52} L60,${alto * 0.36} L96,${alto * 0.16} L80,${alto * 0.06} Z`} fill={r.colorS} {...P} strokeWidth={5} />
+              <line x1={0} y1={alto * 0.52} x2={0} y2={alto} stroke={INK} strokeWidth={5} />
+              {[0.62, 0.78].map((k) => <circle key={k} cx={-14} cy={alto * k} r={9} fill="#1d191a" stroke="#fff" strokeOpacity={0.4} strokeWidth={2} />)}
+              <path d={`M92,${alto * 0.3} l16,-26 l14,22 l14,-20 l10,24 Z`} fill={r.color2 ?? '#ffd23f'} {...P} strokeWidth={3} />
+              <path d={`M80,${alto * 0.3} L146,${alto * 0.3}`} stroke={r.colorS} strokeWidth={6} />
+              <path d={`M-150,${alto * 0.74} L-80,${alto * 0.7} M80,${alto * 0.7} L150,${alto * 0.74}`} stroke={r.colorS} strokeWidth={6} strokeLinecap="round" />
+            </g>
+          )}
+          {r.ropa === 'vestido' && (
+            <g>
+              {/* vestido de fiesta: escote, cinturón (color2) con broche y lentejuelas que brillan */}
+              <path d={`M-74,-10 Q0,${alto * 0.24} 74,-10 Z`} fill={r.piel} {...P} strokeWidth={4} />
+              {Array.from({ length: 26 }).map((_, i) => {
+                const x = -160 + ((i * 53) % 320), y = 30 + ((i * 71) % Math.round(alto - 60));
+                const br = 0.35 + 0.65 * Math.abs(Math.sin(f / 6 + i * 1.7));
+                return <g key={i} opacity={br}><circle cx={x} cy={y} r={6} fill="#fff" /><path d={`M${x - 12},${y} L${x + 12},${y} M${x},${y - 12} L${x},${y + 12}`} stroke="#fff" strokeWidth={3} strokeLinecap="round" opacity={br > 0.85 ? 1 : 0} /></g>;
+              })}
+              <rect x={-184} y={alto * 0.52} width={368} height={38} rx={12} fill={r.color2 ?? '#1d191a'} {...P} strokeWidth={5} />
+              <path d={`M-22,${alto * 0.52 + 19} l22,-16 l22,16 l-22,16 Z`} fill="#ffd23f" {...P} strokeWidth={4} />
+              {[-110, -40, 40, 110].map((x) => <path key={x} d={`M${x},${alto * 0.62} Q${x * 1.15},${alto * 0.8} ${x * 1.3},${alto}`} fill="none" stroke={r.colorS} strokeWidth={6} strokeLinecap="round" />)}
+            </g>
+          )}
+          {r.ropa === 'navideno' && (
+            <g>
+              {/* suéter navideño: cuello y puños tejidos, franja zigzag (color2), copos y pinito al centro */}
+              <path d="M-52,-10 Q0,34 52,-10" fill="none" stroke={r.colorS} strokeWidth={20} strokeLinecap="round" />
+              <path d="M-52,-10 Q0,34 52,-10" fill="none" stroke="#fff" strokeWidth={4} strokeDasharray="4 8" opacity={0.5} />
+              <rect x={-186} y={alto * 0.18} width={372} height={alto * 0.14} fill={r.color2 ?? '#f4f1ea'} />
+              <path d={Array.from({ length: 16 }).map((_, i) => `${i ? 'L' : 'M'}${-186 + i * 24.8},${alto * (0.25 + (i % 2 ? -0.04 : 0.04))}`).join(' ')} fill="none" stroke={r.color} strokeWidth={8} strokeLinejoin="round" />
+              {[[-120, 0.48], [110, 0.5], [-60, 0.86], [140, 0.82], [-150, 0.7]].map(([x, k], i) => <g key={i} transform={`translate(${x},${alto * k})`} stroke="#fff" strokeWidth={5} strokeLinecap="round">
+                <path d="M-14,0 L14,0 M-7,-12 L7,12 M-7,12 L7,-12" /></g>)}
+              <g transform={`translate(0,${alto * 0.62})`}>
+                <path d="M0,-70 L52,20 L-52,20 Z M0,-30 L64,60 L-64,60 Z" fill="#2f9a5a" {...P} strokeWidth={4} />
+                <rect x={-12} y={60} width={24} height={22} fill="#7a4a2a" {...P} strokeWidth={3} />
+                <path d="M0,-92 l7,14 l15,2 l-11,10 l3,15 l-14,-7 l-14,7 l3,-15 l-11,-10 l15,-2 Z" fill="#ffd23f" {...P} strokeWidth={3} />
+                {[[-20, 0, '#ff4a5a'], [18, 34, '#6ec8ff'], [-30, 44, '#ffd23f'], [10, -24, '#ff9ab0']].map(([x, y, c], i) => <circle key={i} cx={x as number} cy={y as number} r={8} fill={c as string} stroke={INK} strokeWidth={2} />)}
+              </g>
+              {Array.from({ length: 12 }).map((_, i) => <line key={i} x1={-180 + i * 32} y1={alto - 40} x2={-180 + i * 32} y2={alto - 4} stroke={r.colorS} strokeWidth={6} />)}
+            </g>
+          )}
+          {r.ropa === 'chamarra' && (
+            <g>
+              {/* chamarra abierta sobre playera (color2), cuello levantado, cierre y bolsillos */}
+              <path d={`M-62,-10 L62,-10 L66,${alto} L-66,${alto} Z`} fill={r.color2 ?? '#f4f1ea'} {...P} strokeWidth={4} />
+              <path d="M-40,-8 Q0,26 40,-8" fill="none" stroke={INK} strokeWidth={4} opacity={0.5} />
+              <circle cx={0} cy={alto * 0.42} r={40} fill={r.accesorio ?? '#ffd23f'} stroke={INK} strokeWidth={4} />
+              <path d={`M-16,${alto * 0.42} l10,10 l20,-22`} fill="none" stroke={INK} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" />
+              {[-1, 1].map((sg) => <g key={sg}>
+                <path d={`M${sg * 62},-10 L${sg * 66},${alto}`} stroke="#c8ccd8" strokeWidth={8} strokeDasharray="6 5" />
+                <path d={`M${sg * 40},-14 L${sg * 70},-40 L${sg * 120},-16 L${sg * 70},${alto * 0.14} Z`} fill={r.colorS} {...P} strokeWidth={5} />
+                <path d={`M${sg * 90},${alto * 0.62} L${sg * 150},${alto * 0.52}`} stroke={r.colorS} strokeWidth={8} strokeLinecap="round" />
+              </g>)}
+              <rect x={-186} y={alto - 34} width={372} height={30} fill={r.colorS} />
             </g>
           )}
           {/* tela: brillo lateral, pliegues, costuras de hombro y dobladillo */}

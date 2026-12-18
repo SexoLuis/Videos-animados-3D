@@ -48,6 +48,12 @@ versión, sin esperar a que el usuario la pida. Referencias: `videos/2026-12-17-
 - Antes del render final, genera una **hoja de contacto solo de la explicación** (`node stills.mjs` con fotogramas de
   esos planos) y revísala además de la hoja normal.
 
+**Vestuario de fiesta (pedido del usuario, 18-dic-2026: «cambia la ropa de los personajes, que se vea distinto y mejor»):**
+`lib/Reparto.tsx` tiene cuatro tipos de ropa nuevos: `ropa: 'saco'` (camisa blanca, corbata = `accesorio`, solapas = `colorS`,
+pañuelo = `color2`), `'vestido'` (escote, cinturón = `color2` con broche y lentejuelas que brillan; usar `manga: 'ninguna'`),
+`'navideno'` (suéter con franja zigzag = `color2`, copos y pinito) y `'chamarra'` (abierta sobre playera = `color2`, cuello
+levantado, cierre; `accesorio` = estampado). No dejes al reparto siempre con su ropa de diario: vístelo según la escena.
+Referencia: `videos/2026-12-18-cruda-edad` (Leo a los 20 y a los 40 con canas, bigote y saco; fiesta de Año Nuevo con bola disco).
 **Vestuario según la época (pedido del usuario, 17-dic-2026):** si la voz habla de antepasados, prehistoria o
 evolución, el reparto cambia a cavernícola en esos planos: `ropa: 'piel'` (piel con manchas, un hombro), `peinado: 'greñas'`,
 `barba` y `extras: ['hueso']` (ya en `lib/Reparto.tsx`; ejemplo: `cav()` en `videos/2026-12-17-chisme-memoria`).
