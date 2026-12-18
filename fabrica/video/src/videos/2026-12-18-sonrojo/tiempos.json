@@ -1,0 +1,980 @@
+{
+ "duracion": 67.709388,
+ "palabras": [
+  {
+   "w": "¿Por",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "qué",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "w": "cuando",
+   "start": 0.36,
+   "end": 0.56
+  },
+  {
+   "w": "te",
+   "start": 0.64,
+   "end": 0.72
+  },
+  {
+   "w": "da",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "w": "pena,",
+   "start": 0.96,
+   "end": 1.52
+  },
+  {
+   "w": "tu",
+   "start": 1.56,
+   "end": 1.6
+  },
+  {
+   "w": "cara",
+   "start": 1.68,
+   "end": 1.92
+  },
+  {
+   "w": "te",
+   "start": 1.96,
+   "end": 2.0
+  },
+  {
+   "w": "delata",
+   "start": 2.08,
+   "end": 2.48
+  },
+  {
+   "w": "poniéndose",
+   "start": 2.56,
+   "end": 3.04
+  },
+  {
+   "w": "roja",
+   "start": 3.12,
+   "end": 3.52
+  },
+  {
+   "w": "delante",
+   "start": 3.6,
+   "end": 3.92
+  },
+  {
+   "w": "de",
+   "start": 4.0,
+   "end": 4.12
+  },
+  {
+   "w": "todo",
+   "start": 4.24,
+   "end": 4.48
+  },
+  {
+   "w": "el",
+   "start": 4.52,
+   "end": 4.56
+  },
+  {
+   "w": "mundo?",
+   "start": 4.64,
+   "end": 5.04
+  },
+  {
+   "w": "Seguro",
+   "start": 5.68,
+   "end": 6.08
+  },
+  {
+   "w": "te",
+   "start": 6.12,
+   "end": 6.16
+  },
+  {
+   "w": "ha",
+   "start": 6.2,
+   "end": 6.24
+  },
+  {
+   "w": "pasado:",
+   "start": 6.32,
+   "end": 7.12
+  },
+  {
+   "w": "dices",
+   "start": 7.16,
+   "end": 7.44
+  },
+  {
+   "w": "algo",
+   "start": 7.52,
+   "end": 7.6
+  },
+  {
+   "w": "vergonzoso,",
+   "start": 7.68,
+   "end": 8.72
+  },
+  {
+   "w": "todos",
+   "start": 8.88,
+   "end": 9.04
+  },
+  {
+   "w": "te",
+   "start": 9.08,
+   "end": 9.12
+  },
+  {
+   "w": "miran",
+   "start": 9.2,
+   "end": 9.52
+  },
+  {
+   "w": "y,",
+   "start": 9.68,
+   "end": 9.813
+  },
+  {
+   "w": "de",
+   "start": 9.867,
+   "end": 9.92
+  },
+  {
+   "w": "repente,",
+   "start": 10.04,
+   "end": 10.64
+  },
+  {
+   "w": "sientes",
+   "start": 10.68,
+   "end": 11.04
+  },
+  {
+   "w": "que",
+   "start": 11.12,
+   "end": 11.2
+  },
+  {
+   "w": "la",
+   "start": 11.28,
+   "end": 11.36
+  },
+  {
+   "w": "cara",
+   "start": 11.44,
+   "end": 11.6
+  },
+  {
+   "w": "te",
+   "start": 11.64,
+   "end": 11.68
+  },
+  {
+   "w": "empieza",
+   "start": 11.76,
+   "end": 12.16
+  },
+  {
+   "w": "a",
+   "start": 12.2,
+   "end": 12.24
+  },
+  {
+   "w": "arder.",
+   "start": 12.36,
+   "end": 12.96
+  },
+  {
+   "w": "Y",
+   "start": 13.2,
+   "end": 13.28
+  },
+  {
+   "w": "lo",
+   "start": 13.32,
+   "end": 13.36
+  },
+  {
+   "w": "peor",
+   "start": 13.44,
+   "end": 13.68
+  },
+  {
+   "w": "es",
+   "start": 13.84,
+   "end": 13.92
+  },
+  {
+   "w": "que",
+   "start": 14.0,
+   "end": 14.08
+  },
+  {
+   "w": "no",
+   "start": 14.16,
+   "end": 14.24
+  },
+  {
+   "w": "puedes",
+   "start": 14.32,
+   "end": 14.56
+  },
+  {
+   "w": "hacer",
+   "start": 14.64,
+   "end": 14.88
+  },
+  {
+   "w": "nada",
+   "start": 15.04,
+   "end": 15.28
+  },
+  {
+   "w": "para",
+   "start": 15.36,
+   "end": 15.44
+  },
+  {
+   "w": "evitarlo.",
+   "start": 15.52,
+   "end": 16.44
+  },
+  {
+   "w": "Esto",
+   "start": 16.8,
+   "end": 17.04
+  },
+  {
+   "w": "ocurre",
+   "start": 17.12,
+   "end": 17.44
+  },
+  {
+   "w": "porque,",
+   "start": 17.52,
+   "end": 18.08
+  },
+  {
+   "w": "cuando",
+   "start": 18.12,
+   "end": 18.32
+  },
+  {
+   "w": "sientes",
+   "start": 18.4,
+   "end": 18.72
+  },
+  {
+   "w": "vergüenza,",
+   "start": 18.84,
+   "end": 19.6
+  },
+  {
+   "w": "tu",
+   "start": 19.68,
+   "end": 19.76
+  },
+  {
+   "w": "cerebro",
+   "start": 19.8,
+   "end": 20.16
+  },
+  {
+   "w": "activa",
+   "start": 20.32,
+   "end": 20.56
+  },
+  {
+   "w": "una",
+   "start": 20.64,
+   "end": 20.72
+  },
+  {
+   "w": "respuesta",
+   "start": 20.8,
+   "end": 21.36
+  },
+  {
+   "w": "de",
+   "start": 21.4,
+   "end": 21.44
+  },
+  {
+   "w": "estrés",
+   "start": 21.52,
+   "end": 22.08
+  },
+  {
+   "w": "y",
+   "start": 22.12,
+   "end": 22.16
+  },
+  {
+   "w": "libera",
+   "start": 22.28,
+   "end": 22.56
+  },
+  {
+   "w": "adrenalina,",
+   "start": 22.64,
+   "end": 23.68
+  },
+  {
+   "w": "la",
+   "start": 23.76,
+   "end": 23.84
+  },
+  {
+   "w": "misma",
+   "start": 23.92,
+   "end": 24.16
+  },
+  {
+   "w": "sustancia",
+   "start": 24.24,
+   "end": 24.72
+  },
+  {
+   "w": "que",
+   "start": 24.8,
+   "end": 24.88
+  },
+  {
+   "w": "aparece",
+   "start": 24.92,
+   "end": 25.28
+  },
+  {
+   "w": "cuando",
+   "start": 25.32,
+   "end": 25.52
+  },
+  {
+   "w": "tienes",
+   "start": 25.6,
+   "end": 25.84
+  },
+  {
+   "w": "miedo.",
+   "start": 25.92,
+   "end": 26.24
+  },
+  {
+   "w": "Pero",
+   "start": 26.72,
+   "end": 26.88
+  },
+  {
+   "w": "aquí",
+   "start": 26.96,
+   "end": 27.12
+  },
+  {
+   "w": "viene",
+   "start": 27.16,
+   "end": 27.36
+  },
+  {
+   "w": "lo",
+   "start": 27.4,
+   "end": 27.44
+  },
+  {
+   "w": "interesante:",
+   "start": 27.52,
+   "end": 28.64
+  },
+  {
+   "w": "esa",
+   "start": 28.72,
+   "end": 28.8
+  },
+  {
+   "w": "reacción",
+   "start": 28.88,
+   "end": 29.44
+  },
+  {
+   "w": "hace",
+   "start": 29.6,
+   "end": 29.76
+  },
+  {
+   "w": "que",
+   "start": 29.8,
+   "end": 29.84
+  },
+  {
+   "w": "los",
+   "start": 29.92,
+   "end": 30.0
+  },
+  {
+   "w": "vasos",
+   "start": 30.08,
+   "end": 30.32
+  },
+  {
+   "w": "sanguíneos",
+   "start": 30.4,
+   "end": 30.96
+  },
+  {
+   "w": "de",
+   "start": 31.0,
+   "end": 31.04
+  },
+  {
+   "w": "tu",
+   "start": 31.12,
+   "end": 31.2
+  },
+  {
+   "w": "cara",
+   "start": 31.28,
+   "end": 31.52
+  },
+  {
+   "w": "se",
+   "start": 31.6,
+   "end": 31.68
+  },
+  {
+   "w": "dilaten",
+   "start": 31.76,
+   "end": 32.24
+  },
+  {
+   "w": "y",
+   "start": 32.56,
+   "end": 32.6
+  },
+  {
+   "w": "llegue",
+   "start": 32.64,
+   "end": 32.88
+  },
+  {
+   "w": "más",
+   "start": 33.04,
+   "end": 33.2
+  },
+  {
+   "w": "sangre",
+   "start": 33.28,
+   "end": 33.6
+  },
+  {
+   "w": "a",
+   "start": 33.64,
+   "end": 33.68
+  },
+  {
+   "w": "la",
+   "start": 33.76,
+   "end": 33.84
+  },
+  {
+   "w": "piel.",
+   "start": 34.0,
+   "end": 34.4
+  },
+  {
+   "w": "Como",
+   "start": 34.64,
+   "end": 34.8
+  },
+  {
+   "w": "las",
+   "start": 34.84,
+   "end": 34.88
+  },
+  {
+   "w": "mejillas",
+   "start": 34.96,
+   "end": 35.36
+  },
+  {
+   "w": "tienen",
+   "start": 35.44,
+   "end": 35.68
+  },
+  {
+   "w": "muchísimos",
+   "start": 35.76,
+   "end": 36.4
+  },
+  {
+   "w": "vasitos",
+   "start": 36.48,
+   "end": 36.8
+  },
+  {
+   "w": "sanguíneos",
+   "start": 36.88,
+   "end": 37.36
+  },
+  {
+   "w": "cerca",
+   "start": 37.44,
+   "end": 37.68
+  },
+  {
+   "w": "de",
+   "start": 37.76,
+   "end": 37.8
+  },
+  {
+   "w": "la",
+   "start": 37.84,
+   "end": 37.88
+  },
+  {
+   "w": "superficie,",
+   "start": 37.92,
+   "end": 38.88
+  },
+  {
+   "w": "ese",
+   "start": 39.0,
+   "end": 39.12
+  },
+  {
+   "w": "aumento",
+   "start": 39.227,
+   "end": 39.52
+  },
+  {
+   "w": "de",
+   "start": 39.56,
+   "end": 39.6
+  },
+  {
+   "w": "sangre",
+   "start": 39.68,
+   "end": 40.08
+  },
+  {
+   "w": "hace",
+   "start": 40.16,
+   "end": 40.32
+  },
+  {
+   "w": "que",
+   "start": 40.4,
+   "end": 40.44
+  },
+  {
+   "w": "tu",
+   "start": 40.48,
+   "end": 40.64
+  },
+  {
+   "w": "cara",
+   "start": 40.68,
+   "end": 40.88
+  },
+  {
+   "w": "se",
+   "start": 40.96,
+   "end": 41.04
+  },
+  {
+   "w": "ponga",
+   "start": 41.12,
+   "end": 41.36
+  },
+  {
+   "w": "roja.",
+   "start": 41.44,
+   "end": 42.04
+  },
+  {
+   "w": "Y",
+   "start": 42.32,
+   "end": 42.4
+  },
+  {
+   "w": "hay",
+   "start": 42.48,
+   "end": 42.56
+  },
+  {
+   "w": "algo",
+   "start": 42.68,
+   "end": 42.8
+  },
+  {
+   "w": "todavía",
+   "start": 42.88,
+   "end": 43.44
+  },
+  {
+   "w": "más",
+   "start": 43.48,
+   "end": 43.68
+  },
+  {
+   "w": "curioso:",
+   "start": 43.76,
+   "end": 44.64
+  },
+  {
+   "w": "no",
+   "start": 44.68,
+   "end": 44.72
+  },
+  {
+   "w": "necesitas",
+   "start": 44.8,
+   "end": 45.36
+  },
+  {
+   "w": "que",
+   "start": 45.44,
+   "end": 45.52
+  },
+  {
+   "w": "alguien",
+   "start": 45.56,
+   "end": 45.76
+  },
+  {
+   "w": "se",
+   "start": 45.84,
+   "end": 46.0
+  },
+  {
+   "w": "burle",
+   "start": 46.12,
+   "end": 46.32
+  },
+  {
+   "w": "de",
+   "start": 46.4,
+   "end": 46.48
+  },
+  {
+   "w": "ti",
+   "start": 46.56,
+   "end": 46.72
+  },
+  {
+   "w": "para",
+   "start": 46.8,
+   "end": 46.88
+  },
+  {
+   "w": "que",
+   "start": 46.92,
+   "end": 46.96
+  },
+  {
+   "w": "ocurra.",
+   "start": 47.04,
+   "end": 47.64
+  },
+  {
+   "w": "Basta",
+   "start": 47.84,
+   "end": 48.08
+  },
+  {
+   "w": "con",
+   "start": 48.16,
+   "end": 48.24
+  },
+  {
+   "w": "pensar",
+   "start": 48.32,
+   "end": 48.8
+  },
+  {
+   "w": "que",
+   "start": 48.84,
+   "end": 48.88
+  },
+  {
+   "w": "los",
+   "start": 48.96,
+   "end": 49.04
+  },
+  {
+   "w": "demás",
+   "start": 49.12,
+   "end": 49.36
+  },
+  {
+   "w": "te",
+   "start": 49.4,
+   "end": 49.44
+  },
+  {
+   "w": "están",
+   "start": 49.52,
+   "end": 49.68
+  },
+  {
+   "w": "observando",
+   "start": 49.76,
+   "end": 50.4
+  },
+  {
+   "w": "o",
+   "start": 50.48,
+   "end": 50.56
+  },
+  {
+   "w": "que",
+   "start": 50.64,
+   "end": 50.68
+  },
+  {
+   "w": "hiciste",
+   "start": 50.72,
+   "end": 51.04
+  },
+  {
+   "w": "el",
+   "start": 51.12,
+   "end": 51.16
+  },
+  {
+   "w": "ridículo.",
+   "start": 51.2,
+   "end": 52.0
+  },
+  {
+   "w": "Incluso",
+   "start": 52.24,
+   "end": 52.8
+  },
+  {
+   "w": "intentar",
+   "start": 53.04,
+   "end": 53.44
+  },
+  {
+   "w": "ocultar",
+   "start": 53.52,
+   "end": 53.92
+  },
+  {
+   "w": "el",
+   "start": 53.96,
+   "end": 54.0
+  },
+  {
+   "w": "sonrojo",
+   "start": 54.08,
+   "end": 54.64
+  },
+  {
+   "w": "puede",
+   "start": 54.72,
+   "end": 54.88
+  },
+  {
+   "w": "hacer",
+   "start": 54.96,
+   "end": 55.12
+  },
+  {
+   "w": "que",
+   "start": 55.16,
+   "end": 55.2
+  },
+  {
+   "w": "te",
+   "start": 55.28,
+   "end": 55.36
+  },
+  {
+   "w": "pongas",
+   "start": 55.44,
+   "end": 55.84
+  },
+  {
+   "w": "más",
+   "start": 55.92,
+   "end": 56.08
+  },
+  {
+   "w": "nervioso,",
+   "start": 56.16,
+   "end": 56.96
+  },
+  {
+   "w": "porque",
+   "start": 57.04,
+   "end": 57.2
+  },
+  {
+   "w": "empiezas",
+   "start": 57.28,
+   "end": 57.6
+  },
+  {
+   "w": "a",
+   "start": 57.64,
+   "end": 57.68
+  },
+  {
+   "w": "pensar",
+   "start": 57.72,
+   "end": 58.08
+  },
+  {
+   "w": "en",
+   "start": 58.12,
+   "end": 58.16
+  },
+  {
+   "w": "si",
+   "start": 58.24,
+   "end": 58.32
+  },
+  {
+   "w": "los",
+   "start": 58.4,
+   "end": 58.48
+  },
+  {
+   "w": "demás",
+   "start": 58.6,
+   "end": 58.88
+  },
+  {
+   "w": "ya",
+   "start": 58.96,
+   "end": 59.04
+  },
+  {
+   "w": "se",
+   "start": 59.12,
+   "end": 59.2
+  },
+  {
+   "w": "dieron",
+   "start": 59.24,
+   "end": 59.52
+  },
+  {
+   "w": "cuenta.",
+   "start": 59.56,
+   "end": 60.16
+  },
+  {
+   "w": "Es",
+   "start": 60.4,
+   "end": 60.48
+  },
+  {
+   "w": "decir,",
+   "start": 60.6,
+   "end": 61.12
+  },
+  {
+   "w": "estás",
+   "start": 61.2,
+   "end": 61.36
+  },
+  {
+   "w": "intentando",
+   "start": 61.44,
+   "end": 62.08
+  },
+  {
+   "w": "disimular",
+   "start": 62.16,
+   "end": 62.72
+  },
+  {
+   "w": "que",
+   "start": 62.76,
+   "end": 62.8
+  },
+  {
+   "w": "te",
+   "start": 62.88,
+   "end": 62.96
+  },
+  {
+   "w": "da",
+   "start": 63.04,
+   "end": 63.12
+  },
+  {
+   "w": "vergüenza…",
+   "start": 63.24,
+   "end": 64.0
+  },
+  {
+   "w": "mientras",
+   "start": 64.107,
+   "end": 64.32
+  },
+  {
+   "w": "tu",
+   "start": 64.4,
+   "end": 64.56
+  },
+  {
+   "w": "propia",
+   "start": 64.68,
+   "end": 64.88
+  },
+  {
+   "w": "cara",
+   "start": 65.04,
+   "end": 65.28
+  },
+  {
+   "w": "se",
+   "start": 65.32,
+   "end": 65.36
+  },
+  {
+   "w": "encarga",
+   "start": 65.44,
+   "end": 65.76
+  },
+  {
+   "w": "de",
+   "start": 65.84,
+   "end": 65.92
+  },
+  {
+   "w": "contárselo",
+   "start": 66.04,
+   "end": 66.48
+  },
+  {
+   "w": "a",
+   "start": 66.6,
+   "end": 66.72
+  },
+  {
+   "w": "todo",
+   "start": 66.84,
+   "end": 66.96
+  },
+  {
+   "w": "el",
+   "start": 67.04,
+   "end": 67.12
+  },
+  {
+   "w": "mundo.",
+   "start": 67.16,
+   "end": 67.76
+  }
+ ]
+}
