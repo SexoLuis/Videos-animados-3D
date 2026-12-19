@@ -1,0 +1,1060 @@
+{
+ "duracion": 81.162449,
+ "palabras": [
+  {
+   "w": "¿Te",
+   "start": 0.0,
+   "end": 0.08
+  },
+  {
+   "w": "despiertas",
+   "start": 0.2,
+   "end": 0.64
+  },
+  {
+   "w": "con",
+   "start": 0.72,
+   "end": 0.8
+  },
+  {
+   "w": "la",
+   "start": 0.84,
+   "end": 0.88
+  },
+  {
+   "w": "lengua",
+   "start": 0.96,
+   "end": 1.2
+  },
+  {
+   "w": "blanca",
+   "start": 1.28,
+   "end": 1.76
+  },
+  {
+   "w": "y",
+   "start": 1.84,
+   "end": 1.92
+  },
+  {
+   "w": "un",
+   "start": 1.96,
+   "end": 2.0
+  },
+  {
+   "w": "aliento",
+   "start": 2.08,
+   "end": 2.48
+  },
+  {
+   "w": "capaz",
+   "start": 2.6,
+   "end": 2.88
+  },
+  {
+   "w": "de",
+   "start": 2.92,
+   "end": 2.96
+  },
+  {
+   "w": "espantar",
+   "start": 3.08,
+   "end": 3.6
+  },
+  {
+   "w": "hasta",
+   "start": 3.64,
+   "end": 3.84
+  },
+  {
+   "w": "a",
+   "start": 3.88,
+   "end": 3.92
+  },
+  {
+   "w": "un",
+   "start": 3.96,
+   "end": 4.0
+  },
+  {
+   "w": "vampiro?",
+   "start": 4.04,
+   "end": 4.88
+  },
+  {
+   "w": "No",
+   "start": 5.2,
+   "end": 5.36
+  },
+  {
+   "w": "significa",
+   "start": 5.48,
+   "end": 5.92
+  },
+  {
+   "w": "necesariamente",
+   "start": 5.96,
+   "end": 6.8
+  },
+  {
+   "w": "que",
+   "start": 6.88,
+   "end": 6.96
+  },
+  {
+   "w": "no",
+   "start": 7.04,
+   "end": 7.12
+  },
+  {
+   "w": "te",
+   "start": 7.2,
+   "end": 7.28
+  },
+  {
+   "w": "laves",
+   "start": 7.32,
+   "end": 7.6
+  },
+  {
+   "w": "bien",
+   "start": 7.653,
+   "end": 7.76
+  },
+  {
+   "w": "los",
+   "start": 7.84,
+   "end": 7.92
+  },
+  {
+   "w": "dientes.",
+   "start": 7.96,
+   "end": 8.48
+  },
+  {
+   "w": "El",
+   "start": 8.88,
+   "end": 9.04
+  },
+  {
+   "w": "problema",
+   "start": 9.12,
+   "end": 9.6
+  },
+  {
+   "w": "puede",
+   "start": 9.64,
+   "end": 9.84
+  },
+  {
+   "w": "estar",
+   "start": 9.96,
+   "end": 10.08
+  },
+  {
+   "w": "en",
+   "start": 10.12,
+   "end": 10.16
+  },
+  {
+   "w": "lo",
+   "start": 10.2,
+   "end": 10.24
+  },
+  {
+   "w": "que",
+   "start": 10.32,
+   "end": 10.36
+  },
+  {
+   "w": "ocurre",
+   "start": 10.4,
+   "end": 10.88
+  },
+  {
+   "w": "dentro",
+   "start": 11.04,
+   "end": 11.28
+  },
+  {
+   "w": "de",
+   "start": 11.36,
+   "end": 11.44
+  },
+  {
+   "w": "tu",
+   "start": 11.52,
+   "end": 11.56
+  },
+  {
+   "w": "boca",
+   "start": 11.6,
+   "end": 11.92
+  },
+  {
+   "w": "mientras",
+   "start": 12.0,
+   "end": 12.32
+  },
+  {
+   "w": "duermes.",
+   "start": 12.4,
+   "end": 13.12
+  },
+  {
+   "w": "Esa",
+   "start": 13.36,
+   "end": 13.52
+  },
+  {
+   "w": "capa",
+   "start": 13.6,
+   "end": 13.76
+  },
+  {
+   "w": "blanca",
+   "start": 13.84,
+   "end": 14.24
+  },
+  {
+   "w": "se",
+   "start": 14.32,
+   "end": 14.4
+  },
+  {
+   "w": "llama",
+   "start": 14.44,
+   "end": 14.64
+  },
+  {
+   "w": "lengua",
+   "start": 14.88,
+   "end": 15.28
+  },
+  {
+   "w": "saburral.",
+   "start": 15.36,
+   "end": 16.32
+  },
+  {
+   "w": "Tu",
+   "start": 16.64,
+   "end": 16.72
+  },
+  {
+   "w": "lengua",
+   "start": 16.76,
+   "end": 17.04
+  },
+  {
+   "w": "tiene",
+   "start": 17.12,
+   "end": 17.36
+  },
+  {
+   "w": "miles",
+   "start": 17.52,
+   "end": 17.84
+  },
+  {
+   "w": "de",
+   "start": 17.92,
+   "end": 18.0
+  },
+  {
+   "w": "pequeñas",
+   "start": 18.08,
+   "end": 18.4
+  },
+  {
+   "w": "papilas,",
+   "start": 18.48,
+   "end": 19.12
+  },
+  {
+   "w": "que",
+   "start": 19.16,
+   "end": 19.2
+  },
+  {
+   "w": "funcionan",
+   "start": 19.28,
+   "end": 19.76
+  },
+  {
+   "w": "como",
+   "start": 19.84,
+   "end": 19.92
+  },
+  {
+   "w": "una",
+   "start": 20.0,
+   "end": 20.08
+  },
+  {
+   "w": "alfombra",
+   "start": 20.16,
+   "end": 20.64
+  },
+  {
+   "w": "donde",
+   "start": 20.72,
+   "end": 20.88
+  },
+  {
+   "w": "se",
+   "start": 20.96,
+   "end": 21.04
+  },
+  {
+   "w": "acumulan",
+   "start": 21.08,
+   "end": 21.52
+  },
+  {
+   "w": "restos",
+   "start": 21.64,
+   "end": 21.84
+  },
+  {
+   "w": "de",
+   "start": 21.92,
+   "end": 21.96
+  },
+  {
+   "w": "comida,",
+   "start": 22.0,
+   "end": 22.8
+  },
+  {
+   "w": "células",
+   "start": 22.84,
+   "end": 23.2
+  },
+  {
+   "w": "muertas",
+   "start": 23.28,
+   "end": 23.76
+  },
+  {
+   "w": "y",
+   "start": 23.84,
+   "end": 23.88
+  },
+  {
+   "w": "bacterias.",
+   "start": 23.92,
+   "end": 24.8
+  },
+  {
+   "w": "Básicamente,",
+   "start": 25.04,
+   "end": 25.76
+  },
+  {
+   "w": "un",
+   "start": 25.84,
+   "end": 25.92
+  },
+  {
+   "w": "hotel",
+   "start": 26.0,
+   "end": 26.32
+  },
+  {
+   "w": "con",
+   "start": 26.4,
+   "end": 26.56
+  },
+  {
+   "w": "millones",
+   "start": 26.64,
+   "end": 27.12
+  },
+  {
+   "w": "de",
+   "start": 27.2,
+   "end": 27.28
+  },
+  {
+   "w": "huéspedes",
+   "start": 27.32,
+   "end": 27.84
+  },
+  {
+   "w": "que",
+   "start": 27.92,
+   "end": 28.0
+  },
+  {
+   "w": "nadie",
+   "start": 28.16,
+   "end": 28.4
+  },
+  {
+   "w": "invitó.",
+   "start": 28.48,
+   "end": 28.88
+  },
+  {
+   "w": "Durante",
+   "start": 29.6,
+   "end": 29.84
+  },
+  {
+   "w": "el",
+   "start": 29.92,
+   "end": 29.96
+  },
+  {
+   "w": "día,",
+   "start": 30.0,
+   "end": 30.48
+  },
+  {
+   "w": "la",
+   "start": 30.56,
+   "end": 30.64
+  },
+  {
+   "w": "saliva",
+   "start": 30.72,
+   "end": 31.04
+  },
+  {
+   "w": "ayuda",
+   "start": 31.12,
+   "end": 31.36
+  },
+  {
+   "w": "a",
+   "start": 31.4,
+   "end": 31.44
+  },
+  {
+   "w": "limpiar",
+   "start": 31.56,
+   "end": 31.92
+  },
+  {
+   "w": "todo",
+   "start": 32.08,
+   "end": 32.32
+  },
+  {
+   "w": "ese",
+   "start": 32.4,
+   "end": 32.48
+  },
+  {
+   "w": "desastre.",
+   "start": 32.56,
+   "end": 33.12
+  },
+  {
+   "w": "Pero",
+   "start": 33.44,
+   "end": 33.6
+  },
+  {
+   "w": "cuando",
+   "start": 33.64,
+   "end": 33.84
+  },
+  {
+   "w": "duermes,",
+   "start": 33.92,
+   "end": 34.56
+  },
+  {
+   "w": "produces",
+   "start": 34.68,
+   "end": 35.04
+  },
+  {
+   "w": "mucha",
+   "start": 35.2,
+   "end": 35.52
+  },
+  {
+   "w": "menos",
+   "start": 35.6,
+   "end": 35.8
+  },
+  {
+   "w": "saliva,",
+   "start": 35.84,
+   "end": 36.56
+  },
+  {
+   "w": "la",
+   "start": 36.6,
+   "end": 36.64
+  },
+  {
+   "w": "boca",
+   "start": 36.72,
+   "end": 36.88
+  },
+  {
+   "w": "se",
+   "start": 36.96,
+   "end": 37.04
+  },
+  {
+   "w": "seca",
+   "start": 37.12,
+   "end": 37.44
+  },
+  {
+   "w": "y",
+   "start": 37.68,
+   "end": 37.76
+  },
+  {
+   "w": "las",
+   "start": 37.84,
+   "end": 37.92
+  },
+  {
+   "w": "bacterias",
+   "start": 38.027,
+   "end": 38.4
+  },
+  {
+   "w": "aprovechan",
+   "start": 38.48,
+   "end": 39.04
+  },
+  {
+   "w": "para",
+   "start": 39.12,
+   "end": 39.2
+  },
+  {
+   "w": "organizar",
+   "start": 39.32,
+   "end": 39.68
+  },
+  {
+   "w": "su",
+   "start": 39.76,
+   "end": 39.84
+  },
+  {
+   "w": "propia",
+   "start": 40.0,
+   "end": 40.4
+  },
+  {
+   "w": "fiesta",
+   "start": 40.48,
+   "end": 40.8
+  },
+  {
+   "w": "nocturna.",
+   "start": 40.88,
+   "end": 41.36
+  },
+  {
+   "w": "¿Y",
+   "start": 41.92,
+   "end": 42.0
+  },
+  {
+   "w": "de",
+   "start": 42.08,
+   "end": 42.16
+  },
+  {
+   "w": "dónde",
+   "start": 42.2,
+   "end": 42.48
+  },
+  {
+   "w": "sale",
+   "start": 42.56,
+   "end": 42.8
+  },
+  {
+   "w": "ese",
+   "start": 42.88,
+   "end": 42.96
+  },
+  {
+   "w": "olor",
+   "start": 43.04,
+   "end": 43.28
+  },
+  {
+   "w": "horrible?",
+   "start": 43.36,
+   "end": 44.24
+  },
+  {
+   "w": "Pues",
+   "start": 44.28,
+   "end": 44.4
+  },
+  {
+   "w": "estas",
+   "start": 44.56,
+   "end": 44.8
+  },
+  {
+   "w": "bacterias",
+   "start": 44.88,
+   "end": 45.36
+  },
+  {
+   "w": "descomponen",
+   "start": 45.48,
+   "end": 46.0
+  },
+  {
+   "w": "los",
+   "start": 46.08,
+   "end": 46.16
+  },
+  {
+   "w": "restos",
+   "start": 46.24,
+   "end": 46.56
+  },
+  {
+   "w": "acumulados",
+   "start": 46.64,
+   "end": 47.2
+  },
+  {
+   "w": "y",
+   "start": 47.44,
+   "end": 47.52
+  },
+  {
+   "w": "liberan",
+   "start": 47.6,
+   "end": 47.92
+  },
+  {
+   "w": "gases",
+   "start": 48.0,
+   "end": 48.32
+  },
+  {
+   "w": "de",
+   "start": 48.4,
+   "end": 48.44
+  },
+  {
+   "w": "azufre,",
+   "start": 48.48,
+   "end": 49.2
+  },
+  {
+   "w": "responsables",
+   "start": 49.28,
+   "end": 49.92
+  },
+  {
+   "w": "de",
+   "start": 50.0,
+   "end": 50.08
+  },
+  {
+   "w": "ese",
+   "start": 50.16,
+   "end": 50.24
+  },
+  {
+   "w": "olor",
+   "start": 50.32,
+   "end": 50.48
+  },
+  {
+   "w": "parecido",
+   "start": 50.56,
+   "end": 51.04
+  },
+  {
+   "w": "al",
+   "start": 51.08,
+   "end": 51.12
+  },
+  {
+   "w": "de",
+   "start": 51.2,
+   "end": 51.24
+  },
+  {
+   "w": "un",
+   "start": 51.28,
+   "end": 51.36
+  },
+  {
+   "w": "huevo",
+   "start": 51.44,
+   "end": 51.68
+  },
+  {
+   "w": "podrido.",
+   "start": 51.76,
+   "end": 52.52
+  },
+  {
+   "w": "¡Romántico",
+   "start": 52.8,
+   "end": 53.44
+  },
+  {
+   "w": "despertar,",
+   "start": 53.56,
+   "end": 54.08
+  },
+  {
+   "w": "sin",
+   "start": 54.16,
+   "end": 54.24
+  },
+  {
+   "w": "duda!",
+   "start": 54.32,
+   "end": 54.64
+  },
+  {
+   "w": "Lo",
+   "start": 55.28,
+   "end": 55.36
+  },
+  {
+   "w": "curioso",
+   "start": 55.44,
+   "end": 55.84
+  },
+  {
+   "w": "es",
+   "start": 56.0,
+   "end": 56.08
+  },
+  {
+   "w": "que",
+   "start": 56.16,
+   "end": 56.24
+  },
+  {
+   "w": "gran",
+   "start": 56.32,
+   "end": 56.56
+  },
+  {
+   "w": "parte",
+   "start": 56.64,
+   "end": 56.92
+  },
+  {
+   "w": "de",
+   "start": 56.96,
+   "end": 57.04
+  },
+  {
+   "w": "ese",
+   "start": 57.12,
+   "end": 57.28
+  },
+  {
+   "w": "olor",
+   "start": 57.44,
+   "end": 57.6
+  },
+  {
+   "w": "viene",
+   "start": 57.84,
+   "end": 58.0
+  },
+  {
+   "w": "de",
+   "start": 58.08,
+   "end": 58.16
+  },
+  {
+   "w": "la",
+   "start": 58.2,
+   "end": 58.24
+  },
+  {
+   "w": "parte",
+   "start": 58.32,
+   "end": 58.64
+  },
+  {
+   "w": "trasera",
+   "start": 58.72,
+   "end": 59.2
+  },
+  {
+   "w": "de",
+   "start": 59.28,
+   "end": 59.36
+  },
+  {
+   "w": "la",
+   "start": 59.4,
+   "end": 59.44
+  },
+  {
+   "w": "lengua,",
+   "start": 59.52,
+   "end": 60.16
+  },
+  {
+   "w": "justo",
+   "start": 60.24,
+   "end": 60.56
+  },
+  {
+   "w": "donde",
+   "start": 60.64,
+   "end": 60.8
+  },
+  {
+   "w": "casi",
+   "start": 60.96,
+   "end": 61.28
+  },
+  {
+   "w": "nunca",
+   "start": 61.36,
+   "end": 61.68
+  },
+  {
+   "w": "llega",
+   "start": 61.76,
+   "end": 61.96
+  },
+  {
+   "w": "el",
+   "start": 62.0,
+   "end": 62.04
+  },
+  {
+   "w": "cepillo.",
+   "start": 62.08,
+   "end": 62.56
+  },
+  {
+   "w": "Dormir",
+   "start": 63.2,
+   "end": 63.52
+  },
+  {
+   "w": "con",
+   "start": 63.56,
+   "end": 63.6
+  },
+  {
+   "w": "la",
+   "start": 63.68,
+   "end": 63.76
+  },
+  {
+   "w": "boca",
+   "start": 63.8,
+   "end": 64.0
+  },
+  {
+   "w": "abierta,",
+   "start": 64.08,
+   "end": 64.8
+  },
+  {
+   "w": "fumar",
+   "start": 64.96,
+   "end": 65.28
+  },
+  {
+   "w": "y",
+   "start": 65.36,
+   "end": 65.44
+  },
+  {
+   "w": "beber",
+   "start": 65.52,
+   "end": 65.76
+  },
+  {
+   "w": "poca",
+   "start": 65.84,
+   "end": 66.08
+  },
+  {
+   "w": "agua",
+   "start": 66.16,
+   "end": 66.4
+  },
+  {
+   "w": "pueden",
+   "start": 66.48,
+   "end": 66.8
+  },
+  {
+   "w": "empeorarlo.",
+   "start": 66.88,
+   "end": 67.68
+  },
+  {
+   "w": "¿La",
+   "start": 67.92,
+   "end": 68.0
+  },
+  {
+   "w": "solución?",
+   "start": 68.08,
+   "end": 68.56
+  },
+  {
+   "w": "Limpia",
+   "start": 69.12,
+   "end": 69.36
+  },
+  {
+   "w": "tu",
+   "start": 69.44,
+   "end": 69.52
+  },
+  {
+   "w": "lengua",
+   "start": 69.6,
+   "end": 69.92
+  },
+  {
+   "w": "suavemente",
+   "start": 70.0,
+   "end": 70.72
+  },
+  {
+   "w": "de",
+   "start": 70.8,
+   "end": 70.88
+  },
+  {
+   "w": "atrás",
+   "start": 71.04,
+   "end": 71.36
+  },
+  {
+   "w": "hacia",
+   "start": 71.4,
+   "end": 71.6
+  },
+  {
+   "w": "adelante,",
+   "start": 71.72,
+   "end": 72.48
+  },
+  {
+   "w": "usa",
+   "start": 72.56,
+   "end": 72.72
+  },
+  {
+   "w": "un",
+   "start": 72.8,
+   "end": 72.84
+  },
+  {
+   "w": "raspador",
+   "start": 72.88,
+   "end": 73.28
+  },
+  {
+   "w": "lingual",
+   "start": 73.36,
+   "end": 73.76
+  },
+  {
+   "w": "y",
+   "start": 74.0,
+   "end": 74.04
+  },
+  {
+   "w": "mantente",
+   "start": 74.08,
+   "end": 74.64
+  },
+  {
+   "w": "hidratado.",
+   "start": 74.72,
+   "end": 75.68
+  },
+  {
+   "w": "Porque",
+   "start": 75.76,
+   "end": 76.0
+  },
+  {
+   "w": "una",
+   "start": 76.16,
+   "end": 76.32
+  },
+  {
+   "w": "cosa",
+   "start": 76.4,
+   "end": 76.64
+  },
+  {
+   "w": "es",
+   "start": 76.72,
+   "end": 76.8
+  },
+  {
+   "w": "despertar",
+   "start": 76.88,
+   "end": 77.28
+  },
+  {
+   "w": "con",
+   "start": 77.36,
+   "end": 77.52
+  },
+  {
+   "w": "sueño…",
+   "start": 77.6,
+   "end": 78.4
+  },
+  {
+   "w": "y",
+   "start": 78.44,
+   "end": 78.48
+  },
+  {
+   "w": "otra",
+   "start": 78.56,
+   "end": 78.88
+  },
+  {
+   "w": "despertar",
+   "start": 79.12,
+   "end": 79.6
+  },
+  {
+   "w": "con",
+   "start": 79.68,
+   "end": 79.84
+  },
+  {
+   "w": "aliento",
+   "start": 79.92,
+   "end": 80.32
+  },
+  {
+   "w": "de",
+   "start": 80.4,
+   "end": 80.44
+  },
+  {
+   "w": "dragón.",
+   "start": 80.48,
+   "end": 81.2
+  }
+ ]
+}
