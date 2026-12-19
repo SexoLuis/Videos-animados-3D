@@ -48,6 +48,27 @@ versión, sin esperar a que el usuario la pida. Referencias: `videos/2026-12-17-
 - Antes del render final, genera una **hoja de contacto solo de la explicación** (`node stills.mjs` con fotogramas de
   esos planos) y revísala además de la hoja normal.
 
+**Reparto con más vida y variedad (pedido del usuario, 19-dic-2026; demo en `src/videos/demo-personajes/`):**
+- Los personajes **respiran solos** (`respira`, activo por defecto). Para que el cuerpo se mueva, pasa `mov` a `<Persona>`:
+  `salto(f, ini, alto)` (se aplasta antes, se estira al subir y rebota al caer, y el pelo se queda atrás),
+  `susto(f, ini)` (se estira de golpe y el pelo sale disparado), `rebote(f, vel, fuerza)` (para caminar o asentir).
+  Se combinan con `mezclaMov(...)`. Pon una sombra elíptica en el piso cuando salten.
+- **Poses listas**: `{...pose('saluda'|'celebra'|'jarras'|'piensa'|'encoge'|'pulgar'|'ok'|'paz'|'señala'|'cruzados', f)}`.
+  Las manos nuevas son 'pulgar', 'paz' y 'ok'. Úsalas en vez de dejar los brazos colgando.
+- **Variedad**:
+  - peinados 'rizos', 'trenzas', 'largo' y 'rapado';
+  - `complexion` 'flaco', 'robusto' o 'fuerte';
+  - `barbaForma` 'completa', 'candado' o 'sombra';
+  - `bigoteForma` 'charro' o 'lapiz';
+  - `lentesForma` 'sol' o 'gato'.
+- **Reparto nuevo** en `REPARTO`:
+  - Mariana: piel oscura, rizos y chamarra.
+  - Ximena: trenzas, pecas y lentes de gato.
+  - Don Beto: calvo, barba y robusto.
+  - Memo: flaco, pelo largo rubio, lentes de sol y candado.
+  - Toño: fuerte, rapado, bigote charro y tirantes rojos.
+- Rota el reparto y mezcla tonos de piel y complexiones entre videos.
+
 **Vestuario de fiesta (pedido del usuario, 18-dic-2026: «cambia la ropa de los personajes, que se vea distinto y mejor»):**
 `lib/Reparto.tsx` tiene cuatro tipos de ropa nuevos: `ropa: 'saco'` (camisa blanca, corbata = `accesorio`, solapas = `colorS`,
 pañuelo = `color2`), `'vestido'` (escote, cinturón = `color2` con broche y lentejuelas que brillan; usar `manga: 'ninguna'`),
