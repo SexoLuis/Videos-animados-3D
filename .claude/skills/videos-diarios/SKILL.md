@@ -48,6 +48,20 @@ versión, sin esperar a que el usuario la pida. Referencias: `videos/2026-12-17-
 - Antes del render final, genera una **hoja de contacto solo de la explicación** (`node stills.mjs` con fotogramas de
   esos planos) y revísala además de la hoja normal.
 
+**Explicaciones del cuerpo con láminas vivas (pedido del usuario, 19-dic-2026; demo en `src/videos/demo-anatomia/`):**
+El usuario eligió escenas más realistas, con más movimiento y zoom de verdad, y un estilo de lámina documental, y luego pidió
+**colores vivos y caritas**. Usa `lib/Anatomia.tsx`:
+- `PielReal`: corte de piel por capas.
+- `CapilarReal`: capilar con glóbulos y leucocito.
+- `CelulaReal`: célula con organelos.
+- `LaminaDoc`: fondo documental (petroleo, vino, noche o ambar).
+- `Escala`: rótulo de escala (5 cm → 1 mm → 100 µm…).
+- `GloboRojo` y `Carita`: piezas con cara.
+- `camViaje(f, claves)`: zoom continuo con interpolación logarítmica (viaje brazo → piel → capilar → célula).
+
+Las caritas están activas por defecto (`caras`). Pon las etiquetas con `Callout` en coordenadas de pantalla y usa destellos
+suaves entre escalas.
+
 **Reparto con más vida y variedad (pedido del usuario, 19-dic-2026; demo en `src/videos/demo-personajes/`):**
 - Los personajes **respiran solos** (`respira`, activo por defecto). Para que el cuerpo se mueva, pasa `mov` a `<Persona>`:
   `salto(f, ini, alto)` (se aplasta antes, se estira al subir y rebota al caer, y el pelo se queda atrás),
