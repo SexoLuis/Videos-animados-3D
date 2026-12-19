@@ -67,6 +67,17 @@ versión, sin esperar a que el usuario la pida. Referencias: `videos/2026-12-17-
   - Don Beto: calvo, barba y robusto.
   - Memo: flaco, pelo largo rubio, lentes de sol y candado.
   - Toño: fuerte, rapado, bigote charro y tirantes rojos.
+- **Más reparto (2.ª tanda)**:
+  - Doña Chela: piel oscura, bob canoso, lentes de gato morados y vestido.
+  - Kevin: flaco, mohicano verde y sudadera negra.
+  - Dr. Ramiro: robusto, canoso, bigote de lápiz y bata.
+  - Ana: pelirroja con bob, pecas y saco azul.
+- **Peinados extra**: 'bob' y 'mohicano'.
+- **Volumen** (activo por defecto, `<Volumen on={false}>` lo apaga):
+  - pelo, brazos y torso con relieve de luz arriba a la izquierda y brillo especular;
+  - cara con degradado suave;
+  - sombras difusas bajo el flequillo, la nariz y la barbilla;
+  - pliegues suaves en axilas y cintura, y pliegue de codo en manga larga.
 - Rota el reparto y mezcla tonos de piel y complexiones entre videos.
 
 **Vestuario de fiesta (pedido del usuario, 18-dic-2026: «cambia la ropa de los personajes, que se vea distinto y mejor»):**

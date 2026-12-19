@@ -8,7 +8,7 @@ import { useCurrentFrame } from 'remotion';
 import { INK, SW, Gota } from './base';
 import type { CabezaProps } from './Barbudo';
 
-export type Peinado = 'afro' | 'calvo' | 'coleta' | 'gorra' | 'chongo' | 'raya' | 'copete' | 'greñas' | 'rizos' | 'trenzas' | 'largo' | 'rapado';
+export type Peinado = 'afro' | 'calvo' | 'coleta' | 'gorra' | 'chongo' | 'raya' | 'copete' | 'greñas' | 'rizos' | 'trenzas' | 'largo' | 'rapado' | 'bob' | 'mohicano';
 export type Complexion = 'normal' | 'flaco' | 'robusto' | 'fuerte';
 export type Mano = 'abierta' | 'puño' | 'señala' | 'pulgar' | 'paz' | 'ok';
 export type Ropa = 'playera' | 'bata' | 'tirantes' | 'sueter' | 'camisa' | 'mandil' | 'albornoz' | 'sudadera' | 'piel' | 'saco' | 'vestido' | 'navideno' | 'chamarra';
@@ -35,7 +35,7 @@ export const COMPLEXION: Record<Complexion, { sx: number; brazo: number; panza: 
   normal: { sx: 1, brazo: 1, panza: 0 }, flaco: { sx: 0.8, brazo: 0.78, panza: -0.15 }, robusto: { sx: 1.16, brazo: 1.12, panza: 0.75 }, fuerte: { sx: 1.24, brazo: 1.32, panza: -0.55 },
 };
 
-export const REPARTO: Record<'doctora' | 'abuelo' | 'deportista' | 'nino' | 'abuela' | 'oficinista' | 'pareja' | 'leo' | 'mariana' | 'ximena' | 'beto' | 'memo' | 'tono', Rasgos> = {
+export const REPARTO: Record<'doctora' | 'abuelo' | 'deportista' | 'nino' | 'abuela' | 'oficinista' | 'pareja' | 'leo' | 'mariana' | 'ximena' | 'beto' | 'memo' | 'tono' | 'chela' | 'kevin' | 'ramiro' | 'ana', Rasgos> = {
   doctora: { nombre: 'Dra. Lupe', piel: '#a8673f', pielS: '#8a5030', cachete: '#d0606a', peinado: 'afro', pelo: '#2a1a14', peloBrillo: '#4a3226',
     lentes: true, pestañas: true, labios: '#b8404a', ropa: 'bata', color: '#f4f6f8', colorS: '#d4dae2', color2: '#3fb8a8', manga: 'larga', iris: '#4a2a14', extras: ['aretes', 'gafete', 'pluma'] },
   abuelo: { nombre: 'Don Chema', piel: '#f0c8a0', pielS: '#d8a47c', cachete: '#f08a80', peinado: 'calvo', pelo: '#eeeeee', peloBrillo: '#ffffff',
@@ -63,6 +63,14 @@ export const REPARTO: Record<'doctora' | 'abuelo' | 'deportista' | 'nino' | 'abu
     lentes: true, lentesForma: 'sol', barba: '#c8902a', barbaForma: 'candado', complexion: 'flaco', ropa: 'playera', color: '#8a5ae0', colorS: '#6a40c0', manga: 'corta', iris: '#4a6a8a', extras: ['cadena'] },
   tono: { nombre: 'Toño', piel: '#9a6038', pielS: '#7c4a28', cachete: '#c85a5a', peinado: 'rapado', pelo: '#1d1416', peloBrillo: '#3a2c2a',
     bigote: '#1d1416', bigoteForma: 'charro', barba: '#1d1416', barbaForma: 'sombra', complexion: 'fuerte', ropa: 'tirantes', color: '#e8323c', colorS: '#c01e2a', manga: 'ninguna', iris: '#3a2214', extras: ['smartwatch'] },
+  chela: { nombre: 'Doña Chela', piel: '#6a3e26', pielS: '#4e2a18', cachete: '#b04a52', peinado: 'bob', pelo: '#e8e8ee', peloBrillo: '#ffffff',
+    arrugas: true, pestañas: true, labios: '#c0406a', lentes: true, lentesForma: 'gato', lentesPasta: '#7a40c0', ropa: 'vestido', color: '#2fb5a6', colorS: '#21948a', color2: '#f2c84a', manga: 'ninguna', iris: '#3a2214', extras: ['perlas'] },
+  kevin: { nombre: 'Kevin', piel: '#e8b890', pielS: '#cc9a70', cachete: '#f08a80', peinado: 'mohicano', pelo: '#3ad07a', peloBrillo: '#9affc0',
+    pecas: true, complexion: 'flaco', ropa: 'sudadera', color: '#2a2a3a', colorS: '#1a1a28', color2: '#ff5aa0', manga: 'larga', iris: '#5a3418', extras: ['audifonos', 'aros'] },
+  ramiro: { nombre: 'Dr. Ramiro', piel: '#d9a273', pielS: '#bd8558', cachete: '#e8807a', peinado: 'raya', pelo: '#8a8a92', peloBrillo: '#c8c8d0',
+    bigote: '#8a8a92', bigoteForma: 'lapiz', lentes: true, complexion: 'robusto', ropa: 'bata', color: '#f4f6f8', colorS: '#d4dae2', color2: '#3f7fe0', manga: 'larga', iris: '#4a3018', extras: ['gafete', 'pluma'] },
+  ana: { nombre: 'Ana', piel: '#f6d4bc', pielS: '#e0b49a', cachete: '#f5958f', peinado: 'bob', pelo: '#c8402a', peloBrillo: '#f07a50',
+    pestañas: true, labios: '#d04a5a', pecas: true, ropa: 'saco', color: '#3a4a8a', colorS: '#2a386a', color2: '#ffd23f', accesorio: '#e8323c', manga: 'larga', iris: '#3a7a4a', extras: ['aretes'] },
 };
 
 // ---------- animación: respiración, rebote, estirar y aplastar ----------
@@ -123,6 +131,25 @@ const tiene = (r: Rasgos, e: Extra) => !!r.extras?.includes(e);
 const RealceCtx = createContext(false);
 export const Realce: React.FC<{ on?: boolean; children: React.ReactNode }> = ({ on = true, children }) => <RealceCtx.Provider value={on}>{children}</RealceCtx.Provider>;
 export const useRealce = () => useContext(RealceCtx);
+/** Volumen (pedido del usuario, 19-dic-2026): luz suave arriba-izquierda, bordes redondeados con brillo, sombras difusas y pliegues. Activo por defecto. */
+const VolumenCtx = createContext(true);
+export const Volumen: React.FC<{ on?: boolean; children: React.ReactNode }> = ({ on = true, children }) => <VolumenCtx.Provider value={on}>{children}</VolumenCtx.Provider>;
+export const useVolumen = () => useContext(VolumenCtx);
+/** Filtro de relieve: redondea cada pieza con luz difusa y un brillo especular (luz desde arriba a la izquierda). */
+export const FiltroVolumen: React.FC<{ id: string; suave?: number; brillo?: number }> = ({ id, suave = 12, brillo = 0.5 }) => (
+  <filter id={id} x="-15%" y="-15%" width="130%" height="130%" colorInterpolationFilters="sRGB">
+    <feGaussianBlur in="SourceAlpha" stdDeviation={suave} result="b" />
+    <feDiffuseLighting in="b" surfaceScale={11} diffuseConstant={1} lightingColor="#fff" result="df"><feDistantLight azimuth={225} elevation={52} /></feDiffuseLighting>
+    <feComposite in="SourceGraphic" in2="df" operator="arithmetic" k1={1.27} k2={0} k3={0} k4={0} result="sh" />
+    <feComposite in="sh" in2="SourceAlpha" operator="in" result="sh2" />
+    <feSpecularLighting in="b" surfaceScale={11} specularConstant={1.1} specularExponent={16} lightingColor="#fff" result="sp"><feDistantLight azimuth={225} elevation={42} /></feSpecularLighting>
+    <feComposite in="sp" in2="SourceAlpha" operator="in" result="sp2" />
+    <feComposite in="sp2" in2="sh2" operator="arithmetic" k1={0} k2={brillo} k3={1} k4={0} />
+  </filter>
+);
+export const FiltroDifuso: React.FC<{ id: string; r?: number }> = ({ id, r = 10 }) => (
+  <filter id={id} x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation={r} /></filter>
+);
 /** Ceja afilada: gruesa por dentro, fina por fuera. sg = -1 izquierda, 1 derecha */
 export const cejaPath = (sg: number, dy: number) =>
   `M${sg * 18},${-102 + dy} Q${sg * 55},${-116 + dy} ${sg * 94},${-96 + dy} Q${sg * 96},${-90 + dy} ${sg * 90},${-89 + dy} Q${sg * 55},${-100 + dy} ${sg * 20},${-84 + dy} Q${sg * 12},${-92 + dy} ${sg * 18},${-102 + dy} Z`;
@@ -131,6 +158,7 @@ export const cejaPath = (sg: number, dy: number) =>
 export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos; pelo?: number }> = ({ r, boca = 'sonrisa', cejas = 'normal', mira = [0, 0], parpado = 0, ojoGuino = false,
   parpadea = true, sudor = 0, rubor = 0, dormido = false, ojeras = 0, pelo = 0 }) => {
   const peloDy = Math.max(-40, Math.min(26, pelo));
+  const vol = useVolumen();
   const f = useCurrentFrame();
   const uid = 'p' + useId().replace(/[^a-zA-Z0-9]/g, '');
   const realce = useRealce();
@@ -239,6 +267,12 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos; pelo?: number }>
             {[-1, 1].map((sg) => <path key={sg} d={`M${sg * (rx + 10)},-20 Q${sg * (rx + 26)},80 ${sg * (rx + 20)},170`} fill="none" stroke={r.peloBrillo} strokeWidth={7} strokeLinecap="round" />)}
           </g>
         );
+      case 'bob':
+        return (
+          <g>
+            <path d={`M${-rx - 26},-30 Q${-rx - 34},${-ry - 34} 0,${-ry - 30} Q${rx + 34},${-ry - 34} ${rx + 26},-30 L${rx + 34},${86 + pelo * 0.3} Q${rx + 10},${100 + pelo * 0.3} ${rx - 20},80 L${-rx + 20},80 Q${-rx - 10},${100 + pelo * 0.3} ${-rx - 34},${86 + pelo * 0.3} Z`} fill={r.pelo} {...P} />
+          </g>
+        );
       case 'calvo':
         return (
           <g>
@@ -315,6 +349,24 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos; pelo?: number }>
             <path d="M-20,-190 Q-80,-176 -120,-120 M30,-186 Q90,-170 120,-110" fill="none" stroke={r.peloBrillo} strokeWidth={8} strokeLinecap="round" />
           </g>
         );
+      case 'bob':
+        return (
+          <g>
+            <path d={`M${-rx - 10},70 Q${-rx - 20},${-ry - 24} 0,${-ry - 26} Q${rx + 20},${-ry - 24} ${rx + 10},70 Q${rx - 6},-40 ${rx - 30},-96 L${-rx + 30},-96 Q${-rx + 6},-40 ${-rx - 10},70 Z`} fill={r.pelo} {...P} />
+            <path d={`M${-rx + 30},-96 L${rx - 30},-96`} stroke={INK} strokeWidth={SW} strokeLinecap="round" />
+            {[-80, -30, 20, 70].map((x) => <path key={x} d={`M${x},-150 L${x + 6},-100`} stroke={r.peloBrillo} strokeWidth={5} strokeLinecap="round" opacity={0.7} />)}
+          </g>
+        );
+      case 'mohicano':
+        return (
+          <g>
+            <path d={`M${-rx + 4},-40 Q${-rx + 6},${-ry - 2} 0,${-ry - 4} Q${rx - 6},${-ry - 2} ${rx - 4},-40 Q${rx - 26},-100 0,-110 Q${-rx + 26},-100 ${-rx + 4},-40 Z`} fill={r.pielS} opacity={0.6} />
+            <g transform={`translate(0,${Math.min(0, pelo) * 0.5})`}>
+              <path d={`M-40,-120 L-56,${-ry - 30} L-24,${-ry - 10} L-20,${-ry - 80} L4,${-ry - 22} L20,${-ry - 96} L30,${-ry - 20} L60,${-ry - 70} L50,-120 Q0,-100 -40,-120 Z`} fill={r.pelo} {...P} />
+              <path d="M-10,-200 L6,-250 M30,-190 L48,-226" stroke={r.peloBrillo} strokeWidth={7} strokeLinecap="round" />
+            </g>
+          </g>
+        );
       case 'rapado':
         return (
           <g>
@@ -337,7 +389,10 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos; pelo?: number }>
 
   return (
     <g>
-      <g transform={`translate(0,${peloDy * 0.6})`}>{peloAtras}</g>
+      {vol && <defs><FiltroVolumen id={uid + 'v'} suave={14} brillo={0.75} /><FiltroDifuso id={uid + 'd'} r={9} />
+        <radialGradient id={uid + 'g'} cx="36%" cy="30%" r="78%"><stop offset="0" stopColor="#fff" stopOpacity={0.42} /><stop offset="0.4" stopColor="#fff" stopOpacity={0} />
+          <stop offset="0.66" stopColor="#000" stopOpacity={0} /><stop offset="1" stopColor="#2a0e08" stopOpacity={0.5} /></radialGradient></defs>}
+      <g transform={`translate(0,${peloDy * 0.6})`} filter={vol ? `url(#${uid}v)` : undefined}>{peloAtras}</g>
       {[-1, 1].map((s) => (
         <g key={s}>
           <circle cx={s * (rx - 2)} cy={4} r={34} fill={r.piel} {...P} />
@@ -355,6 +410,12 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos; pelo?: number }>
         <ellipse cx={rx + 55} cy={20} rx={120} ry={220} fill={r.pielS} opacity={0.55} />
         <ellipse cx={-55} cy={-108} rx={58} ry={26} fill="#fff" opacity={r.peinado === 'calvo' ? 0.4 : 0.2} />
         <ellipse cx={0} cy={ry + 10} rx={rx + 20} ry={50} fill={r.pielS} opacity={0.5} />
+        {vol && <ellipse cx={0} cy={0} rx={rx} ry={ry} fill={`url(#${uid}g)`} />}
+        {vol && <g filter={`url(#${uid}d)`}>
+          <ellipse cx={0} cy={-ry * 0.72} rx={rx * 0.95} ry={40} fill="#2a0e08" opacity={r.peinado === 'calvo' || r.peinado === 'rapado' ? 0 : 0.22} />
+          <ellipse cx={8} cy={58} rx={30} ry={12} fill="#2a0e08" opacity={0.22} />
+          <ellipse cx={0} cy={ry - 6} rx={rx * 0.7} ry={34} fill="#2a0e08" opacity={0.18} />
+        </g>}
         {realce && <g>
           <path d={`M${rx * 0.34},${-ry - 10} C${rx * 0.72},${-ry * 0.35} ${rx * 0.66},${ry * 0.45} ${rx * 0.12},${ry + 10} L${rx + 20},${ry + 10} L${rx + 20},${-ry - 10} Z`} fill={r.pielS} opacity={0.85} />
           {r.peinado !== 'calvo' && <ellipse cx={0} cy={-ry * 0.62} rx={rx * 1.05} ry={42} fill={r.pielS} opacity={0.5} />}
@@ -374,7 +435,7 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos; pelo?: number }>
           <path d="M-70,60 Q-80,90 -64,118 M70,60 Q80,90 64,118" />
         </g>
       )}
-      <g transform={`translate(0,${Math.min(0, peloDy)}) `}>{peloFrente}</g>
+      <g transform={`translate(0,${Math.min(0, peloDy)}) `} filter={vol ? `url(#${uid}v)` : undefined}>{peloFrente}</g>
       {tiene(r, 'hueso') && <g transform={`translate(70,${-ry - 20}) rotate(-25)`}>
         <rect x={-60} y={-11} width={120} height={22} rx={10} fill="#f8f4e8" stroke={INK} strokeWidth={5} />
         {[-1, 1].map((sg) => [-1, 1].map((sv) => <circle key={sg + '' + sv} cx={sg * 62} cy={sv * 12} r={16} fill="#f8f4e8" stroke={INK} strokeWidth={5} />))}
@@ -451,6 +512,7 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos; pelo?: number }>
       <path d="M-18,16 Q-24,44 0,48 Q24,44 18,16" fill={r.pielS} stroke={INK} strokeWidth={5} strokeLinecap="round" />
       <path d="M-12,38 q4,4 8,2 M12,38 q-4,4 -8,2" fill="none" stroke={INK} strokeWidth={3} strokeLinecap="round" />
       <ellipse cx={-6} cy={24} rx={4} ry={6} fill="#fff" opacity={realce ? 0.85 : 0.45} />
+      {vol && <g><ellipse cx={-7} cy={30} rx={7} ry={11} fill="#fff" opacity={0.45} filter={`url(#${uid}d)`} /><circle cx={-8} cy={22} r={3.5} fill="#fff" /></g>}
       {realce && <ellipse cx={-4} cy={40} rx={6} ry={4} fill="#fff" opacity={0.7} />}
       {tiene(r, 'curita') && <g transform="translate(-92,8) rotate(-20)"><rect x={-26} y={-11} width={52} height={22} rx={10} fill="#f8d0a8" stroke={INK} strokeWidth={4} /><rect x={-9} y={-7} width={18} height={14} rx={3} fill="#e8b088" />{[-18, 18].map((dx) => <circle key={dx} cx={dx} cy={0} r={2} fill="#c89070" />)}</g>}
       {r.barba && (r.barbaForma ?? 'completa') === 'completa' && <g>
@@ -501,9 +563,12 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos; pelo?: number }>
 /** Brazo con manga configurable */
 export const BrazoPersona: React.FC<{ r: Rasgos; s: [number, number]; e: [number, number]; m: [number, number]; mano?: Mano; rot?: number; grosor?: number }> = ({ r, s, e, m, mano = 'abierta', rot = 0, grosor = 1 }) => {
   const realce = useRealce();
+  const vol = useVolumen();
+  const bid = 'b' + useId().replace(/[^a-zA-Z0-9]/g, '');
   const mangaHasta: [number, number] = r.manga === 'larga' ? [(e[0] * 0.2 + m[0] * 0.8), (e[1] * 0.2 + m[1] * 0.8)] : [(s[0] + e[0] * 2) / 3, (s[1] + e[1] * 2) / 3];
   return (
-    <g strokeLinecap="round" strokeLinejoin="round" fill="none">
+    <g strokeLinecap="round" strokeLinejoin="round" fill="none" filter={vol ? `url(#${bid})` : undefined}>
+      {vol && <defs><FiltroVolumen id={bid} suave={11} brillo={0.6} /></defs>}
       <path d={`M${s[0]},${s[1]} L${e[0]},${e[1]} L${m[0]},${m[1]}`} stroke={INK} strokeWidth={60 * grosor + SW * 2} />
       <path d={`M${s[0]},${s[1]} L${e[0]},${e[1]} L${m[0]},${m[1]}`} stroke={r.piel} strokeWidth={48 * grosor} />
       {realce && <path d={`M${s[0]},${s[1]} L${e[0]},${e[1]} L${m[0]},${m[1]}`} stroke={r.pielS} strokeWidth={18} transform="translate(10,8)" opacity={0.75} />}
@@ -513,6 +578,7 @@ export const BrazoPersona: React.FC<{ r: Rasgos; s: [number, number]; e: [number
           <path d={r.manga === 'larga' ? `M${s[0]},${s[1]} L${e[0]},${e[1]} L${mangaHasta[0]},${mangaHasta[1]}` : `M${s[0]},${s[1]} L${mangaHasta[0]},${mangaHasta[1]}`} stroke={r.color} strokeWidth={60 * grosor} />
           <circle cx={mangaHasta[0]} cy={mangaHasta[1]} r={31 * grosor} fill={r.colorS} stroke={INK} strokeWidth={4} />
           <circle cx={mangaHasta[0]} cy={mangaHasta[1]} r={23} fill="none" stroke={r.color} strokeWidth={3} strokeDasharray="6 6" />
+          {vol && r.manga === 'larga' && <path d={`M${e[0] - 18},${e[1] - 10} q18,14 36,0 M${e[0] - 12},${e[1] + 8} q12,8 24,0`} stroke={r.colorS} strokeWidth={5} />}
           {r.extras?.includes('coderas') && <ellipse cx={e[0]} cy={e[1]} rx={30} ry={24} fill={r.color2 ?? r.colorS} stroke={INK} strokeWidth={4} />}
         </>
       )}
@@ -544,13 +610,16 @@ export const BrazoPersona: React.FC<{ r: Rasgos; s: [number, number]; e: [number
 /** Torso según el tipo de ropa (hombros en y=0) */
 export const TorsoPersona: React.FC<{ r: Rasgos; panza?: number; alto?: number }> = ({ r, panza = 0, alto = 430 }) => {
   const realce = useRealce();
+  const vol = useVolumen();
+  const tid = 't' + useId().replace(/[^a-zA-Z0-9]/g, '');
   const f = useCurrentFrame();
   const p = panza * 90;
   const P = { stroke: INK, strokeWidth: SW, strokeLinejoin: 'round' as const };
   const cuerpo = `M-170,40 Q-168,-6 -108,-10 L108,-10 Q168,-6 170,40 Q${186 + p},${alto * 0.6} 186,${alto} L-186,${alto} Q${-186 - p},${alto * 0.6} -170,40 Z`;
   const sombra = `M60,-8 L108,-10 Q168,-6 170,40 Q${186 + p},${alto * 0.6} 186,${alto} L120,${alto} Q${140 + p * 0.7},${alto * 0.5} 60,-8 Z`;
   return (
-    <g>
+    <g filter={vol ? `url(#${tid}v)` : undefined}>
+      {vol && <defs><FiltroVolumen id={tid + 'v'} suave={20} brillo={0.5} /><FiltroDifuso id={tid + 'd'} r={8} /><clipPath id={tid + 'c'}><path d={cuerpo} /></clipPath></defs>}
       <rect x={-32} y={-40} width={64} height={60} fill={r.piel} {...P} />
       <path d="M-32,-12 Q0,14 32,-12 L32,-30 L-32,-30 Z" fill={r.pielS} opacity={0.7} />
       {r.ropa === 'tirantes' ? (
@@ -701,6 +770,20 @@ export const TorsoPersona: React.FC<{ r: Rasgos; panza?: number; alto?: number }
           <path d={`M-120,${alto * 0.62} q30,14 60,4 M70,${alto * 0.78} q30,-12 56,2 M-60,${alto * 0.9} q20,-10 40,0`} fill="none" stroke={r.colorS} strokeWidth={5} strokeLinecap="round" />
           <path d="M-150,30 Q-128,8 -104,-4 M150,30 Q128,8 104,-4" fill="none" stroke={r.colorS} strokeWidth={4} strokeDasharray="7 7" />
           <path d={`M-182,${alto - 14} L182,${alto - 14}`} stroke={r.colorS} strokeWidth={4} strokeDasharray="10 8" />
+          {vol && <g clipPath={`url(#${tid}c)`}>
+            <g filter={`url(#${tid}d)`} fill="none" strokeLinecap="round">
+              {/* pliegues suaves: axilas, pecho, cintura (sombra + brillo al lado) */}
+              {[-1, 1].map((sg) => <g key={sg}>
+                <path d={`M${sg * 160},70 Q${sg * 120},120 ${sg * 128},190`} stroke="#000" strokeWidth={16} opacity={0.2} />
+                <path d={`M${sg * 146},60 Q${sg * 104},118 ${sg * 112},186`} stroke="#fff" strokeWidth={8} opacity={0.22} />
+                <path d={`M${sg * 150},${alto * 0.72} Q${sg * 90},${alto * 0.68} ${sg * 40},${alto * 0.76}`} stroke="#000" strokeWidth={14} opacity={0.17} />
+                <path d={`M${sg * 146},${alto * 0.66} Q${sg * 90},${alto * 0.62} ${sg * 44},${alto * 0.7}`} stroke="#fff" strokeWidth={7} opacity={0.2} />
+              </g>)}
+              <path d={`M-120,${alto * 0.86} Q-40,${alto * 0.9} 30,${alto * 0.84} Q90,${alto * 0.8} 140,${alto * 0.88}`} stroke="#000" strokeWidth={14} opacity={0.15} />
+              <ellipse cx={0} cy={6} rx={130} ry={46} fill="#000" stroke="none" opacity={0.28} />
+            </g>
+            <rect x={60} y={-20} width={160} height={alto + 40} fill="#000" opacity={0.08} filter={`url(#${tid}d)`} />
+          </g>}
           {realce && <g>
             <path d={sombra} fill="#000" opacity={0.14} />
             <ellipse cx={0} cy={4} rx={120} ry={36} fill="#000" opacity={0.2} />
