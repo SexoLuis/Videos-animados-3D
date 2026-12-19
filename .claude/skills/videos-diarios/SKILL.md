@@ -115,6 +115,13 @@ pieza que lo representa), cambia únicamente esa pieza y deja intactas la explic
 ambiguo, pregunta antes de rehacer de más. (Error de referencia: en `2026-12-15-ano-oscuro` se rehizo toda la explicación cuando solo se
 pidió cambiar el diseño del durazno.)
 
+**Preferencia del usuario (18-19 dic 2026):** rechazó listas de curiosidades raras («voz en audios», «canción pegada», «tierra mojada»)
+y pidió «cosas que una persona se puede preguntar» de cuerpo y salud: dudas prácticas y cotidianas tipo «¿es malo bañarse todos
+los días?», «¿es malo tronarse el cuello?», «¿cuántas horas necesito dormir?». Al proponer temas, usa ese tono (¿es malo…?,
+¿pasa algo si…?, ¿por qué me…?). Duración pedida para sus videos: **1:10** (≈190-200 palabras de guion), con humor y
+metáforas ilustrativas (referencias: `videos/2026-12-18-cruda-edad` v2, `-canas-estres` v2, `2026-12-19-banarse-diario`).
+Si el gancho que pide choca con la evidencia, cambia el ángulo (mito vs. realidad) y díselo.
+
 ### Prioridad: salud sexual e íntima (pedido del usuario, 30-nov-2026)
 El reel que mejor ha funcionado es «¿Por qué a veces huele a pescado?» (una chica en toalla en el baño):
 196 mil visualizaciones, 1,9 mil likes, 509 compartidos, 486 guardados y 528 seguidores nuevos. El público guarda y

@@ -1,0 +1,18 @@
+  0.00-  2.00  ¿Es malo bañarse todos los días?
+  2.48-  3.44  Tranquilo:
+  3.64-  4.04  no.
+  4.24-  6.32  Pero sí hay una forma de hacerlo mal.
+  6.80- 12.00  Tu piel tiene una capa de grasita natural, el sebo, que funciona como impermeable.
+ 12.04- 15.84  Y encima vive un ejército de bacterias buenas que te protegen.
+ 15.92- 17.60  El problema no es el agua.
+ 17.68- 19.28  Es cómo te bañas.
+ 19.32- 26.80  Si te metes veinte minutos con el agua hirviendo, como si estuvieras cocinando un caldo, esa grasita se derrite y se va por la coladera.
+ 26.84- 32.80  Y si encima te tallas con jabón perfumado de pies a cabeza, también corres a tus bacterias buenas.
+ 33.08- 33.68  Resultado:
+ 33.76- 38.64  piel reseca, que pica, se agrieta y deja entrar a los gérmenes malos.
+ 38.68- 44.48  Por eso en invierno, cuando el agua caliente se siente tan rico, terminas con las piernas como lija.
+ 44.56- 53.20  Los dermatólogos recomiendan agua tibia, menos de diez minutos, jabón suave solo en axilas, ingles y pies, y crema al salir.
+ 53.24- 57.44  Si tienes la piel muy seca, puedes bañarte un día sí y otro no.
+ 57.48- 61.44  Y si hiciste ejercicio o sudaste mucho, báñate, por favor.
+ 61.48- 67.68  O sea, bañarte diario está bien… lo que te hace daño es tu concierto de veinte minutos en la regadera.
+(tiempos exactos de ElevenLabs)

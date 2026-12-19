@@ -1,0 +1,960 @@
+{
+ "duracion": 67.63102,
+ "palabras": [
+  {
+   "w": "¿Es",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "malo",
+   "start": 0.24,
+   "end": 0.48
+  },
+  {
+   "w": "bañarse",
+   "start": 0.56,
+   "end": 0.96
+  },
+  {
+   "w": "todos",
+   "start": 1.12,
+   "end": 1.36
+  },
+  {
+   "w": "los",
+   "start": 1.44,
+   "end": 1.52
+  },
+  {
+   "w": "días?",
+   "start": 1.6,
+   "end": 2.0
+  },
+  {
+   "w": "Tranquilo:",
+   "start": 2.48,
+   "end": 3.44
+  },
+  {
+   "w": "no.",
+   "start": 3.64,
+   "end": 4.04
+  },
+  {
+   "w": "Pero",
+   "start": 4.24,
+   "end": 4.48
+  },
+  {
+   "w": "sí",
+   "start": 4.64,
+   "end": 4.8
+  },
+  {
+   "w": "hay",
+   "start": 4.88,
+   "end": 4.96
+  },
+  {
+   "w": "una",
+   "start": 5.08,
+   "end": 5.2
+  },
+  {
+   "w": "forma",
+   "start": 5.36,
+   "end": 5.52
+  },
+  {
+   "w": "de",
+   "start": 5.56,
+   "end": 5.6
+  },
+  {
+   "w": "hacerlo",
+   "start": 5.68,
+   "end": 5.92
+  },
+  {
+   "w": "mal.",
+   "start": 6.0,
+   "end": 6.32
+  },
+  {
+   "w": "Tu",
+   "start": 6.8,
+   "end": 6.96
+  },
+  {
+   "w": "piel",
+   "start": 7.04,
+   "end": 7.36
+  },
+  {
+   "w": "tiene",
+   "start": 7.4,
+   "end": 7.52
+  },
+  {
+   "w": "una",
+   "start": 7.6,
+   "end": 7.68
+  },
+  {
+   "w": "capa",
+   "start": 7.76,
+   "end": 8.0
+  },
+  {
+   "w": "de",
+   "start": 8.04,
+   "end": 8.08
+  },
+  {
+   "w": "grasita",
+   "start": 8.16,
+   "end": 8.56
+  },
+  {
+   "w": "natural,",
+   "start": 8.8,
+   "end": 9.28
+  },
+  {
+   "w": "el",
+   "start": 9.36,
+   "end": 9.44
+  },
+  {
+   "w": "sebo,",
+   "start": 9.52,
+   "end": 10.0
+  },
+  {
+   "w": "que",
+   "start": 10.08,
+   "end": 10.16
+  },
+  {
+   "w": "funciona",
+   "start": 10.28,
+   "end": 10.64
+  },
+  {
+   "w": "como",
+   "start": 10.72,
+   "end": 10.88
+  },
+  {
+   "w": "impermeable.",
+   "start": 10.96,
+   "end": 12.0
+  },
+  {
+   "w": "Y",
+   "start": 12.04,
+   "end": 12.08
+  },
+  {
+   "w": "encima",
+   "start": 12.24,
+   "end": 12.56
+  },
+  {
+   "w": "vive",
+   "start": 12.72,
+   "end": 12.88
+  },
+  {
+   "w": "un",
+   "start": 12.92,
+   "end": 12.96
+  },
+  {
+   "w": "ejército",
+   "start": 13.04,
+   "end": 13.6
+  },
+  {
+   "w": "de",
+   "start": 13.68,
+   "end": 13.72
+  },
+  {
+   "w": "bacterias",
+   "start": 13.76,
+   "end": 14.24
+  },
+  {
+   "w": "buenas",
+   "start": 14.32,
+   "end": 14.64
+  },
+  {
+   "w": "que",
+   "start": 14.72,
+   "end": 14.76
+  },
+  {
+   "w": "te",
+   "start": 14.8,
+   "end": 14.88
+  },
+  {
+   "w": "protegen.",
+   "start": 14.96,
+   "end": 15.84
+  },
+  {
+   "w": "El",
+   "start": 15.92,
+   "end": 16.0
+  },
+  {
+   "w": "problema",
+   "start": 16.08,
+   "end": 16.56
+  },
+  {
+   "w": "no",
+   "start": 16.64,
+   "end": 16.72
+  },
+  {
+   "w": "es",
+   "start": 16.8,
+   "end": 16.88
+  },
+  {
+   "w": "el",
+   "start": 16.96,
+   "end": 17.04
+  },
+  {
+   "w": "agua.",
+   "start": 17.12,
+   "end": 17.6
+  },
+  {
+   "w": "Es",
+   "start": 17.68,
+   "end": 17.76
+  },
+  {
+   "w": "cómo",
+   "start": 18.0,
+   "end": 18.24
+  },
+  {
+   "w": "te",
+   "start": 18.32,
+   "end": 18.4
+  },
+  {
+   "w": "bañas.",
+   "start": 18.48,
+   "end": 19.28
+  },
+  {
+   "w": "Si",
+   "start": 19.32,
+   "end": 19.36
+  },
+  {
+   "w": "te",
+   "start": 19.44,
+   "end": 19.52
+  },
+  {
+   "w": "metes",
+   "start": 19.6,
+   "end": 19.92
+  },
+  {
+   "w": "veinte",
+   "start": 19.96,
+   "end": 20.24
+  },
+  {
+   "w": "minutos",
+   "start": 20.32,
+   "end": 20.72
+  },
+  {
+   "w": "con",
+   "start": 20.8,
+   "end": 20.88
+  },
+  {
+   "w": "el",
+   "start": 20.92,
+   "end": 20.96
+  },
+  {
+   "w": "agua",
+   "start": 21.04,
+   "end": 21.2
+  },
+  {
+   "w": "hirviendo,",
+   "start": 21.32,
+   "end": 21.92
+  },
+  {
+   "w": "como",
+   "start": 22.0,
+   "end": 22.08
+  },
+  {
+   "w": "si",
+   "start": 22.16,
+   "end": 22.2
+  },
+  {
+   "w": "estuvieras",
+   "start": 22.24,
+   "end": 22.64
+  },
+  {
+   "w": "cocinando",
+   "start": 22.72,
+   "end": 23.04
+  },
+  {
+   "w": "un",
+   "start": 23.12,
+   "end": 23.2
+  },
+  {
+   "w": "caldo,",
+   "start": 23.32,
+   "end": 23.84
+  },
+  {
+   "w": "esa",
+   "start": 23.96,
+   "end": 24.08
+  },
+  {
+   "w": "grasita",
+   "start": 24.12,
+   "end": 24.56
+  },
+  {
+   "w": "se",
+   "start": 24.6,
+   "end": 24.64
+  },
+  {
+   "w": "derrite",
+   "start": 24.72,
+   "end": 25.28
+  },
+  {
+   "w": "y",
+   "start": 25.307,
+   "end": 25.333
+  },
+  {
+   "w": "se",
+   "start": 25.36,
+   "end": 25.44
+  },
+  {
+   "w": "va",
+   "start": 25.52,
+   "end": 25.68
+  },
+  {
+   "w": "por",
+   "start": 25.72,
+   "end": 25.76
+  },
+  {
+   "w": "la",
+   "start": 25.8,
+   "end": 25.84
+  },
+  {
+   "w": "coladera.",
+   "start": 25.92,
+   "end": 26.8
+  },
+  {
+   "w": "Y",
+   "start": 26.84,
+   "end": 26.88
+  },
+  {
+   "w": "si",
+   "start": 26.96,
+   "end": 27.04
+  },
+  {
+   "w": "encima",
+   "start": 27.2,
+   "end": 27.52
+  },
+  {
+   "w": "te",
+   "start": 27.6,
+   "end": 27.68
+  },
+  {
+   "w": "tallas",
+   "start": 27.72,
+   "end": 28.0
+  },
+  {
+   "w": "con",
+   "start": 28.08,
+   "end": 28.16
+  },
+  {
+   "w": "jabón",
+   "start": 28.24,
+   "end": 28.48
+  },
+  {
+   "w": "perfumado",
+   "start": 28.6,
+   "end": 29.04
+  },
+  {
+   "w": "de",
+   "start": 29.08,
+   "end": 29.12
+  },
+  {
+   "w": "pies",
+   "start": 29.28,
+   "end": 29.52
+  },
+  {
+   "w": "a",
+   "start": 29.56,
+   "end": 29.6
+  },
+  {
+   "w": "cabeza,",
+   "start": 29.68,
+   "end": 30.32
+  },
+  {
+   "w": "también",
+   "start": 30.4,
+   "end": 30.88
+  },
+  {
+   "w": "corres",
+   "start": 30.96,
+   "end": 31.2
+  },
+  {
+   "w": "a",
+   "start": 31.227,
+   "end": 31.253
+  },
+  {
+   "w": "tus",
+   "start": 31.28,
+   "end": 31.44
+  },
+  {
+   "w": "bacterias",
+   "start": 31.547,
+   "end": 31.84
+  },
+  {
+   "w": "buenas.",
+   "start": 31.92,
+   "end": 32.8
+  },
+  {
+   "w": "Resultado:",
+   "start": 33.08,
+   "end": 33.68
+  },
+  {
+   "w": "piel",
+   "start": 33.76,
+   "end": 33.92
+  },
+  {
+   "w": "reseca,",
+   "start": 34.0,
+   "end": 34.72
+  },
+  {
+   "w": "que",
+   "start": 34.76,
+   "end": 34.8
+  },
+  {
+   "w": "pica,",
+   "start": 34.96,
+   "end": 35.44
+  },
+  {
+   "w": "se",
+   "start": 35.52,
+   "end": 35.6
+  },
+  {
+   "w": "agrieta",
+   "start": 35.68,
+   "end": 36.16
+  },
+  {
+   "w": "y",
+   "start": 36.4,
+   "end": 36.48
+  },
+  {
+   "w": "deja",
+   "start": 36.56,
+   "end": 36.72
+  },
+  {
+   "w": "entrar",
+   "start": 36.84,
+   "end": 37.04
+  },
+  {
+   "w": "a",
+   "start": 37.12,
+   "end": 37.16
+  },
+  {
+   "w": "los",
+   "start": 37.2,
+   "end": 37.28
+  },
+  {
+   "w": "gérmenes",
+   "start": 37.36,
+   "end": 37.68
+  },
+  {
+   "w": "malos.",
+   "start": 37.76,
+   "end": 38.64
+  },
+  {
+   "w": "Por",
+   "start": 38.68,
+   "end": 38.72
+  },
+  {
+   "w": "eso",
+   "start": 38.8,
+   "end": 38.96
+  },
+  {
+   "w": "en",
+   "start": 39.04,
+   "end": 39.12
+  },
+  {
+   "w": "invierno,",
+   "start": 39.2,
+   "end": 39.76
+  },
+  {
+   "w": "cuando",
+   "start": 39.8,
+   "end": 39.92
+  },
+  {
+   "w": "el",
+   "start": 40.0,
+   "end": 40.08
+  },
+  {
+   "w": "agua",
+   "start": 40.16,
+   "end": 40.24
+  },
+  {
+   "w": "caliente",
+   "start": 40.32,
+   "end": 40.72
+  },
+  {
+   "w": "se",
+   "start": 40.8,
+   "end": 40.88
+  },
+  {
+   "w": "siente",
+   "start": 41.013,
+   "end": 41.28
+  },
+  {
+   "w": "tan",
+   "start": 41.4,
+   "end": 41.52
+  },
+  {
+   "w": "rico,",
+   "start": 41.6,
+   "end": 42.24
+  },
+  {
+   "w": "terminas",
+   "start": 42.36,
+   "end": 42.56
+  },
+  {
+   "w": "con",
+   "start": 42.64,
+   "end": 42.72
+  },
+  {
+   "w": "las",
+   "start": 42.8,
+   "end": 42.88
+  },
+  {
+   "w": "piernas",
+   "start": 42.92,
+   "end": 43.2
+  },
+  {
+   "w": "como",
+   "start": 43.28,
+   "end": 43.44
+  },
+  {
+   "w": "lija.",
+   "start": 43.52,
+   "end": 44.48
+  },
+  {
+   "w": "Los",
+   "start": 44.56,
+   "end": 44.64
+  },
+  {
+   "w": "dermatólogos",
+   "start": 44.72,
+   "end": 45.28
+  },
+  {
+   "w": "recomiendan",
+   "start": 45.36,
+   "end": 46.0
+  },
+  {
+   "w": "agua",
+   "start": 46.12,
+   "end": 46.24
+  },
+  {
+   "w": "tibia,",
+   "start": 46.4,
+   "end": 46.96
+  },
+  {
+   "w": "menos",
+   "start": 47.08,
+   "end": 47.28
+  },
+  {
+   "w": "de",
+   "start": 47.36,
+   "end": 47.4
+  },
+  {
+   "w": "diez",
+   "start": 47.44,
+   "end": 47.64
+  },
+  {
+   "w": "minutos,",
+   "start": 47.68,
+   "end": 48.4
+  },
+  {
+   "w": "jabón",
+   "start": 48.48,
+   "end": 48.8
+  },
+  {
+   "w": "suave",
+   "start": 48.88,
+   "end": 49.2
+  },
+  {
+   "w": "solo",
+   "start": 49.36,
+   "end": 49.6
+  },
+  {
+   "w": "en",
+   "start": 49.68,
+   "end": 49.76
+  },
+  {
+   "w": "axilas,",
+   "start": 49.88,
+   "end": 50.4
+  },
+  {
+   "w": "ingles",
+   "start": 50.64,
+   "end": 50.88
+  },
+  {
+   "w": "y",
+   "start": 50.92,
+   "end": 50.96
+  },
+  {
+   "w": "pies,",
+   "start": 51.04,
+   "end": 51.6
+  },
+  {
+   "w": "y",
+   "start": 51.68,
+   "end": 51.76
+  },
+  {
+   "w": "crema",
+   "start": 51.84,
+   "end": 52.08
+  },
+  {
+   "w": "al",
+   "start": 52.24,
+   "end": 52.32
+  },
+  {
+   "w": "salir.",
+   "start": 52.4,
+   "end": 53.2
+  },
+  {
+   "w": "Si",
+   "start": 53.24,
+   "end": 53.28
+  },
+  {
+   "w": "tienes",
+   "start": 53.36,
+   "end": 53.6
+  },
+  {
+   "w": "la",
+   "start": 53.64,
+   "end": 53.68
+  },
+  {
+   "w": "piel",
+   "start": 53.76,
+   "end": 54.0
+  },
+  {
+   "w": "muy",
+   "start": 54.08,
+   "end": 54.32
+  },
+  {
+   "w": "seca,",
+   "start": 54.4,
+   "end": 54.96
+  },
+  {
+   "w": "puedes",
+   "start": 54.987,
+   "end": 55.2
+  },
+  {
+   "w": "bañarte",
+   "start": 55.24,
+   "end": 55.6
+  },
+  {
+   "w": "un",
+   "start": 55.76,
+   "end": 55.84
+  },
+  {
+   "w": "día",
+   "start": 55.92,
+   "end": 56.0
+  },
+  {
+   "w": "sí",
+   "start": 56.16,
+   "end": 56.32
+  },
+  {
+   "w": "y",
+   "start": 56.48,
+   "end": 56.56
+  },
+  {
+   "w": "otro",
+   "start": 56.64,
+   "end": 56.8
+  },
+  {
+   "w": "no.",
+   "start": 56.88,
+   "end": 57.44
+  },
+  {
+   "w": "Y",
+   "start": 57.48,
+   "end": 57.52
+  },
+  {
+   "w": "si",
+   "start": 57.56,
+   "end": 57.6
+  },
+  {
+   "w": "hiciste",
+   "start": 57.68,
+   "end": 58.0
+  },
+  {
+   "w": "ejercicio",
+   "start": 58.08,
+   "end": 58.64
+  },
+  {
+   "w": "o",
+   "start": 58.72,
+   "end": 58.8
+  },
+  {
+   "w": "sudaste",
+   "start": 58.84,
+   "end": 59.28
+  },
+  {
+   "w": "mucho,",
+   "start": 59.36,
+   "end": 59.92
+  },
+  {
+   "w": "báñate,",
+   "start": 60.0,
+   "end": 60.48
+  },
+  {
+   "w": "por",
+   "start": 60.56,
+   "end": 60.64
+  },
+  {
+   "w": "favor.",
+   "start": 60.8,
+   "end": 61.44
+  },
+  {
+   "w": "O",
+   "start": 61.48,
+   "end": 61.52
+  },
+  {
+   "w": "sea,",
+   "start": 61.6,
+   "end": 62.0
+  },
+  {
+   "w": "bañarte",
+   "start": 62.08,
+   "end": 62.48
+  },
+  {
+   "w": "diario",
+   "start": 62.56,
+   "end": 62.88
+  },
+  {
+   "w": "está",
+   "start": 63.0,
+   "end": 63.16
+  },
+  {
+   "w": "bien…",
+   "start": 63.2,
+   "end": 63.84
+  },
+  {
+   "w": "lo",
+   "start": 63.88,
+   "end": 63.92
+  },
+  {
+   "w": "que",
+   "start": 63.96,
+   "end": 64.0
+  },
+  {
+   "w": "te",
+   "start": 64.08,
+   "end": 64.16
+  },
+  {
+   "w": "hace",
+   "start": 64.213,
+   "end": 64.32
+  },
+  {
+   "w": "daño",
+   "start": 64.4,
+   "end": 64.72
+  },
+  {
+   "w": "es",
+   "start": 64.8,
+   "end": 64.88
+  },
+  {
+   "w": "tu",
+   "start": 64.96,
+   "end": 65.04
+  },
+  {
+   "w": "concierto",
+   "start": 65.16,
+   "end": 65.6
+  },
+  {
+   "w": "de",
+   "start": 65.64,
+   "end": 65.68
+  },
+  {
+   "w": "veinte",
+   "start": 65.84,
+   "end": 66.16
+  },
+  {
+   "w": "minutos",
+   "start": 66.24,
+   "end": 66.64
+  },
+  {
+   "w": "en",
+   "start": 66.68,
+   "end": 66.72
+  },
+  {
+   "w": "la",
+   "start": 66.76,
+   "end": 66.8
+  },
+  {
+   "w": "regadera.",
+   "start": 66.88,
+   "end": 67.68
+  }
+ ]
+}
