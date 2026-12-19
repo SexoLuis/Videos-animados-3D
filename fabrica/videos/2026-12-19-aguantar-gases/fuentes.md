@@ -1,0 +1,6 @@
+# Fuentes — ¿Es malo aguantarse un gas? (tarea diaria, 19-dic-2026)
+- Hackensack Meridian Health, «What Happens if You Hold in Farts?» (aguantarlo no es dañino pero no se recomienda; el gas que no sale se absorbe a la sangre y se exhala por los pulmones; distensión, hinchazón y náusea): https://hackensackmeridianhealth.org/en/healthu/2023/11/15/what-happens-if-you-hold-in-farts
+- Healthline, «Holding in farts» (hacerlo seguido empeora los síntomas digestivos y el estreñimiento; se usan los mismos músculos para aguantar heces y gases; más de 25 al día o mal olor extremo puede indicar otra causa): https://www.healthline.com/health/digestive-health/holding-in-farts
+- Live Science, «What happens when you hold in a fart?» (el gas retenido sale después, en el baño o al dormir cuando los músculos se relajan): https://www.livescience.com/health/what-happens-when-you-hold-in-a-fart
+- NIDDK (NIH), síntomas y causas del gas (8 a 14 veces al día en promedio; hasta 25 es normal; origen: aire tragado y bacterias del colon): https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes
+- Harvard Health, «Gas (flatulence)» (composición y cuándo consultar): https://www.health.harvard.edu/digestive-health/gas-flatulence-a-to-z
