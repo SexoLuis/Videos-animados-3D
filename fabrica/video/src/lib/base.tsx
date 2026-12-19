@@ -98,14 +98,14 @@ export const Zzz: React.FC<{ x: number; y: number; o?: number; s?: number }> = (
 // ---------- subtítulos ----------
 export type Palabra = { w: string; start: number; end: number };
 const norm = (w: string) => w.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\wñÑ]/g, '').toUpperCase();
-export const trocear = (palabras: Palabra[]) => {
+export const trocear = (palabras: Palabra[], max = 5) => {
   const out: Palabra[][] = []; let cur: Palabra[] = [];
-  palabras.forEach((p) => { cur.push(p); if (/[,.?!:;…]$/.test(p.w) || cur.length >= 5) { out.push(cur); cur = []; } });
+  palabras.forEach((p) => { cur.push(p); if (/[,.?!:;…]$/.test(p.w) || cur.length >= max) { out.push(cur); cur = []; } });
   if (cur.length) out.push(cur);
   return out;
 };
 
-export type EstiloSubs = 'contorno' | 'capsula' | 'karaoke';
+export type EstiloSubs = 'contorno' | 'capsula' | 'karaoke' | 'pop' | 'recuadro' | 'caja' | 'neon';
 /** Estilo de subtítulos por defecto de la fábrica */
 export const SUBS_POR_DEFECTO: EstiloSubs = 'contorno';
 
@@ -118,7 +118,8 @@ export const SUBS_POR_DEFECTO: EstiloSubs = 'contorno';
 export const Subtitulos: React.FC<{ palabras: Palabra[]; claves: string[]; estilo?: EstiloSubs }> = ({ palabras, claves, estilo = SUBS_POR_DEFECTO }) => {
   const f = useCurrentFrame();
   const t = f / FPS;
-  const trozos = React.useMemo(() => trocear(palabras), [palabras]);
+  const corto = estilo === 'pop' || estilo === 'recuadro' || estilo === 'neon';
+  const trozos = React.useMemo(() => trocear(palabras, corto ? 3 : 5), [palabras, corto]);
   const set = React.useMemo(() => new Set(claves.map(norm)), [claves]);
   const fin = (i: number) => (trozos[i + 1] ? trozos[i + 1][0].start - 0.05 : trozos[i][trozos[i].length - 1].end + 0.8);
   const idx = trozos.findIndex((c, i) => t >= c[0].start - 0.12 && t < fin(i));
@@ -148,6 +149,37 @@ export const Subtitulos: React.FC<{ palabras: Palabra[]; claves: string[]; estil
         </span>
       );
     }
+    const pop = esActiva ? interpolate(t - p.start, [-0.03, 0.06, 0.16], [0.8, 1.18, 1.08], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) : 1;
+    if (estilo === 'pop') {
+      // grande, pocas palabras, la que suena salta en amarillo; la clave en verde lima
+      return <span key={i} style={{ ...base, fontSize: 96, fontWeight: 900, margin: '0 12px', color: esActiva ? '#ffd23f' : clave && dicha ? '#a6ff3c' : '#fff', opacity: dicha ? 1 : 0.5,
+        textShadow: '-5px -5px 0 #120c16, 5px -5px 0 #120c16, -5px 5px 0 #120c16, 5px 5px 0 #120c16, 0 9px 0 #120c16, 0 12px 20px rgba(0,0,0,.55)',
+        transform: `scale(${pop}) rotate(${esActiva ? -2 : 0}deg)` }}>{p.w.toUpperCase()}</span>;
+    }
+    if (estilo === 'recuadro') {
+      // la palabra que suena va dentro de un recuadro verde lima con letra negra
+      return (
+        <span key={i} style={{ ...base, fontSize: 84, fontWeight: 900, margin: '0 10px', padding: '0 14px', color: esActiva ? '#120c16' : '#fff', opacity: dicha ? 1 : 0.55,
+          textShadow: esActiva ? 'none' : contorno, transform: `scale(${pop})` }}>
+          {esActiva && <span style={{ position: 'absolute', inset: '6px 0 2px 0', borderRadius: 16, background: clave ? '#ffd23f' : '#a6ff3c', border: '5px solid #120c16', boxShadow: '0 7px 0 #120c16', zIndex: -1, transform: 'rotate(-2deg)' }} />}
+          {p.w.toUpperCase()}
+        </span>
+      );
+    }
+    if (estilo === 'caja') {
+      // como TikTok: cada palabra sobre caja blanca, letra negra; la que suena en rojo
+      return (
+        <span key={i} style={{ ...base, fontSize: 64, fontWeight: 800, margin: '0 -1px', padding: '2px 14px', background: '#fff', color: esActiva ? '#e8323c' : clave && dicha ? '#e8323c' : '#120c16',
+          opacity: dicha ? 1 : 0.75, letterSpacing: 0, boxDecorationBreak: 'clone' }}>{p.w}</span>
+      );
+    }
+    if (estilo === 'neon') {
+      // minúsculas con brillo de color; la que suena se ilumina en cian
+      const col = esActiva ? '#5ff3ff' : clave && dicha ? '#ff7ad9' : '#fff';
+      return <span key={i} style={{ ...base, fontSize: 88, fontWeight: 900, margin: '0 12px', color: col, opacity: dicha ? 1 : 0.45,
+        textShadow: `0 0 8px ${col}, 0 0 26px ${esActiva ? '#00c8ff' : 'rgba(255,255,255,.35)'}, 0 5px 0 #120c16, 0 8px 14px rgba(0,0,0,.6)`, WebkitTextStroke: '3px #120c16', paintOrder: 'stroke fill',
+        transform: `scale(${pop})` }}>{p.w.toLowerCase()}</span>;
+    }
     // karaoke
     return (
       <span key={i} style={{ ...base, fontSize: 66, color: clave ? '#ffe08a' : '#fff', opacity: dicha ? 1 : 0.6, textShadow: contorno, padding: '0 10px',
@@ -159,7 +191,9 @@ export const Subtitulos: React.FC<{ palabras: Palabra[]; claves: string[]; estil
   });
   return (
     <div style={{ position: 'absolute', top: 210, left: 70, width: 940, textAlign: 'center', opacity: o, lineHeight: 1.3, transform: `scale(${entra})`, isolation: 'isolate' }}>
-      {estilo === 'capsula' ? (
+      {estilo === 'caja' ? (
+        <span style={{ display: 'inline', lineHeight: 1.45, filter: 'drop-shadow(0 6px 10px rgba(0,0,0,.45))' }}>{palabrasJSX}</span>
+      ) : estilo === 'capsula' ? (
         <span style={{ display: 'inline-block', padding: '14px 22px 18px', borderRadius: 26, background: 'rgba(12,8,18,.55)', border: '2px solid rgba(255,255,255,.12)' }}>{palabrasJSX}</span>
       ) : palabrasJSX}
     </div>
