@@ -96,6 +96,10 @@ suaves entre escalas.
   - pliegues suaves en axilas y cintura, y pliegue de codo en manga larga.
 - Rota el reparto y mezcla tonos de piel y complexiones entre videos.
 
+**Entrega con nombre claro (19-dic-2026):** al usuario le cuesta encontrar los videos en su galería. Antes de mandarlo con
+SendUserFile, copia el MP4 final al scratchpad con el nombre `CyC AAAA-MM-DD · N · <Pregunta o tema>.mp4` y manda esa copia.
+No descartó otras opciones para siempre, pero rechazó la página privada, Drive y Buffer: no las vuelvas a ofrecer a menos que él pregunte.
+
 **Sin 3D (19-dic-2026):** el usuario vio una demo en 3D (three.js) y la descartó: «olvida eso del 3D». Los videos siguen en 2D SVG con el reparto, el volumen y las láminas. No propongas 3D otra vez.
 
 **Efectos de sonido reales (19-dic-2026):** `fabrica/sonidos/*.wav` tiene 15 grabaciones generadas con ElevenLabs Sound Effects
