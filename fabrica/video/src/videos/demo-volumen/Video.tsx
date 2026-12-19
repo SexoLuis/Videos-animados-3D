@@ -2,9 +2,9 @@
 import React from 'react';
 import { AbsoluteFill, useCurrentFrame, Sequence } from 'remotion';
 import { Stage, lin, MarcaDeAgua } from '../../lib/base';
-import { Persona, REPARTO, Realce, Volumen, pose, salto, rebote } from '../../lib/Reparto';
+import { Persona, REPARTO, Realce, Volumen, pose, salto, rebote, susto, mezclaMov } from '../../lib/Reparto';
 
-export const TOTAL = 330;
+export const TOTAL = 450;
 const R = REPARTO;
 
 const Rotulo: React.FC<{ t: string; y?: number; x?: number; w?: number; size?: number; color?: string }> = ({ t, y = 300, x = 0, w = 1080, size = 64, color = '#fff' }) => {
@@ -47,12 +47,26 @@ const Nuevos: React.FC = () => {
   );
 };
 
+const Joven: React.FC = () => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill>
+      <Stage colores={['#ff9a5a', '#4a1a20']}>
+        <ellipse cx={540} cy={1440} rx={230} ry={34} fill="#000" opacity={0.25} />
+        <Persona r={R.diego} x={540} y={1050} s={0.78} {...pose(f < 60 ? 'saluda' : 'paz', f)} mov={mezclaMov(susto(f, 62), salto(f, 95, 150))} cabeza={f >= 62 && f < 92 ? { boca: 'o', cejas: 'arriba' } : { boca: 'sonrisa', cejas: 'picaro' }} />
+      </Stage>
+      <Rotulo t="Diego" y={300} size={80} color="#ffd23f" />
+    </AbsoluteFill>
+  );
+};
+
 export const Componente: React.FC = () => (
   <AbsoluteFill style={{ background: '#000' }}>
     <Realce>
       <Sequence durationInFrames={110}><Comparar a="pareja" b="oficinista" fondo={['#6a8ad8', '#1a1838']} /></Sequence>
       <Sequence from={110} durationInFrames={110}><Comparar a="mariana" b="tono" fondo={['#5ac8a0', '#123a38']} /></Sequence>
       <Sequence from={220} durationInFrames={110}><Nuevos /></Sequence>
+      <Sequence from={330} durationInFrames={120}><Joven /></Sequence>
     </Realce>
     <MarcaDeAgua />
   </AbsoluteFill>

@@ -37,7 +37,7 @@ export const COMPLEXION: Record<Complexion, { sx: number; brazo: number; panza: 
   normal: { sx: 1, brazo: 1, panza: 0 }, flaco: { sx: 0.8, brazo: 0.78, panza: -0.15 }, robusto: { sx: 1.16, brazo: 1.12, panza: 0.75 }, fuerte: { sx: 1.24, brazo: 1.32, panza: -0.55 },
 };
 
-export const REPARTO: Record<'doctora' | 'abuelo' | 'deportista' | 'nino' | 'abuela' | 'oficinista' | 'pareja' | 'leo' | 'mariana' | 'ximena' | 'beto' | 'memo' | 'tono' | 'chela' | 'kevin' | 'ramiro' | 'ana', Rasgos> = {
+export const REPARTO: Record<'doctora' | 'abuelo' | 'deportista' | 'nino' | 'abuela' | 'oficinista' | 'pareja' | 'leo' | 'mariana' | 'ximena' | 'beto' | 'memo' | 'tono' | 'chela' | 'kevin' | 'ramiro' | 'ana' | 'diego', Rasgos> = {
   doctora: { nombre: 'Dra. Lupe', piel: '#a8673f', pielS: '#8a5030', cachete: '#d0606a', peinado: 'afro', pelo: '#2a1a14', peloBrillo: '#4a3226',
     lentes: true, pestañas: true, labios: '#b8404a', ropa: 'bata', color: '#f4f6f8', colorS: '#d4dae2', color2: '#3fb8a8', manga: 'larga', iris: '#4a2a14', extras: ['aretes', 'gafete', 'pluma'] },
   abuelo: { nombre: 'Don Chema', piel: '#f0c8a0', pielS: '#d8a47c', cachete: '#f08a80', peinado: 'calvo', pelo: '#eeeeee', peloBrillo: '#ffffff',
@@ -62,7 +62,7 @@ export const REPARTO: Record<'doctora' | 'abuelo' | 'deportista' | 'nino' | 'abu
   beto: { nombre: 'Don Beto', piel: '#c8885a', pielS: '#aa6c42', cachete: '#e0707a', peinado: 'calvo', pelo: '#3a2a24', peloBrillo: '#5a4a40',
     barba: '#3a2a24', barbaForma: 'completa', complexion: 'robusto', ropa: 'camisa', color: '#f2c84a', colorS: '#d0a82a', color2: '#2f9a5a', manga: 'corta', iris: '#4a3018', extras: ['reloj'] },
   memo: { nombre: 'Memo', piel: '#f4d0b0', pielS: '#dcb090', cachete: '#f5958f', peinado: 'largo', pelo: '#d8a03a', peloBrillo: '#f4cc6a',
-    lentes: true, lentesForma: 'sol', barba: '#c8902a', barbaForma: 'candado', complexion: 'flaco', gorra: '#ff7a2a', gorraLogo: '#ffd23f', ropa: 'playera', color: '#8a5ae0', colorS: '#6a40c0', manga: 'corta', iris: '#4a6a8a', extras: ['cadena'] },
+    lentes: true, lentesForma: 'sol', barba: '#c8902a', barbaForma: 'candado', complexion: 'flaco', ropa: 'playera', color: '#8a5ae0', colorS: '#6a40c0', manga: 'corta', iris: '#4a6a8a', extras: ['cadena'] },
   tono: { nombre: 'Toño', piel: '#9a6038', pielS: '#7c4a28', cachete: '#c85a5a', peinado: 'rapado', pelo: '#1d1416', peloBrillo: '#3a2c2a',
     bigote: '#1d1416', bigoteForma: 'charro', barba: '#1d1416', barbaForma: 'sombra', complexion: 'fuerte', ropa: 'tirantes', color: '#e8323c', colorS: '#c01e2a', manga: 'ninguna', iris: '#3a2214', extras: ['smartwatch'] },
   chela: { nombre: 'Doña Chela', piel: '#6a3e26', pielS: '#4e2a18', cachete: '#b04a52', peinado: 'bob', pelo: '#e8e8ee', peloBrillo: '#ffffff',
@@ -73,6 +73,8 @@ export const REPARTO: Record<'doctora' | 'abuelo' | 'deportista' | 'nino' | 'abu
     bigote: '#8a8a92', bigoteForma: 'lapiz', lentes: true, complexion: 'robusto', ropa: 'bata', color: '#f4f6f8', colorS: '#d4dae2', color2: '#3f7fe0', manga: 'larga', iris: '#4a3018', extras: ['gafete', 'pluma'] },
   ana: { nombre: 'Ana', piel: '#f6d4bc', pielS: '#e0b49a', cachete: '#f5958f', peinado: 'bob', pelo: '#c8402a', peloBrillo: '#f07a50',
     pestañas: true, labios: '#d04a5a', pecas: true, ropa: 'saco', color: '#3a4a8a', colorS: '#2a386a', color2: '#ffd23f', accesorio: '#e8323c', manga: 'larga', iris: '#3a7a4a', extras: ['aretes'] },
+  diego: { nombre: 'Diego', piel: '#e0a878', pielS: '#c48a5c', cachete: '#f08a80', peinado: 'greñas', pelo: '#4a2a18', peloBrillo: '#7a4a2a', cara: [148, 156],
+    gorra: '#2f6ae0', gorraLogo: '#ff5a5a', complexion: 'flaco', ropa: 'chamarra', color: '#4a7ac8', colorS: '#345ea8', color2: '#f4f1ea', accesorio: '#ff5a5a', manga: 'larga', iris: '#5a3418', extras: ['audifonos', 'cadena'] },
 };
 
 // ---------- animación: respiración, rebote, estirar y aplastar ----------

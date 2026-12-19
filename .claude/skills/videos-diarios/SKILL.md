@@ -73,7 +73,8 @@ versión, sin esperar a que el usuario la pida. Referencias: `videos/2026-12-17-
   - Dr. Ramiro: robusto, canoso, bigote de lápiz y bata.
   - Ana: pelirroja con bob, pecas y saco azul.
 - **Peinados extra**: 'bob' y 'mohicano'.
-- **Gorra encima de cualquier peinado**: `gorra: '<color>'`, `gorraLogo` (parche con estrella) y `gorraVisera: 'atras'` (al revés). Memo la usa naranja. En un susto, la gorra salta más que el pelo.
+- **Gorra encima de cualquier peinado**: `gorra: '<color>'`, `gorraLogo` (parche con estrella) y `gorraVisera: 'atras'` (al revés). **Diego** es el joven del reparto: flaco, greñas castañas, gorra azul con parche, chamarra de mezclilla y audífonos. En un susto, la gorra salta más que el pelo.
+- ⚠️ Con el volumen, renderiza siempre con `--concurrency=1` por trozo: con 2 o más, Chrome se queda sin memoria y salen fotogramas en blanco o en mosaico (lo detecta `verificar.py`).
 - **Volumen** (activo por defecto, `<Volumen on={false}>` lo apaga):
   - pelo, brazos y torso con relieve de luz arriba a la izquierda y brillo especular;
   - cara con degradado suave;
