@@ -82,6 +82,13 @@ versión, sin esperar a que el usuario la pida. Referencias: `videos/2026-12-17-
   - pliegues suaves en axilas y cintura, y pliegue de codo en manga larga.
 - Rota el reparto y mezcla tonos de piel y complexiones entre videos.
 
+**Efectos de sonido reales (19-dic-2026):** `fabrica/sonidos/*.wav` tiene 15 grabaciones generadas con ElevenLabs Sound Effects
+(whoosh, pop, boing, golpe, ding, campanita, glup, burbujas, latido, tictac, click, estomago, alarma, ronquido, risa_tuba).
+`scripts/audio.py` las usa solo, en vez del sintetizado, con el mismo nombre en `eventos.json`. Los continuos (burbujas, tictac,
+estomago, ronquido) se repiten o recortan con `d`. Los crudos están en `sonidos/crudos/`.
+**No los regeneres**: ya están pagados y se reutilizan. Un efecto nuevo cuesta unos 8 créditos (`creative_generate_in_flow`,
+node_type sfx, `eleven_text_to_sound_v3`); recórtalo y normalízalo igual y agrégalo a `GAIN_REAL`.
+
 **Vestuario de fiesta (pedido del usuario, 18-dic-2026: «cambia la ropa de los personajes, que se vea distinto y mejor»):**
 `lib/Reparto.tsx` tiene cuatro tipos de ropa nuevos: `ropa: 'saco'` (camisa blanca, corbata = `accesorio`, solapas = `colorS`,
 pañuelo = `color2`), `'vestido'` (escote, cinturón = `color2` con broche y lentejuelas que brillan; usar `manga: 'ninguna'`),

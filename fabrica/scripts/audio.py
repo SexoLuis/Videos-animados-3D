@@ -2,7 +2,7 @@
 
 Mezcla la narración (sin alterar) + música sintetizada suave con ducking + efectos sincronizados.
 Los efectos se leen de <carpeta>/eventos.json:  [{"t": 3.2, "sfx": "pop", "g": 1.0, "d": 1.0}, ...]
-Efectos disponibles: whoosh, pop, boing, golpe, ding, campanita, alarma, latido, castaneo, ronquido,
+Efectos disponibles (los que tienen .wav en fabrica/sonidos suenan con grabación real): whoosh, pop, boing, golpe, ding, campanita, alarma, latido, castaneo, ronquido,
                      glup, burbujas, zumbido, viento, lluvia, tictac, click, estomago, bostezo_musical, risa_tuba
 Ambientes de fondo opcionales en <carpeta>/ambientes.json: [{"desde": s, "hasta": s, "tipo": ...}]
   tipos: comedor, noche, lluvia, cuerpo, control, calle, cocina, gimnasio, oficina, naturaleza
@@ -103,6 +103,28 @@ def risa_tuba(d=1.0):
         y = tt(0.2); s = int(k * 0.22 * SR); out[s:s + len(y)] += (np.sin(2 * np.pi * f * y) + 0.5 * np.sin(2 * np.pi * 2 * f * y)) * np.exp(-y * 8)
     return out[:int(d * SR)]
 
+# ---------- efectos reales (ElevenLabs, 19-dic-2026) ----------
+# Si existe fabrica/sonidos/<nombre>.wav se usa la grabación real en vez del sintetizado. Con "d" se recorta (con fundido)
+# o, si es un sonido continuo, se repite hasta llenar la duración.
+SON_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sonidos')
+CONTINUOS = {'burbujas', 'tictac', 'lluvia', 'viento', 'zumbido', 'castaneo', 'estomago', 'ronquido'}
+GAIN_REAL = {'whoosh': 0.28, 'pop': 0.3, 'boing': 0.3, 'golpe': 0.35, 'ding': 0.22, 'campanita': 0.22, 'alarma': 0.2, 'latido': 0.5, 'glup': 0.32,
+             'burbujas': 0.25, 'tictac': 0.3, 'click': 0.25, 'estomago': 0.32, 'ronquido': 0.28, 'risa_tuba': 0.3}
+_cache = {}
+def real(nombre, d=None):
+    ruta = os.path.join(SON_DIR, nombre + '.wav')
+    if not os.path.exists(ruta): return None
+    if nombre not in _cache:
+        with wave.open(ruta) as w: _cache[nombre] = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float64) / 32767
+    x = _cache[nombre]
+    if d is None: return x
+    n = int(d * SR)
+    if len(x) < n and nombre in CONTINUOS: x = np.tile(x, n // len(x) + 1)
+    x = x[:n].copy()
+    fo = min(len(x) // 3, int(0.08 * SR))
+    if fo > 0 and len(x) == n: x[-fo:] *= np.linspace(1, 0, fo)
+    return x
+
 SFX = {k: v for k, v in globals().items() if k in ['whoosh', 'pop', 'boing', 'golpe', 'ding', 'campanita', 'alarma', 'latido', 'castaneo', 'ronquido', 'glup', 'burbujas',
                                                    'zumbido', 'viento', 'lluvia', 'tictac', 'click', 'estomago', 'bostezo_musical', 'risa_tuba']}
 GAIN = {'whoosh': 0.22, 'pop': 0.18, 'boing': 0.2, 'golpe': 0.35, 'ding': 0.08, 'campanita': 0.08, 'alarma': 0.05, 'latido': 0.35, 'castaneo': 0.12,
@@ -112,10 +134,12 @@ EFECTOS = 0.6  # volumen general de los efectos (el usuario los pidió más bajo
 S = np.zeros(N)
 ev_path = os.path.join(D, 'eventos.json')
 for e in (json.load(open(ev_path)) if os.path.exists(ev_path) else []):
-    fn = SFX[e['sfx']]
-    x = fn(e['d']) if 'd' in e else fn()
+    xr = real(e['sfx'], e.get('d'))
+    if xr is not None: x, gb = xr, GAIN_REAL.get(e['sfx'], 0.3)
+    else:
+        fn = SFX[e['sfx']]; x = fn(e['d']) if 'd' in e else fn(); gb = GAIN[e['sfx']]
     i = int(e['t'] * SR); L = min(len(x), N - i)
-    if L > 0: S[i:i + L] += EFECTOS * GAIN[e['sfx']] * e.get('g', 1.0) * x[:L]
+    if L > 0: S[i:i + L] += EFECTOS * gb * e.get('g', 1.0) * x[:L]
 
 
 # ---------- ambientes de fondo según la escena ----------
