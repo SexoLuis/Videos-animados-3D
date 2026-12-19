@@ -82,6 +82,8 @@ versión, sin esperar a que el usuario la pida. Referencias: `videos/2026-12-17-
   - pliegues suaves en axilas y cintura, y pliegue de codo en manga larga.
 - Rota el reparto y mezcla tonos de piel y complexiones entre videos.
 
+**Sin 3D (19-dic-2026):** el usuario vio una demo en 3D (three.js) y la descartó: «olvida eso del 3D». Los videos siguen en 2D SVG con el reparto, el volumen y las láminas. No propongas 3D otra vez.
+
 **Efectos de sonido reales (19-dic-2026):** `fabrica/sonidos/*.wav` tiene 15 grabaciones generadas con ElevenLabs Sound Effects
 (whoosh, pop, boing, golpe, ding, campanita, glup, burbujas, latido, tictac, click, estomago, alarma, ronquido, risa_tuba).
 `scripts/audio.py` las usa solo, en vez del sintetizado, con el mismo nombre en `eventos.json`. Los continuos (burbujas, tictac,
