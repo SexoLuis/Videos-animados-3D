@@ -235,9 +235,11 @@ Hay dos vías; usa la que esté disponible en la sesión:
     `zoom` (entrar al cuerpo o acercarse a un detalle), `barrido` (cambio rápido de lugar o de idea),
     `empuje` (subir o bajar por el cuerpo), `iris` (revelar o enfocar algo), `destello` (giro, sorpresa, remate),
     `fundido` (paso de tiempo o momento tranquilo). Varíalas: no repitas la misma más de 2 veces seguidas.
-- **Subtítulos**: usa los de la plantilla, estilo **contorno** (elegido por el usuario: letra gruesa blanca con
-  contorno negro, la palabra que suena crece un poco, la clave en amarillo suave), **aunque la skill de estilo
-  diga recuadro verde lima**: el usuario pidió subtítulos presentables que no opaquen el video.
+- **Subtítulos**: usa los de la plantilla, estilo **recuadro** (elegido por el usuario el 19-dic-2026 en una hoja
+  comparativa de 6 estilos): letra gruesa blanca con contorno, máximo 3 palabras por frase, y la palabra que suena
+  va dentro de un recuadro verde lima con letra negra que salta de palabra en palabra (amarillo si es palabra clave).
+  Es el predeterminado (`SUBS_POR_DEFECTO`); los otros (`contorno`, `pop`, `caja`, `neon`, `karaoke`, `capsula`)
+  quedan disponibles con la prop `subs`.
   En `CLAVES` pon pocas palabras (las de verdad importantes): solo se resalta una por frase.
 - Prohibido: diálogos, bocas que se mueven como si hablaran, texto dentro de las escenas (salvo cifras), arte
   importante por encima de y≈430 (zona de subtítulos) o tapando caras.

@@ -107,7 +107,7 @@ export const trocear = (palabras: Palabra[], max = 5) => {
 
 export type EstiloSubs = 'contorno' | 'capsula' | 'karaoke' | 'pop' | 'recuadro' | 'caja' | 'neon';
 /** Estilo de subtítulos por defecto de la fábrica */
-export const SUBS_POR_DEFECTO: EstiloSubs = 'contorno';
+export const SUBS_POR_DEFECTO: EstiloSubs = 'recuadro';
 
 /**
  * Subtítulos arriba. Tres estilos, todos sin saturar de color:
