@@ -28,6 +28,8 @@ export interface Rasgos {
   barbaForma?: 'completa' | 'candado' | 'sombra'; // color en `barba`
   bigoteForma?: 'normal' | 'charro' | 'lapiz'; // color en `bigote`
   lentesForma?: 'sol' | 'gato'; // con lentes: true. 'gato' usa el color de lentesPasta
+  gorra?: string; // gorra encima de cualquier peinado (color); gorraVisera 'atras' = al revés; gorraLogo = color del parche
+  gorraVisera?: 'frente' | 'atras'; gorraLogo?: string;
 }
 
 /** Ancho del torso, grosor de brazos y panza según la complexión */
@@ -60,7 +62,7 @@ export const REPARTO: Record<'doctora' | 'abuelo' | 'deportista' | 'nino' | 'abu
   beto: { nombre: 'Don Beto', piel: '#c8885a', pielS: '#aa6c42', cachete: '#e0707a', peinado: 'calvo', pelo: '#3a2a24', peloBrillo: '#5a4a40',
     barba: '#3a2a24', barbaForma: 'completa', complexion: 'robusto', ropa: 'camisa', color: '#f2c84a', colorS: '#d0a82a', color2: '#2f9a5a', manga: 'corta', iris: '#4a3018', extras: ['reloj'] },
   memo: { nombre: 'Memo', piel: '#f4d0b0', pielS: '#dcb090', cachete: '#f5958f', peinado: 'largo', pelo: '#d8a03a', peloBrillo: '#f4cc6a',
-    lentes: true, lentesForma: 'sol', barba: '#c8902a', barbaForma: 'candado', complexion: 'flaco', ropa: 'playera', color: '#8a5ae0', colorS: '#6a40c0', manga: 'corta', iris: '#4a6a8a', extras: ['cadena'] },
+    lentes: true, lentesForma: 'sol', barba: '#c8902a', barbaForma: 'candado', complexion: 'flaco', gorra: '#ff7a2a', gorraLogo: '#ffd23f', ropa: 'playera', color: '#8a5ae0', colorS: '#6a40c0', manga: 'corta', iris: '#4a6a8a', extras: ['cadena'] },
   tono: { nombre: 'Toño', piel: '#9a6038', pielS: '#7c4a28', cachete: '#c85a5a', peinado: 'rapado', pelo: '#1d1416', peloBrillo: '#3a2c2a',
     bigote: '#1d1416', bigoteForma: 'charro', barba: '#1d1416', barbaForma: 'sombra', complexion: 'fuerte', ropa: 'tirantes', color: '#e8323c', colorS: '#c01e2a', manga: 'ninguna', iris: '#3a2214', extras: ['smartwatch'] },
   chela: { nombre: 'Doña Chela', piel: '#6a3e26', pielS: '#4e2a18', cachete: '#b04a52', peinado: 'bob', pelo: '#e8e8ee', peloBrillo: '#ffffff',
@@ -436,6 +438,24 @@ export const CabezaPersona: React.FC<CabezaProps & { r: Rasgos; pelo?: number }>
         </g>
       )}
       <g transform={`translate(0,${Math.min(0, peloDy)}) `} filter={vol ? `url(#${uid}v)` : undefined}>{peloFrente}</g>
+      {r.gorra && <g transform={`translate(0,${Math.min(0, peloDy) * 1.4 - 56}) scale(0.94,1)`} filter={vol ? `url(#${uid}v)` : undefined}>
+        {/* gorra encima del peinado: corona, costuras, botón, parche y visera (al frente o al revés) */}
+        <path d={`M${-rx - 8},-56 Q${-rx - 4},${-ry - 64} 0,${-ry - 66} Q${rx + 4},${-ry - 64} ${rx + 8},-56 Z`} fill={r.gorra} {...P} />
+        <path d={`M0,${-ry - 66} Q-20,-120 -30,-60 M0,${-ry - 66} Q20,-120 30,-60`} fill="none" stroke="#000" strokeOpacity={0.22} strokeWidth={5} />
+        <circle cx={0} cy={-ry - 64} r={14} fill={r.gorra} {...P} strokeWidth={4} />
+        {(r.gorraVisera ?? 'frente') === 'frente' ? <g>
+          {r.gorraLogo && <g transform="translate(0,-150)"><circle r={30} fill={r.gorraLogo} {...P} strokeWidth={4} /><path d="M0,-17 L5,-5 L18,-5 L8,3 L12,16 L0,8 L-12,16 L-8,3 L-18,-5 L-5,-5 Z" fill="#fff" stroke={INK} strokeWidth={2.5} /></g>}
+          <path d={`M${-rx - 12},-60 Q0,-92 ${rx + 12},-60 Q${rx + 96},-56 ${rx + 118},-24 Q0,-34 ${-rx - 12},-60 Z`} fill={r.gorra} {...P} />
+          <path d={`M${-rx - 12},-60 Q0,-92 ${rx + 12},-60`} fill="none" stroke="#000" strokeOpacity={0.28} strokeWidth={9} />
+          <path d={`M${-rx + 20},-44 Q0,-52 ${rx + 40},-40`} fill="none" stroke="#fff" strokeOpacity={0.3} strokeWidth={6} strokeLinecap="round" />
+        </g> : <g>
+          <path d={`M-46,-64 Q0,-104 46,-64`} fill="none" stroke={INK} strokeWidth={SW} />
+          <path d={`M-40,-66 Q0,-98 40,-66 Z`} fill={r.piel} opacity={0.9} />
+          <rect x={-34} y={-92} width={68} height={12} rx={5} fill={r.gorraLogo ?? '#1d191a'} {...P} strokeWidth={3} />
+          <path d={`M${-rx - 10},-58 Q0,-66 ${rx + 10},-58`} fill="none" stroke={INK} strokeWidth={SW} />
+        </g>}
+        <path d={`M-70,${-ry - 40} Q-20,${-ry - 58} 40,${-ry - 50}`} fill="none" stroke="#fff" strokeOpacity={0.4} strokeWidth={10} strokeLinecap="round" />
+      </g>}
       {tiene(r, 'hueso') && <g transform={`translate(70,${-ry - 20}) rotate(-25)`}>
         <rect x={-60} y={-11} width={120} height={22} rx={10} fill="#f8f4e8" stroke={INK} strokeWidth={5} />
         {[-1, 1].map((sg) => [-1, 1].map((sv) => <circle key={sg + '' + sv} cx={sg * 62} cy={sv * 12} r={16} fill="#f8f4e8" stroke={INK} strokeWidth={5} />))}

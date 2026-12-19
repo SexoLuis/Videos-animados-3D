@@ -73,6 +73,7 @@ versión, sin esperar a que el usuario la pida. Referencias: `videos/2026-12-17-
   - Dr. Ramiro: robusto, canoso, bigote de lápiz y bata.
   - Ana: pelirroja con bob, pecas y saco azul.
 - **Peinados extra**: 'bob' y 'mohicano'.
+- **Gorra encima de cualquier peinado**: `gorra: '<color>'`, `gorraLogo` (parche con estrella) y `gorraVisera: 'atras'` (al revés). Memo la usa naranja. En un susto, la gorra salta más que el pelo.
 - **Volumen** (activo por defecto, `<Volumen on={false}>` lo apaga):
   - pelo, brazos y torso con relieve de luz arriba a la izquierda y brillo especular;
   - cara con degradado suave;
