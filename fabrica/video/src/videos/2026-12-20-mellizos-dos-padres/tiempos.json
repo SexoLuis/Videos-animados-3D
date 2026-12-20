@@ -1,0 +1,855 @@
+{
+ "duracion": 60.839184,
+ "palabras": [
+  {
+   "w": "¿Pueden",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "unos",
+   "start": 0.44,
+   "end": 0.56
+  },
+  {
+   "w": "mellizos",
+   "start": 0.6,
+   "end": 1.12
+  },
+  {
+   "w": "ser",
+   "start": 1.2,
+   "end": 1.36
+  },
+  {
+   "w": "de",
+   "start": 1.44,
+   "end": 1.52
+  },
+  {
+   "w": "dos",
+   "start": 1.6,
+   "end": 1.76
+  },
+  {
+   "w": "padres",
+   "start": 1.84,
+   "end": 2.16
+  },
+  {
+   "w": "distintos?",
+   "start": 2.28,
+   "end": 2.88
+  },
+  {
+   "w": "Suena",
+   "start": 3.28,
+   "end": 3.52
+  },
+  {
+   "w": "a",
+   "start": 3.56,
+   "end": 3.6
+  },
+  {
+   "w": "novela,",
+   "start": 3.68,
+   "end": 4.24
+  },
+  {
+   "w": "pero",
+   "start": 4.32,
+   "end": 4.44
+  },
+  {
+   "w": "el",
+   "start": 4.48,
+   "end": 4.64
+  },
+  {
+   "w": "ADN",
+   "start": 4.72,
+   "end": 5.28
+  },
+  {
+   "w": "ya",
+   "start": 5.44,
+   "end": 5.52
+  },
+  {
+   "w": "lo",
+   "start": 5.6,
+   "end": 5.68
+  },
+  {
+   "w": "confirmó.",
+   "start": 5.76,
+   "end": 6.24
+  },
+  {
+   "w": "Y",
+   "start": 6.56,
+   "end": 6.64
+  },
+  {
+   "w": "no",
+   "start": 6.72,
+   "end": 6.8
+  },
+  {
+   "w": "una",
+   "start": 6.88,
+   "end": 6.96
+  },
+  {
+   "w": "vez:",
+   "start": 7.04,
+   "end": 7.6
+  },
+  {
+   "w": "hay",
+   "start": 7.68,
+   "end": 7.76
+  },
+  {
+   "w": "unos",
+   "start": 7.88,
+   "end": 8.0
+  },
+  {
+   "w": "veinte",
+   "start": 8.16,
+   "end": 8.48
+  },
+  {
+   "w": "casos",
+   "start": 8.64,
+   "end": 8.88
+  },
+  {
+   "w": "publicados",
+   "start": 8.96,
+   "end": 9.44
+  },
+  {
+   "w": "en",
+   "start": 9.52,
+   "end": 9.6
+  },
+  {
+   "w": "el",
+   "start": 9.64,
+   "end": 9.68
+  },
+  {
+   "w": "mundo.",
+   "start": 9.76,
+   "end": 10.08
+  },
+  {
+   "w": "La",
+   "start": 10.72,
+   "end": 10.8
+  },
+  {
+   "w": "clave",
+   "start": 10.88,
+   "end": 11.2
+  },
+  {
+   "w": "está",
+   "start": 11.28,
+   "end": 11.56
+  },
+  {
+   "w": "en",
+   "start": 11.6,
+   "end": 11.68
+  },
+  {
+   "w": "la",
+   "start": 11.72,
+   "end": 11.76
+  },
+  {
+   "w": "diferencia.",
+   "start": 11.84,
+   "end": 12.56
+  },
+  {
+   "w": "Los",
+   "start": 12.96,
+   "end": 13.12
+  },
+  {
+   "w": "gemelos",
+   "start": 13.2,
+   "end": 13.68
+  },
+  {
+   "w": "salen",
+   "start": 13.76,
+   "end": 14.0
+  },
+  {
+   "w": "de",
+   "start": 14.08,
+   "end": 14.16
+  },
+  {
+   "w": "un",
+   "start": 14.24,
+   "end": 14.32
+  },
+  {
+   "w": "solo",
+   "start": 14.48,
+   "end": 14.72
+  },
+  {
+   "w": "óvulo",
+   "start": 14.8,
+   "end": 15.12
+  },
+  {
+   "w": "que",
+   "start": 15.16,
+   "end": 15.2
+  },
+  {
+   "w": "se",
+   "start": 15.28,
+   "end": 15.44
+  },
+  {
+   "w": "parte",
+   "start": 15.56,
+   "end": 15.733
+  },
+  {
+   "w": "en",
+   "start": 15.787,
+   "end": 15.84
+  },
+  {
+   "w": "dos.",
+   "start": 16.0,
+   "end": 16.36
+  },
+  {
+   "w": "Los",
+   "start": 16.56,
+   "end": 16.72
+  },
+  {
+   "w": "mellizos",
+   "start": 16.76,
+   "end": 17.52
+  },
+  {
+   "w": "salen",
+   "start": 17.64,
+   "end": 17.84
+  },
+  {
+   "w": "de",
+   "start": 17.92,
+   "end": 18.08
+  },
+  {
+   "w": "dos",
+   "start": 18.16,
+   "end": 18.32
+  },
+  {
+   "w": "óvulos",
+   "start": 18.48,
+   "end": 18.88
+  },
+  {
+   "w": "soltados",
+   "start": 18.92,
+   "end": 19.44
+  },
+  {
+   "w": "en",
+   "start": 19.52,
+   "end": 19.6
+  },
+  {
+   "w": "el",
+   "start": 19.64,
+   "end": 19.68
+  },
+  {
+   "w": "mismo",
+   "start": 19.84,
+   "end": 20.08
+  },
+  {
+   "w": "ciclo.",
+   "start": 20.16,
+   "end": 20.88
+  },
+  {
+   "w": "Y",
+   "start": 20.96,
+   "end": 21.04
+  },
+  {
+   "w": "cada",
+   "start": 21.12,
+   "end": 21.36
+  },
+  {
+   "w": "óvulo",
+   "start": 21.44,
+   "end": 21.76
+  },
+  {
+   "w": "se",
+   "start": 21.84,
+   "end": 21.92
+  },
+  {
+   "w": "fecunda",
+   "start": 22.0,
+   "end": 22.32
+  },
+  {
+   "w": "por",
+   "start": 22.4,
+   "end": 22.48
+  },
+  {
+   "w": "separado…",
+   "start": 22.56,
+   "end": 23.28
+  },
+  {
+   "w": "así",
+   "start": 23.36,
+   "end": 23.48
+  },
+  {
+   "w": "que,",
+   "start": 23.52,
+   "end": 23.84
+  },
+  {
+   "w": "en",
+   "start": 23.88,
+   "end": 23.92
+  },
+  {
+   "w": "teoría,",
+   "start": 24.08,
+   "end": 24.8
+  },
+  {
+   "w": "cada",
+   "start": 24.84,
+   "end": 25.12
+  },
+  {
+   "w": "uno",
+   "start": 25.2,
+   "end": 25.36
+  },
+  {
+   "w": "podría",
+   "start": 25.44,
+   "end": 25.76
+  },
+  {
+   "w": "ser",
+   "start": 25.84,
+   "end": 26.0
+  },
+  {
+   "w": "de",
+   "start": 26.04,
+   "end": 26.08
+  },
+  {
+   "w": "un",
+   "start": 26.16,
+   "end": 26.24
+  },
+  {
+   "w": "hombre",
+   "start": 26.28,
+   "end": 26.48
+  },
+  {
+   "w": "distinto.",
+   "start": 26.6,
+   "end": 27.32
+  },
+  {
+   "w": "Para",
+   "start": 27.6,
+   "end": 27.76
+  },
+  {
+   "w": "que",
+   "start": 27.84,
+   "end": 27.92
+  },
+  {
+   "w": "pase",
+   "start": 28.027,
+   "end": 28.24
+  },
+  {
+   "w": "se",
+   "start": 28.32,
+   "end": 28.4
+  },
+  {
+   "w": "tiene",
+   "start": 28.48,
+   "end": 28.64
+  },
+  {
+   "w": "que",
+   "start": 28.68,
+   "end": 28.72
+  },
+  {
+   "w": "alinear",
+   "start": 28.8,
+   "end": 29.2
+  },
+  {
+   "w": "todo:",
+   "start": 29.36,
+   "end": 30.0
+  },
+  {
+   "w": "que",
+   "start": 30.08,
+   "end": 30.16
+  },
+  {
+   "w": "ella",
+   "start": 30.28,
+   "end": 30.4
+  },
+  {
+   "w": "suelte",
+   "start": 30.48,
+   "end": 30.8
+  },
+  {
+   "w": "dos",
+   "start": 30.88,
+   "end": 31.12
+  },
+  {
+   "w": "óvulos,",
+   "start": 31.2,
+   "end": 31.84
+  },
+  {
+   "w": "que",
+   "start": 31.88,
+   "end": 31.92
+  },
+  {
+   "w": "haya",
+   "start": 32.0,
+   "end": 32.24
+  },
+  {
+   "w": "dos",
+   "start": 32.32,
+   "end": 32.48
+  },
+  {
+   "w": "hombres",
+   "start": 32.56,
+   "end": 32.88
+  },
+  {
+   "w": "en",
+   "start": 32.92,
+   "end": 32.96
+  },
+  {
+   "w": "un",
+   "start": 33.04,
+   "end": 33.12
+  },
+  {
+   "w": "periodo",
+   "start": 33.24,
+   "end": 33.6
+  },
+  {
+   "w": "muy",
+   "start": 33.653,
+   "end": 33.76
+  },
+  {
+   "w": "corto,",
+   "start": 33.84,
+   "end": 34.4
+  },
+  {
+   "w": "porque",
+   "start": 34.48,
+   "end": 34.64
+  },
+  {
+   "w": "los",
+   "start": 34.72,
+   "end": 34.8
+  },
+  {
+   "w": "óvulos",
+   "start": 34.84,
+   "end": 35.12
+  },
+  {
+   "w": "viven",
+   "start": 35.16,
+   "end": 35.36
+  },
+  {
+   "w": "entre",
+   "start": 35.52,
+   "end": 35.68
+  },
+  {
+   "w": "doce",
+   "start": 35.76,
+   "end": 36.0
+  },
+  {
+   "w": "y",
+   "start": 36.08,
+   "end": 36.16
+  },
+  {
+   "w": "veinticuatro",
+   "start": 36.213,
+   "end": 36.64
+  },
+  {
+   "w": "horas,",
+   "start": 36.72,
+   "end": 37.28
+  },
+  {
+   "w": "y",
+   "start": 37.36,
+   "end": 37.4
+  },
+  {
+   "w": "que",
+   "start": 37.44,
+   "end": 37.68
+  },
+  {
+   "w": "ambos",
+   "start": 37.8,
+   "end": 38.08
+  },
+  {
+   "w": "óvulos",
+   "start": 38.16,
+   "end": 38.48
+  },
+  {
+   "w": "queden",
+   "start": 38.56,
+   "end": 38.8
+  },
+  {
+   "w": "fecundados.",
+   "start": 38.88,
+   "end": 39.72
+  },
+  {
+   "w": "Una",
+   "start": 39.92,
+   "end": 40.08
+  },
+  {
+   "w": "lotería",
+   "start": 40.16,
+   "end": 40.64
+  },
+  {
+   "w": "biológica.",
+   "start": 40.8,
+   "end": 41.8
+  },
+  {
+   "w": "Tan",
+   "start": 42.08,
+   "end": 42.24
+  },
+  {
+   "w": "raro",
+   "start": 42.32,
+   "end": 42.56
+  },
+  {
+   "w": "es,",
+   "start": 42.64,
+   "end": 42.88
+  },
+  {
+   "w": "que",
+   "start": 42.96,
+   "end": 43.04
+  },
+  {
+   "w": "en",
+   "start": 43.08,
+   "end": 43.12
+  },
+  {
+   "w": "un",
+   "start": 43.2,
+   "end": 43.28
+  },
+  {
+   "w": "estudio",
+   "start": 43.36,
+   "end": 43.68
+  },
+  {
+   "w": "de",
+   "start": 43.76,
+   "end": 43.84
+  },
+  {
+   "w": "treinta",
+   "start": 43.92,
+   "end": 44.16
+  },
+  {
+   "w": "y",
+   "start": 44.2,
+   "end": 44.24
+  },
+  {
+   "w": "nueve",
+   "start": 44.32,
+   "end": 44.48
+  },
+  {
+   "w": "mil",
+   "start": 44.64,
+   "end": 44.8
+  },
+  {
+   "w": "pruebas",
+   "start": 44.88,
+   "end": 45.2
+  },
+  {
+   "w": "de",
+   "start": 45.24,
+   "end": 45.28
+  },
+  {
+   "w": "paternidad",
+   "start": 45.36,
+   "end": 45.92
+  },
+  {
+   "w": "aparecieron",
+   "start": 46.0,
+   "end": 46.64
+  },
+  {
+   "w": "solo",
+   "start": 46.68,
+   "end": 46.88
+  },
+  {
+   "w": "tres",
+   "start": 47.04,
+   "end": 47.28
+  },
+  {
+   "w": "casos.",
+   "start": 47.36,
+   "end": 48.24
+  },
+  {
+   "w": "Uno",
+   "start": 48.32,
+   "end": 48.56
+  },
+  {
+   "w": "se",
+   "start": 48.64,
+   "end": 48.72
+  },
+  {
+   "w": "confirmó",
+   "start": 48.8,
+   "end": 49.12
+  },
+  {
+   "w": "en",
+   "start": 49.16,
+   "end": 49.2
+  },
+  {
+   "w": "Colombia:",
+   "start": 49.28,
+   "end": 50.0
+  },
+  {
+   "w": "el",
+   "start": 50.08,
+   "end": 50.24
+  },
+  {
+   "w": "ADN",
+   "start": 50.28,
+   "end": 50.72
+  },
+  {
+   "w": "coincidía",
+   "start": 50.8,
+   "end": 51.28
+  },
+  {
+   "w": "con",
+   "start": 51.36,
+   "end": 51.44
+  },
+  {
+   "w": "un",
+   "start": 51.52,
+   "end": 51.6
+  },
+  {
+   "w": "niño,",
+   "start": 51.68,
+   "end": 52.08
+  },
+  {
+   "w": "pero",
+   "start": 52.16,
+   "end": 52.32
+  },
+  {
+   "w": "no",
+   "start": 52.4,
+   "end": 52.48
+  },
+  {
+   "w": "con",
+   "start": 52.56,
+   "end": 52.64
+  },
+  {
+   "w": "su",
+   "start": 52.72,
+   "end": 52.8
+  },
+  {
+   "w": "mellizo.",
+   "start": 52.88,
+   "end": 53.52
+  },
+  {
+   "w": "Repitieron",
+   "start": 53.76,
+   "end": 54.24
+  },
+  {
+   "w": "la",
+   "start": 54.28,
+   "end": 54.32
+  },
+  {
+   "w": "prueba",
+   "start": 54.4,
+   "end": 54.72
+  },
+  {
+   "w": "pensando",
+   "start": 54.773,
+   "end": 55.12
+  },
+  {
+   "w": "que",
+   "start": 55.2,
+   "end": 55.28
+  },
+  {
+   "w": "era",
+   "start": 55.36,
+   "end": 55.44
+  },
+  {
+   "w": "un",
+   "start": 55.48,
+   "end": 55.52
+  },
+  {
+   "w": "error.",
+   "start": 55.68,
+   "end": 55.92
+  },
+  {
+   "w": "No",
+   "start": 56.4,
+   "end": 56.56
+  },
+  {
+   "w": "era",
+   "start": 56.64,
+   "end": 56.72
+  },
+  {
+   "w": "un",
+   "start": 56.8,
+   "end": 56.88
+  },
+  {
+   "w": "error.",
+   "start": 57.04,
+   "end": 57.28
+  },
+  {
+   "w": "Misma",
+   "start": 57.68,
+   "end": 58.0
+  },
+  {
+   "w": "mamá,",
+   "start": 58.08,
+   "end": 58.64
+  },
+  {
+   "w": "mismo",
+   "start": 58.72,
+   "end": 58.96
+  },
+  {
+   "w": "embarazo,",
+   "start": 59.04,
+   "end": 59.84
+  },
+  {
+   "w": "dos",
+   "start": 59.96,
+   "end": 60.08
+  },
+  {
+   "w": "papás.",
+   "start": 60.16,
+   "end": 60.88
+  }
+ ]
+}
