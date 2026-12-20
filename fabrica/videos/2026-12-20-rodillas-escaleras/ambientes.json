@@ -1,0 +1,98 @@
+[
+{
+"desde": 0,
+"hasta": 1.7,
+"tipo": "noche",
+"g": 0.15
+},
+{
+"desde": 1.7,
+"hasta": 6.4,
+"tipo": "cuerpo",
+"g": 0.2
+},
+{
+"desde": 6.4,
+"hasta": 11.0,
+"tipo": "calle",
+"g": 0.15
+},
+{
+"desde": 11.0,
+"hasta": 13.3,
+"tipo": "cocina",
+"g": 0.2
+},
+{
+"desde": 13.3,
+"hasta": 16.3,
+"tipo": "cuerpo",
+"g": 0.2
+},
+{
+"desde": 16.3,
+"hasta": 18.3,
+"tipo": "oficina",
+"g": 0.12
+},
+{
+"desde": 18.3,
+"hasta": 34.8,
+"tipo": "cuerpo",
+"g": 0.2
+},
+{
+"desde": 34.8,
+"hasta": 37.5,
+"tipo": "oficina",
+"g": 0.15
+},
+{
+"desde": 37.5,
+"hasta": 44.9,
+"tipo": "cuerpo",
+"g": 0.2
+},
+{
+"desde": 44.9,
+"hasta": 50.5,
+"tipo": "oficina",
+"g": 0.15
+},
+{
+"desde": 50.5,
+"hasta": 59.7,
+"tipo": "control",
+"g": 0.15
+},
+{
+"desde": 59.7,
+"hasta": 63.5,
+"tipo": "control",
+"g": 0.15
+},
+{
+"desde": 63.5,
+"hasta": 64.7,
+"tipo": "oficina",
+"g": 0.15
+},
+{
+"desde": 64.7,
+"hasta": 67.8,
+"tipo": "gimnasio",
+"g": 0.2
+},
+{
+"desde": 67.8,
+"hasta": 70.0,
+"tipo": "cuerpo",
+"g": 0.2
+},
+{
+"desde": 70.0,
+"hasta": 76.0,
+"tipo": "naturaleza",
+"g": 0.2
+}
+]
