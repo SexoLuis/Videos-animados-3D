@@ -359,7 +359,7 @@ const P11: React.FC = () => { // Uno: el líquido que lubrica tu rodilla tiene g
         <RodillaCorte flex={10} burbujas={0.25} pops={false} />
       </Cam>
       <Cifra x={160} y={760} texto="1" s={0.6 * pop(f, 0)} />
-      <Callout x={540 + (420 - ip(f, [0, 123], [560, 520])) * ip(f, [0, 123], [1.0, 1.5])} y={960 + (1100 - 1000) * ip(f, [0, 123], [1.0, 1.5])} tx={300} ty={1560} t="Líquido sinovial" o={lin(f, [20, 30], [0, 1])} s={1.05} />
+      <Callout x={540 + (420 - ip(f, [0, 123], [560, 520])) * ip(f, [0, 123], [1.0, 1.5])} y={960 + (1100 - 1000) * ip(f, [0, 123], [1.0, 1.5])} tx={460} ty={1560} t="Líquido sinovial" o={lin(f, [20, 30], [0, 1])} s={1.05} />
       <Callout x={540 + (520 - ip(f, [0, 123], [560, 520])) * ip(f, [0, 123], [1.0, 1.5])} y={960 + (900 - 1000) * ip(f, [0, 123], [1.0, 1.5])} tx={760} ty={600} t="Gases disueltos" o={lin(f, [70, 80], [0, 1])} s={1.0} />
     </LaminaDoc>
   );
@@ -482,7 +482,7 @@ const P18: React.FC = () => { // y la rótula se desliza con fuerza por su canal
   return (
     <LaminaDoc tono="petroleo">
       <Troclea baja={ip(f, [0, 80], [0, 0.85])} />
-      <Callout x={420} y={1300} tx={200} ty={1600} t="Canal (tróclea)" o={lin(f, [20, 30], [0, 1])} s={1.0} />
+      <Callout x={420} y={1300} tx={440} ty={1600} t="Canal (tróclea)" o={lin(f, [20, 30], [0, 1])} s={1.0} />
       <Callout x={540} y={700 + ip(f, [0, 80], [0, 0.85]) * 600} tx={820} ty={620} t="Rótula" o={lin(f, [6, 14], [0, 1])} s={1.05} />
     </LaminaDoc>
   );
@@ -622,7 +622,7 @@ const P26: React.FC = () => { // que son los amortiguadores de tu rodilla.
         {[-1, 1].map((sg) => <g key={sg} transform={`translate(${sg * 100},-140) scale(${sg},1)`}><path d="M0,0 Q50,-60 90,-20" fill="none" stroke={INK} strokeWidth={30} strokeLinecap="round" /><path d="M0,0 Q50,-60 90,-20" fill="none" stroke="#e8505b" strokeWidth={18} strokeLinecap="round" /><circle cx={90} cy={-20} r={22} fill="#e8505b" {...P} strokeWidth={5} /></g>)}
       </g>
       <Callout x={540 + 110} y={1060 - 200} tx={760} ty={600} t="Cuádriceps" o={lin(f, [10, 20], [0, 1])} s={1.1} />
-      <Callout x={540 - 110} y={1060 + 100} tx={260} ty={1600} t="Amortiguador" o={lin(f, [30, 40], [0, 1])} s={1.05} />
+      <Callout x={540 - 110} y={1060 + 100} tx={470} ty={1600} t="Amortiguador" o={lin(f, [30, 40], [0, 1])} s={1.05} />
     </LaminaDoc>
   );
 };

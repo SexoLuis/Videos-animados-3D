@@ -235,8 +235,8 @@ const P3: React.FC = () => { // Culpa de dos hormonas que los ponen en modo bode
           <Caja x={ip(f, [10, 50], [1200, 760]) - 90} y={1220} s={0.7} c="#d8aa6a" />
         </Bodega>
       </Cam>
-      <Callout x={330} y={1300} tx={200} ty={1600} t="Estrógeno" o={lin(f, [20, 30], [0, 1])} s={1.0} />
-      <Callout x={760} y={1300} tx={640} ty={1620} t="Progesterona" o={lin(f, [40, 50], [0, 1])} s={1.0} />
+      <Callout x={330} y={1300} tx={340} ty={1600} t="Estrógeno" o={lin(f, [20, 30], [0, 1])} s={1.0} />
+      <Callout x={760} y={1300} tx={780} ty={1670} t="Progesterona" o={lin(f, [40, 50], [0, 1])} s={1.0} />
     </Stage>
   );
 };
