@@ -1,0 +1,10 @@
+[{"desde": 0, "hasta": 4.0, "tipo": "noche", "g": 0.2},
+ {"desde": 4.0, "hasta": 6.2, "tipo": "cocina", "g": 0.2},
+ {"desde": 6.2, "hasta": 12.9, "tipo": "control", "g": 0.2},
+ {"desde": 12.9, "hasta": 17.1, "tipo": "calle", "g": 0.15},
+ {"desde": 17.1, "hasta": 25.4, "tipo": "noche", "g": 0.2},
+ {"desde": 25.4, "hasta": 42.7, "tipo": "control", "g": 0.2},
+ {"desde": 42.7, "hasta": 51.8, "tipo": "cuerpo", "g": 0.2},
+ {"desde": 51.8, "hasta": 57.5, "tipo": "noche", "g": 0.2},
+ {"desde": 57.5, "hasta": 64.1, "tipo": "cuerpo", "g": 0.2},
+ {"desde": 64.1, "hasta": 72.8, "tipo": "noche", "g": 0.2}]

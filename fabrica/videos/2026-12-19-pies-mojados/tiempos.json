@@ -1,0 +1,955 @@
+{
+ "duracion": 71.000816,
+ "palabras": [
+  {
+   "w": "¿Si",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "andas",
+   "start": 0.24,
+   "end": 0.48
+  },
+  {
+   "w": "descalzo",
+   "start": 0.64,
+   "end": 1.12
+  },
+  {
+   "w": "o",
+   "start": 1.28,
+   "end": 1.36
+  },
+  {
+   "w": "te",
+   "start": 1.52,
+   "end": 1.6
+  },
+  {
+   "w": "mojas",
+   "start": 1.68,
+   "end": 1.92
+  },
+  {
+   "w": "los",
+   "start": 2.0,
+   "end": 2.08
+  },
+  {
+   "w": "pies,",
+   "start": 2.16,
+   "end": 2.64
+  },
+  {
+   "w": "te",
+   "start": 2.68,
+   "end": 2.72
+  },
+  {
+   "w": "puedes",
+   "start": 2.8,
+   "end": 3.04
+  },
+  {
+   "w": "enfermar?",
+   "start": 3.12,
+   "end": 3.68
+  },
+  {
+   "w": "Tu",
+   "start": 4.08,
+   "end": 4.16
+  },
+  {
+   "w": "mamá",
+   "start": 4.24,
+   "end": 4.48
+  },
+  {
+   "w": "siempre",
+   "start": 4.64,
+   "end": 5.04
+  },
+  {
+   "w": "te",
+   "start": 5.12,
+   "end": 5.2
+  },
+  {
+   "w": "dijo",
+   "start": 5.253,
+   "end": 5.36
+  },
+  {
+   "w": "que",
+   "start": 5.44,
+   "end": 5.52
+  },
+  {
+   "w": "sí.",
+   "start": 5.6,
+   "end": 5.84
+  },
+  {
+   "w": "Pero",
+   "start": 6.32,
+   "end": 6.48
+  },
+  {
+   "w": "lo",
+   "start": 6.64,
+   "end": 6.72
+  },
+  {
+   "w": "curioso",
+   "start": 6.8,
+   "end": 7.28
+  },
+  {
+   "w": "es",
+   "start": 7.44,
+   "end": 7.52
+  },
+  {
+   "w": "que",
+   "start": 7.6,
+   "end": 7.68
+  },
+  {
+   "w": "unos",
+   "start": 7.8,
+   "end": 7.92
+  },
+  {
+   "w": "científicos",
+   "start": 8.04,
+   "end": 8.56
+  },
+  {
+   "w": "hicieron",
+   "start": 8.64,
+   "end": 8.96
+  },
+  {
+   "w": "un",
+   "start": 9.0,
+   "end": 9.04
+  },
+  {
+   "w": "experimento",
+   "start": 9.12,
+   "end": 9.84
+  },
+  {
+   "w": "y",
+   "start": 9.92,
+   "end": 10.0
+  },
+  {
+   "w": "encontraron",
+   "start": 10.08,
+   "end": 10.64
+  },
+  {
+   "w": "algo",
+   "start": 10.76,
+   "end": 10.88
+  },
+  {
+   "w": "bastante",
+   "start": 11.04,
+   "end": 11.68
+  },
+  {
+   "w": "interesante.",
+   "start": 11.84,
+   "end": 12.48
+  },
+  {
+   "w": "El",
+   "start": 12.96,
+   "end": 13.04
+  },
+  {
+   "w": "resfriado",
+   "start": 13.16,
+   "end": 13.68
+  },
+  {
+   "w": "no",
+   "start": 13.84,
+   "end": 13.92
+  },
+  {
+   "w": "lo",
+   "start": 14.0,
+   "end": 14.08
+  },
+  {
+   "w": "provoca",
+   "start": 14.2,
+   "end": 14.48
+  },
+  {
+   "w": "el",
+   "start": 14.52,
+   "end": 14.56
+  },
+  {
+   "w": "frío,",
+   "start": 14.64,
+   "end": 15.2
+  },
+  {
+   "w": "lo",
+   "start": 15.28,
+   "end": 15.36
+  },
+  {
+   "w": "provoca",
+   "start": 15.48,
+   "end": 15.84
+  },
+  {
+   "w": "un",
+   "start": 16.0,
+   "end": 16.16
+  },
+  {
+   "w": "virus.",
+   "start": 16.24,
+   "end": 16.96
+  },
+  {
+   "w": "Puedes",
+   "start": 17.2,
+   "end": 17.44
+  },
+  {
+   "w": "caminar",
+   "start": 17.52,
+   "end": 17.76
+  },
+  {
+   "w": "descalzo",
+   "start": 17.84,
+   "end": 18.32
+  },
+  {
+   "w": "sobre",
+   "start": 18.4,
+   "end": 18.56
+  },
+  {
+   "w": "un",
+   "start": 18.64,
+   "end": 18.68
+  },
+  {
+   "w": "piso",
+   "start": 18.72,
+   "end": 18.96
+  },
+  {
+   "w": "helado",
+   "start": 19.04,
+   "end": 19.36
+  },
+  {
+   "w": "y",
+   "start": 19.44,
+   "end": 19.52
+  },
+  {
+   "w": "no",
+   "start": 19.68,
+   "end": 19.76
+  },
+  {
+   "w": "enfermarte",
+   "start": 19.84,
+   "end": 20.48
+  },
+  {
+   "w": "si",
+   "start": 20.64,
+   "end": 20.72
+  },
+  {
+   "w": "no",
+   "start": 20.88,
+   "end": 21.04
+  },
+  {
+   "w": "entras",
+   "start": 21.12,
+   "end": 21.44
+  },
+  {
+   "w": "en",
+   "start": 21.48,
+   "end": 21.52
+  },
+  {
+   "w": "contacto",
+   "start": 21.6,
+   "end": 22.04
+  },
+  {
+   "w": "con",
+   "start": 22.08,
+   "end": 22.16
+  },
+  {
+   "w": "un",
+   "start": 22.24,
+   "end": 22.32
+  },
+  {
+   "w": "virus.",
+   "start": 22.36,
+   "end": 22.8
+  },
+  {
+   "w": "El",
+   "start": 23.12,
+   "end": 23.2
+  },
+  {
+   "w": "frío",
+   "start": 23.28,
+   "end": 23.6
+  },
+  {
+   "w": "no",
+   "start": 23.84,
+   "end": 23.92
+  },
+  {
+   "w": "los",
+   "start": 24.0,
+   "end": 24.16
+  },
+  {
+   "w": "crea",
+   "start": 24.24,
+   "end": 24.4
+  },
+  {
+   "w": "de",
+   "start": 24.48,
+   "end": 24.56
+  },
+  {
+   "w": "la",
+   "start": 24.6,
+   "end": 24.64
+  },
+  {
+   "w": "nada.",
+   "start": 24.72,
+   "end": 25.2
+  },
+  {
+   "w": "Pero",
+   "start": 25.44,
+   "end": 25.52
+  },
+  {
+   "w": "hicieron",
+   "start": 25.6,
+   "end": 25.92
+  },
+  {
+   "w": "una",
+   "start": 26.0,
+   "end": 26.08
+  },
+  {
+   "w": "prueba",
+   "start": 26.16,
+   "end": 26.4
+  },
+  {
+   "w": "con",
+   "start": 26.48,
+   "end": 26.64
+  },
+  {
+   "w": "180",
+   "start": 26.8,
+   "end": 27.12
+  },
+  {
+   "w": "personas.",
+   "start": 27.2,
+   "end": 28.24
+  },
+  {
+   "w": "La",
+   "start": 28.56,
+   "end": 28.64
+  },
+  {
+   "w": "mitad",
+   "start": 28.76,
+   "end": 29.12
+  },
+  {
+   "w": "metió",
+   "start": 29.2,
+   "end": 29.44
+  },
+  {
+   "w": "los",
+   "start": 29.52,
+   "end": 29.6
+  },
+  {
+   "w": "pies",
+   "start": 29.72,
+   "end": 29.84
+  },
+  {
+   "w": "en",
+   "start": 29.88,
+   "end": 29.92
+  },
+  {
+   "w": "agua",
+   "start": 30.0,
+   "end": 30.16
+  },
+  {
+   "w": "fría",
+   "start": 30.24,
+   "end": 30.48
+  },
+  {
+   "w": "durante",
+   "start": 30.56,
+   "end": 30.96
+  },
+  {
+   "w": "veinte",
+   "start": 31.04,
+   "end": 31.36
+  },
+  {
+   "w": "minutos.",
+   "start": 31.44,
+   "end": 32.16
+  },
+  {
+   "w": "En",
+   "start": 32.4,
+   "end": 32.48
+  },
+  {
+   "w": "los",
+   "start": 32.52,
+   "end": 32.56
+  },
+  {
+   "w": "días",
+   "start": 32.64,
+   "end": 32.8
+  },
+  {
+   "w": "siguientes,",
+   "start": 32.88,
+   "end": 33.6
+  },
+  {
+   "w": "13",
+   "start": 33.68,
+   "end": 34.0
+  },
+  {
+   "w": "de",
+   "start": 34.08,
+   "end": 34.16
+  },
+  {
+   "w": "esas",
+   "start": 34.24,
+   "end": 34.4
+  },
+  {
+   "w": "personas",
+   "start": 34.48,
+   "end": 34.88
+  },
+  {
+   "w": "desarrollaron",
+   "start": 34.96,
+   "end": 35.6
+  },
+  {
+   "w": "un",
+   "start": 35.64,
+   "end": 35.68
+  },
+  {
+   "w": "resfriado.",
+   "start": 35.8,
+   "end": 36.32
+  },
+  {
+   "w": "Del",
+   "start": 36.72,
+   "end": 36.88
+  },
+  {
+   "w": "otro",
+   "start": 36.92,
+   "end": 37.04
+  },
+  {
+   "w": "grupo,",
+   "start": 37.12,
+   "end": 37.6
+  },
+  {
+   "w": "que",
+   "start": 37.68,
+   "end": 37.76
+  },
+  {
+   "w": "no",
+   "start": 37.84,
+   "end": 37.92
+  },
+  {
+   "w": "enfrió",
+   "start": 38.0,
+   "end": 38.32
+  },
+  {
+   "w": "sus",
+   "start": 38.4,
+   "end": 38.48
+  },
+  {
+   "w": "pies,",
+   "start": 38.56,
+   "end": 39.04
+  },
+  {
+   "w": "solo",
+   "start": 39.12,
+   "end": 39.28
+  },
+  {
+   "w": "fueron",
+   "start": 39.36,
+   "end": 39.68
+  },
+  {
+   "w": "cinco.",
+   "start": 39.84,
+   "end": 40.48
+  },
+  {
+   "w": "¿Entonces",
+   "start": 40.72,
+   "end": 41.28
+  },
+  {
+   "w": "cómo",
+   "start": 41.44,
+   "end": 41.6
+  },
+  {
+   "w": "se",
+   "start": 41.64,
+   "end": 41.68
+  },
+  {
+   "w": "explica?",
+   "start": 41.76,
+   "end": 42.24
+  },
+  {
+   "w": "Cuando",
+   "start": 42.8,
+   "end": 42.96
+  },
+  {
+   "w": "la",
+   "start": 43.04,
+   "end": 43.12
+  },
+  {
+   "w": "nariz",
+   "start": 43.2,
+   "end": 43.44
+  },
+  {
+   "w": "se",
+   "start": 43.48,
+   "end": 43.52
+  },
+  {
+   "w": "enfría,",
+   "start": 43.6,
+   "end": 44.24
+  },
+  {
+   "w": "algunas",
+   "start": 44.32,
+   "end": 44.64
+  },
+  {
+   "w": "de",
+   "start": 44.68,
+   "end": 44.72
+  },
+  {
+   "w": "sus",
+   "start": 44.8,
+   "end": 44.88
+  },
+  {
+   "w": "defensas",
+   "start": 44.96,
+   "end": 45.36
+  },
+  {
+   "w": "naturales",
+   "start": 45.4,
+   "end": 45.92
+  },
+  {
+   "w": "pueden",
+   "start": 46.0,
+   "end": 46.24
+  },
+  {
+   "w": "funcionar",
+   "start": 46.32,
+   "end": 46.72
+  },
+  {
+   "w": "con",
+   "start": 46.88,
+   "end": 47.04
+  },
+  {
+   "w": "menos",
+   "start": 47.12,
+   "end": 47.36
+  },
+  {
+   "w": "eficacia.",
+   "start": 47.44,
+   "end": 48.2
+  },
+  {
+   "w": "Esto",
+   "start": 48.4,
+   "end": 48.72
+  },
+  {
+   "w": "podría",
+   "start": 48.8,
+   "end": 49.12
+  },
+  {
+   "w": "facilitar",
+   "start": 49.2,
+   "end": 49.6
+  },
+  {
+   "w": "que",
+   "start": 49.68,
+   "end": 49.84
+  },
+  {
+   "w": "ciertos",
+   "start": 49.92,
+   "end": 50.32
+  },
+  {
+   "w": "virus",
+   "start": 50.4,
+   "end": 50.64
+  },
+  {
+   "w": "se",
+   "start": 50.72,
+   "end": 50.8
+  },
+  {
+   "w": "multipliquen.",
+   "start": 50.92,
+   "end": 51.64
+  },
+  {
+   "w": "Y",
+   "start": 51.84,
+   "end": 51.92
+  },
+  {
+   "w": "aquí",
+   "start": 52.08,
+   "end": 52.32
+  },
+  {
+   "w": "viene",
+   "start": 52.4,
+   "end": 52.64
+  },
+  {
+   "w": "lo",
+   "start": 52.68,
+   "end": 52.72
+  },
+  {
+   "w": "curioso:",
+   "start": 52.8,
+   "end": 53.6
+  },
+  {
+   "w": "puedes",
+   "start": 53.64,
+   "end": 53.92
+  },
+  {
+   "w": "tener",
+   "start": 54.04,
+   "end": 54.16
+  },
+  {
+   "w": "un",
+   "start": 54.24,
+   "end": 54.32
+  },
+  {
+   "w": "virus",
+   "start": 54.36,
+   "end": 54.56
+  },
+  {
+   "w": "en",
+   "start": 54.64,
+   "end": 54.72
+  },
+  {
+   "w": "tu",
+   "start": 54.8,
+   "end": 54.88
+  },
+  {
+   "w": "cuerpo",
+   "start": 54.96,
+   "end": 55.2
+  },
+  {
+   "w": "sin",
+   "start": 55.28,
+   "end": 55.44
+  },
+  {
+   "w": "sentir",
+   "start": 55.52,
+   "end": 55.92
+  },
+  {
+   "w": "ningún",
+   "start": 56.0,
+   "end": 56.48
+  },
+  {
+   "w": "síntoma.",
+   "start": 56.56,
+   "end": 57.28
+  },
+  {
+   "w": "Así",
+   "start": 57.52,
+   "end": 57.68
+  },
+  {
+   "w": "que",
+   "start": 57.76,
+   "end": 57.84
+  },
+  {
+   "w": "mojarte",
+   "start": 58.0,
+   "end": 58.48
+  },
+  {
+   "w": "los",
+   "start": 58.56,
+   "end": 58.64
+  },
+  {
+   "w": "pies",
+   "start": 58.72,
+   "end": 58.96
+  },
+  {
+   "w": "no",
+   "start": 59.12,
+   "end": 59.2
+  },
+  {
+   "w": "te",
+   "start": 59.28,
+   "end": 59.36
+  },
+  {
+   "w": "contagia,",
+   "start": 59.48,
+   "end": 60.16
+  },
+  {
+   "w": "pero",
+   "start": 60.24,
+   "end": 60.373
+  },
+  {
+   "w": "el",
+   "start": 60.427,
+   "end": 60.48
+  },
+  {
+   "w": "frío",
+   "start": 60.56,
+   "end": 60.88
+  },
+  {
+   "w": "podría",
+   "start": 60.96,
+   "end": 61.28
+  },
+  {
+   "w": "favorecer",
+   "start": 61.36,
+   "end": 61.84
+  },
+  {
+   "w": "que",
+   "start": 61.92,
+   "end": 62.0
+  },
+  {
+   "w": "un",
+   "start": 62.08,
+   "end": 62.16
+  },
+  {
+   "w": "virus",
+   "start": 62.24,
+   "end": 62.48
+  },
+  {
+   "w": "que",
+   "start": 62.56,
+   "end": 62.64
+  },
+  {
+   "w": "ya",
+   "start": 62.72,
+   "end": 62.88
+  },
+  {
+   "w": "tenías",
+   "start": 62.96,
+   "end": 63.44
+  },
+  {
+   "w": "termine",
+   "start": 63.56,
+   "end": 63.92
+  },
+  {
+   "w": "provocándote",
+   "start": 64.04,
+   "end": 64.56
+  },
+  {
+   "w": "un",
+   "start": 64.6,
+   "end": 64.64
+  },
+  {
+   "w": "resfriado.",
+   "start": 64.72,
+   "end": 65.68
+  },
+  {
+   "w": "Al",
+   "start": 65.76,
+   "end": 65.84
+  },
+  {
+   "w": "final,",
+   "start": 66.04,
+   "end": 66.4
+  },
+  {
+   "w": "tu",
+   "start": 66.48,
+   "end": 66.56
+  },
+  {
+   "w": "mamá",
+   "start": 66.613,
+   "end": 66.8
+  },
+  {
+   "w": "no",
+   "start": 67.04,
+   "end": 67.12
+  },
+  {
+   "w": "estaba",
+   "start": 67.2,
+   "end": 67.52
+  },
+  {
+   "w": "tan",
+   "start": 67.6,
+   "end": 67.68
+  },
+  {
+   "w": "equivocada…",
+   "start": 67.76,
+   "end": 68.72
+  },
+  {
+   "w": "¡pero",
+   "start": 68.773,
+   "end": 68.933
+  },
+  {
+   "w": "le",
+   "start": 68.987,
+   "end": 69.04
+  },
+  {
+   "w": "faltaba",
+   "start": 69.08,
+   "end": 69.44
+  },
+  {
+   "w": "la",
+   "start": 69.52,
+   "end": 69.56
+  },
+  {
+   "w": "explicación",
+   "start": 69.6,
+   "end": 70.08
+  },
+  {
+   "w": "científica!",
+   "start": 70.16,
+   "end": 71.04
+  }
+ ]
+}

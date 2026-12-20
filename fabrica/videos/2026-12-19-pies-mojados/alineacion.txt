@@ -1,0 +1,18 @@
+  0.00-  3.68  ¿Si andas descalzo o te mojas los pies, te puedes enfermar?
+  4.08-  5.84  Tu mamá siempre te dijo que sí.
+  6.32- 12.48  Pero lo curioso es que unos científicos hicieron un experimento y encontraron algo bastante interesante.
+ 12.96- 16.96  El resfriado no lo provoca el frío, lo provoca un virus.
+ 17.20- 22.80  Puedes caminar descalzo sobre un piso helado y no enfermarte si no entras en contacto con un virus.
+ 23.12- 25.20  El frío no los crea de la nada.
+ 25.44- 28.24  Pero hicieron una prueba con 180 personas.
+ 28.56- 32.16  La mitad metió los pies en agua fría durante veinte minutos.
+ 32.40- 36.32  En los días siguientes, 13 de esas personas desarrollaron un resfriado.
+ 36.72- 40.48  Del otro grupo, que no enfrió sus pies, solo fueron cinco.
+ 40.72- 42.24  ¿Entonces cómo se explica?
+ 42.80- 48.20  Cuando la nariz se enfría, algunas de sus defensas naturales pueden funcionar con menos eficacia.
+ 48.40- 51.64  Esto podría facilitar que ciertos virus se multipliquen.
+ 51.84- 53.60  Y aquí viene lo curioso:
+ 53.64- 57.28  puedes tener un virus en tu cuerpo sin sentir ningún síntoma.
+ 57.52- 65.68  Así que mojarte los pies no te contagia, pero el frío podría favorecer que un virus que ya tenías termine provocándote un resfriado.
+ 65.76- 71.04  Al final, tu mamá no estaba tan equivocada… ¡pero le faltaba la explicación científica!
+(tiempos exactos de ElevenLabs)
