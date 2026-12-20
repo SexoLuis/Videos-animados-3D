@@ -1,0 +1,840 @@
+{
+ "duracion": 58.749388,
+ "palabras": [
+  {
+   "w": "¿Por",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "qué",
+   "start": 0.2,
+   "end": 0.24
+  },
+  {
+   "w": "te",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "w": "salen",
+   "start": 0.48,
+   "end": 0.72
+  },
+  {
+   "w": "manchas",
+   "start": 0.8,
+   "end": 1.12
+  },
+  {
+   "w": "en",
+   "start": 1.16,
+   "end": 1.2
+  },
+  {
+   "w": "la",
+   "start": 1.28,
+   "end": 1.36
+  },
+  {
+   "w": "piel,",
+   "start": 1.44,
+   "end": 1.92
+  },
+  {
+   "w": "y",
+   "start": 2.0,
+   "end": 2.16
+  },
+  {
+   "w": "cuál",
+   "start": 2.4,
+   "end": 2.56
+  },
+  {
+   "w": "es",
+   "start": 2.64,
+   "end": 2.72
+  },
+  {
+   "w": "la",
+   "start": 2.76,
+   "end": 2.8
+  },
+  {
+   "w": "peligrosa?",
+   "start": 2.88,
+   "end": 3.44
+  },
+  {
+   "w": "Casi",
+   "start": 3.92,
+   "end": 4.24
+  },
+  {
+   "w": "todas",
+   "start": 4.36,
+   "end": 4.64
+  },
+  {
+   "w": "son",
+   "start": 4.72,
+   "end": 4.8
+  },
+  {
+   "w": "la",
+   "start": 4.88,
+   "end": 4.96
+  },
+  {
+   "w": "misma",
+   "start": 5.12,
+   "end": 5.36
+  },
+  {
+   "w": "culpable:",
+   "start": 5.44,
+   "end": 6.32
+  },
+  {
+   "w": "la",
+   "start": 6.4,
+   "end": 6.48
+  },
+  {
+   "w": "melanina,",
+   "start": 6.56,
+   "end": 7.36
+  },
+  {
+   "w": "tu",
+   "start": 7.44,
+   "end": 7.52
+  },
+  {
+   "w": "pigmento",
+   "start": 7.6,
+   "end": 7.92
+  },
+  {
+   "w": "natural,",
+   "start": 8.0,
+   "end": 8.64
+  },
+  {
+   "w": "acumulada",
+   "start": 8.72,
+   "end": 9.28
+  },
+  {
+   "w": "donde",
+   "start": 9.36,
+   "end": 9.6
+  },
+  {
+   "w": "no",
+   "start": 9.76,
+   "end": 9.84
+  },
+  {
+   "w": "debería.",
+   "start": 9.92,
+   "end": 10.64
+  },
+  {
+   "w": "Piensa",
+   "start": 10.88,
+   "end": 11.12
+  },
+  {
+   "w": "en",
+   "start": 11.2,
+   "end": 11.28
+  },
+  {
+   "w": "ella",
+   "start": 11.4,
+   "end": 11.52
+  },
+  {
+   "w": "como",
+   "start": 11.6,
+   "end": 11.76
+  },
+  {
+   "w": "tinta:",
+   "start": 11.92,
+   "end": 12.72
+  },
+  {
+   "w": "unas",
+   "start": 12.84,
+   "end": 12.96
+  },
+  {
+   "w": "células",
+   "start": 13.0,
+   "end": 13.36
+  },
+  {
+   "w": "llamadas",
+   "start": 13.4,
+   "end": 13.76
+  },
+  {
+   "w": "melanocitos",
+   "start": 13.84,
+   "end": 14.56
+  },
+  {
+   "w": "la",
+   "start": 14.64,
+   "end": 14.72
+  },
+  {
+   "w": "fabrican",
+   "start": 14.92,
+   "end": 15.28
+  },
+  {
+   "w": "para",
+   "start": 15.36,
+   "end": 15.44
+  },
+  {
+   "w": "protegerte",
+   "start": 15.52,
+   "end": 16.0
+  },
+  {
+   "w": "del",
+   "start": 16.08,
+   "end": 16.24
+  },
+  {
+   "w": "sol,",
+   "start": 16.32,
+   "end": 16.72
+  },
+  {
+   "w": "como",
+   "start": 16.8,
+   "end": 16.88
+  },
+  {
+   "w": "una",
+   "start": 16.96,
+   "end": 17.12
+  },
+  {
+   "w": "sombrilla",
+   "start": 17.28,
+   "end": 17.68
+  },
+  {
+   "w": "microscópica.",
+   "start": 17.76,
+   "end": 18.56
+  },
+  {
+   "w": "El",
+   "start": 18.96,
+   "end": 19.12
+  },
+  {
+   "w": "problema",
+   "start": 19.2,
+   "end": 19.52
+  },
+  {
+   "w": "viene",
+   "start": 19.6,
+   "end": 19.84
+  },
+  {
+   "w": "cuando",
+   "start": 19.92,
+   "end": 20.16
+  },
+  {
+   "w": "esa",
+   "start": 20.28,
+   "end": 20.4
+  },
+  {
+   "w": "fábrica",
+   "start": 20.48,
+   "end": 20.88
+  },
+  {
+   "w": "se",
+   "start": 20.96,
+   "end": 21.04
+  },
+  {
+   "w": "descontrola",
+   "start": 21.16,
+   "end": 21.8
+  },
+  {
+   "w": "por",
+   "start": 21.84,
+   "end": 22.0
+  },
+  {
+   "w": "zonas.",
+   "start": 22.08,
+   "end": 22.68
+  },
+  {
+   "w": "El",
+   "start": 22.88,
+   "end": 22.96
+  },
+  {
+   "w": "sol",
+   "start": 23.04,
+   "end": 23.2
+  },
+  {
+   "w": "de",
+   "start": 23.24,
+   "end": 23.28
+  },
+  {
+   "w": "años,",
+   "start": 23.44,
+   "end": 24.0
+  },
+  {
+   "w": "las",
+   "start": 24.08,
+   "end": 24.16
+  },
+  {
+   "w": "hormonas",
+   "start": 24.2,
+   "end": 24.56
+  },
+  {
+   "w": "del",
+   "start": 24.6,
+   "end": 24.64
+  },
+  {
+   "w": "embarazo",
+   "start": 24.72,
+   "end": 25.28
+  },
+  {
+   "w": "o",
+   "start": 25.36,
+   "end": 25.44
+  },
+  {
+   "w": "hasta",
+   "start": 25.52,
+   "end": 25.68
+  },
+  {
+   "w": "una",
+   "start": 25.76,
+   "end": 25.84
+  },
+  {
+   "w": "espinilla",
+   "start": 25.92,
+   "end": 26.4
+  },
+  {
+   "w": "que",
+   "start": 26.44,
+   "end": 26.48
+  },
+  {
+   "w": "te",
+   "start": 26.56,
+   "end": 26.6
+  },
+  {
+   "w": "exprimiste",
+   "start": 26.64,
+   "end": 27.28
+  },
+  {
+   "w": "pueden",
+   "start": 27.44,
+   "end": 27.76
+  },
+  {
+   "w": "dejar",
+   "start": 27.84,
+   "end": 28.08
+  },
+  {
+   "w": "la",
+   "start": 28.16,
+   "end": 28.24
+  },
+  {
+   "w": "marca:",
+   "start": 28.4,
+   "end": 28.96
+  },
+  {
+   "w": "la",
+   "start": 29.0,
+   "end": 29.04
+  },
+  {
+   "w": "mancha",
+   "start": 29.12,
+   "end": 29.36
+  },
+  {
+   "w": "oscura",
+   "start": 29.44,
+   "end": 29.76
+  },
+  {
+   "w": "que",
+   "start": 29.84,
+   "end": 29.92
+  },
+  {
+   "w": "ves",
+   "start": 30.08,
+   "end": 30.24
+  },
+  {
+   "w": "es",
+   "start": 30.36,
+   "end": 30.48
+  },
+  {
+   "w": "tinta",
+   "start": 30.56,
+   "end": 30.88
+  },
+  {
+   "w": "de",
+   "start": 30.96,
+   "end": 31.04
+  },
+  {
+   "w": "más,",
+   "start": 31.12,
+   "end": 31.6
+  },
+  {
+   "w": "guardada",
+   "start": 31.72,
+   "end": 32.08
+  },
+  {
+   "w": "como",
+   "start": 32.16,
+   "end": 32.24
+  },
+  {
+   "w": "recuerdo.",
+   "start": 32.32,
+   "end": 33.2
+  },
+  {
+   "w": "Por",
+   "start": 33.24,
+   "end": 33.28
+  },
+  {
+   "w": "eso",
+   "start": 33.36,
+   "end": 33.52
+  },
+  {
+   "w": "el",
+   "start": 33.56,
+   "end": 33.6
+  },
+  {
+   "w": "melasma",
+   "start": 33.68,
+   "end": 34.08
+  },
+  {
+   "w": "aparece",
+   "start": 34.16,
+   "end": 34.4
+  },
+  {
+   "w": "en",
+   "start": 34.48,
+   "end": 34.52
+  },
+  {
+   "w": "la",
+   "start": 34.56,
+   "end": 34.64
+  },
+  {
+   "w": "cara",
+   "start": 34.72,
+   "end": 35.04
+  },
+  {
+   "w": "y",
+   "start": 35.08,
+   "end": 35.12
+  },
+  {
+   "w": "las",
+   "start": 35.2,
+   "end": 35.28
+  },
+  {
+   "w": "manchas",
+   "start": 35.36,
+   "end": 35.68
+  },
+  {
+   "w": "de",
+   "start": 35.72,
+   "end": 35.76
+  },
+  {
+   "w": "la",
+   "start": 35.84,
+   "end": 35.88
+  },
+  {
+   "w": "edad",
+   "start": 35.92,
+   "end": 36.16
+  },
+  {
+   "w": "en",
+   "start": 36.24,
+   "end": 36.32
+  },
+  {
+   "w": "las",
+   "start": 36.4,
+   "end": 36.48
+  },
+  {
+   "w": "manos,",
+   "start": 36.64,
+   "end": 37.2
+  },
+  {
+   "w": "justo",
+   "start": 37.28,
+   "end": 37.68
+  },
+  {
+   "w": "donde",
+   "start": 37.76,
+   "end": 38.08
+  },
+  {
+   "w": "más",
+   "start": 38.12,
+   "end": 38.32
+  },
+  {
+   "w": "te",
+   "start": 38.36,
+   "end": 38.4
+  },
+  {
+   "w": "pega",
+   "start": 38.48,
+   "end": 38.64
+  },
+  {
+   "w": "el",
+   "start": 38.72,
+   "end": 38.8
+  },
+  {
+   "w": "sol.",
+   "start": 38.92,
+   "end": 39.52
+  },
+  {
+   "w": "¿Y",
+   "start": 39.547,
+   "end": 39.6
+  },
+  {
+   "w": "la",
+   "start": 39.64,
+   "end": 39.68
+  },
+  {
+   "w": "peligrosa?",
+   "start": 39.76,
+   "end": 40.64
+  },
+  {
+   "w": "La",
+   "start": 40.68,
+   "end": 40.72
+  },
+  {
+   "w": "que",
+   "start": 40.8,
+   "end": 40.96
+  },
+  {
+   "w": "cambia:",
+   "start": 41.093,
+   "end": 41.76
+  },
+  {
+   "w": "crece,",
+   "start": 41.88,
+   "end": 42.4
+  },
+  {
+   "w": "tiene",
+   "start": 42.44,
+   "end": 42.64
+  },
+  {
+   "w": "bordes",
+   "start": 42.72,
+   "end": 42.96
+  },
+  {
+   "w": "irregulares,",
+   "start": 43.04,
+   "end": 43.92
+  },
+  {
+   "w": "varios",
+   "start": 44.0,
+   "end": 44.24
+  },
+  {
+   "w": "colores",
+   "start": 44.32,
+   "end": 44.8
+  },
+  {
+   "w": "o",
+   "start": 44.84,
+   "end": 44.88
+  },
+  {
+   "w": "pica",
+   "start": 45.04,
+   "end": 45.36
+  },
+  {
+   "w": "y",
+   "start": 45.44,
+   "end": 45.52
+  },
+  {
+   "w": "sangra.",
+   "start": 45.6,
+   "end": 46.4
+  },
+  {
+   "w": "Esa",
+   "start": 46.44,
+   "end": 46.72
+  },
+  {
+   "w": "no",
+   "start": 46.8,
+   "end": 46.96
+  },
+  {
+   "w": "es",
+   "start": 47.04,
+   "end": 47.12
+  },
+  {
+   "w": "tinta",
+   "start": 47.2,
+   "end": 47.44
+  },
+  {
+   "w": "inocente,",
+   "start": 47.52,
+   "end": 48.32
+  },
+  {
+   "w": "puede",
+   "start": 48.373,
+   "end": 48.48
+  },
+  {
+   "w": "ser",
+   "start": 48.56,
+   "end": 48.72
+  },
+  {
+   "w": "tu",
+   "start": 48.8,
+   "end": 48.88
+  },
+  {
+   "w": "piel",
+   "start": 49.0,
+   "end": 49.12
+  },
+  {
+   "w": "pidiendo",
+   "start": 49.2,
+   "end": 49.6
+  },
+  {
+   "w": "ayuda,",
+   "start": 49.68,
+   "end": 50.24
+  },
+  {
+   "w": "y",
+   "start": 50.28,
+   "end": 50.32
+  },
+  {
+   "w": "se",
+   "start": 50.4,
+   "end": 50.48
+  },
+  {
+   "w": "revisa",
+   "start": 50.56,
+   "end": 50.88
+  },
+  {
+   "w": "con",
+   "start": 50.96,
+   "end": 51.04
+  },
+  {
+   "w": "un",
+   "start": 51.12,
+   "end": 51.16
+  },
+  {
+   "w": "dermatólogo.",
+   "start": 51.2,
+   "end": 52.24
+  },
+  {
+   "w": "Tu",
+   "start": 52.28,
+   "end": 52.32
+  },
+  {
+   "w": "piel",
+   "start": 52.48,
+   "end": 52.72
+  },
+  {
+   "w": "lleva",
+   "start": 52.773,
+   "end": 52.92
+  },
+  {
+   "w": "la",
+   "start": 52.96,
+   "end": 53.04
+  },
+  {
+   "w": "cuenta",
+   "start": 53.12,
+   "end": 53.44
+  },
+  {
+   "w": "de",
+   "start": 53.56,
+   "end": 53.68
+  },
+  {
+   "w": "cada",
+   "start": 53.76,
+   "end": 54.0
+  },
+  {
+   "w": "verano;",
+   "start": 54.08,
+   "end": 54.8
+  },
+  {
+   "w": "el",
+   "start": 54.84,
+   "end": 54.88
+  },
+  {
+   "w": "protector",
+   "start": 54.96,
+   "end": 55.28
+  },
+  {
+   "w": "solar",
+   "start": 55.36,
+   "end": 55.68
+  },
+  {
+   "w": "es",
+   "start": 55.76,
+   "end": 55.84
+  },
+  {
+   "w": "como",
+   "start": 55.92,
+   "end": 56.0
+  },
+  {
+   "w": "pagar",
+   "start": 56.08,
+   "end": 56.32
+  },
+  {
+   "w": "la",
+   "start": 56.4,
+   "end": 56.48
+  },
+  {
+   "w": "deuda",
+   "start": 56.56,
+   "end": 56.96
+  },
+  {
+   "w": "antes",
+   "start": 57.16,
+   "end": 57.36
+  },
+  {
+   "w": "de",
+   "start": 57.4,
+   "end": 57.44
+  },
+  {
+   "w": "que",
+   "start": 57.48,
+   "end": 57.52
+  },
+  {
+   "w": "te",
+   "start": 57.6,
+   "end": 57.68
+  },
+  {
+   "w": "cobre",
+   "start": 57.76,
+   "end": 57.92
+  },
+  {
+   "w": "intereses.",
+   "start": 58.08,
+   "end": 58.8
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+[
+{
+"desde": 0,
+"hasta": 1.9,
+"tipo": "naturaleza",
+"g": 0.2
+},
+{
+"desde": 1.9,
+"hasta": 22.8,
+"tipo": "cuerpo",
+"g": 0.2
+},
+{
+"desde": 22.8,
+"hasta": 24.0,
+"tipo": "naturaleza",
+"g": 0.2
+},
+{
+"desde": 24.0,
+"hasta": 25.3,
+"tipo": "noche",
+"g": 0.15
+},
+{
+"desde": 25.3,
+"hasta": 27.4,
+"tipo": "lluvia",
+"g": 0.1
+},
+{
+"desde": 27.4,
+"hasta": 33.2,
+"tipo": "cuerpo",
+"g": 0.2
+},
+{
+"desde": 33.2,
+"hasta": 35.0,
+"tipo": "naturaleza",
+"g": 0.2
+},
+{
+"desde": 35.0,
+"hasta": 37.2,
+"tipo": "calle",
+"g": 0.15
+},
+{
+"desde": 37.2,
+"hasta": 50.2,
+"tipo": "cuerpo",
+"g": 0.2
+},
+{
+"desde": 50.2,
+"hasta": 52.2,
+"tipo": "oficina",
+"g": 0.15
+},
+{
+"desde": 52.2,
+"hasta": 54.8,
+"tipo": "cuerpo",
+"g": 0.2
+},
+{
+"desde": 54.8,
+"hasta": 57.1,
+"tipo": "oficina",
+"g": 0.15
+},
+{
+"desde": 57.1,
+"hasta": 62.0,
+"tipo": "naturaleza",
+"g": 0.2
+}
+]
