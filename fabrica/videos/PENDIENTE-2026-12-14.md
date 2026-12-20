@@ -13,3 +13,4 @@ Ideas aún sin usar: doble chorro, tripas que rugen.
 19-dic tarea diaria: aguantar-gases (553) y horas-dormir (546,5); tiempos con scribe (0). Preguntas reales aún sin usar: aguantarse las ganas de orinar, tronarse el cuello, rodillas que truenan en escaleras, celular junto a la cama, comer algo caducado, dolor de estómago con hambre, la siesta.
 20-dic tarea diaria: doble-chorro (475) y comida-caducada (494,5); tiempos con scribe (0). Total: 969,5 créditos; quedan ≈11 080. Ideas aún sin usar: aguantarse las ganas de orinar, tronarse el cuello, rodillas que truenan en escaleras, celular junto a la cama, dolor de estómago con hambre, la siesta, tripas que rugen, senos antes de la regla.
 20-dic guion del usuario: embarazo-olores (664 de voz; la transcripción con scribe mostró 165 de precio pero no se descontó del saldo). Quedan 10 417.
+20-dic tanda extra: senos-regla (560) y rodillas-escaleras (564). Quedan 9 293.
