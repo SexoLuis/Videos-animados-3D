@@ -1,0 +1,880 @@
+{
+ "duracion": 67.787755,
+ "palabras": [
+  {
+   "w": "¿Pasa",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "w": "algo",
+   "start": 0.44,
+   "end": 0.56
+  },
+  {
+   "w": "si",
+   "start": 0.64,
+   "end": 0.72
+  },
+  {
+   "w": "te",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "w": "comes",
+   "start": 1.08,
+   "end": 1.28
+  },
+  {
+   "w": "algo",
+   "start": 1.4,
+   "end": 1.52
+  },
+  {
+   "w": "caducado?",
+   "start": 1.6,
+   "end": 2.4
+  },
+  {
+   "w": "Depende",
+   "start": 2.64,
+   "end": 3.04
+  },
+  {
+   "w": "de",
+   "start": 3.08,
+   "end": 3.12
+  },
+  {
+   "w": "qué",
+   "start": 3.2,
+   "end": 3.36
+  },
+  {
+   "w": "fecha",
+   "start": 3.44,
+   "end": 3.76
+  },
+  {
+   "w": "diga",
+   "start": 3.8,
+   "end": 4.0
+  },
+  {
+   "w": "la",
+   "start": 4.04,
+   "end": 4.08
+  },
+  {
+   "w": "etiqueta.",
+   "start": 4.16,
+   "end": 4.88
+  },
+  {
+   "w": "Abres",
+   "start": 5.12,
+   "end": 5.36
+  },
+  {
+   "w": "el",
+   "start": 5.44,
+   "end": 5.52
+  },
+  {
+   "w": "refri,",
+   "start": 5.68,
+   "end": 6.16
+  },
+  {
+   "w": "encuentras",
+   "start": 6.28,
+   "end": 6.64
+  },
+  {
+   "w": "un",
+   "start": 6.72,
+   "end": 6.8
+  },
+  {
+   "w": "yogur",
+   "start": 6.853,
+   "end": 7.04
+  },
+  {
+   "w": "que",
+   "start": 7.12,
+   "end": 7.2
+  },
+  {
+   "w": "venció",
+   "start": 7.24,
+   "end": 7.52
+  },
+  {
+   "w": "ayer",
+   "start": 7.72,
+   "end": 7.92
+  },
+  {
+   "w": "y",
+   "start": 8.0,
+   "end": 8.08
+  },
+  {
+   "w": "te",
+   "start": 8.16,
+   "end": 8.24
+  },
+  {
+   "w": "quedas",
+   "start": 8.267,
+   "end": 8.48
+  },
+  {
+   "w": "pensando:",
+   "start": 8.56,
+   "end": 9.12
+  },
+  {
+   "w": "¿lo",
+   "start": 9.52,
+   "end": 9.6
+  },
+  {
+   "w": "como",
+   "start": 9.76,
+   "end": 10.08
+  },
+  {
+   "w": "o",
+   "start": 10.24,
+   "end": 10.32
+  },
+  {
+   "w": "lo",
+   "start": 10.36,
+   "end": 10.4
+  },
+  {
+   "w": "tiro?",
+   "start": 10.56,
+   "end": 10.88
+  },
+  {
+   "w": "Primero,",
+   "start": 11.44,
+   "end": 12.0
+  },
+  {
+   "w": "el",
+   "start": 12.08,
+   "end": 12.16
+  },
+  {
+   "w": "truco:",
+   "start": 12.24,
+   "end": 12.96
+  },
+  {
+   "w": "hay",
+   "start": 13.08,
+   "end": 13.2
+  },
+  {
+   "w": "dos",
+   "start": 13.28,
+   "end": 13.52
+  },
+  {
+   "w": "tipos",
+   "start": 13.6,
+   "end": 13.84
+  },
+  {
+   "w": "de",
+   "start": 13.92,
+   "end": 14.0
+  },
+  {
+   "w": "fecha.",
+   "start": 14.08,
+   "end": 14.68
+  },
+  {
+   "w": "«Consumir",
+   "start": 14.96,
+   "end": 15.44
+  },
+  {
+   "w": "preferentemente",
+   "start": 15.52,
+   "end": 16.4
+  },
+  {
+   "w": "antes",
+   "start": 16.56,
+   "end": 16.96
+  },
+  {
+   "w": "de»",
+   "start": 17.04,
+   "end": 17.28
+  },
+  {
+   "w": "habla",
+   "start": 17.52,
+   "end": 17.76
+  },
+  {
+   "w": "de",
+   "start": 17.84,
+   "end": 17.92
+  },
+  {
+   "w": "calidad.",
+   "start": 18.0,
+   "end": 18.76
+  },
+  {
+   "w": "Después",
+   "start": 18.96,
+   "end": 19.28
+  },
+  {
+   "w": "de",
+   "start": 19.32,
+   "end": 19.36
+  },
+  {
+   "w": "ese",
+   "start": 19.48,
+   "end": 19.6
+  },
+  {
+   "w": "día,",
+   "start": 19.72,
+   "end": 20.0
+  },
+  {
+   "w": "unas",
+   "start": 20.12,
+   "end": 20.24
+  },
+  {
+   "w": "galletas",
+   "start": 20.28,
+   "end": 20.88
+  },
+  {
+   "w": "o",
+   "start": 20.92,
+   "end": 20.96
+  },
+  {
+   "w": "un",
+   "start": 21.04,
+   "end": 21.08
+  },
+  {
+   "w": "cereal",
+   "start": 21.12,
+   "end": 21.52
+  },
+  {
+   "w": "pueden",
+   "start": 21.6,
+   "end": 21.84
+  },
+  {
+   "w": "estar",
+   "start": 22.0,
+   "end": 22.16
+  },
+  {
+   "w": "más",
+   "start": 22.24,
+   "end": 22.4
+  },
+  {
+   "w": "duros",
+   "start": 22.48,
+   "end": 22.88
+  },
+  {
+   "w": "o",
+   "start": 22.96,
+   "end": 23.04
+  },
+  {
+   "w": "sin",
+   "start": 23.12,
+   "end": 23.28
+  },
+  {
+   "w": "sabor,",
+   "start": 23.32,
+   "end": 23.92
+  },
+  {
+   "w": "pero",
+   "start": 24.0,
+   "end": 24.16
+  },
+  {
+   "w": "normalmente",
+   "start": 24.24,
+   "end": 24.88
+  },
+  {
+   "w": "no",
+   "start": 25.04,
+   "end": 25.12
+  },
+  {
+   "w": "te",
+   "start": 25.2,
+   "end": 25.28
+  },
+  {
+   "w": "hacen",
+   "start": 25.36,
+   "end": 25.52
+  },
+  {
+   "w": "daño.",
+   "start": 25.6,
+   "end": 25.92
+  },
+  {
+   "w": "En",
+   "start": 26.4,
+   "end": 26.56
+  },
+  {
+   "w": "cambio,",
+   "start": 26.667,
+   "end": 27.2
+  },
+  {
+   "w": "la",
+   "start": 27.28,
+   "end": 27.36
+  },
+  {
+   "w": "«fecha",
+   "start": 27.52,
+   "end": 27.84
+  },
+  {
+   "w": "de",
+   "start": 27.92,
+   "end": 27.96
+  },
+  {
+   "w": "caducidad»",
+   "start": 28.0,
+   "end": 28.88
+  },
+  {
+   "w": "habla",
+   "start": 28.96,
+   "end": 29.12
+  },
+  {
+   "w": "de",
+   "start": 29.16,
+   "end": 29.2
+  },
+  {
+   "w": "seguridad.",
+   "start": 29.36,
+   "end": 30.08
+  },
+  {
+   "w": "Se",
+   "start": 30.48,
+   "end": 30.56
+  },
+  {
+   "w": "usa",
+   "start": 30.64,
+   "end": 30.8
+  },
+  {
+   "w": "en",
+   "start": 30.88,
+   "end": 30.96
+  },
+  {
+   "w": "carne,",
+   "start": 31.04,
+   "end": 31.6
+  },
+  {
+   "w": "pescado,",
+   "start": 31.707,
+   "end": 32.4
+  },
+  {
+   "w": "lácteos",
+   "start": 32.48,
+   "end": 32.8
+  },
+  {
+   "w": "frescos",
+   "start": 32.88,
+   "end": 33.36
+  },
+  {
+   "w": "y",
+   "start": 33.44,
+   "end": 33.48
+  },
+  {
+   "w": "comida",
+   "start": 33.52,
+   "end": 33.84
+  },
+  {
+   "w": "lista",
+   "start": 34.0,
+   "end": 34.32
+  },
+  {
+   "w": "para",
+   "start": 34.4,
+   "end": 34.48
+  },
+  {
+   "w": "comer.",
+   "start": 34.56,
+   "end": 34.96
+  },
+  {
+   "w": "Ahí",
+   "start": 35.44,
+   "end": 35.68
+  },
+  {
+   "w": "pueden",
+   "start": 35.76,
+   "end": 35.92
+  },
+  {
+   "w": "crecer",
+   "start": 36.0,
+   "end": 36.24
+  },
+  {
+   "w": "bacterias",
+   "start": 36.28,
+   "end": 36.8
+  },
+  {
+   "w": "que",
+   "start": 36.88,
+   "end": 36.96
+  },
+  {
+   "w": "no",
+   "start": 37.12,
+   "end": 37.28
+  },
+  {
+   "w": "huelen",
+   "start": 37.32,
+   "end": 37.68
+  },
+  {
+   "w": "ni",
+   "start": 37.76,
+   "end": 37.84
+  },
+  {
+   "w": "se",
+   "start": 37.92,
+   "end": 38.0
+  },
+  {
+   "w": "ven,",
+   "start": 38.08,
+   "end": 38.56
+  },
+  {
+   "w": "como",
+   "start": 38.64,
+   "end": 38.72
+  },
+  {
+   "w": "la",
+   "start": 38.8,
+   "end": 38.88
+  },
+  {
+   "w": "listeria",
+   "start": 38.92,
+   "end": 39.52
+  },
+  {
+   "w": "o",
+   "start": 39.6,
+   "end": 39.68
+  },
+  {
+   "w": "la",
+   "start": 39.72,
+   "end": 39.76
+  },
+  {
+   "w": "salmonela.",
+   "start": 39.84,
+   "end": 40.6
+  },
+  {
+   "w": "Y",
+   "start": 40.8,
+   "end": 40.96
+  },
+  {
+   "w": "crecen",
+   "start": 41.04,
+   "end": 41.36
+  },
+  {
+   "w": "rápido:",
+   "start": 41.44,
+   "end": 42.24
+  },
+  {
+   "w": "entre",
+   "start": 42.4,
+   "end": 42.56
+  },
+  {
+   "w": "cuatro",
+   "start": 42.64,
+   "end": 42.96
+  },
+  {
+   "w": "y",
+   "start": 43.0,
+   "end": 43.04
+  },
+  {
+   "w": "sesenta",
+   "start": 43.12,
+   "end": 43.52
+  },
+  {
+   "w": "grados,",
+   "start": 43.6,
+   "end": 44.08
+  },
+  {
+   "w": "se",
+   "start": 44.12,
+   "end": 44.16
+  },
+  {
+   "w": "duplican",
+   "start": 44.24,
+   "end": 44.64
+  },
+  {
+   "w": "hasta",
+   "start": 44.68,
+   "end": 44.88
+  },
+  {
+   "w": "cada",
+   "start": 44.96,
+   "end": 45.2
+  },
+  {
+   "w": "veinte",
+   "start": 45.36,
+   "end": 45.68
+  },
+  {
+   "w": "minutos.",
+   "start": 45.76,
+   "end": 46.56
+  },
+  {
+   "w": "Si",
+   "start": 46.8,
+   "end": 46.88
+  },
+  {
+   "w": "te",
+   "start": 46.96,
+   "end": 47.04
+  },
+  {
+   "w": "toca",
+   "start": 47.08,
+   "end": 47.28
+  },
+  {
+   "w": "una",
+   "start": 47.36,
+   "end": 47.44
+  },
+  {
+   "w": "mala,",
+   "start": 47.52,
+   "end": 48.0
+  },
+  {
+   "w": "entre",
+   "start": 48.12,
+   "end": 48.24
+  },
+  {
+   "w": "unas",
+   "start": 48.32,
+   "end": 48.56
+  },
+  {
+   "w": "horas",
+   "start": 48.64,
+   "end": 48.88
+  },
+  {
+   "w": "y",
+   "start": 48.96,
+   "end": 49.0
+  },
+  {
+   "w": "un",
+   "start": 49.04,
+   "end": 49.2
+  },
+  {
+   "w": "par",
+   "start": 49.28,
+   "end": 49.36
+  },
+  {
+   "w": "de",
+   "start": 49.44,
+   "end": 49.48
+  },
+  {
+   "w": "días",
+   "start": 49.52,
+   "end": 49.76
+  },
+  {
+   "w": "después",
+   "start": 49.88,
+   "end": 50.24
+  },
+  {
+   "w": "llegan",
+   "start": 50.48,
+   "end": 50.72
+  },
+  {
+   "w": "las",
+   "start": 50.8,
+   "end": 50.96
+  },
+  {
+   "w": "náuseas,",
+   "start": 51.04,
+   "end": 51.76
+  },
+  {
+   "w": "el",
+   "start": 51.8,
+   "end": 51.84
+  },
+  {
+   "w": "vómito,",
+   "start": 52.0,
+   "end": 52.64
+  },
+  {
+   "w": "la",
+   "start": 52.68,
+   "end": 52.72
+  },
+  {
+   "w": "diarrea",
+   "start": 52.8,
+   "end": 53.28
+  },
+  {
+   "w": "y",
+   "start": 53.44,
+   "end": 53.52
+  },
+  {
+   "w": "los",
+   "start": 53.6,
+   "end": 53.76
+  },
+  {
+   "w": "cólicos.",
+   "start": 53.84,
+   "end": 54.68
+  },
+  {
+   "w": "Casi",
+   "start": 54.96,
+   "end": 55.2
+  },
+  {
+   "w": "siempre",
+   "start": 55.24,
+   "end": 55.52
+  },
+  {
+   "w": "pasa",
+   "start": 55.56,
+   "end": 55.76
+  },
+  {
+   "w": "en",
+   "start": 55.84,
+   "end": 55.92
+  },
+  {
+   "w": "pocos",
+   "start": 56.0,
+   "end": 56.16
+  },
+  {
+   "w": "días,",
+   "start": 56.24,
+   "end": 56.8
+  },
+  {
+   "w": "pero",
+   "start": 56.84,
+   "end": 56.96
+  },
+  {
+   "w": "si",
+   "start": 57.04,
+   "end": 57.12
+  },
+  {
+   "w": "hay",
+   "start": 57.2,
+   "end": 57.28
+  },
+  {
+   "w": "fiebre",
+   "start": 57.36,
+   "end": 57.68
+  },
+  {
+   "w": "alta,",
+   "start": 57.88,
+   "end": 58.24
+  },
+  {
+   "w": "sangre",
+   "start": 58.32,
+   "end": 58.72
+  },
+  {
+   "w": "o",
+   "start": 58.8,
+   "end": 58.88
+  },
+  {
+   "w": "no",
+   "start": 58.96,
+   "end": 59.04
+  },
+  {
+   "w": "puedes",
+   "start": 59.12,
+   "end": 59.36
+  },
+  {
+   "w": "ni",
+   "start": 59.44,
+   "end": 59.52
+  },
+  {
+   "w": "tomar",
+   "start": 59.6,
+   "end": 59.92
+  },
+  {
+   "w": "agua,",
+   "start": 60.0,
+   "end": 60.56
+  },
+  {
+   "w": "ve",
+   "start": 60.64,
+   "end": 60.72
+  },
+  {
+   "w": "al",
+   "start": 60.8,
+   "end": 60.88
+  },
+  {
+   "w": "médico.",
+   "start": 60.96,
+   "end": 61.84
+  },
+  {
+   "w": "Así",
+   "start": 61.92,
+   "end": 62.08
+  },
+  {
+   "w": "que",
+   "start": 62.16,
+   "end": 62.32
+  },
+  {
+   "w": "galletas",
+   "start": 62.56,
+   "end": 62.96
+  },
+  {
+   "w": "viejitas,",
+   "start": 63.04,
+   "end": 63.84
+  },
+  {
+   "w": "adelante.",
+   "start": 64.0,
+   "end": 64.72
+  },
+  {
+   "w": "¿Pollo",
+   "start": 64.96,
+   "end": 65.2
+  },
+  {
+   "w": "vencido?",
+   "start": 65.24,
+   "end": 65.92
+  },
+  {
+   "w": "Despídete",
+   "start": 66.16,
+   "end": 66.8
+  },
+  {
+   "w": "con",
+   "start": 66.88,
+   "end": 67.04
+  },
+  {
+   "w": "honores.",
+   "start": 67.12,
+   "end": 67.84
+  }
+ ]
+}

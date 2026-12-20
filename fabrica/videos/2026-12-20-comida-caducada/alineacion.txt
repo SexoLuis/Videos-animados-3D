@@ -1,0 +1,19 @@
+  0.00-  2.40  ¿Pasa algo si te comes algo caducado?
+  2.64-  4.88  Depende de qué fecha diga la etiqueta.
+  5.12-  9.12  Abres el refri, encuentras un yogur que venció ayer y te quedas pensando:
+  9.52- 10.88  ¿lo como o lo tiro?
+ 11.44- 12.96  Primero, el truco:
+ 13.08- 14.68  hay dos tipos de fecha.
+ 14.96- 18.76  «Consumir preferentemente antes de» habla de calidad.
+ 18.96- 25.92  Después de ese día, unas galletas o un cereal pueden estar más duros o sin sabor, pero normalmente no te hacen daño.
+ 26.40- 30.08  En cambio, la «fecha de caducidad» habla de seguridad.
+ 30.48- 34.96  Se usa en carne, pescado, lácteos frescos y comida lista para comer.
+ 35.44- 40.60  Ahí pueden crecer bacterias que no huelen ni se ven, como la listeria o la salmonela.
+ 40.80- 42.24  Y crecen rápido:
+ 42.40- 46.56  entre cuatro y sesenta grados, se duplican hasta cada veinte minutos.
+ 46.80- 54.68  Si te toca una mala, entre unas horas y un par de días después llegan las náuseas, el vómito, la diarrea y los cólicos.
+ 54.96- 61.84  Casi siempre pasa en pocos días, pero si hay fiebre alta, sangre o no puedes ni tomar agua, ve al médico.
+ 61.92- 64.72  Así que galletas viejitas, adelante.
+ 64.96- 65.92  ¿Pollo vencido?
+ 66.16- 67.84  Despídete con honores.
+(tiempos exactos de ElevenLabs)
