@@ -1,0 +1,18 @@
+  0.00-  3.68  ¿Por qué cuando estás acostado y te levantas de golpe te mareas?
+  3.76-  4.88  No te estás apagando.
+  5.28-  8.32  Es la gravedad ganándole a tu corazón por unos segundos.
+  8.64- 13.72  Te paras de golpe, y entre medio litro y un litro de sangre se baja a tus piernas.
+ 13.92- 18.24  A tu cabeza le llega menos sangre, y lo primero que lo nota son tus ojos:
+ 18.32- 22.88  se oscurece por los bordes, ves estrellitas y sientes que el cuarto se mueve.
+ 23.20- 25.56  Como si alguien bajara el interruptor de la luz.
+ 25.84- 29.68  Pero tu cuerpo tiene sensores de presión en el cuello y cerca del corazón.
+ 30.08- 33.52  Detectan la caída al instante y dan la orden de emergencia:
+ 33.60- 35.36  corazón, late más rápido;
+ 35.48- 36.92  vasos, apriétense.
+ 37.20- 43.76  En quince a treinta segundos, la presión se normaliza y la imagen vuelve, como televisión que por fin agarra señal.
+ 44.24- 48.52  Pasa más si estás deshidratado, dormiste mal o llevas horas sentado.
+ 48.72- 50.72  Por eso funciona el truco de la abuela:
+ 50.84- 53.60  levántate despacio, en dos tiempos.
+ 53.64- 55.04  No es que te falte algo:
+ 55.12- 58.16  es tu sangre llegando tarde a la cita con tu cerebro.
+(tiempos exactos de ElevenLabs)

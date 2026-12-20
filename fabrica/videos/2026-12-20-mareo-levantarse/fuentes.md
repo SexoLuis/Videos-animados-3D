@@ -1,0 +1,4 @@
+# Fuentes — ¿Por qué te mareas al levantarte de golpe? (guion del usuario)
+- Manual Merck (profesional), hipotensión ortostática: al ponerse de pie se acumulan entre ½ y 1 L de sangre en piernas y abdomen; los barorreceptores del seno carotídeo y del arco aórtico activan el reflejo (más frecuencia cardiaca y vasoconstricción): https://www.merckmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/orthostatic-hypotension
+- Revisión sobre hipotensión ortostática inicial (PMC): el barorreflejo arranca en 2-3 s, el punto más bajo es hacia los 10 s y la presión suele recuperarse en los primeros 30 s: https://pmc.ncbi.nlm.nih.gov/articles/PMC7517422
+- MSD Manual, factores que la empeoran (deshidratación, reposo prolongado): https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/orthostatic-hypotension
