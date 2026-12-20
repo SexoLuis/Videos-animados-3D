@@ -9,8 +9,11 @@ import React from 'react';
 import { useCurrentFrame } from 'remotion';
 import { Stage, Cam, ip, lin, pop, rnd, mix, INK, SW, Video, PlanoDef } from '../../lib/base';
 import { Persona, CabezaPersona, REPARTO, Realce, Rasgos, pose, susto, rebote, salto } from '../../lib/Reparto';
-import { Sala, Sillon } from '../../lib/Invierno';
-import { Cocina, Laboratorio } from '../../lib/Lugares';
+import { Sala, Sillon, NocheNevada, CalleNavidad, Posada, Consultorio, Playa } from '../../lib/Invierno';
+import { Bano, Parque } from '../../lib/Escenas2';
+import { Recamara, Comedor } from '../../lib/Escenarios';
+import { Cobija } from '../../lib/Utileria';
+import { Cocina, Laboratorio, Gimnasio, Oficina } from '../../lib/Lugares';
 import { Plato } from '../../lib/Escenarios';
 import { Cifra, Corazones, Hormona } from '../../lib/Utileria';
 import { Ojitos, Boquita } from '../../lib/Cuerpo';
@@ -149,15 +152,36 @@ const SalaBase: React.FC<{ children?: React.ReactNode }> = ({ children }) => (
   <Sala piso={1500}><Sillon x={540} y={1060} w={860} c="#8a6ad0" />{children}</Sala>
 );
 
+/** Un escenario distinto para cada momento (pedido del usuario: «varía los escenarios») */
+type LugarT = 'playa' | 'sala' | 'recamara' | 'comedor' | 'gimnasio' | 'parque' | 'oficina' | 'calle' | 'bano' | 'cocina' | 'nieve' | 'cama';
+const Lugar: React.FC<{ l: LugarT; children?: React.ReactNode }> = ({ l, children }) => {
+  switch (l) {
+    case 'recamara': return <Recamara hora={0.3}>{children}</Recamara>;
+    case 'comedor': return <Comedor hora={1.6} mesaY={1320}>{children}</Comedor>;
+    case 'gimnasio': return <Gimnasio piso={1480}>{children}</Gimnasio>;
+    case 'parque': return <Parque camino={1500}>{children}
+      <rect x={-400} y={1340} width={1880} height={700} fill="#4a8a3a" {...P} />
+      {Array.from({ length: 14 }).map((_, i) => <circle key={i} cx={-300 + i * 120} cy={1340} r={60} fill="#5aa04a" {...P} strokeWidth={5} />)}</Parque>;
+    case 'oficina': return <Oficina mesaY={1340}>{children}</Oficina>;
+    case 'calle': return <CalleNavidad suelo={1400}>{children}</CalleNavidad>;
+    case 'bano': return <Bano lavaboY={1360} vapor>{children}</Bano>;
+    case 'cocina': return <Cocina barraY={1380}>{children}</Cocina>;
+    case 'playa': return <Playa horizonte={1180}>{children}</Playa>;
+    case 'nieve': return <NocheNevada suelo={1380}>{children}</NocheNevada>;
+    case 'cama': return <Recamara hora={2}>{children}<Cobija y={1250} c="#c0306a" /></Recamara>;
+    default: return <SalaBase>{children}</SalaBase>;
+  }
+};
+
 const P1: React.FC = () => { // ¿Por qué en el embarazo…
   const f = useCurrentFrame();
   return (
     <Stage fondo="ciruela" bokeh={false}>
       <Cam cx={540} cy={1020} s={ip(f, [0, 30], [1.0, 1.06])}>
-        <SalaBase>
+        <Lugar l="recamara">
           <SofiP x={330} y={1000} s={0.85} cabeza={{ boca: 'sonrisa', cejas: 'normal', mira: [1, 0] }} brazos={{ brazoI: { e: [-200, 240], m: [-30, 330], mano: 'abierta' }, brazoD: { e: [200, 240], m: [40, 330], mano: 'abierta' } }} />
           <Persona r={BARBUDO} x={ip(f, [0, 30], [1100, 760])} y={1000} s={0.85} mov={rebote(f, 1.2, 0.5)} cabeza={{ boca: 'grande', cejas: 'arriba', mira: [-1, 0] }} {...pose('celebra', f)} />
-        </SalaBase>
+        </Lugar>
       </Cam>
       <Corazones x={760} y={640} n={3} />
     </Stage>
@@ -171,10 +195,10 @@ const P2: React.FC = () => { // …no quieres a tu esposo ni cerca? (zoom extrem
     return (
       <Stage fondo="ciruela" bokeh={false}>
         <Cam cx={ip(f, [20, 40], [540, 330])} cy={ip(f, [20, 40], [1020, 1000 - 200 * 0.85 + 30])} s={z}>
-          <SalaBase>
+          <Lugar l="recamara">
             <SofiP x={330} y={1000} s={0.85} mov={susto(f, 2)} cabeza={{ boca: 'abierta', cejas: 'enojo', mira: [1, 0] }} brazos={{ brazoI: { e: [-200, 240], m: [-30, 330] }, brazoD: { e: [220, 60], m: [300, -60], mano: 'abierta' } }} />
             <Persona r={BARBUDO} x={ip(f, [0, 12], [760, 900])} y={1000} s={0.85} mov={susto(f, 2)} cabeza={{ boca: 'o', cejas: 'arriba', mira: [-1, 0] }} {...pose('encoge', f)} />
-          </SalaBase>
+          </Lugar>
         </Cam>
         <rect width={1080} height={1920} fill="#fff" opacity={lin(f, [34, 40], [0, 0.8])} />
       </Stage>
@@ -198,10 +222,10 @@ const P3: React.FC = () => { // No es que haya dejado de quererte, campeón.
   return (
     <Stage fondo="ciruela" bokeh={false}>
       <Cam cx={540} cy={1000} s={ip(f, [0, 70], [1.1, 1.0])}>
-        <SalaBase>
+        <Lugar l="comedor">
           <SofiP x={330} y={1000} s={0.85} cabeza={{ boca: 'sonrisa', cejas: 'preocupado', mira: [1, 0] }} brazos={{ brazoI: { e: [-200, 240], m: [-30, 330] }, brazoD: { e: [220, 60], m: [80, -80], mano: 'abierta' } }} />
           <Persona r={BARBUDO} x={800} y={1000} s={0.85} cabeza={{ boca: 'triste', cejas: 'preocupado', mira: [-1, 0] }} {...pose('encoge', f)} />
-        </SalaBase>
+        </Lugar>
       </Cam>
       <Corazones x={330} y={600} n={4} />
       {f > 30 && <g transform={`translate(800,600) scale(${pop(f, 30)})`}><circle r={70} fill="#ffd23f" {...P} /><path d="M-30,10 Q0,40 30,10" fill="none" stroke={INK} strokeWidth={8} strokeLinecap="round" /><path d="M-60,-60 L-30,-90 L0,-60 L30,-90 L60,-60 L50,-40 L-50,-40 Z" fill="#ffb000" {...P} strokeWidth={5} /></g>}
@@ -227,10 +251,12 @@ const P5: React.FC = () => { // Durante el embarazo, muchas mujeres
   return (
     <Stage fondo="grisMorado">
       <Cam cx={540} cy={1000} s={ip(f, [0, 69], [1.08, 1.0])}>
-        <rect x={-400} y={1350} width={1880} height={700} fill="#5a3a5a" {...P} />
+        <Consultorio piso={1420}>
+
         <Persona r={ANA} x={220} y={1000} s={0.62} panza={PANZA} cabeza={{ boca: 'sonrisa', cejas: 'normal' }} brazoI={{ e: [-200, 240], m: [-30, 330] }} brazoD={{ e: [200, 240], m: [40, 330] }} />
         <SofiP x={540} y={960} s={0.72} cabeza={{ boca: 'sonrisa', cejas: 'arriba' }} brazos={{ brazoI: { e: [-200, 240], m: [-30, 330] }, brazoD: { e: [200, 240], m: [40, 330] } }} mov={rebote(f, 0.5, 0.3)} />
         <Persona r={MARIANA} x={860} y={1000} s={0.62} panza={PANZA} cabeza={{ boca: 'sonrisa', cejas: 'normal' }} brazoI={{ e: [-200, 240], m: [-30, 330] }} brazoD={{ e: [200, 240], m: [40, 330] }} />
+        </Consultorio>
       </Cam>
     </Stage>
   );
@@ -276,9 +302,11 @@ const P8: React.FC = () => { // El perfume que antes le encantaba
   return (
     <Stage fondo="ciruela">
       <Cam cx={540} cy={1000} s={ip(f, [0, 60], [1.0, 1.1])}>
-        <rect x={-400} y={-300} width={1880} height={2600} fill="#e8c8a0" opacity={0.15} />
+        <Posada piso={1440}>
+
         <SofiP x={380} y={1000} s={0.9} cabeza={{ boca: 'sonrisa', cejas: 'arriba', parpado: 0.5, mira: [1, -0.3] }} brazos={{ brazoI: { e: [-200, 240], m: [-30, 330] }, brazoD: { e: [220, 120], m: [300, 0], mano: 'puño' }} } />
         <Perfume x={720} y={960} s={0.8} rocio={1} />
+        </Posada>
       </Cam>
       <Corazones x={560} y={700} n={5} />
       {/* recuerdo (sepia) */}
@@ -292,10 +320,12 @@ const P9: React.FC = () => { // ahora le provoca náuseas.
   return (
     <Stage fondo="verdoso">
       <Cam cx={540} cy={ip(f, [0, 62], [1000, 900])} s={ip(f, [0, 62], [1.0, 1.35])}>
+        <Posada piso={1440}>
         <SofiP x={380} y={1000} s={0.9} r={VERDOSA} mov={susto(f, 4)} cabeza={{ boca: 'ondulada', cejas: 'preocupado', sudor: 1, mejillasLlenas: 1, mira: [1, 0] }}
           brazos={{ brazoI: { e: [-200, 120], m: [-40, -40], mano: 'abierta' }, brazoD: { e: [220, 60], m: [300, -40], mano: 'abierta' } }} />
         <Perfume x={760} y={960} s={0.8} ojos="susto" rocio={1} />
         <Olor x={620} y={800} c={ASCO} n={3} />
+        </Posada>
       </Cam>
       {f > 6 && <Impacto x={460} y={700} t={(f - 6) / 14} r={220} c={ASCO} />}
     </Stage>
@@ -307,10 +337,10 @@ const P10: React.FC = () => { // Tu olor,
   return (
     <Stage fondo="ciruela" bokeh={false}>
       <Cam cx={540} cy={900} s={1.25}>
-        <SalaBase>
+        <Lugar l="gimnasio">
           <Persona r={BARBUDO} x={540} y={1000} s={0.9} cabeza={{ boca: 'o', cejas: 'arriba', mira: [-0.8, 0.6] }} inclina={-14}
             brazoI={{ e: [-260, -60], m: [-120, -200], mano: 'abierta' }} brazoD={{ e: [200, 240], m: [40, 330] }} />
-        </SalaBase>
+        </Lugar>
       </Cam>
       <Olor x={300} y={900} c={ASCO} n={3} />
     </Stage>
@@ -371,10 +401,10 @@ const P14: React.FC = () => { // Y lo peor es que a veces ni siquiera puede expl
   return (
     <Stage fondo="ciruela" bokeh={false}>
       <Cam cx={540} cy={1000} s={ip(f, [0, 117], [1.0, 1.1])}>
-        <SalaBase>
+        <Lugar l="parque">
           <SofiP x={330} y={1000} s={0.85} cabeza={{ boca: 'ondulada', cejas: 'preocupado', mira: [0.5, -0.4] }} brazos={pose('encoge', f)} />
           <Persona r={BARBUDO} x={800} y={1000} s={0.85} cabeza={{ boca: 'plana', cejas: 'picaro', mira: [-1, 0] }} {...pose('piensa', f)} />
-        </SalaBase>
+        </Lugar>
       </Cam>
       {[0, 1, 2].map((k) => <text key={k} x={240 + k * 70} y={600 - k * 40} fontFamily="Poppins, sans-serif" fontWeight={800} fontSize={90 + k * 20} fill="#ffd23f" stroke={INK} strokeWidth={10} paintOrder="stroke" opacity={lin(f, [k * 10, k * 10 + 6], [0, 1])}>?</text>)}
     </Stage>
@@ -442,9 +472,9 @@ const P18: React.FC = () => { // Entonces, ¿qué está pasando?
   return (
     <Stage fondo="grisMorado">
       <Cam cx={540} cy={ip(f, [0, 72], [960, 860])} s={ip(f, [0, 72], [1.2, 1.6])}>
-        <SalaBase>
+        <Lugar l="oficina">
           <Persona r={BARBUDO} x={540} y={1000} s={0.9} cabeza={{ boca: 'o', cejas: 'preocupado', mira: [0.5, -0.6] }} {...pose('piensa', f)} />
-        </SalaBase>
+        </Lugar>
       </Cam>
       <text x={820} y={720} fontFamily="Poppins, sans-serif" fontWeight={800} fontSize={200} fill="#ffd23f" stroke={INK} strokeWidth={14} paintOrder="stroke" transform={`rotate(${Math.sin(f / 5) * 10},860,660)`}>?</text>
     </Stage>
@@ -457,7 +487,7 @@ const P19: React.FC = () => { // Lo que parece cambiar es la reacción del cereb
     return (
       <Stage fondo="grisMorado" bokeh={false}>
         <Cam cx={330} cy={ip(f, [0, 14], [1000, 830])} s={ip(f, [0, 14], [1.0, 3.6])}>
-          <SalaBase><SofiP x={330} y={1000} s={0.85} cabeza={{ boca: 'o', cejas: 'arriba', mira: [1, 0] }} /></SalaBase>
+          <Lugar l="calle"><SofiP x={330} y={1000} s={0.85} cabeza={{ boca: 'o', cejas: 'arriba', mira: [1, 0] }} /></Lugar>
         </Cam>
         <rect width={1080} height={1920} fill="#fff" opacity={lin(f, [8, 14], [0, 0.8])} />
       </Stage>
@@ -611,11 +641,11 @@ const P26: React.FC = () => { // Así que, si tu esposa ya no soporta tu perfume
   return (
     <Stage fondo="ciruela" bokeh={false}>
       <Cam cx={540} cy={1000} s={1.0}>
-        <SalaBase>
+        <Lugar l="bano">
           <SofiP x={ip(f, [20, 60], [330, 200])} y={1000} s={0.85} r={f > 30 ? VERDOSA : SOFI} cabeza={{ boca: 'ondulada', cejas: 'enojo', mira: [1, 0], sudor: f > 30 ? 1 : 0 }}
             brazos={{ brazoI: { e: [-200, 120], m: [-40, -40], mano: 'abierta' }, brazoD: { e: [220, 60], m: [300, -60], mano: 'abierta' } }} />
           <Persona r={BARBUDO} x={800} y={1000} s={0.85} cabeza={{ boca: 'sonrisa', cejas: 'picaro', mira: [-1, 0] }} brazoI={{ e: [-200, 40], m: [-160, -120], mano: 'puño' }} brazoD={{ e: [200, 240], m: [40, 330] }} />
-        </SalaBase>
+        </Lugar>
         <Perfume x={800 - 170 * 0.85} y={1000 - 160 * 0.85} s={0.3} rocio={1} />
       </Cam>
       <Olor x={420} y={800} c={ASCO} n={3} o={lin(f, [20, 30], [0, 1])} />
@@ -629,11 +659,11 @@ const P27: React.FC = () => { // tu aliento o que te acerques demasiado,
   return (
     <Stage fondo="ciruela" bokeh={false}>
       <Cam cx={540} cy={1000} s={1.0}>
-        <SalaBase>
+        <Lugar l="playa">
           <SofiP x={260} y={1000} s={0.85} r={VERDOSA} mov={f > 56 ? susto(f, 56) : undefined} cabeza={{ boca: 'ondulada', cejas: 'enojo', mira: [1, 0], sudor: 1 }}
             brazos={{ brazoI: { e: [-200, 240], m: [-30, 330] }, brazoD: { e: [220, 60], m: [300, -60], mano: 'abierta' } }} />
           <Persona r={BARBUDO} x={bx} y={1000} s={0.85} mov={rebote(f, 1.0, 0.4)} cabeza={{ boca: 'grande', cejas: 'arriba', mira: [-1, 0] }} {...pose('saluda', f)} />
-        </SalaBase>
+        </Lugar>
         {/* aliento */}
         <g transform={`translate(${bx - 160},${1000 - 170 * 0.85})`} opacity={lin(f, [4, 12], [0, 1])}>
           {[0, 1, 2].map((k) => <circle key={k} cx={-k * 50} cy={Math.sin(f / 4 + k) * 10} r={30 + k * 8} fill={ASCO} opacity={0.6} stroke={INK} strokeWidth={4} />)}
@@ -649,10 +679,10 @@ const P28: React.FC = () => { // no te lo tomes personal.
   return (
     <Stage fondo="ciruela" bokeh={false}>
       <Cam cx={540} cy={1000} s={ip(f, [0, 51], [1.0, 1.1])}>
-        <SalaBase>
+        <Lugar l="nieve">
           <SofiP x={260} y={1000} s={0.85} cabeza={{ boca: 'sonrisa', cejas: 'arriba', mira: [1, 0] }} brazos={{ brazoI: { e: [-200, 240], m: [-30, 330] }, brazoD: { e: [220, 40], m: [120, -60], mano: 'abierta' } }} />
           <Persona r={BARBUDO} x={820} y={1000} s={0.85} cabeza={{ boca: 'sonrisa', cejas: 'arriba', mira: [-1, 0] }} {...pose('pulgar', f)} />
-        </SalaBase>
+        </Lugar>
       </Cam>
       {/* beso a distancia */}
       {[0, 1, 2].map((k) => {
@@ -668,12 +698,14 @@ const P29: React.FC = () => { // ¡Guarda el perfume, campeón,
   return (
     <Stage fondo="grisMorado">
       <Cam cx={540} cy={1000} s={1.0}>
-        <rect x={-400} y={1300} width={1880} height={700} fill="#6a4a3a" {...P} />
+        <Recamara hora={2}>
+
         {/* cajón */}
         <rect x={560} y={1100} width={400} height={300} rx={16} fill="#8a5a3a" {...P} />
         <rect x={560 + ip(f, [0, 20, 40], [0, 120, 0])} y={1130} width={380} height={120} rx={10} fill="#a8744a" {...P} strokeWidth={5} />
         <Perfume x={ip(f, [0, 30], [400, 760])} y={ip(f, [0, 30], [800, 1160])} s={0.35} ojos="susto" r={f * 4} />
         <Persona r={BARBUDO} x={320} y={1000} s={0.85} cabeza={{ boca: 'sonrisa', cejas: 'arriba', mira: [1, 0.4] }} brazoD={{ e: [220, 60], m: [320, -20], mano: 'abierta' }} brazoI={{ e: [-200, 240], m: [-30, 330] }} />
+        </Recamara>
       </Cam>
     </Stage>
   );
@@ -686,11 +718,11 @@ const P30: React.FC = () => { // que ahora hasta respirar cerca de ella puede se
   return (
     <Stage fondo="ciruela" bokeh={false}>
       <Cam cx={560} cy={ip(f, [0, 159], [1000, 900])} s={ip(f, [0, 159], [1.0, 1.25])}>
-        <SalaBase>
+        <Lugar l="cama">
           <SofiP x={300} y={1000} s={0.85} cabeza={{ boca: 'sonrisa', cejas: 'normal', mira: [1, 0] }} brazos={{ brazoI: { e: [-200, 240], m: [-30, 330] }, brazoD: { e: [200, 240], m: [40, 330] } }} />
           <Persona r={morado} x={680} y={1000} s={0.85} cabeza={f > 120 ? { boca: 'sonrisa', cejas: 'picaro', ojoGuino: true, mejillasLlenas: 1 } : { boca: 'plana', cejas: 'arriba', mejillasLlenas: 1, sudor: ahoga, mira: [-0.6, 0] }}
             {...(f > 120 ? pose('pulgar', f) : pose('jarras', f))} />
-        </SalaBase>
+        </Lugar>
       </Cam>
       {f > 30 && <g transform={`translate(880,620) scale(${pop(f, 30) * 0.9})`}>
         <circle r={90} fill="#fff6e6" {...P} />

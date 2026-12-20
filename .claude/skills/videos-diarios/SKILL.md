@@ -142,6 +142,10 @@ Referencias: `videos/2026-12-13-astigmatismo`, `-pelo-embarazo`, `-nauseas-embar
    brazos abajo mucho tiempo.
 7. Estilo v6: `<Realce><Caricatura>…</Caricatura></Realce>` alrededor de `<Video>`.
 
+**Escenarios variados (pedido del usuario, 20-dic-2026: «se ve que siempre están en el mismo cuarto, varía los escenarios»):**
+no repitas el mismo cuarto en todo el video. Cada momento de la historia va en un lugar distinto (recámara, comedor, cocina, baño,
+gimnasio, oficina, parque, playa, calle navideña, noche nevada, posada, consultorio, laboratorio…) y un mismo lugar se usa como
+máximo 2 veces por video. Referencia: el componente `Lugar` de `videos/2026-12-20-embarazo-olores/Video.tsx`.
 **Ningún plano sobre fondo liso**: cada plano lleva un escenario completo (lugar o interior del cuerpo) más utilería animada.
 Para temas íntimos, mira como ejemplos los videos `2026-11-30-sueno-intimidad`, `-tienda-campana`, `-deseo-calendario`,
 `-dolor-cabeza` y `-beso-bacterias`: todo se cuenta con metáforas (hormonas con accesorios, plomería, montaña rusa,

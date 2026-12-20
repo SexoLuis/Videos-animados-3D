@@ -14,8 +14,8 @@
 {
 "desde": 3.3,
 "hasta": 5.7,
-"tipo": "noche",
-"g": 0.15
+"tipo": "comedor",
+"g": 0.2
 },
 {
 "desde": 5.7,
@@ -26,7 +26,7 @@
 {
 "desde": 8.6,
 "hasta": 10.9,
-"tipo": "calle",
+"tipo": "oficina",
 "g": 0.12
 },
 {
@@ -44,20 +44,32 @@
 {
 "desde": 16.9,
 "hasta": 21.0,
-"tipo": "noche",
-"g": 0.15
+"tipo": "comedor",
+"g": 0.2
 },
 {
 "desde": 21.0,
+"hasta": 21.9,
+"tipo": "gimnasio",
+"g": 0.2
+},
+{
+"desde": 21.9,
 "hasta": 25.0,
 "tipo": "cocina",
 "g": 0.2
 },
 {
 "desde": 25.0,
-"hasta": 31.0,
+"hasta": 27.1,
 "tipo": "noche",
 "g": 0.15
+},
+{
+"desde": 27.1,
+"hasta": 31.0,
+"tipo": "naturaleza",
+"g": 0.2
 },
 {
 "desde": 31.0,
@@ -68,11 +80,17 @@
 {
 "desde": 39.2,
 "hasta": 41.6,
-"tipo": "noche",
-"g": 0.15
+"tipo": "oficina",
+"g": 0.2
 },
 {
 "desde": 41.6,
+"hasta": 42.1,
+"tipo": "calle",
+"g": 0.15
+},
+{
+"desde": 42.1,
 "hasta": 59.0,
 "tipo": "cuerpo",
 "g": 0.2
@@ -85,6 +103,30 @@
 },
 {
 "desde": 69.0,
+"hasta": 72.2,
+"tipo": "lluvia",
+"g": 0.1
+},
+{
+"desde": 72.2,
+"hasta": 74.6,
+"tipo": "naturaleza",
+"g": 0.2
+},
+{
+"desde": 74.6,
+"hasta": 76.3,
+"tipo": "calle",
+"g": 0.15
+},
+{
+"desde": 76.3,
+"hasta": 78.0,
+"tipo": "noche",
+"g": 0.15
+},
+{
+"desde": 78.0,
 "hasta": 84.0,
 "tipo": "noche",
 "g": 0.15
