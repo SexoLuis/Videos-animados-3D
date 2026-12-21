@@ -1,0 +1,4 @@
+# Fuentes — olor a viejito (guion del usuario)
+- Haze et al., J Invest Dermatol 2001: 2-nonenal (olor graso y a pasto) detectado solo en sujetos de 40 años o más (22 personas de 26 a 75 años); aumentan con la edad los ácidos grasos omega-7 y los peróxidos lipídicos; se forma por degradación oxidativa del omega-7. https://pubmed.ncbi.nlm.nih.gov/11286617/
+- Mitro et al., PLOS ONE 2012: el olor de mayores de 75 se distingue y se califica como menos intenso y menos desagradable que el de jóvenes y adultos medios. https://en.wikipedia.org/wiki/Old_person_smell · https://www.iflscience.com/the-science-behind-the-elderly-scent-and-why-it-doesnt-affect-everyone-71360
+- Revisión: 2-nonenal por peróxidos lipídicos sobre ácidos palmitoleico y vaccénico. https://pmc.ncbi.nlm.nih.gov/articles/PMC10346471
