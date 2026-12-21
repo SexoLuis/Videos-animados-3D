@@ -563,7 +563,7 @@ const P14: React.FC = () => { // al crecer se curva… y en vez de salir,
 const P15: React.FC = () => { // se clava otra vez en la piel.
   const f = useCurrentFrame();
   const cr = ip(f, [0, 18], [0.78, 1]);
-  const [sx, sy] = shake(f, f > 14 && f < 30 ? 14 : 0);
+  const [sx, sy] = shake(f, f > 14 && f < 30 ? 6 * (1 - (f - 14) / 16) : 0);
   const c = { cx: 760 + sx, cy: 960 + sy, s: ip(f, [0, 68], [1.2, 1.4]) };
   const [rx, ry] = sp(c, 830, 1030);
   return (
