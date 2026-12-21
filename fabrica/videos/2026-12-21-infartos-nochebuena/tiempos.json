@@ -1,0 +1,905 @@
+{
+ "duracion": 64.992653,
+ "palabras": [
+  {
+   "w": "¿Por",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "qué",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "w": "en",
+   "start": 0.36,
+   "end": 0.4
+  },
+  {
+   "w": "Nochebuena",
+   "start": 0.48,
+   "end": 1.04
+  },
+  {
+   "w": "hay",
+   "start": 1.12,
+   "end": 1.2
+  },
+  {
+   "w": "más",
+   "start": 1.36,
+   "end": 1.52
+  },
+  {
+   "w": "infartos?",
+   "start": 1.64,
+   "end": 2.32
+  },
+  {
+   "w": "No",
+   "start": 2.64,
+   "end": 2.8
+  },
+  {
+   "w": "es",
+   "start": 2.88,
+   "end": 2.96
+  },
+  {
+   "w": "Santa:",
+   "start": 3.2,
+   "end": 3.76
+  },
+  {
+   "w": "es",
+   "start": 3.8,
+   "end": 3.84
+  },
+  {
+   "w": "la",
+   "start": 3.92,
+   "end": 3.96
+  },
+  {
+   "w": "combinación",
+   "start": 4.0,
+   "end": 4.56
+  },
+  {
+   "w": "perfecta",
+   "start": 4.72,
+   "end": 5.36
+  },
+  {
+   "w": "de",
+   "start": 5.44,
+   "end": 5.48
+  },
+  {
+   "w": "excesos.",
+   "start": 5.52,
+   "end": 6.32
+  },
+  {
+   "w": "Un",
+   "start": 6.56,
+   "end": 6.64
+  },
+  {
+   "w": "estudio",
+   "start": 6.72,
+   "end": 7.04
+  },
+  {
+   "w": "en",
+   "start": 7.08,
+   "end": 7.12
+  },
+  {
+   "w": "Suecia",
+   "start": 7.2,
+   "end": 7.6
+  },
+  {
+   "w": "revisó",
+   "start": 7.68,
+   "end": 8.0
+  },
+  {
+   "w": "más",
+   "start": 8.08,
+   "end": 8.16
+  },
+  {
+   "w": "de",
+   "start": 8.24,
+   "end": 8.32
+  },
+  {
+   "w": "doscientos",
+   "start": 8.4,
+   "end": 8.96
+  },
+  {
+   "w": "ochenta",
+   "start": 9.04,
+   "end": 9.36
+  },
+  {
+   "w": "mil",
+   "start": 9.52,
+   "end": 9.6
+  },
+  {
+   "w": "infartos",
+   "start": 9.68,
+   "end": 10.32
+  },
+  {
+   "w": "y",
+   "start": 10.56,
+   "end": 10.64
+  },
+  {
+   "w": "encontró",
+   "start": 10.72,
+   "end": 11.12
+  },
+  {
+   "w": "que",
+   "start": 11.2,
+   "end": 11.28
+  },
+  {
+   "w": "en",
+   "start": 11.32,
+   "end": 11.36
+  },
+  {
+   "w": "Nochebuena",
+   "start": 11.44,
+   "end": 12.0
+  },
+  {
+   "w": "el",
+   "start": 12.16,
+   "end": 12.32
+  },
+  {
+   "w": "riesgo",
+   "start": 12.4,
+   "end": 12.72
+  },
+  {
+   "w": "sube",
+   "start": 12.8,
+   "end": 13.0
+  },
+  {
+   "w": "un",
+   "start": 13.04,
+   "end": 13.12
+  },
+  {
+   "w": "treinta",
+   "start": 13.28,
+   "end": 13.6
+  },
+  {
+   "w": "y",
+   "start": 13.68,
+   "end": 13.76
+  },
+  {
+   "w": "siete",
+   "start": 13.8,
+   "end": 14.0
+  },
+  {
+   "w": "por",
+   "start": 14.16,
+   "end": 14.24
+  },
+  {
+   "w": "ciento.",
+   "start": 14.32,
+   "end": 15.12
+  },
+  {
+   "w": "Pero",
+   "start": 15.173,
+   "end": 15.28
+  },
+  {
+   "w": "lo",
+   "start": 15.32,
+   "end": 15.36
+  },
+  {
+   "w": "raro",
+   "start": 15.44,
+   "end": 15.76
+  },
+  {
+   "w": "es",
+   "start": 15.84,
+   "end": 15.92
+  },
+  {
+   "w": "que",
+   "start": 15.96,
+   "end": 16.0
+  },
+  {
+   "w": "no",
+   "start": 16.16,
+   "end": 16.24
+  },
+  {
+   "w": "pasa",
+   "start": 16.32,
+   "end": 16.56
+  },
+  {
+   "w": "en",
+   "start": 16.6,
+   "end": 16.64
+  },
+  {
+   "w": "Semana",
+   "start": 16.72,
+   "end": 16.96
+  },
+  {
+   "w": "Santa",
+   "start": 17.04,
+   "end": 17.44
+  },
+  {
+   "w": "ni",
+   "start": 17.52,
+   "end": 17.6
+  },
+  {
+   "w": "en",
+   "start": 17.64,
+   "end": 17.68
+  },
+  {
+   "w": "los",
+   "start": 17.72,
+   "end": 17.76
+  },
+  {
+   "w": "partidos",
+   "start": 17.84,
+   "end": 18.16
+  },
+  {
+   "w": "de",
+   "start": 18.24,
+   "end": 18.32
+  },
+  {
+   "w": "fútbol.",
+   "start": 18.4,
+   "end": 18.96
+  },
+  {
+   "w": "¿Qué",
+   "start": 19.2,
+   "end": 19.28
+  },
+  {
+   "w": "tiene",
+   "start": 19.44,
+   "end": 19.68
+  },
+  {
+   "w": "diciembre?",
+   "start": 19.76,
+   "end": 20.4
+  },
+  {
+   "w": "Primero,",
+   "start": 20.88,
+   "end": 21.44
+  },
+  {
+   "w": "la",
+   "start": 21.52,
+   "end": 21.6
+  },
+  {
+   "w": "cena:",
+   "start": 21.68,
+   "end": 22.32
+  },
+  {
+   "w": "mucha",
+   "start": 22.4,
+   "end": 22.72
+  },
+  {
+   "w": "sal",
+   "start": 22.8,
+   "end": 23.04
+  },
+  {
+   "w": "y",
+   "start": 23.2,
+   "end": 23.28
+  },
+  {
+   "w": "mucha",
+   "start": 23.44,
+   "end": 23.68
+  },
+  {
+   "w": "grasa.",
+   "start": 23.76,
+   "end": 24.16
+  },
+  {
+   "w": "La",
+   "start": 24.48,
+   "end": 24.56
+  },
+  {
+   "w": "sal",
+   "start": 24.72,
+   "end": 24.88
+  },
+  {
+   "w": "retiene",
+   "start": 24.96,
+   "end": 25.36
+  },
+  {
+   "w": "agua",
+   "start": 25.44,
+   "end": 25.68
+  },
+  {
+   "w": "y",
+   "start": 25.84,
+   "end": 25.867
+  },
+  {
+   "w": "la",
+   "start": 25.893,
+   "end": 25.92
+  },
+  {
+   "w": "presión",
+   "start": 26.0,
+   "end": 26.4
+  },
+  {
+   "w": "sube.",
+   "start": 26.48,
+   "end": 26.8
+  },
+  {
+   "w": "Segundo,",
+   "start": 27.2,
+   "end": 27.92
+  },
+  {
+   "w": "el",
+   "start": 27.96,
+   "end": 28.0
+  },
+  {
+   "w": "alcohol",
+   "start": 28.08,
+   "end": 28.48
+  },
+  {
+   "w": "de",
+   "start": 28.64,
+   "end": 28.72
+  },
+  {
+   "w": "más,",
+   "start": 28.8,
+   "end": 29.28
+  },
+  {
+   "w": "que",
+   "start": 29.32,
+   "end": 29.36
+  },
+  {
+   "w": "acelera",
+   "start": 29.44,
+   "end": 29.76
+  },
+  {
+   "w": "el",
+   "start": 29.8,
+   "end": 29.84
+  },
+  {
+   "w": "corazón",
+   "start": 29.92,
+   "end": 30.32
+  },
+  {
+   "w": "y",
+   "start": 30.4,
+   "end": 30.48
+  },
+  {
+   "w": "puede",
+   "start": 30.56,
+   "end": 30.8
+  },
+  {
+   "w": "desordenar",
+   "start": 30.92,
+   "end": 31.44
+  },
+  {
+   "w": "su",
+   "start": 31.52,
+   "end": 31.6
+  },
+  {
+   "w": "ritmo.",
+   "start": 31.68,
+   "end": 32.08
+  },
+  {
+   "w": "Tercero,",
+   "start": 32.48,
+   "end": 33.12
+  },
+  {
+   "w": "el",
+   "start": 33.2,
+   "end": 33.28
+  },
+  {
+   "w": "estrés:",
+   "start": 33.44,
+   "end": 34.16
+  },
+  {
+   "w": "las",
+   "start": 34.24,
+   "end": 34.32
+  },
+  {
+   "w": "compras,",
+   "start": 34.48,
+   "end": 35.08
+  },
+  {
+   "w": "la",
+   "start": 35.12,
+   "end": 35.16
+  },
+  {
+   "w": "familia,",
+   "start": 35.2,
+   "end": 35.92
+  },
+  {
+   "w": "la",
+   "start": 35.96,
+   "end": 36.0
+  },
+  {
+   "w": "cuenta",
+   "start": 36.08,
+   "end": 36.4
+  },
+  {
+   "w": "de",
+   "start": 36.44,
+   "end": 36.48
+  },
+  {
+   "w": "la",
+   "start": 36.56,
+   "end": 36.6
+  },
+  {
+   "w": "tarjeta.",
+   "start": 36.64,
+   "end": 37.28
+  },
+  {
+   "w": "Tu",
+   "start": 37.6,
+   "end": 37.68
+  },
+  {
+   "w": "cuerpo",
+   "start": 37.76,
+   "end": 38.08
+  },
+  {
+   "w": "suelta",
+   "start": 38.12,
+   "end": 38.4
+  },
+  {
+   "w": "adrenalina",
+   "start": 38.48,
+   "end": 39.12
+  },
+  {
+   "w": "y",
+   "start": 39.2,
+   "end": 39.28
+  },
+  {
+   "w": "las",
+   "start": 39.36,
+   "end": 39.44
+  },
+  {
+   "w": "arterias",
+   "start": 39.6,
+   "end": 39.92
+  },
+  {
+   "w": "se",
+   "start": 40.0,
+   "end": 40.08
+  },
+  {
+   "w": "aprietan.",
+   "start": 40.16,
+   "end": 40.84
+  },
+  {
+   "w": "Y",
+   "start": 41.04,
+   "end": 41.08
+  },
+  {
+   "w": "cuarto,",
+   "start": 41.12,
+   "end": 41.76
+  },
+  {
+   "w": "el",
+   "start": 41.84,
+   "end": 41.92
+  },
+  {
+   "w": "frío,",
+   "start": 42.08,
+   "end": 42.56
+  },
+  {
+   "w": "que",
+   "start": 42.6,
+   "end": 42.64
+  },
+  {
+   "w": "también",
+   "start": 42.72,
+   "end": 43.2
+  },
+  {
+   "w": "las",
+   "start": 43.28,
+   "end": 43.36
+  },
+  {
+   "w": "cierra.",
+   "start": 43.44,
+   "end": 44.04
+  },
+  {
+   "w": "Los",
+   "start": 44.32,
+   "end": 44.48
+  },
+  {
+   "w": "más",
+   "start": 44.56,
+   "end": 44.64
+  },
+  {
+   "w": "afectados",
+   "start": 44.72,
+   "end": 45.28
+  },
+  {
+   "w": "fueron",
+   "start": 45.36,
+   "end": 45.6
+  },
+  {
+   "w": "personas",
+   "start": 45.72,
+   "end": 46.0
+  },
+  {
+   "w": "mayores",
+   "start": 46.08,
+   "end": 46.4
+  },
+  {
+   "w": "de",
+   "start": 46.48,
+   "end": 46.56
+  },
+  {
+   "w": "setenta",
+   "start": 46.64,
+   "end": 46.96
+  },
+  {
+   "w": "y",
+   "start": 47.04,
+   "end": 47.12
+  },
+  {
+   "w": "cinco",
+   "start": 47.2,
+   "end": 47.36
+  },
+  {
+   "w": "años,",
+   "start": 47.52,
+   "end": 48.0
+  },
+  {
+   "w": "o",
+   "start": 48.08,
+   "end": 48.16
+  },
+  {
+   "w": "con",
+   "start": 48.24,
+   "end": 48.4
+  },
+  {
+   "w": "diabetes",
+   "start": 48.44,
+   "end": 48.96
+  },
+  {
+   "w": "o",
+   "start": 49.04,
+   "end": 49.12
+  },
+  {
+   "w": "problemas",
+   "start": 49.2,
+   "end": 49.6
+  },
+  {
+   "w": "del",
+   "start": 49.64,
+   "end": 49.68
+  },
+  {
+   "w": "corazón.",
+   "start": 49.76,
+   "end": 50.48
+  },
+  {
+   "w": "Si",
+   "start": 50.72,
+   "end": 50.8
+  },
+  {
+   "w": "sientes",
+   "start": 50.88,
+   "end": 51.2
+  },
+  {
+   "w": "presión",
+   "start": 51.4,
+   "end": 51.6
+  },
+  {
+   "w": "en",
+   "start": 51.68,
+   "end": 51.76
+  },
+  {
+   "w": "el",
+   "start": 51.8,
+   "end": 51.84
+  },
+  {
+   "w": "pecho,",
+   "start": 51.92,
+   "end": 52.48
+  },
+  {
+   "w": "dolor",
+   "start": 52.52,
+   "end": 52.8
+  },
+  {
+   "w": "que",
+   "start": 52.88,
+   "end": 52.96
+  },
+  {
+   "w": "baja",
+   "start": 53.0,
+   "end": 53.2
+  },
+  {
+   "w": "al",
+   "start": 53.24,
+   "end": 53.28
+  },
+  {
+   "w": "brazo",
+   "start": 53.36,
+   "end": 53.76
+  },
+  {
+   "w": "o",
+   "start": 53.8,
+   "end": 53.84
+  },
+  {
+   "w": "a",
+   "start": 53.88,
+   "end": 53.92
+  },
+  {
+   "w": "la",
+   "start": 53.96,
+   "end": 54.0
+  },
+  {
+   "w": "mandíbula,",
+   "start": 54.12,
+   "end": 54.88
+  },
+  {
+   "w": "falta",
+   "start": 54.96,
+   "end": 55.2
+  },
+  {
+   "w": "de",
+   "start": 55.28,
+   "end": 55.36
+  },
+  {
+   "w": "aire",
+   "start": 55.44,
+   "end": 55.68
+  },
+  {
+   "w": "o",
+   "start": 55.76,
+   "end": 55.84
+  },
+  {
+   "w": "sudor",
+   "start": 55.92,
+   "end": 56.16
+  },
+  {
+   "w": "frío,",
+   "start": 56.32,
+   "end": 56.88
+  },
+  {
+   "w": "no",
+   "start": 57.04,
+   "end": 57.12
+  },
+  {
+   "w": "esperes",
+   "start": 57.2,
+   "end": 57.6
+  },
+  {
+   "w": "a",
+   "start": 57.64,
+   "end": 57.68
+  },
+  {
+   "w": "que",
+   "start": 57.72,
+   "end": 57.76
+  },
+  {
+   "w": "acabe",
+   "start": 57.84,
+   "end": 58.08
+  },
+  {
+   "w": "la",
+   "start": 58.12,
+   "end": 58.16
+  },
+  {
+   "w": "cena:",
+   "start": 58.24,
+   "end": 58.8
+  },
+  {
+   "w": "llama",
+   "start": 58.88,
+   "end": 59.2
+  },
+  {
+   "w": "a",
+   "start": 59.28,
+   "end": 59.333
+  },
+  {
+   "w": "emergencias.",
+   "start": 59.387,
+   "end": 60.32
+  },
+  {
+   "w": "Así",
+   "start": 60.56,
+   "end": 60.76
+  },
+  {
+   "w": "que",
+   "start": 60.8,
+   "end": 60.88
+  },
+  {
+   "w": "este",
+   "start": 61.0,
+   "end": 61.12
+  },
+  {
+   "w": "año…",
+   "start": 61.2,
+   "end": 61.92
+  },
+  {
+   "w": "el",
+   "start": 62.0,
+   "end": 62.08
+  },
+  {
+   "w": "abuelo,",
+   "start": 62.16,
+   "end": 62.72
+  },
+  {
+   "w": "con",
+   "start": 62.84,
+   "end": 62.96
+  },
+  {
+   "w": "un",
+   "start": 63.04,
+   "end": 63.12
+  },
+  {
+   "w": "tamal.",
+   "start": 63.2,
+   "end": 63.92
+  },
+  {
+   "w": "No",
+   "start": 64.0,
+   "end": 64.08
+  },
+  {
+   "w": "con",
+   "start": 64.16,
+   "end": 64.32
+  },
+  {
+   "w": "tres.",
+   "start": 64.4,
+   "end": 65.04
+  }
+ ]
+}
