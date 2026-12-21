@@ -49,7 +49,7 @@ const Men: React.FC<{ x: number; y: number; s?: number; c?: string }> = ({ x, y,
 );
 
 /** Inodoro de frente con tapa abierta */
-const Inodoro: React.FC<{ x: number; y: number; s?: number; cara?: boolean }> = ({ x, y, s = 1, cara = false }) => (
+export const Inodoro: React.FC<{ x: number; y: number; s?: number; cara?: boolean }> = ({ x, y, s = 1, cara = false }) => (
   <g transform={`translate(${x},${y}) scale(${s})`}>
     <ellipse cx={0} cy={250} rx={220} ry={30} fill="#000" opacity={0.2} />
     <rect x={-150} y={-330} width={300} height={200} rx={24} fill="#f4f6f8" {...P} />
@@ -63,7 +63,7 @@ const Inodoro: React.FC<{ x: number; y: number; s?: number; cara?: boolean }> = 
 );
 
 /** León caricatura de perfil (mira a la derecha); ruge = abre la boca */
-const Leon: React.FC<{ x: number; y: number; s?: number; ruge?: number; corre?: number }> = ({ x, y, s = 1, ruge = 0, corre = 0 }) => {
+export const Leon: React.FC<{ x: number; y: number; s?: number; ruge?: number; corre?: number }> = ({ x, y, s = 1, ruge = 0, corre = 0 }) => {
   const f = useCurrentFrame();
   const pz = Math.sin(f / 2.2) * 30 * corre;
   return (
@@ -98,7 +98,7 @@ const Leon: React.FC<{ x: number; y: number; s?: number; ruge?: number; corre?: 
 };
 
 /** Degradados y filtros de las láminas «superrealistas pero cartoon» */
-const DefsX: React.FC = () => (
+export const DefsX: React.FC = () => (
   <defs>
     <radialGradient id="nx-piel" cx="40%" cy="30%" r="80%"><stop offset="0" stopColor="#eef9ff" stopOpacity={0.95} /><stop offset="1" stopColor="#8ec8e8" stopOpacity={0.95} /></radialGradient>
     <linearGradient id="nx-tripa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ffb8c8" /><stop offset="0.5" stopColor="#f07890" /><stop offset="1" stopColor="#b84860" /></linearGradient>
@@ -117,12 +117,12 @@ const DefsX: React.FC = () => (
 );
 
 /** Esfera con contorno y brillo especular */
-const Bola: React.FC<{ x: number; y: number; r: number; c: string; w?: number }> = ({ x, y, r, c, w = 4 }) => (
+export const Bola: React.FC<{ x: number; y: number; r: number; c: string; w?: number }> = ({ x, y, r, c, w = 4 }) => (
   <g><circle cx={x} cy={y} r={r} fill={c} stroke={INK} strokeWidth={w} /><circle cx={x} cy={y} r={r} fill="url(#nx-bola)" /></g>
 );
 
 /** Molécula de agua (O rojo, dos H blancos) */
-const H2O: React.FC<{ x: number; y: number; s?: number; o?: number }> = ({ x, y, s = 1, o = 1 }) => (
+export const H2O: React.FC<{ x: number; y: number; s?: number; o?: number }> = ({ x, y, s = 1, o = 1 }) => (
   <g transform={`translate(${x},${y}) scale(${s})`} opacity={o}>
     <Bola x={-17} y={13} r={10} c="#f4f6f8" w={3} /><Bola x={17} y={13} r={10} c="#f4f6f8" w={3} />
     <Bola x={0} y={0} r={17} c="#ff4a5a" w={4} />
@@ -146,7 +146,7 @@ const Sero: React.FC<{ x: number; y: number; s?: number; o?: number }> = ({ x, y
 );
 
 /** Glóbulo rojo bicóncavo */
-const Globulo: React.FC<{ x: number; y: number; s?: number; r?: number }> = ({ x, y, s = 1, r = 0 }) => (
+export const Globulo: React.FC<{ x: number; y: number; s?: number; r?: number }> = ({ x, y, s = 1, r = 0 }) => (
   <g transform={`translate(${x},${y}) scale(${s}) rotate(${r})`}>
     <ellipse rx={42} ry={27} fill="#e8303a" stroke={INK} strokeWidth={4} />
     <ellipse rx={22} ry={12} fill="#a81a2a" />
@@ -158,7 +158,7 @@ const Globulo: React.FC<{ x: number; y: number; s?: number; r?: number }> = ({ x
  * Colon en corte: pared con capa muscular, haustras, mucosa con pliegues, bolo. onda/onda2 = contracciones;
  * agua 0-1 = moléculas de agua; absorbe 0-1 = cuántas alcanzan a pasar al capilar; prisa 0-1.
  */
-const Colon: React.FC<{ y?: number; onda: number; bolo: number; agua?: number; absorbe?: number; prisa?: number; doble?: boolean; aguado?: number }> = ({ y = 1180, onda, bolo, agua = 0, absorbe = 1, prisa = 0, doble = false, aguado = 0 }) => {
+export const Colon: React.FC<{ y?: number; onda: number; bolo: number; agua?: number; absorbe?: number; prisa?: number; doble?: boolean; aguado?: number }> = ({ y = 1180, onda, bolo, agua = 0, absorbe = 1, prisa = 0, doble = false, aguado = 0 }) => {
   const f = useCurrentFrame();
   const R = 210;
   const ox = -200 + onda * 1500, ox2 = ox - 750;
@@ -521,7 +521,7 @@ const CerebroLado: React.FC<{ x: number; y: number; s?: number; h?: number }> = 
 };
 
 /** Corte de la pared del colon en capas: luz, mucosa con criptas y células enterocromafines, submucosa con vasos, músculo circular y longitudinal */
-const ParedColon: React.FC<{ y0?: number; crf?: number; sero?: number; aprieta?: number; bolo?: number }> = ({ y0 = 900, crf = 0, sero = 0, aprieta = 0, bolo = -1 }) => {
+export const ParedColon: React.FC<{ y0?: number; crf?: number; sero?: number; aprieta?: number; bolo?: number }> = ({ y0 = 900, crf = 0, sero = 0, aprieta = 0, bolo = -1 }) => {
   const f = useCurrentFrame();
   const sup = (x: number) => y0 + Math.sin(x / 60) * 10;
   const top = 'M-300,' + sup(-300) + Array.from({ length: 35 }).map((_, k) => ` L${-300 + k * 50},${sup(-300 + k * 50)}`).join('') + ' L1400,' + (y0 + 900) + ' L-300,' + (y0 + 900) + ' Z';
@@ -577,7 +577,7 @@ const ParedColon: React.FC<{ y0?: number; crf?: number; sero?: number; aprieta?:
 };
 
 /** Velocímetro con aguja (v 0-1) */
-const Velocimetro: React.FC<{ x: number; y: number; s?: number; v: number }> = ({ x, y, s = 1, v }) => {
+export const Velocimetro: React.FC<{ x: number; y: number; s?: number; v: number }> = ({ x, y, s = 1, v }) => {
   const a = -90 + v * 180;
   const arco = (a0: number, a1: number) => { const r = 170, p0 = [Math.cos((a0 - 90) * Math.PI / 180) * r, Math.sin((a0 - 90) * Math.PI / 180) * r], p1 = [Math.cos((a1 - 90) * Math.PI / 180) * r, Math.sin((a1 - 90) * Math.PI / 180) * r]; return `M${p0[0]},${p0[1]} A${r},${r} 0 0 1 ${p1[0]},${p1[1]}`; };
   return (

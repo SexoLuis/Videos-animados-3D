@@ -1,0 +1,19 @@
+  0.00-  1.76  ¿Por qué te rugen las tripas?
+  1.84-  3.20  No siempre es hambre:
+  3.28-  5.32  es tu intestino haciendo limpieza.
+  5.60- 11.28  Estás en plena junta, todo en silencio… y tu panza suelta un rugido de león.
+ 11.52- 13.20  Ese ruido tiene nombre:
+ 13.32- 14.28  borborigmo.
+ 14.56- 20.56  Tu estómago y tu intestino son un tubo de músculo que aprieta para empujar comida, líquido y gas.
+ 20.80- 24.16  Al apretar, el gas y el líquido se mueven, y eso suena.
+ 24.56- 27.84  Pero lo raro es por qué ruge más cuando estás vacío.
+ 28.40- 32.40  Cuando ya terminaste de digerir, se enciende un barrendero automático:
+ 32.52- 37.44  una ola de contracciones fuertes que recorre el estómago y el intestino para barrer las sobras.
+ 37.92- 42.64  Se repite cada hora y media o más, y una hormona llamada motilina la dispara.
+ 43.12- 47.88  Como no hay comida que amortigüe el ruido, el tubo vacío retumba como un tambor.
+ 48.16- 48.88  Lo bueno:
+ 48.96- 52.48  en cuanto comes, el barrendero se apaga y el rugido se calma.
+ 53.04- 57.76  Si viene con dolor fuerte, diarrea o mucha inflamación, ve al médico.
+ 57.84- 60.16  Si no… es tu panza diciendo:
+ 60.24- 62.64  «esta junta ya se alargó demasiado».
+(tiempos exactos de ElevenLabs)
