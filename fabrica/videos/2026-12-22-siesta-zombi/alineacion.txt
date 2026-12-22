@@ -1,0 +1,23 @@
+  0.00-  3.16  ¿Por qué a veces despiertas peor después de una siesta?
+  3.44-  5.92  Porque te despertaste en el sótano del sueño.
+  6.32-  8.96  Ibas a cerrar los ojos cinco minutitos.
+  9.04- 14.00  Abres uno… y no sabes qué hora es, qué día es, ni cómo te llamas.
+ 14.32- 16.44  Dormir es como bajar en elevador.
+ 16.64- 18.72  Primero pasas por el sueño ligero:
+ 18.80- 21.00  ahí, cualquier ruido te despierta.
+ 21.20- 25.20  Pero si te sigues, más o menos a la media hora llegas al sótano:
+ 25.28- 26.84  el sueño profundo.
+ 27.04- 31.96  Tus neuronas se apagan y se encienden juntas, en olas lentas y enormes.
+ 32.16- 37.28  Si la alarma suena ahí, el cuerpo se levanta… pero el cerebro viene por las escaleras.
+ 37.44- 42.12  Se llama inercia del sueño, y suele durar entre quince minutos y una hora.
+ 42.32- 42.88  ¿El truco?
+ 43.28- 48.36  Siesta de veinte minutos, y antes de las tres de la tarde, para no robarle sueño a la noche.
+ 48.56- 49.60  ¿Tienes tiempo de sobra?
+ 50.00- 51.20  Noventa minutos:
+ 51.24- 52.88  un ciclo completo, más o menos.
+ 53.28- 55.16  ¿Ya despertaste hecho un zombi?
+ 55.36- 59.60  Busca luz, échate agua en la cara y no manejes hasta despejarte.
+ 59.68- 64.08  Y si necesitas siesta todos los días aunque duermas bien, coméntalo con tu médico.
+ 64.48- 67.60  Si te cachan en la oficina… no estabas dormido:
+ 67.68- 69.68  estabas en mantenimiento.
+(tiempos exactos de ElevenLabs)

@@ -1,0 +1,970 @@
+{
+ "duracion": 69.642449,
+ "palabras": [
+  {
+   "w": "¿Por",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "qué",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "w": "a",
+   "start": 0.36,
+   "end": 0.4
+  },
+  {
+   "w": "veces",
+   "start": 0.48,
+   "end": 0.72
+  },
+  {
+   "w": "despiertas",
+   "start": 0.84,
+   "end": 1.28
+  },
+  {
+   "w": "peor",
+   "start": 1.44,
+   "end": 1.76
+  },
+  {
+   "w": "después",
+   "start": 1.88,
+   "end": 2.08
+  },
+  {
+   "w": "de",
+   "start": 2.16,
+   "end": 2.24
+  },
+  {
+   "w": "una",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "w": "siesta?",
+   "start": 2.48,
+   "end": 3.16
+  },
+  {
+   "w": "Porque",
+   "start": 3.44,
+   "end": 3.68
+  },
+  {
+   "w": "te",
+   "start": 3.76,
+   "end": 3.84
+  },
+  {
+   "w": "despertaste",
+   "start": 3.92,
+   "end": 4.56
+  },
+  {
+   "w": "en",
+   "start": 4.6,
+   "end": 4.64
+  },
+  {
+   "w": "el",
+   "start": 4.68,
+   "end": 4.72
+  },
+  {
+   "w": "sótano",
+   "start": 4.88,
+   "end": 5.28
+  },
+  {
+   "w": "del",
+   "start": 5.32,
+   "end": 5.36
+  },
+  {
+   "w": "sueño.",
+   "start": 5.44,
+   "end": 5.92
+  },
+  {
+   "w": "Ibas",
+   "start": 6.32,
+   "end": 6.56
+  },
+  {
+   "w": "a",
+   "start": 6.6,
+   "end": 6.64
+  },
+  {
+   "w": "cerrar",
+   "start": 6.76,
+   "end": 6.96
+  },
+  {
+   "w": "los",
+   "start": 7.04,
+   "end": 7.12
+  },
+  {
+   "w": "ojos",
+   "start": 7.2,
+   "end": 7.44
+  },
+  {
+   "w": "cinco",
+   "start": 7.6,
+   "end": 7.92
+  },
+  {
+   "w": "minutitos.",
+   "start": 8.0,
+   "end": 8.96
+  },
+  {
+   "w": "Abres",
+   "start": 9.04,
+   "end": 9.28
+  },
+  {
+   "w": "uno…",
+   "start": 9.36,
+   "end": 10.0
+  },
+  {
+   "w": "y",
+   "start": 10.04,
+   "end": 10.08
+  },
+  {
+   "w": "no",
+   "start": 10.12,
+   "end": 10.16
+  },
+  {
+   "w": "sabes",
+   "start": 10.24,
+   "end": 10.48
+  },
+  {
+   "w": "qué",
+   "start": 10.64,
+   "end": 10.72
+  },
+  {
+   "w": "hora",
+   "start": 10.84,
+   "end": 10.96
+  },
+  {
+   "w": "es,",
+   "start": 11.04,
+   "end": 11.52
+  },
+  {
+   "w": "qué",
+   "start": 11.6,
+   "end": 11.68
+  },
+  {
+   "w": "día",
+   "start": 11.76,
+   "end": 12.0
+  },
+  {
+   "w": "es,",
+   "start": 12.08,
+   "end": 12.48
+  },
+  {
+   "w": "ni",
+   "start": 12.52,
+   "end": 12.56
+  },
+  {
+   "w": "cómo",
+   "start": 12.72,
+   "end": 12.96
+  },
+  {
+   "w": "te",
+   "start": 13.04,
+   "end": 13.12
+  },
+  {
+   "w": "llamas.",
+   "start": 13.2,
+   "end": 14.0
+  },
+  {
+   "w": "Dormir",
+   "start": 14.32,
+   "end": 14.72
+  },
+  {
+   "w": "es",
+   "start": 14.8,
+   "end": 14.96
+  },
+  {
+   "w": "como",
+   "start": 15.08,
+   "end": 15.2
+  },
+  {
+   "w": "bajar",
+   "start": 15.24,
+   "end": 15.52
+  },
+  {
+   "w": "en",
+   "start": 15.6,
+   "end": 15.68
+  },
+  {
+   "w": "elevador.",
+   "start": 15.72,
+   "end": 16.44
+  },
+  {
+   "w": "Primero",
+   "start": 16.64,
+   "end": 17.04
+  },
+  {
+   "w": "pasas",
+   "start": 17.12,
+   "end": 17.36
+  },
+  {
+   "w": "por",
+   "start": 17.4,
+   "end": 17.44
+  },
+  {
+   "w": "el",
+   "start": 17.52,
+   "end": 17.6
+  },
+  {
+   "w": "sueño",
+   "start": 17.68,
+   "end": 17.92
+  },
+  {
+   "w": "ligero:",
+   "start": 18.0,
+   "end": 18.72
+  },
+  {
+   "w": "ahí,",
+   "start": 18.8,
+   "end": 19.2
+  },
+  {
+   "w": "cualquier",
+   "start": 19.24,
+   "end": 19.76
+  },
+  {
+   "w": "ruido",
+   "start": 19.84,
+   "end": 20.08
+  },
+  {
+   "w": "te",
+   "start": 20.16,
+   "end": 20.24
+  },
+  {
+   "w": "despierta.",
+   "start": 20.32,
+   "end": 21.0
+  },
+  {
+   "w": "Pero",
+   "start": 21.2,
+   "end": 21.28
+  },
+  {
+   "w": "si",
+   "start": 21.36,
+   "end": 21.44
+  },
+  {
+   "w": "te",
+   "start": 21.52,
+   "end": 21.6
+  },
+  {
+   "w": "sigues,",
+   "start": 21.68,
+   "end": 22.32
+  },
+  {
+   "w": "más",
+   "start": 22.36,
+   "end": 22.48
+  },
+  {
+   "w": "o",
+   "start": 22.56,
+   "end": 22.6
+  },
+  {
+   "w": "menos",
+   "start": 22.64,
+   "end": 22.88
+  },
+  {
+   "w": "a",
+   "start": 22.92,
+   "end": 22.96
+  },
+  {
+   "w": "la",
+   "start": 23.04,
+   "end": 23.12
+  },
+  {
+   "w": "media",
+   "start": 23.2,
+   "end": 23.44
+  },
+  {
+   "w": "hora",
+   "start": 23.52,
+   "end": 23.76
+  },
+  {
+   "w": "llegas",
+   "start": 23.92,
+   "end": 24.24
+  },
+  {
+   "w": "al",
+   "start": 24.28,
+   "end": 24.32
+  },
+  {
+   "w": "sótano:",
+   "start": 24.48,
+   "end": 25.2
+  },
+  {
+   "w": "el",
+   "start": 25.28,
+   "end": 25.36
+  },
+  {
+   "w": "sueño",
+   "start": 25.52,
+   "end": 25.84
+  },
+  {
+   "w": "profundo.",
+   "start": 25.92,
+   "end": 26.84
+  },
+  {
+   "w": "Tus",
+   "start": 27.04,
+   "end": 27.12
+  },
+  {
+   "w": "neuronas",
+   "start": 27.2,
+   "end": 27.6
+  },
+  {
+   "w": "se",
+   "start": 27.64,
+   "end": 27.68
+  },
+  {
+   "w": "apagan",
+   "start": 27.76,
+   "end": 28.24
+  },
+  {
+   "w": "y",
+   "start": 28.32,
+   "end": 28.36
+  },
+  {
+   "w": "se",
+   "start": 28.4,
+   "end": 28.48
+  },
+  {
+   "w": "encienden",
+   "start": 28.6,
+   "end": 28.96
+  },
+  {
+   "w": "juntas,",
+   "start": 29.12,
+   "end": 29.76
+  },
+  {
+   "w": "en",
+   "start": 29.8,
+   "end": 29.84
+  },
+  {
+   "w": "olas",
+   "start": 29.92,
+   "end": 30.16
+  },
+  {
+   "w": "lentas",
+   "start": 30.32,
+   "end": 30.88
+  },
+  {
+   "w": "y",
+   "start": 30.96,
+   "end": 31.0
+  },
+  {
+   "w": "enormes.",
+   "start": 31.04,
+   "end": 31.96
+  },
+  {
+   "w": "Si",
+   "start": 32.16,
+   "end": 32.32
+  },
+  {
+   "w": "la",
+   "start": 32.36,
+   "end": 32.4
+  },
+  {
+   "w": "alarma",
+   "start": 32.52,
+   "end": 32.72
+  },
+  {
+   "w": "suena",
+   "start": 32.8,
+   "end": 33.04
+  },
+  {
+   "w": "ahí,",
+   "start": 33.08,
+   "end": 33.52
+  },
+  {
+   "w": "el",
+   "start": 33.56,
+   "end": 33.6
+  },
+  {
+   "w": "cuerpo",
+   "start": 33.76,
+   "end": 34.0
+  },
+  {
+   "w": "se",
+   "start": 34.04,
+   "end": 34.08
+  },
+  {
+   "w": "levanta…",
+   "start": 34.16,
+   "end": 34.88
+  },
+  {
+   "w": "pero",
+   "start": 34.96,
+   "end": 35.08
+  },
+  {
+   "w": "el",
+   "start": 35.12,
+   "end": 35.2
+  },
+  {
+   "w": "cerebro",
+   "start": 35.28,
+   "end": 35.76
+  },
+  {
+   "w": "viene",
+   "start": 35.92,
+   "end": 36.16
+  },
+  {
+   "w": "por",
+   "start": 36.24,
+   "end": 36.32
+  },
+  {
+   "w": "las",
+   "start": 36.4,
+   "end": 36.48
+  },
+  {
+   "w": "escaleras.",
+   "start": 36.64,
+   "end": 37.28
+  },
+  {
+   "w": "Se",
+   "start": 37.44,
+   "end": 37.52
+  },
+  {
+   "w": "llama",
+   "start": 37.6,
+   "end": 37.84
+  },
+  {
+   "w": "inercia",
+   "start": 38.0,
+   "end": 38.56
+  },
+  {
+   "w": "del",
+   "start": 38.64,
+   "end": 38.72
+  },
+  {
+   "w": "sueño,",
+   "start": 38.88,
+   "end": 39.44
+  },
+  {
+   "w": "y",
+   "start": 39.48,
+   "end": 39.52
+  },
+  {
+   "w": "suele",
+   "start": 39.56,
+   "end": 39.76
+  },
+  {
+   "w": "durar",
+   "start": 39.84,
+   "end": 40.08
+  },
+  {
+   "w": "entre",
+   "start": 40.2,
+   "end": 40.32
+  },
+  {
+   "w": "quince",
+   "start": 40.4,
+   "end": 40.64
+  },
+  {
+   "w": "minutos",
+   "start": 40.72,
+   "end": 41.2
+  },
+  {
+   "w": "y",
+   "start": 41.28,
+   "end": 41.36
+  },
+  {
+   "w": "una",
+   "start": 41.44,
+   "end": 41.6
+  },
+  {
+   "w": "hora.",
+   "start": 41.68,
+   "end": 42.12
+  },
+  {
+   "w": "¿El",
+   "start": 42.32,
+   "end": 42.4
+  },
+  {
+   "w": "truco?",
+   "start": 42.48,
+   "end": 42.88
+  },
+  {
+   "w": "Siesta",
+   "start": 43.28,
+   "end": 43.68
+  },
+  {
+   "w": "de",
+   "start": 43.76,
+   "end": 43.84
+  },
+  {
+   "w": "veinte",
+   "start": 43.92,
+   "end": 44.16
+  },
+  {
+   "w": "minutos,",
+   "start": 44.24,
+   "end": 44.88
+  },
+  {
+   "w": "y",
+   "start": 44.92,
+   "end": 44.96
+  },
+  {
+   "w": "antes",
+   "start": 45.04,
+   "end": 45.28
+  },
+  {
+   "w": "de",
+   "start": 45.36,
+   "end": 45.4
+  },
+  {
+   "w": "las",
+   "start": 45.44,
+   "end": 45.52
+  },
+  {
+   "w": "tres",
+   "start": 45.6,
+   "end": 45.68
+  },
+  {
+   "w": "de",
+   "start": 45.76,
+   "end": 45.84
+  },
+  {
+   "w": "la",
+   "start": 45.92,
+   "end": 46.0
+  },
+  {
+   "w": "tarde,",
+   "start": 46.08,
+   "end": 46.48
+  },
+  {
+   "w": "para",
+   "start": 46.56,
+   "end": 46.64
+  },
+  {
+   "w": "no",
+   "start": 46.72,
+   "end": 46.8
+  },
+  {
+   "w": "robarle",
+   "start": 46.88,
+   "end": 47.28
+  },
+  {
+   "w": "sueño",
+   "start": 47.36,
+   "end": 47.6
+  },
+  {
+   "w": "a",
+   "start": 47.64,
+   "end": 47.68
+  },
+  {
+   "w": "la",
+   "start": 47.72,
+   "end": 47.76
+  },
+  {
+   "w": "noche.",
+   "start": 47.84,
+   "end": 48.36
+  },
+  {
+   "w": "¿Tienes",
+   "start": 48.56,
+   "end": 48.8
+  },
+  {
+   "w": "tiempo",
+   "start": 48.88,
+   "end": 49.04
+  },
+  {
+   "w": "de",
+   "start": 49.12,
+   "end": 49.2
+  },
+  {
+   "w": "sobra?",
+   "start": 49.24,
+   "end": 49.6
+  },
+  {
+   "w": "Noventa",
+   "start": 50.0,
+   "end": 50.4
+  },
+  {
+   "w": "minutos:",
+   "start": 50.48,
+   "end": 51.2
+  },
+  {
+   "w": "un",
+   "start": 51.24,
+   "end": 51.28
+  },
+  {
+   "w": "ciclo",
+   "start": 51.36,
+   "end": 51.6
+  },
+  {
+   "w": "completo,",
+   "start": 51.72,
+   "end": 52.24
+  },
+  {
+   "w": "más",
+   "start": 52.28,
+   "end": 52.4
+  },
+  {
+   "w": "o",
+   "start": 52.44,
+   "end": 52.48
+  },
+  {
+   "w": "menos.",
+   "start": 52.56,
+   "end": 52.88
+  },
+  {
+   "w": "¿Ya",
+   "start": 53.28,
+   "end": 53.36
+  },
+  {
+   "w": "despertaste",
+   "start": 53.44,
+   "end": 54.08
+  },
+  {
+   "w": "hecho",
+   "start": 54.12,
+   "end": 54.32
+  },
+  {
+   "w": "un",
+   "start": 54.36,
+   "end": 54.4
+  },
+  {
+   "w": "zombi?",
+   "start": 54.56,
+   "end": 55.16
+  },
+  {
+   "w": "Busca",
+   "start": 55.36,
+   "end": 55.68
+  },
+  {
+   "w": "luz,",
+   "start": 55.76,
+   "end": 56.32
+  },
+  {
+   "w": "échate",
+   "start": 56.36,
+   "end": 56.72
+  },
+  {
+   "w": "agua",
+   "start": 56.8,
+   "end": 56.88
+  },
+  {
+   "w": "en",
+   "start": 56.92,
+   "end": 56.96
+  },
+  {
+   "w": "la",
+   "start": 57.0,
+   "end": 57.04
+  },
+  {
+   "w": "cara",
+   "start": 57.12,
+   "end": 57.36
+  },
+  {
+   "w": "y",
+   "start": 57.52,
+   "end": 57.6
+  },
+  {
+   "w": "no",
+   "start": 57.76,
+   "end": 57.84
+  },
+  {
+   "w": "manejes",
+   "start": 57.92,
+   "end": 58.4
+  },
+  {
+   "w": "hasta",
+   "start": 58.48,
+   "end": 58.64
+  },
+  {
+   "w": "despejarte.",
+   "start": 58.72,
+   "end": 59.6
+  },
+  {
+   "w": "Y",
+   "start": 59.68,
+   "end": 59.72
+  },
+  {
+   "w": "si",
+   "start": 59.76,
+   "end": 59.84
+  },
+  {
+   "w": "necesitas",
+   "start": 59.88,
+   "end": 60.32
+  },
+  {
+   "w": "siesta",
+   "start": 60.4,
+   "end": 60.8
+  },
+  {
+   "w": "todos",
+   "start": 60.88,
+   "end": 61.2
+  },
+  {
+   "w": "los",
+   "start": 61.28,
+   "end": 61.36
+  },
+  {
+   "w": "días",
+   "start": 61.44,
+   "end": 61.68
+  },
+  {
+   "w": "aunque",
+   "start": 61.72,
+   "end": 61.92
+  },
+  {
+   "w": "duermas",
+   "start": 62.0,
+   "end": 62.32
+  },
+  {
+   "w": "bien,",
+   "start": 62.36,
+   "end": 62.8
+  },
+  {
+   "w": "coméntalo",
+   "start": 62.88,
+   "end": 63.36
+  },
+  {
+   "w": "con",
+   "start": 63.4,
+   "end": 63.44
+  },
+  {
+   "w": "tu",
+   "start": 63.52,
+   "end": 63.6
+  },
+  {
+   "w": "médico.",
+   "start": 63.68,
+   "end": 64.08
+  },
+  {
+   "w": "Si",
+   "start": 64.48,
+   "end": 64.56
+  },
+  {
+   "w": "te",
+   "start": 64.64,
+   "end": 64.8
+  },
+  {
+   "w": "cachan",
+   "start": 64.853,
+   "end": 65.12
+  },
+  {
+   "w": "en",
+   "start": 65.16,
+   "end": 65.2
+  },
+  {
+   "w": "la",
+   "start": 65.24,
+   "end": 65.28
+  },
+  {
+   "w": "oficina…",
+   "start": 65.32,
+   "end": 66.24
+  },
+  {
+   "w": "no",
+   "start": 66.32,
+   "end": 66.4
+  },
+  {
+   "w": "estabas",
+   "start": 66.48,
+   "end": 66.8
+  },
+  {
+   "w": "dormido:",
+   "start": 66.88,
+   "end": 67.6
+  },
+  {
+   "w": "estabas",
+   "start": 67.68,
+   "end": 68.16
+  },
+  {
+   "w": "en",
+   "start": 68.32,
+   "end": 68.4
+  },
+  {
+   "w": "mantenimiento.",
+   "start": 68.48,
+   "end": 69.68
+  }
+ ]
+}
