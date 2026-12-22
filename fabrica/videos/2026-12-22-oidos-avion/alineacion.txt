@@ -1,0 +1,26 @@
+  0.00-  2.56  ¿Por qué se te tapan los oídos en el avión?
+  2.64-  5.48  Porque el aire está empujando tu tímpano hacia adentro.
+  5.68- 11.92  Vas feliz de vacaciones, el avión empieza a bajar… y de pronto escuchas como debajo del agua.
+ 12.00- 15.04  Detrás de tu tímpano hay un cuartito lleno de aire.
+ 15.12- 19.28  Para que vibre bien, el aire de adentro y el de afuera deben empujar igual.
+ 19.32- 22.40  Pero al bajar, la presión de la cabina sube rápido.
+ 22.48- 26.16  Afuera empujan más que adentro, y el tímpano se hunde.
+ 26.24- 28.32  Por eso duele y oyes apagado.
+ 28.40- 32.24  La salida es un tubito que conecta el oído con el fondo de la nariz:
+ 32.32- 33.92  la trompa de Eustaquio.
+ 33.96- 34.80  El problema:
+ 34.91- 36.56  casi siempre está cerrada.
+ 36.60- 39.52  Se abre un instante cuando tragas o bostezas.
+ 39.60- 41.04  Entra aire y… ¡pop!
+ 41.28- 42.48  Todo se empareja.
+ 42.56- 43.84  Así que, al bajar:
+ 43.88- 46.40  chicle, un dulce o traguitos de agua.
+ 46.43- 49.24  Y mejor despierto, porque dormido tragas menos.
+ 49.44- 50.08  ¿Llevas bebé?
+ 50.40- 51.92  Dale pecho o biberón.
+ 52.00- 52.80  ¿Vas con gripa?
+ 52.96- 55.12  El tubito se hincha y se atora más.
+ 55.44- 59.92  Si duele mucho, sale líquido o sigues tapado por días, ve al médico.
+ 60.00- 63.68  Y si tu vecino bosteza en el aterrizaje… no está aburrido:
+ 63.72- 65.36  se está destapando.
+(tiempos exactos de ElevenLabs)
