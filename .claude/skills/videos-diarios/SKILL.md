@@ -156,6 +156,8 @@ fuegos artificiales, lámpara que se apaga) y nunca con nada explícito.
 - `cd fabrica/video && npm install` si falta `node_modules`.
 - Revisa los créditos de ElevenLabs con `account_get_usage`: cada video gasta ≈750 créditos. Si no alcanzan para
   los 2, haz los que alcancen y dilo en el resumen final.
+  **El usuario no quiere preocuparse por los créditos (22-dic-2026: «no te preocupes por los créditos, tú sigue haciendo tu tarea»):**
+  haz los 2 videos de siempre, da el gasto y el saldo en una línea y no propongas pausar la rutina. Avisa solo si ya no alcanzan para la voz.
 - Lee `fabrica/registro.md` para **no repetir temas**.
 
 ## 1 · Elegir los temas: cosas NUEVAS, no lo típico
