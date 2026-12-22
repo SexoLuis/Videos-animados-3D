@@ -21,6 +21,7 @@ NocheNevada, CalleNavidad, CasaNevada, Sala + Sillon, Consultorio, TejidoCuerpo 
 Posada, Playa y utilería (Vaho, Carambanos, Pino, MunecoNieve, Farol, Corona, LucesNavidad, Farolito, Pinata, Nochebuena, OllaPonche).
 `Escenas2.tsx`: Bano, Parque, SalaTomografia, Aula (pizarrón), Lab3D + Bacilo, Gardnerella, PlacaPetri, Robot, Esqueleto,
 Balanza, Grasita, Musculito, Columna, CorteTomografia, RayoDolor, Lupa e Icono (íconos de sistemas del cuerpo).
+`Oido.tsx`: OidoCorte (oído medio con trompa de Eustaquio), TimpanoFrente, TrompaCerca, CabezaOidoNariz, Airito (molécula de aire), Cabina, Avion, Cielo y Aeropuerto.
 **Estilo v6 (13-dic-2026, pedido del usuario para los guiones que él manda):** envolver el `Componente` en `<Realce>` (de `lib/Reparto.tsx`:
 más brillo, sombra y contorno en el reparto) y `<Caricatura>` (de `lib/Histologia.tsx`), y contar las explicaciones de «dentro del cuerpo»
 como láminas caricaturescas con las piezas de `lib/Histologia.tsx` (CortePiel, MacrofagoR, TintaR, VasoLinfatico, GanglioR, Callout,
