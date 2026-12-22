@@ -17,3 +17,4 @@ fabrica/video/src/entradas/
 fabrica/video/public/audio/
 fabrica/prueba_*.mp4
 fabrica/video/public/r3d/
+fabrica/videos/*/render-[0-9].log
