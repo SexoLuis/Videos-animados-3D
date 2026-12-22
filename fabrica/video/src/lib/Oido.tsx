@@ -117,7 +117,7 @@ export const OidoCorte: React.FC<{ hunde?: number; abre?: number; hincha?: numbe
 export const TimpanoFrente: React.FC<{ x: number; y: number; s?: number; vibra?: number; ojos?: Ojos; boca?: BocaN }> = ({ x, y, s = 1, vibra = 0, ojos = 'feliz', boca = 'grande' }) => {
   const f = useCurrentFrame();
   const id = 'tf' + uid(useId());
-  const k = 1 + Math.sin(f * 1.5) * 0.025 * vibra;
+  const k = 1 + Math.sin(f * 0.7) * 0.01 * vibra;
   return (
     <g transform={`translate(${x},${y}) scale(${s * k})`}>
       <defs><radialGradient id={id} cx="42%" cy="36%" r="70%"><stop offset="0" stopColor="#fffaf6" /><stop offset="0.7" stopColor="#f4c8d0" /><stop offset="1" stopColor="#c8788c" /></radialGradient></defs>

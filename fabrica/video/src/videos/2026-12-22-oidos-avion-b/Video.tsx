@@ -330,7 +330,7 @@ const P17: React.FC = () => { // Por eso duele
     <Stage fondo="calor" bokeh={false}>
       <Cam cx={540} cy={860} s={ip(f, [0, 24], [1.5, 1.8])}>
         <Cabina asientos={[540]}>
-          <Persona r={DIEGO} x={540 + Math.sin(f * 2) * 5} y={1010} s={0.95} cabeza={{ boca: 'dientes', cejas: 'enojo', parpado: 0.5, sudor: 1, rubor: 1 }} {...manosOidos} />
+          <Persona r={DIEGO} x={540 + Math.sin(f * 0.8) * 3} y={1010} s={0.95} cabeza={{ boca: 'dientes', cejas: 'enojo', parpado: 0.5, sudor: 1, rubor: 1 }} {...manosOidos} />
         </Cabina>
         <RayoDolor x={300} y={740} s={1} r={-20} /><RayoDolor x={780} y={740} s={1} r={20} />
       </Cam>
