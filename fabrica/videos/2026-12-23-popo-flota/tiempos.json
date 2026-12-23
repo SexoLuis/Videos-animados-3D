@@ -1,0 +1,655 @@
+{
+ "duracion": 50.677551,
+ "palabras": [
+  {
+   "w": "¿Por",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "w": "qué",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "w": "a",
+   "start": 0.36,
+   "end": 0.4
+  },
+  {
+   "w": "veces",
+   "start": 0.44,
+   "end": 0.72
+  },
+  {
+   "w": "tu",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "w": "popó",
+   "start": 1,
+   "end": 1.2
+  },
+  {
+   "w": "flota?",
+   "start": 1.28,
+   "end": 2.08
+  },
+  {
+   "w": "Porque",
+   "start": 2.16,
+   "end": 2.4
+  },
+  {
+   "w": "trae",
+   "start": 2.48,
+   "end": 2.64
+  },
+  {
+   "w": "salvavidas…",
+   "start": 2.76,
+   "end": 3.76
+  },
+  {
+   "w": "de",
+   "start": 3.84,
+   "end": 3.92
+  },
+  {
+   "w": "gas.",
+   "start": 4.16,
+   "end": 4.68
+  },
+  {
+   "w": "En",
+   "start": 4.96,
+   "end": 5.04
+  },
+  {
+   "w": "tu",
+   "start": 5.12,
+   "end": 5.16
+  },
+  {
+   "w": "intestino",
+   "start": 5.2,
+   "end": 5.76
+  },
+  {
+   "w": "viven",
+   "start": 5.84,
+   "end": 6.08
+  },
+  {
+   "w": "millones",
+   "start": 6.16,
+   "end": 6.8
+  },
+  {
+   "w": "y",
+   "start": 6.88,
+   "end": 6.96
+  },
+  {
+   "w": "millones",
+   "start": 7.04,
+   "end": 7.52
+  },
+  {
+   "w": "de",
+   "start": 7.6,
+   "end": 7.64
+  },
+  {
+   "w": "bacterias.",
+   "start": 7.68,
+   "end": 8.64
+  },
+  {
+   "w": "Cuando",
+   "start": 8.72,
+   "end": 8.88
+  },
+  {
+   "w": "les",
+   "start": 8.96,
+   "end": 9.04
+  },
+  {
+   "w": "llegan",
+   "start": 9.093,
+   "end": 9.28
+  },
+  {
+   "w": "frijoles,",
+   "start": 9.36,
+   "end": 10.08
+  },
+  {
+   "w": "coliflor",
+   "start": 10.16,
+   "end": 10.72
+  },
+  {
+   "w": "o",
+   "start": 10.8,
+   "end": 10.88
+  },
+  {
+   "w": "mucha",
+   "start": 10.96,
+   "end": 11.28
+  },
+  {
+   "w": "fibra,",
+   "start": 11.36,
+   "end": 11.92
+  },
+  {
+   "w": "arman",
+   "start": 12,
+   "end": 12.32
+  },
+  {
+   "w": "una",
+   "start": 12.4,
+   "end": 12.48
+  },
+  {
+   "w": "fiesta:",
+   "start": 12.64,
+   "end": 13.44
+  },
+  {
+   "w": "fermentan",
+   "start": 13.56,
+   "end": 14.16
+  },
+  {
+   "w": "y",
+   "start": 14.24,
+   "end": 14.32
+  },
+  {
+   "w": "sueltan",
+   "start": 14.48,
+   "end": 14.88
+  },
+  {
+   "w": "burbujas.",
+   "start": 14.96,
+   "end": 15.84
+  },
+  {
+   "w": "Unas",
+   "start": 15.92,
+   "end": 16.08
+  },
+  {
+   "w": "burbujas",
+   "start": 16.16,
+   "end": 16.56
+  },
+  {
+   "w": "salen…",
+   "start": 16.68,
+   "end": 17.36
+  },
+  {
+   "w": "con",
+   "start": 17.44,
+   "end": 17.52
+  },
+  {
+   "w": "música.",
+   "start": 17.56,
+   "end": 18.4
+  },
+  {
+   "w": "Otras",
+   "start": 18.48,
+   "end": 18.8
+  },
+  {
+   "w": "se",
+   "start": 18.88,
+   "end": 19.04
+  },
+  {
+   "w": "quedan",
+   "start": 19.093,
+   "end": 19.28
+  },
+  {
+   "w": "atrapadas",
+   "start": 19.36,
+   "end": 19.92
+  },
+  {
+   "w": "adentro,",
+   "start": 20,
+   "end": 20.64
+  },
+  {
+   "w": "y",
+   "start": 20.68,
+   "end": 20.72
+  },
+  {
+   "w": "tu",
+   "start": 20.8,
+   "end": 20.88
+  },
+  {
+   "w": "popó",
+   "start": 21,
+   "end": 21.2
+  },
+  {
+   "w": "termina",
+   "start": 21.28,
+   "end": 21.6
+  },
+  {
+   "w": "flotando",
+   "start": 21.64,
+   "end": 22.16
+  },
+  {
+   "w": "como",
+   "start": 22.24,
+   "end": 22.4
+  },
+  {
+   "w": "patito",
+   "start": 22.48,
+   "end": 22.96
+  },
+  {
+   "w": "de",
+   "start": 23,
+   "end": 23.04
+  },
+  {
+   "w": "hule.",
+   "start": 23.12,
+   "end": 23.92
+  },
+  {
+   "w": "Mucha",
+   "start": 24.04,
+   "end": 24.2
+  },
+  {
+   "w": "gente",
+   "start": 24.24,
+   "end": 24.48
+  },
+  {
+   "w": "cree",
+   "start": 24.56,
+   "end": 24.72
+  },
+  {
+   "w": "que",
+   "start": 24.8,
+   "end": 24.88
+  },
+  {
+   "w": "es",
+   "start": 24.96,
+   "end": 25.04
+  },
+  {
+   "w": "grasa.",
+   "start": 25.08,
+   "end": 25.76
+  },
+  {
+   "w": "Pero",
+   "start": 25.813,
+   "end": 25.92
+  },
+  {
+   "w": "unos",
+   "start": 26.04,
+   "end": 26.16
+  },
+  {
+   "w": "científicos",
+   "start": 26.28,
+   "end": 26.8
+  },
+  {
+   "w": "aplastaron",
+   "start": 26.88,
+   "end": 27.68
+  },
+  {
+   "w": "el",
+   "start": 27.72,
+   "end": 27.76
+  },
+  {
+   "w": "gas",
+   "start": 27.84,
+   "end": 28
+  },
+  {
+   "w": "de",
+   "start": 28.04,
+   "end": 28.08
+  },
+  {
+   "w": "las",
+   "start": 28.12,
+   "end": 28.16
+  },
+  {
+   "w": "popós",
+   "start": 28.24,
+   "end": 28.48
+  },
+  {
+   "w": "flotantes,",
+   "start": 28.56,
+   "end": 29.28
+  },
+  {
+   "w": "¡y",
+   "start": 29.307,
+   "end": 29.36
+  },
+  {
+   "w": "todas",
+   "start": 29.6,
+   "end": 29.84
+  },
+  {
+   "w": "se",
+   "start": 29.92,
+   "end": 30
+  },
+  {
+   "w": "hundieron!",
+   "start": 30.053,
+   "end": 30.96
+  },
+  {
+   "w": "Así",
+   "start": 31.04,
+   "end": 31.16
+  },
+  {
+   "w": "que",
+   "start": 31.2,
+   "end": 31.28
+  },
+  {
+   "w": "si",
+   "start": 31.36,
+   "end": 31.44
+  },
+  {
+   "w": "flota",
+   "start": 31.52,
+   "end": 31.84
+  },
+  {
+   "w": "de",
+   "start": 31.88,
+   "end": 31.92
+  },
+  {
+   "w": "vez",
+   "start": 32,
+   "end": 32.08
+  },
+  {
+   "w": "en",
+   "start": 32.16,
+   "end": 32.24
+  },
+  {
+   "w": "cuando,",
+   "start": 32.32,
+   "end": 32.88
+  },
+  {
+   "w": "tranquilo:",
+   "start": 33,
+   "end": 33.68
+  },
+  {
+   "w": "es",
+   "start": 33.76,
+   "end": 33.84
+  },
+  {
+   "w": "normal.",
+   "start": 34.08,
+   "end": 34.4
+  },
+  {
+   "w": "Pero",
+   "start": 34.8,
+   "end": 34.88
+  },
+  {
+   "w": "si",
+   "start": 34.96,
+   "end": 35.04
+  },
+  {
+   "w": "dura",
+   "start": 35.12,
+   "end": 35.28
+  },
+  {
+   "w": "más",
+   "start": 35.44,
+   "end": 35.6
+  },
+  {
+   "w": "de",
+   "start": 35.64,
+   "end": 35.68
+  },
+  {
+   "w": "dos",
+   "start": 35.84,
+   "end": 36
+  },
+  {
+   "w": "semanas,",
+   "start": 36.08,
+   "end": 36.72
+  },
+  {
+   "w": "sale",
+   "start": 36.84,
+   "end": 36.96
+  },
+  {
+   "w": "grasosa",
+   "start": 37.04,
+   "end": 37.68
+  },
+  {
+   "w": "y",
+   "start": 37.72,
+   "end": 37.76
+  },
+  {
+   "w": "muy",
+   "start": 37.92,
+   "end": 38.16
+  },
+  {
+   "w": "apestosa,",
+   "start": 38.36,
+   "end": 39.12
+  },
+  {
+   "w": "o",
+   "start": 39.2,
+   "end": 39.28
+  },
+  {
+   "w": "bajas",
+   "start": 39.36,
+   "end": 39.6
+  },
+  {
+   "w": "de",
+   "start": 39.68,
+   "end": 39.76
+  },
+  {
+   "w": "peso",
+   "start": 39.84,
+   "end": 40.04
+  },
+  {
+   "w": "sin",
+   "start": 40.08,
+   "end": 40.24
+  },
+  {
+   "w": "querer,",
+   "start": 40.32,
+   "end": 40.88
+  },
+  {
+   "w": "ve",
+   "start": 40.96,
+   "end": 41.12
+  },
+  {
+   "w": "al",
+   "start": 41.2,
+   "end": 41.28
+  },
+  {
+   "w": "médico.",
+   "start": 41.4,
+   "end": 42.08
+  },
+  {
+   "w": "Y",
+   "start": 42.12,
+   "end": 42.16
+  },
+  {
+   "w": "si",
+   "start": 42.2,
+   "end": 42.24
+  },
+  {
+   "w": "hay",
+   "start": 42.32,
+   "end": 42.4
+  },
+  {
+   "w": "sangre,",
+   "start": 42.48,
+   "end": 43.04
+  },
+  {
+   "w": "no",
+   "start": 43.12,
+   "end": 43.2
+  },
+  {
+   "w": "esperes.",
+   "start": 43.28,
+   "end": 44.32
+  },
+  {
+   "w": "Ahora",
+   "start": 44.4,
+   "end": 44.56
+  },
+  {
+   "w": "piensa",
+   "start": 44.64,
+   "end": 44.88
+  },
+  {
+   "w": "en",
+   "start": 44.92,
+   "end": 44.96
+  },
+  {
+   "w": "esto:",
+   "start": 45.04,
+   "end": 45.76
+  },
+  {
+   "w": "alguien",
+   "start": 45.84,
+   "end": 46.16
+  },
+  {
+   "w": "estudió",
+   "start": 46.24,
+   "end": 46.64
+  },
+  {
+   "w": "años",
+   "start": 46.88,
+   "end": 47.28
+  },
+  {
+   "w": "para",
+   "start": 47.36,
+   "end": 47.52
+  },
+  {
+   "w": "aplastar",
+   "start": 47.6,
+   "end": 47.92
+  },
+  {
+   "w": "popós.",
+   "start": 48,
+   "end": 48.8
+  },
+  {
+   "w": "Y",
+   "start": 48.84,
+   "end": 48.88
+  },
+  {
+   "w": "tú",
+   "start": 49.04,
+   "end": 49.12
+  },
+  {
+   "w": "te",
+   "start": 49.2,
+   "end": 49.36
+  },
+  {
+   "w": "quejas",
+   "start": 49.44,
+   "end": 49.68
+  },
+  {
+   "w": "de",
+   "start": 49.72,
+   "end": 49.76
+  },
+  {
+   "w": "tu",
+   "start": 49.84,
+   "end": 49.92
+  },
+  {
+   "w": "trabajo.",
+   "start": 49.96,
+   "end": 50.72
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+# Fuentes (de resultados del buscador; las páginas no se pudieron abrir desde esta sesión, se usaron los extractos del buscador)
+- Hasta 70 % las ha sentido, sensación de caída, posible falla en el tronco reticular (sospecha, no certeza), cafeína, nicotina, estrés, poco sueño, ejercicio intenso; médico si es cada noche y no deja dormir: https://www.sleepfoundation.org/parasomnias/hypnic-jerks · https://www.sleepfoundation.org/hypnic-jerk
+- Panorama en español (sobresalto, caída, ~70 %, causa exacta no determinada): https://cnnespanol.cnn.com/2023/02/09/sacudidas-sueno-dormir-trax · https://www.lagaceta.com.ar/nota/1092328/sociedad/por-saltas-cuando-te-quedas-dormido-explicacion-este-fenomeno.html
