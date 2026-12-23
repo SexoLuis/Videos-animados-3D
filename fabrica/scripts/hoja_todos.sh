@@ -14,7 +14,7 @@ EOT
 FR=$(python3 - "$SRC/Video.tsx" "$FRAC" <<'EOP'
 import re,sys
 s=open(sys.argv[1]).read(); k=float(sys.argv[2]); t=int(re.search(r'TOTAL = (\d+)',s)[1])
-p=[int(x) for x in re.findall(r'\[(\d+), P\d+',s[s.index('const PLANOS'):])]+[t]
+p=[int(x) for x in re.findall(r'\[(\d+), P\w+',s[s.index('const PLANOS'):])]+[t]
 print(' '.join(str(int(a+(b-a)*k)) for a,b in zip(p,p[1:])))
 EOP
 )

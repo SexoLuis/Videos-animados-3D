@@ -1,0 +1,700 @@
+{
+ "duracion": 49.397551,
+ "palabras": [
+  {
+   "w": "¿Por",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "qué",
+   "start": 0.2,
+   "end": 0.24
+  },
+  {
+   "w": "la",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "w": "cebolla",
+   "start": 0.48,
+   "end": 0.8
+  },
+  {
+   "w": "te",
+   "start": 0.88,
+   "end": 0.96
+  },
+  {
+   "w": "hace",
+   "start": 1.013,
+   "end": 1.12
+  },
+  {
+   "w": "llorar?",
+   "start": 1.2,
+   "end": 1.68
+  },
+  {
+   "w": "Porque",
+   "start": 2.08,
+   "end": 2.32
+  },
+  {
+   "w": "cuando",
+   "start": 2.36,
+   "end": 2.56
+  },
+  {
+   "w": "la",
+   "start": 2.6,
+   "end": 2.64
+  },
+  {
+   "w": "cortas,",
+   "start": 2.72,
+   "end": 3.36
+  },
+  {
+   "w": "se",
+   "start": 3.44,
+   "end": 3.52
+  },
+  {
+   "w": "defiende",
+   "start": 3.64,
+   "end": 4.0
+  },
+  {
+   "w": "con",
+   "start": 4.08,
+   "end": 4.24
+  },
+  {
+   "w": "gas.",
+   "start": 4.32,
+   "end": 4.72
+  },
+  {
+   "w": "La",
+   "start": 5.28,
+   "end": 5.36
+  },
+  {
+   "w": "cebolla",
+   "start": 5.44,
+   "end": 5.76
+  },
+  {
+   "w": "guarda",
+   "start": 5.88,
+   "end": 6.08
+  },
+  {
+   "w": "sus",
+   "start": 6.16,
+   "end": 6.24
+  },
+  {
+   "w": "ingredientes",
+   "start": 6.52,
+   "end": 6.88
+  },
+  {
+   "w": "en",
+   "start": 6.96,
+   "end": 7.12
+  },
+  {
+   "w": "cuartos",
+   "start": 7.16,
+   "end": 7.52
+  },
+  {
+   "w": "separados.",
+   "start": 7.6,
+   "end": 8.32
+  },
+  {
+   "w": "Tu",
+   "start": 8.48,
+   "end": 8.56
+  },
+  {
+   "w": "cuchillo",
+   "start": 8.6,
+   "end": 9.04
+  },
+  {
+   "w": "rompe",
+   "start": 9.2,
+   "end": 9.52
+  },
+  {
+   "w": "las",
+   "start": 9.6,
+   "end": 9.68
+  },
+  {
+   "w": "paredes,",
+   "start": 9.76,
+   "end": 10.4
+  },
+  {
+   "w": "todo",
+   "start": 10.52,
+   "end": 10.64
+  },
+  {
+   "w": "se",
+   "start": 10.72,
+   "end": 10.8
+  },
+  {
+   "w": "mezcla",
+   "start": 10.88,
+   "end": 11.28
+  },
+  {
+   "w": "y",
+   "start": 11.36,
+   "end": 11.44
+  },
+  {
+   "w": "nace",
+   "start": 11.52,
+   "end": 11.76
+  },
+  {
+   "w": "un",
+   "start": 11.8,
+   "end": 11.84
+  },
+  {
+   "w": "gas",
+   "start": 11.92,
+   "end": 12.08
+  },
+  {
+   "w": "irritante",
+   "start": 12.16,
+   "end": 12.8
+  },
+  {
+   "w": "que",
+   "start": 12.88,
+   "end": 12.96
+  },
+  {
+   "w": "flota",
+   "start": 13.12,
+   "end": 13.44
+  },
+  {
+   "w": "hasta",
+   "start": 13.493,
+   "end": 13.6
+  },
+  {
+   "w": "tus",
+   "start": 13.68,
+   "end": 13.84
+  },
+  {
+   "w": "ojos.",
+   "start": 13.92,
+   "end": 14.4
+  },
+  {
+   "w": "Ahí",
+   "start": 14.56,
+   "end": 14.72
+  },
+  {
+   "w": "toca",
+   "start": 14.8,
+   "end": 14.96
+  },
+  {
+   "w": "la",
+   "start": 15.04,
+   "end": 15.12
+  },
+  {
+   "w": "córnea,",
+   "start": 15.2,
+   "end": 15.6
+  },
+  {
+   "w": "que",
+   "start": 15.64,
+   "end": 15.68
+  },
+  {
+   "w": "está",
+   "start": 15.76,
+   "end": 15.92
+  },
+  {
+   "w": "llena",
+   "start": 16.08,
+   "end": 16.32
+  },
+  {
+   "w": "de",
+   "start": 16.4,
+   "end": 16.44
+  },
+  {
+   "w": "nervios.",
+   "start": 16.48,
+   "end": 17.08
+  },
+  {
+   "w": "Ellos",
+   "start": 17.2,
+   "end": 17.44
+  },
+  {
+   "w": "gritan:",
+   "start": 17.48,
+   "end": 17.84
+  },
+  {
+   "w": "¡nos",
+   "start": 18.0,
+   "end": 18.16
+  },
+  {
+   "w": "atacan!",
+   "start": 18.24,
+   "end": 18.96
+  },
+  {
+   "w": "Y",
+   "start": 19.2,
+   "end": 19.24
+  },
+  {
+   "w": "tu",
+   "start": 19.28,
+   "end": 19.36
+  },
+  {
+   "w": "cerebro",
+   "start": 19.44,
+   "end": 19.92
+  },
+  {
+   "w": "abre",
+   "start": 20.0,
+   "end": 20.24
+  },
+  {
+   "w": "la",
+   "start": 20.28,
+   "end": 20.32
+  },
+  {
+   "w": "llave:",
+   "start": 20.4,
+   "end": 20.96
+  },
+  {
+   "w": "lágrimas",
+   "start": 21.04,
+   "end": 21.52
+  },
+  {
+   "w": "para",
+   "start": 21.6,
+   "end": 21.76
+  },
+  {
+   "w": "lavar",
+   "start": 21.8,
+   "end": 22.0
+  },
+  {
+   "w": "el",
+   "start": 22.08,
+   "end": 22.16
+  },
+  {
+   "w": "ojo.",
+   "start": 22.24,
+   "end": 22.72
+  },
+  {
+   "w": "No",
+   "start": 22.76,
+   "end": 22.8
+  },
+  {
+   "w": "es",
+   "start": 22.88,
+   "end": 22.92
+  },
+  {
+   "w": "tristeza,",
+   "start": 22.96,
+   "end": 23.76
+  },
+  {
+   "w": "es",
+   "start": 23.84,
+   "end": 23.92
+  },
+  {
+   "w": "una",
+   "start": 24.0,
+   "end": 24.08
+  },
+  {
+   "w": "manguera",
+   "start": 24.16,
+   "end": 24.56
+  },
+  {
+   "w": "de",
+   "start": 24.6,
+   "end": 24.64
+  },
+  {
+   "w": "emergencia.",
+   "start": 24.68,
+   "end": 25.48
+  },
+  {
+   "w": "Y",
+   "start": 25.68,
+   "end": 25.76
+  },
+  {
+   "w": "hay",
+   "start": 25.84,
+   "end": 25.92
+  },
+  {
+   "w": "más:",
+   "start": 25.96,
+   "end": 26.56
+  },
+  {
+   "w": "en",
+   "start": 26.6,
+   "end": 26.64
+  },
+  {
+   "w": "un",
+   "start": 26.72,
+   "end": 26.8
+  },
+  {
+   "w": "estudio",
+   "start": 26.92,
+   "end": 27.28
+  },
+  {
+   "w": "la",
+   "start": 27.32,
+   "end": 27.36
+  },
+  {
+   "w": "grabaron",
+   "start": 27.44,
+   "end": 27.84
+  },
+  {
+   "w": "con",
+   "start": 27.92,
+   "end": 28.0
+  },
+  {
+   "w": "cámaras",
+   "start": 28.08,
+   "end": 28.48
+  },
+  {
+   "w": "ultrarrápidas.",
+   "start": 28.64,
+   "end": 29.6
+  },
+  {
+   "w": "Al",
+   "start": 29.84,
+   "end": 29.92
+  },
+  {
+   "w": "cortarla,",
+   "start": 30.0,
+   "end": 30.64
+  },
+  {
+   "w": "dispara",
+   "start": 30.76,
+   "end": 31.04
+  },
+  {
+   "w": "gotitas",
+   "start": 31.12,
+   "end": 31.6
+  },
+  {
+   "w": "a",
+   "start": 31.64,
+   "end": 31.68
+  },
+  {
+   "w": "presión.",
+   "start": 31.76,
+   "end": 32.24
+  },
+  {
+   "w": "Con",
+   "start": 32.48,
+   "end": 32.56
+  },
+  {
+   "w": "un",
+   "start": 32.64,
+   "end": 32.68
+  },
+  {
+   "w": "cuchillo",
+   "start": 32.72,
+   "end": 33.12
+  },
+  {
+   "w": "sin",
+   "start": 33.24,
+   "end": 33.36
+  },
+  {
+   "w": "filo",
+   "start": 33.44,
+   "end": 33.76
+  },
+  {
+   "w": "y",
+   "start": 33.8,
+   "end": 33.84
+  },
+  {
+   "w": "a",
+   "start": 33.88,
+   "end": 33.92
+  },
+  {
+   "w": "lo",
+   "start": 33.96,
+   "end": 34.0
+  },
+  {
+   "w": "loco,",
+   "start": 34.08,
+   "end": 34.48
+  },
+  {
+   "w": "salen",
+   "start": 34.56,
+   "end": 34.88
+  },
+  {
+   "w": "muchas",
+   "start": 34.96,
+   "end": 35.36
+  },
+  {
+   "w": "más.",
+   "start": 35.44,
+   "end": 35.84
+  },
+  {
+   "w": "¿El",
+   "start": 36.0,
+   "end": 36.12
+  },
+  {
+   "w": "truco?",
+   "start": 36.16,
+   "end": 36.64
+  },
+  {
+   "w": "Cuchillo",
+   "start": 36.8,
+   "end": 37.2
+  },
+  {
+   "w": "afilado,",
+   "start": 37.36,
+   "end": 37.92
+  },
+  {
+   "w": "cortes",
+   "start": 38.0,
+   "end": 38.4
+  },
+  {
+   "w": "lentos",
+   "start": 38.48,
+   "end": 38.96
+  },
+  {
+   "w": "y",
+   "start": 39.04,
+   "end": 39.12
+  },
+  {
+   "w": "ventana",
+   "start": 39.28,
+   "end": 39.6
+  },
+  {
+   "w": "abierta.",
+   "start": 39.68,
+   "end": 40.24
+  },
+  {
+   "w": "¿Y",
+   "start": 40.4,
+   "end": 40.52
+  },
+  {
+   "w": "meterla",
+   "start": 40.56,
+   "end": 40.88
+  },
+  {
+   "w": "al",
+   "start": 40.92,
+   "end": 40.96
+  },
+  {
+   "w": "refri?",
+   "start": 41.04,
+   "end": 41.68
+  },
+  {
+   "w": "En",
+   "start": 41.76,
+   "end": 41.84
+  },
+  {
+   "w": "ese",
+   "start": 41.92,
+   "end": 42.0
+  },
+  {
+   "w": "estudio",
+   "start": 42.08,
+   "end": 42.48
+  },
+  {
+   "w": "no",
+   "start": 42.56,
+   "end": 42.64
+  },
+  {
+   "w": "ayudó.",
+   "start": 42.72,
+   "end": 43.2
+  },
+  {
+   "w": "Así",
+   "start": 43.36,
+   "end": 43.6
+  },
+  {
+   "w": "que",
+   "start": 43.68,
+   "end": 43.76
+  },
+  {
+   "w": "en",
+   "start": 43.92,
+   "end": 44.0
+  },
+  {
+   "w": "la",
+   "start": 44.04,
+   "end": 44.08
+  },
+  {
+   "w": "cena",
+   "start": 44.12,
+   "end": 44.32
+  },
+  {
+   "w": "de",
+   "start": 44.36,
+   "end": 44.4
+  },
+  {
+   "w": "Nochebuena,",
+   "start": 44.48,
+   "end": 45.28
+  },
+  {
+   "w": "llora",
+   "start": 45.36,
+   "end": 45.6
+  },
+  {
+   "w": "tranquilo.",
+   "start": 45.72,
+   "end": 46.32
+  },
+  {
+   "w": "La",
+   "start": 46.48,
+   "end": 46.56
+  },
+  {
+   "w": "culpa",
+   "start": 46.64,
+   "end": 46.96
+  },
+  {
+   "w": "es",
+   "start": 47.12,
+   "end": 47.2
+  },
+  {
+   "w": "de",
+   "start": 47.28,
+   "end": 47.32
+  },
+  {
+   "w": "la",
+   "start": 47.36,
+   "end": 47.4
+  },
+  {
+   "w": "cebolla…",
+   "start": 47.44,
+   "end": 48.32
+  },
+  {
+   "w": "no",
+   "start": 48.4,
+   "end": 48.48
+  },
+  {
+   "w": "de",
+   "start": 48.56,
+   "end": 48.64
+  },
+  {
+   "w": "tu",
+   "start": 48.72,
+   "end": 48.88
+  },
+  {
+   "w": "ex.",
+   "start": 49.04,
+   "end": 49.44
+  }
+ ]
+}
