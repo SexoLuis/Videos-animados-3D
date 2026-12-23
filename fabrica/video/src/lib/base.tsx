@@ -42,12 +42,14 @@ export type Fondo = keyof typeof FONDOS;
 /** Lienzo SVG 1080x1920 con fondo de viñeta radial y bokeh */
 export const Stage: React.FC<{ fondo?: Fondo; colores?: [string, string]; bokeh?: boolean; children: React.ReactNode }> = ({ fondo = 'ciruela', colores, bokeh = true, children }) => {
   const [a, b] = colores ?? FONDOS[fondo];
+  // id propio: si dos planos conviven en una transición, cada uno conserva su color de fondo
+  const vid = 'vineta' + React.useId().replace(/[^a-zA-Z0-9]/g, '');
   return (
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0 }}>
       <defs>
-        <radialGradient id="vineta" cx="50%" cy="55%" r="75%"><stop offset="0" stopColor={a} /><stop offset="1" stopColor={b} /></radialGradient>
+        <radialGradient id={vid} cx="50%" cy="55%" r="75%"><stop offset="0" stopColor={a} /><stop offset="1" stopColor={b} /></radialGradient>
       </defs>
-      <rect width={1080} height={1920} fill="url(#vineta)" />
+      <rect width={1080} height={1920} fill={`url(#${vid})`} />
       {children}
       {bokeh && <Bokeh />}
     </svg>
