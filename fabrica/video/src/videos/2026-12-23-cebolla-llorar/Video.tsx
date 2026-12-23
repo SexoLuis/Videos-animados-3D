@@ -91,7 +91,7 @@ const P11: React.FC = () => { // que está llena de nervios.
 };
 const P12: React.FC = () => { // Ellos gritan: ¡nos atacan!
   const f = useCurrentFrame();
-  return <Stage bokeh={false}><Cam cx={540} cy={1010} s={ip(f, [0, 22, 30], [1.05, 1.12, 1.35])} r={f > 22 ? Math.sin(f * 1.8) * 1 : 0}><CorneaCapas alarma={lin(f, [2, 12], [0.4, 1])} />{[0, 1, 2].map((k) => <GasMalo key={k} x={230 + k * 310} y={ip(f, [0, 26], [380, 660 + (k % 2) * 30])} s={0.62} seed={k * 2} />)}</Cam><rect width={1080} height={1920} fill="#ff2a2a" opacity={0.13 + 0.12 * Math.sin(f / 2.4)} /></Stage>;
+  return <Stage bokeh={false}><Cam cx={540} cy={1010} s={ip(f, [0, 22, 30], [1.05, 1.12, 1.35])} r={f > 22 ? Math.sin(f * 0.8) * 0.6 : 0}><CorneaCapas alarma={lin(f, [2, 12], [0.4, 1])} />{[0, 1, 2].map((k) => <GasMalo key={k} x={230 + k * 310} y={ip(f, [0, 26], [380, 660 + (k % 2) * 30])} s={0.62} seed={k * 2} />)}</Cam><rect width={1080} height={1920} fill="#ff2a2a" opacity={0.13 + 0.12 * Math.sin(f / 2.4)} /></Stage>;
 };
 const P13: React.FC = () => { // Y tu cerebro abre la llave:
   const f = useCurrentFrame();
