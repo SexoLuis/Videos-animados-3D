@@ -1,0 +1,665 @@
+{
+ "duracion": 48.927347,
+ "palabras": [
+  {
+   "w": "¿Por",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "qué",
+   "start": 0.2,
+   "end": 0.24
+  },
+  {
+   "w": "el",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "w": "chile",
+   "start": 0.48,
+   "end": 0.72
+  },
+  {
+   "w": "te",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "w": "hace",
+   "start": 0.933,
+   "end": 1.04
+  },
+  {
+   "w": "moquear?",
+   "start": 1.12,
+   "end": 1.8
+  },
+  {
+   "w": "Porque",
+   "start": 2.0,
+   "end": 2.24
+  },
+  {
+   "w": "tu",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "w": "nariz",
+   "start": 2.48,
+   "end": 2.8
+  },
+  {
+   "w": "cree",
+   "start": 2.84,
+   "end": 3.04
+  },
+  {
+   "w": "que",
+   "start": 3.08,
+   "end": 3.12
+  },
+  {
+   "w": "hay",
+   "start": 3.2,
+   "end": 3.28
+  },
+  {
+   "w": "un",
+   "start": 3.32,
+   "end": 3.36
+  },
+  {
+   "w": "incendio.",
+   "start": 3.48,
+   "end": 4.24
+  },
+  {
+   "w": "El",
+   "start": 4.48,
+   "end": 4.56
+  },
+  {
+   "w": "chile",
+   "start": 4.64,
+   "end": 4.96
+  },
+  {
+   "w": "trae",
+   "start": 5.04,
+   "end": 5.2
+  },
+  {
+   "w": "capsaicina,",
+   "start": 5.28,
+   "end": 6.24
+  },
+  {
+   "w": "una",
+   "start": 6.32,
+   "end": 6.4
+  },
+  {
+   "w": "molécula",
+   "start": 6.48,
+   "end": 6.96
+  },
+  {
+   "w": "tramposa.",
+   "start": 7.04,
+   "end": 7.68
+  },
+  {
+   "w": "No",
+   "start": 8.08,
+   "end": 8.16
+  },
+  {
+   "w": "quema",
+   "start": 8.24,
+   "end": 8.4
+  },
+  {
+   "w": "de",
+   "start": 8.44,
+   "end": 8.48
+  },
+  {
+   "w": "verdad,",
+   "start": 8.56,
+   "end": 9.12
+  },
+  {
+   "w": "pero",
+   "start": 9.2,
+   "end": 9.36
+  },
+  {
+   "w": "toca",
+   "start": 9.44,
+   "end": 9.68
+  },
+  {
+   "w": "los",
+   "start": 9.76,
+   "end": 9.84
+  },
+  {
+   "w": "mismos",
+   "start": 10.0,
+   "end": 10.32
+  },
+  {
+   "w": "sensores",
+   "start": 10.44,
+   "end": 10.8
+  },
+  {
+   "w": "que",
+   "start": 10.88,
+   "end": 10.96
+  },
+  {
+   "w": "detectan",
+   "start": 11.16,
+   "end": 11.44
+  },
+  {
+   "w": "el",
+   "start": 11.48,
+   "end": 11.52
+  },
+  {
+   "w": "calor.",
+   "start": 11.6,
+   "end": 12.0
+  },
+  {
+   "w": "Es",
+   "start": 12.4,
+   "end": 12.48
+  },
+  {
+   "w": "una",
+   "start": 12.56,
+   "end": 12.64
+  },
+  {
+   "w": "falsa",
+   "start": 12.8,
+   "end": 13.04
+  },
+  {
+   "w": "alarma…",
+   "start": 13.12,
+   "end": 13.92
+  },
+  {
+   "w": "con",
+   "start": 14.0,
+   "end": 14.08
+  },
+  {
+   "w": "salsa.",
+   "start": 14.16,
+   "end": 14.56
+  },
+  {
+   "w": "El",
+   "start": 15.12,
+   "end": 15.2
+  },
+  {
+   "w": "aviso",
+   "start": 15.28,
+   "end": 15.6
+  },
+  {
+   "w": "viaja",
+   "start": 15.68,
+   "end": 16.0
+  },
+  {
+   "w": "por",
+   "start": 16.08,
+   "end": 16.16
+  },
+  {
+   "w": "el",
+   "start": 16.2,
+   "end": 16.24
+  },
+  {
+   "w": "nervio",
+   "start": 16.32,
+   "end": 16.56
+  },
+  {
+   "w": "trigémino,",
+   "start": 16.64,
+   "end": 17.44
+  },
+  {
+   "w": "el",
+   "start": 17.48,
+   "end": 17.52
+  },
+  {
+   "w": "cable",
+   "start": 17.6,
+   "end": 17.84
+  },
+  {
+   "w": "que",
+   "start": 17.92,
+   "end": 18.0
+  },
+  {
+   "w": "conecta",
+   "start": 18.08,
+   "end": 18.32
+  },
+  {
+   "w": "tu",
+   "start": 18.4,
+   "end": 18.56
+  },
+  {
+   "w": "cara",
+   "start": 18.6,
+   "end": 18.88
+  },
+  {
+   "w": "con",
+   "start": 18.96,
+   "end": 19.04
+  },
+  {
+   "w": "tu",
+   "start": 19.12,
+   "end": 19.2
+  },
+  {
+   "w": "cerebro.",
+   "start": 19.24,
+   "end": 19.68
+  },
+  {
+   "w": "Y",
+   "start": 20.08,
+   "end": 20.12
+  },
+  {
+   "w": "tu",
+   "start": 20.16,
+   "end": 20.24
+  },
+  {
+   "w": "nariz",
+   "start": 20.32,
+   "end": 20.56
+  },
+  {
+   "w": "responde",
+   "start": 20.68,
+   "end": 21.04
+  },
+  {
+   "w": "como",
+   "start": 21.12,
+   "end": 21.2
+  },
+  {
+   "w": "bombera:",
+   "start": 21.28,
+   "end": 22.0
+  },
+  {
+   "w": "¡agua",
+   "start": 22.107,
+   "end": 22.32
+  },
+  {
+   "w": "para",
+   "start": 22.4,
+   "end": 22.56
+  },
+  {
+   "w": "todos!",
+   "start": 22.64,
+   "end": 23.2
+  },
+  {
+   "w": "Bueno…",
+   "start": 23.6,
+   "end": 24.24
+  },
+  {
+   "w": "moco.",
+   "start": 24.32,
+   "end": 24.72
+  },
+  {
+   "w": "Tiene",
+   "start": 25.2,
+   "end": 25.36
+  },
+  {
+   "w": "hasta",
+   "start": 25.44,
+   "end": 25.6
+  },
+  {
+   "w": "nombre",
+   "start": 25.72,
+   "end": 25.84
+  },
+  {
+   "w": "elegante:",
+   "start": 25.88,
+   "end": 26.64
+  },
+  {
+   "w": "rinitis",
+   "start": 26.72,
+   "end": 27.36
+  },
+  {
+   "w": "gustativa.",
+   "start": 27.44,
+   "end": 28.24
+  },
+  {
+   "w": "No",
+   "start": 28.64,
+   "end": 28.72
+  },
+  {
+   "w": "es",
+   "start": 28.76,
+   "end": 28.8
+  },
+  {
+   "w": "alergia",
+   "start": 28.88,
+   "end": 29.36
+  },
+  {
+   "w": "ni",
+   "start": 29.44,
+   "end": 29.52
+  },
+  {
+   "w": "es",
+   "start": 29.6,
+   "end": 29.68
+  },
+  {
+   "w": "gripa.",
+   "start": 29.72,
+   "end": 30.08
+  },
+  {
+   "w": "¿Y",
+   "start": 30.56,
+   "end": 30.72
+  },
+  {
+   "w": "para",
+   "start": 30.88,
+   "end": 30.96
+  },
+  {
+   "w": "apagar",
+   "start": 31.04,
+   "end": 31.36
+  },
+  {
+   "w": "la",
+   "start": 31.4,
+   "end": 31.44
+  },
+  {
+   "w": "boca?",
+   "start": 31.52,
+   "end": 31.84
+  },
+  {
+   "w": "El",
+   "start": 32.24,
+   "end": 32.32
+  },
+  {
+   "w": "agua",
+   "start": 32.4,
+   "end": 32.64
+  },
+  {
+   "w": "ayuda",
+   "start": 32.72,
+   "end": 33.04
+  },
+  {
+   "w": "poquito.",
+   "start": 33.2,
+   "end": 33.76
+  },
+  {
+   "w": "En",
+   "start": 34.08,
+   "end": 34.16
+  },
+  {
+   "w": "los",
+   "start": 34.2,
+   "end": 34.24
+  },
+  {
+   "w": "estudios,",
+   "start": 34.32,
+   "end": 34.96
+  },
+  {
+   "w": "la",
+   "start": 35.04,
+   "end": 35.12
+  },
+  {
+   "w": "leche",
+   "start": 35.2,
+   "end": 35.52
+  },
+  {
+   "w": "funcionó",
+   "start": 35.6,
+   "end": 35.92
+  },
+  {
+   "w": "mejor,",
+   "start": 36.0,
+   "end": 36.48
+  },
+  {
+   "w": "incluso",
+   "start": 36.6,
+   "end": 37.04
+  },
+  {
+   "w": "la",
+   "start": 37.08,
+   "end": 37.12
+  },
+  {
+   "w": "descremada.",
+   "start": 37.24,
+   "end": 37.84
+  },
+  {
+   "w": "Parece",
+   "start": 38.24,
+   "end": 38.48
+  },
+  {
+   "w": "que",
+   "start": 38.56,
+   "end": 38.64
+  },
+  {
+   "w": "sus",
+   "start": 38.72,
+   "end": 38.8
+  },
+  {
+   "w": "proteínas",
+   "start": 38.88,
+   "end": 39.44
+  },
+  {
+   "w": "ayudan",
+   "start": 39.52,
+   "end": 39.84
+  },
+  {
+   "w": "a",
+   "start": 39.92,
+   "end": 39.96
+  },
+  {
+   "w": "quitar",
+   "start": 40.0,
+   "end": 40.32
+  },
+  {
+   "w": "la",
+   "start": 40.36,
+   "end": 40.4
+  },
+  {
+   "w": "capsaicina.",
+   "start": 40.48,
+   "end": 41.4
+  },
+  {
+   "w": "Así",
+   "start": 41.68,
+   "end": 41.92
+  },
+  {
+   "w": "que",
+   "start": 42.0,
+   "end": 42.08
+  },
+  {
+   "w": "si",
+   "start": 42.24,
+   "end": 42.32
+  },
+  {
+   "w": "en",
+   "start": 42.36,
+   "end": 42.4
+  },
+  {
+   "w": "la",
+   "start": 42.48,
+   "end": 42.56
+  },
+  {
+   "w": "cena",
+   "start": 42.64,
+   "end": 42.8
+  },
+  {
+   "w": "de",
+   "start": 42.88,
+   "end": 42.92
+  },
+  {
+   "w": "Navidad",
+   "start": 42.96,
+   "end": 43.44
+  },
+  {
+   "w": "te",
+   "start": 43.48,
+   "end": 43.52
+  },
+  {
+   "w": "ven",
+   "start": 43.6,
+   "end": 43.76
+  },
+  {
+   "w": "llorando",
+   "start": 43.8,
+   "end": 44.32
+  },
+  {
+   "w": "y",
+   "start": 44.36,
+   "end": 44.4
+  },
+  {
+   "w": "moqueando,",
+   "start": 44.48,
+   "end": 45.2
+  },
+  {
+   "w": "no",
+   "start": 45.28,
+   "end": 45.36
+  },
+  {
+   "w": "digas",
+   "start": 45.44,
+   "end": 45.6
+  },
+  {
+   "w": "que",
+   "start": 45.68,
+   "end": 45.76
+  },
+  {
+   "w": "te",
+   "start": 45.8,
+   "end": 45.84
+  },
+  {
+   "w": "enchilaste.",
+   "start": 45.96,
+   "end": 46.56
+  },
+  {
+   "w": "Di",
+   "start": 46.88,
+   "end": 47.04
+  },
+  {
+   "w": "que",
+   "start": 47.2,
+   "end": 47.28
+  },
+  {
+   "w": "te",
+   "start": 47.36,
+   "end": 47.4
+  },
+  {
+   "w": "emocionó",
+   "start": 47.44,
+   "end": 48.0
+  },
+  {
+   "w": "el",
+   "start": 48.04,
+   "end": 48.08
+  },
+  {
+   "w": "pozole.",
+   "start": 48.16,
+   "end": 48.96
+  }
+ ]
+}
