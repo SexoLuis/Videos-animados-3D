@@ -24,6 +24,8 @@ Balanza, Grasita, Musculito, Columna, CorteTomografia, RayoDolor, Lupa e Icono (
 `Piezas.tsx`: Pers (persona con piernas, para que nadie quede como busto flotante), Piernas, Tubo, Celular, Flama, Gotita, BebeEnvuelto, Flechota, HojaCal, Tarj y Mosquito.
 `Una.tsx`: DedoArriba, DedoCorte (corte del dedo con matriz), Mancha, Celu (queratinocito) y FabricaUna.
 `Oido.tsx`: OidoCorte (oído medio con trompa de Eustaquio), TimpanoFrente, TrompaCerca, CabezaOidoNariz, Airito (molécula de aire), Cabina, Avion, Cielo y Aeropuerto.
+`Comezon.tsx`: Durazno (metáfora del trasero, con carita), Rollo, Jabon, Toallitas, Perfume, Prohibido, Oxiuro, HuevoO y PielBarrera (muro de la piel que se rompe, con nervio).
+`Reflujo.tsx`: EstEso (esófago, esfínter y estómago que gira y el ácido se queda abajo), Acidito, ParedMoco, Pavo, Tamal, Crono, CamaLado (se inclina), Refri y Ambulancia.
 **Estilo v6 (13-dic-2026, pedido del usuario para los guiones que él manda):** envolver el `Componente` en `<Realce>` (de `lib/Reparto.tsx`:
 más brillo, sombra y contorno en el reparto) y `<Caricatura>` (de `lib/Histologia.tsx`), y contar las explicaciones de «dentro del cuerpo»
 como láminas caricaturescas con las piezas de `lib/Histologia.tsx` (CortePiel, MacrofagoR, TintaR, VasoLinfatico, GanglioR, Callout,
