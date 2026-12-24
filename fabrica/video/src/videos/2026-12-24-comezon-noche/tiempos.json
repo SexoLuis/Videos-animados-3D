@@ -3,48 +3,48 @@
  "palabras": [
   {
    "w": "¿Por",
-   "start": 0.0,
-   "end": 0.16
-  },
-  {
-   "w": "qué",
-   "start": 0.2,
+   "start": 0,
    "end": 0.24
   },
   {
+   "w": "qué",
+   "start": 0.28,
+   "end": 0.32
+  },
+  {
    "w": "te",
-   "start": 0.32,
-   "end": 0.4
+   "start": 0.4,
+   "end": 0.48
   },
   {
    "w": "pica",
-   "start": 0.48,
+   "start": 0.52,
    "end": 0.72
   },
   {
-   "w": "ahí",
+   "w": "el",
    "start": 0.76,
-   "end": 0.84
+   "end": 0.8
   },
   {
-   "w": "atrás,",
-   "start": 0.88,
-   "end": 1.52
+   "w": "c*lo,",
+   "start": 0.96,
+   "end": 1.51
   },
   {
    "w": "justo",
-   "start": 1.6,
-   "end": 1.88
+   "start": 1.68,
+   "end": 2
   },
   {
    "w": "de",
-   "start": 1.92,
-   "end": 2.0
+   "start": 2.04,
+   "end": 2.08
   },
   {
    "w": "noche?",
-   "start": 2.08,
-   "end": 2.76
+   "start": 2.16,
+   "end": 2.8
   },
   {
    "w": "A",

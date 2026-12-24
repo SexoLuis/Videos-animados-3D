@@ -28,7 +28,7 @@ const Rayito: React.FC<{ x: number; y: number; s?: number; r?: number }> = ({ x,
 const Almohada: React.FC<{ y?: number }> = ({ y = 950 }) => <g><rect x={220} y={y - 150} width={640} height={320} rx={110} fill="#fff" {...P} strokeWidth={8} /><path d={`M290,${y - 80} Q350,${y - 120} 430,${y - 116}`} fill="none" stroke="#c8d4f0" strokeWidth={14} strokeLinecap="round" /></g>;
 const T: React.FC<{ x: number; y: number; t: string; k?: number; o?: number; c?: string }> = ({ x, y, t, k = 64, o = 1, c = '#fff' }) => <text x={x} y={y} opacity={o} textAnchor="middle" fontFamily="Poppins, sans-serif" fontWeight={800} fontSize={k} fill={c} stroke={INK} strokeWidth={k / 4.4} paintOrder="stroke">{t}</text>;
 
-const P1: React.FC = () => { // ¿Por qué te pica ahí atrás,
+const P1: React.FC = () => { // ¿Por qué te pica el c*lo, (con pitido)
   const f = useCurrentFrame(), j = Math.sin(f * 1.2);
   return <Stage bokeh={false}><DefsC /><Cam cx={540 + j * 6} cy={ip(f, [0, 14, 46], [900, 960, 1010])} s={ip(f, [0, 14, 46], [1.75, 1.12, 1.2])}><Recamara camaY={1300}><Pers r={PIJ} pantalon="#5a8ae0" zapato="#ed5446" x={540 + j * 9} y={1090} s={0.94} inclina={j * 5} mov={susto(f, 0)} cabeza={{ boca: 'dientes', cejas: 'preocupado', mira: [0.9, 0.5], sudor: 1, parpadea: false }} brazosDelante={false} brazoI={{ e: [-300, 210], m: [-150, 390 + j * 26] }} brazoD={{ e: [300, 210], m: [150, 390 - j * 26] }} />
     {[[180, 1330, -70], [900, 1330, 70], [150, 1130, -40], [930, 1130, 40]].map(([x, y, r], i) => <Rayito key={i} x={x} y={y} r={r} s={0.8 + 0.2 * Math.sin(f / 2 + i)} />)}</Recamara></Cam></Stage>;
