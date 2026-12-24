@@ -61,8 +61,8 @@ const P6: React.FC = () => <Talla d={[0, 0.3]}>{(dx) => <Rollo x={540 + dx} y={7
 const P7: React.FC = () => <Talla d={[0.3, 0.55]} tono="vino">{(dx) => <Jabon x={540 + dx} y={820} s={1.15} r={dx / 18} />}</Talla>;
 const P8: React.FC = () => <Talla d={[0.55, 0.8]} tono="noche">{(dx) => <Toallitas x={540 + dx} y={810} s={1.05} r={dx / 18} boca="grande" />}</Talla>;
 const P9: React.FC = () => { // la irritas.
-  const f = useCurrentFrame(), [dx, dy] = shake(f, 9);
-  return <LaminaDoc tono="vino"><DefsC /><Cam cx={540 + dx} cy={1180 + dy} s={ip(f, [0, 30], [1.12, 1.3])}><PielBarrera dano={1} rojo={1} nervio={1} ojosN="susto" bocaN="grande" /></Cam><Impacto x={540} y={960} t={f / 14} r={500} c="#fff27a" /></LaminaDoc>;
+  const f = useCurrentFrame(), [dx, dy] = shake(f, 4);
+  return <LaminaDoc tono="vino"><DefsC /><Cam cx={540 + dx} cy={1180 + dy} s={ip(f, [0, 30], [1.12, 1.3])}><PielBarrera dano={1} rojo={1} nervio={1} ojosN="susto" bocaN="o" /></Cam><Impacto x={540} y={960} t={f / 14} r={500} c="#fff27a" /></LaminaDoc>;
 };
 const P10: React.FC = () => { // Entonces pica, te rascas, la lastimas…
   const f = useCurrentFrame(), C: [number, number][] = [[540, 730], [820, 1240], [260, 1240]], t0 = [6, 36, 66];
