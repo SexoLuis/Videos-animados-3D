@@ -112,8 +112,8 @@ const P20: React.FC = () => { // Pero no abuses.
   return <Stage bokeh={false}><DefsL /><Cam cx={540} cy={1030} s={ip(f, [0, 10, 37], [1.4, 1.1, 1.16])}><Consultorio><Persona r={LUPE} x={540} y={1130} s={1.08} cabeza={{ boca: 'plana', cejas: 'enojo' }} brazoI={{ e: [-230, 200], m: [-180, 370] }} brazoD={{ e: [270, 120], m: [250 + Math.sin(f / 2.4) * 34, -90], mano: 'señala' }} /><rect x={-400} y={1520} width={1880} height={900} fill="#8a5a3a" {...P} strokeWidth={9} /></Consultorio></Cam></Stage>;
 };
 const P21: React.FC = () => { // Tallarte fuerte y seguido
-  const f = useCurrentFrame(), [dx, dy] = shake(f, 8);
-  return <Stage bokeh={false}><DefsL /><Cam cx={540 + dx} cy={1030 + dy} s={ip(f, [0, 45], [1.05, 1.3])}><Bano lavaboY={2300}><Pers pantalon="#3f5aa8" r={ANAP} x={540} y={1160} s={1.12} mov={rebote(f, 3, 0.5)} cabeza={{ boca: 'dientes', cejas: 'enojo', dormido: true, sudor: 1, rubor: 1 }} {...talla(f, 1.9)} /></Bano>{[0, 1, 2, 3].map((i) => <path key={i} d={`M${[300, 780, 260, 820][i]},${[830, 830, 1000, 1000][i]} l${i % 2 ? 70 : -70},${i < 2 ? -50 : 0}`} stroke="#ff5a3a" strokeWidth={22} strokeLinecap="round" opacity={0.5 + 0.5 * Math.sin(f / 1.5 + i)} />)}</Cam></Stage>;
+  const f = useCurrentFrame(), [dx, dy] = shake(f, 3);
+  return <Stage bokeh={false}><DefsL /><Cam cx={540 + dx} cy={1030 + dy} s={ip(f, [0, 45], [1.05, 1.3])}><Bano lavaboY={2300}><Pers pantalon="#3f5aa8" r={ANAP} x={540} y={1160} s={1.12} mov={rebote(f, 1.2, 0.4)} cabeza={{ boca: 'dientes', cejas: 'enojo', dormido: true, sudor: 1, rubor: 1 }} {...talla(f, 1.9)} /></Bano>{[0, 1, 2, 3].map((i) => <path key={i} d={`M${[300, 780, 260, 820][i]},${[830, 830, 1000, 1000][i]} l${i % 2 ? 70 : -70},${i < 2 ? -50 : 0}`} stroke="#ff5a3a" strokeWidth={22} strokeLinecap="round" opacity={0.5 + 0.5 * Math.sin(f / 1.5 + i)} />)}</Cam></Stage>;
 };
 const P22: React.FC = () => { // puede adelgazar tu córnea
   const f = useCurrentFrame();
