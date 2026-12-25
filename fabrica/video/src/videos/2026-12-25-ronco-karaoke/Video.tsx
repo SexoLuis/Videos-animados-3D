@@ -29,7 +29,7 @@ const canta = (f: number) => ({ brazoI: { e: [-280, 60] as [number, number], m: 
 
 const P1: React.FC = () => { // ¿Por qué te quedas ronco
   const f = useCurrentFrame();
-  return <Stage bokeh={false}><DefsVz /><Cam cx={540} cy={ip(f, [0, 10, 37], [1040, 1060, 1090])} s={ip(f, [0, 10, 37], [1.75, 1.2, 1.35])}><Posada><Persona r={TON} x={540} y={1240} s={1.25} mov={rebote(f, 1.4, 0.7)} cabeza={{ boca: 'abierta', cejas: 'arriba', dormido: true, sudor: 1 }} {...canta(f)} /></Posada><Micro x={655} y={1195} s={0.85} r={18} /><Notas x={540} y={980} n={6} rota /></Cam></Stage>;
+  return <Stage bokeh={false}><DefsVz /><Cam cx={540} cy={ip(f, [0, 10, 37], [1040, 1060, 1090])} s={ip(f, [0, 10, 37], [1.75, 1.2, 1.35])}><Posada><Persona r={TON} x={540} y={1240} s={1.25} mov={rebote(f, 1, 0.45)} cabeza={{ boca: 'abierta', cejas: 'arriba', dormido: true, sudor: 1 }} {...canta(f)} /></Posada><Micro x={655} y={1195} s={0.85} r={18} /><Notas x={540} y={980} n={6} rota /></Cam></Stage>;
 };
 const P2: React.FC = () => { // después del karaoke navideño?
   const f = useCurrentFrame();

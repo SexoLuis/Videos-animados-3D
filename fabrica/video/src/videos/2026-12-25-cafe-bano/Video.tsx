@@ -31,7 +31,7 @@ const Colonito: React.FC<{ x: number; y: number; s?: number; ojos?: any; boca?: 
 );
 
 const P1: React.FC = () => { // ¿Por qué el café te manda al baño?
-  const f = useCurrentFrame(), g = f > 15, [dx, dy] = g ? shake(f, 5) : [0, 0];
+  const f = useCurrentFrame(), g = f > 15, [dx, dy] = g ? shake(f, 5 * Math.exp(-(f - 15) / 7)) : [0, 0];
   return <Stage bokeh={false}><DefsC /><Cam cx={540 + dx} cy={ip(f, [0, 8, 24, 36], [990, 1060, 1060, 1440]) + dy} s={ip(f, [0, 8, 24, 36], [1.7, 1.12, 1.15, 2.3])}><Oficina mesaY={2300} vapor={false}><Persona r={GOD} x={540} y={1180} s={1.15} mov={g ? susto(f, 15) : undefined} cabeza={g ? { boca: 'ondulada', cejas: 'preocupado', sudor: 1, mira: [0, 0.7], parpadea: false } : { boca: 'sonrisa', cejas: 'arriba', mira: [0.6, 0.5] }} brazoI={g ? { e: [-250, 210], m: [-70, 270], mano: 'abierta', rot: 60 } : { e: [-230, 200], m: [-200, 380] }} brazoD={{ e: [270, 170], m: [215, -10], mano: 'puño' }} /><Taza x={795} y={1130} s={0.62} ojos={g ? 'enojo' : 'feliz'} boca="grande" mira={[-0.8, 0.3]} /></Oficina>{g && [0, 1, 2].map((k) => { const p = ((f - 15 + k * 8) % 24) / 24; return <circle key={k} cx={540} cy={1440} r={60 + p * 190} fill="none" stroke="#fff27a" strokeWidth={22 * (1 - p)} opacity={1 - p} />; })}{f > 25 && <g transform={`translate(540,1440) scale(${pop(f, 25)})`}><circle r={190} fill="#8a2a52" {...P} strokeWidth={10} /><circle r={176} fill="none" stroke="#fff27a" strokeWidth={8} /><Colonito x={0} y={-10} s={0.5} /></g>}</Cam></Stage>;
 };
 const P2: React.FC = () => { // Porque le toca el timbre a tu intestino…
@@ -131,7 +131,7 @@ const P25: React.FC = () => { // Así que, si tienes junta a las nueve…
   return <Stage bokeh={false}><DefsC /><Cam {...camViaje(f, [[0, 540, 1090, 1], [34, 540, 1080, 1.02], [58, 230, 830, 1.75], [90, 230, 830, 1.8]])}><SalaJuntas><Reloj x={230} y={800} r={120} hora={9} /><Persona r={REPARTO.deportista} x={190} y={1250} s={0.68} cabeza={{ boca: 'plana', cejas: 'normal', mira: [0.8, 0] }} /><Persona r={REPARTO.beto} x={880} y={1250} s={0.68} cabeza={{ boca: 'plana', cejas: 'enojo', mira: [-0.8, 0] }} /><Persona r={GOD} x={540} y={1210} s={0.82} cabeza={{ boca: 'grande', cejas: 'arriba' }} {...pose('saluda', f)} /></SalaJuntas></Cam></Stage>;
 };
 const P26: React.FC = () => { // no te tomes el café a las ocho cincuenta y cinco.
-  const f = useCurrentFrame(), g = f > 58, [dx, dy] = g ? shake(f, 7) : [0, 0];
+  const f = useCurrentFrame(), g = f > 58, [dx, dy] = g ? shake(f, 1.5 + 5 * Math.exp(-(f - 58) / 7)) : [0, 0];
   return <Stage bokeh={false}><DefsC /><Cam cx={540 + dx} cy={1040 + dy} s={ip(f, [0, 56, 68, 138], [1.02, 1.08, 1.3, 1.4])}><SalaJuntas baja={g ? 1 : 0}><Reloj x={150} y={790} r={100} hora={8.917} ojos={g ? 'feliz' : 'normal'} /><Persona r={GOD} x={540} y={1150} s={1} mov={g ? susto(f, 58) : undefined} cabeza={g ? { boca: 'dientes', cejas: 'preocupado', sudor: 1, rubor: 1, parpadea: false, mira: [0.7, 0] } : { boca: 'sonrisa', cejas: 'arriba', dormido: f > 20 && f < 50 }} brazoI={g ? { e: [-250, 220], m: [-60, 270], mano: 'puño' } : { e: [-230, 200], m: [-200, 380] }} brazoD={g ? { e: [250, 220], m: [60, 285], mano: 'puño' } : { e: [270, 150], m: [ip(f, [6, 18], [250, 110]), ip(f, [6, 18], [100, -40])], mano: 'puño' }} /><Taza x={g ? 850 : ip(f, [6, 18], [830, 640])} y={g ? 1360 : ip(f, [6, 18], [1300, 1150])} s={0.52} ojos={g ? 'enojo' : 'feliz'} boca="grande" mira={[-0.9, -0.2]} /></SalaJuntas>{g && <Impacto x={540} y={1440} t={((f - 58) % 26) / 26} r={330} c="#fff27a" />}</Cam></Stage>;
 };
 
