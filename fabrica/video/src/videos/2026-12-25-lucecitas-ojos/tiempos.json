@@ -1,0 +1,655 @@
+{
+ "duracion": 47.15102,
+ "palabras": [
+  {
+   "w": "¿Por",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "qué",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "w": "ves",
+   "start": 0.4,
+   "end": 0.48
+  },
+  {
+   "w": "lucecitas",
+   "start": 0.56,
+   "end": 1.12
+  },
+  {
+   "w": "cuando",
+   "start": 1.2,
+   "end": 1.44
+  },
+  {
+   "w": "te",
+   "start": 1.48,
+   "end": 1.52
+  },
+  {
+   "w": "tallas",
+   "start": 1.6,
+   "end": 1.92
+  },
+  {
+   "w": "los",
+   "start": 2.0,
+   "end": 2.08
+  },
+  {
+   "w": "ojos?",
+   "start": 2.16,
+   "end": 2.8
+  },
+  {
+   "w": "Porque",
+   "start": 3.04,
+   "end": 3.28
+  },
+  {
+   "w": "tu",
+   "start": 3.36,
+   "end": 3.44
+  },
+  {
+   "w": "ojo",
+   "start": 3.52,
+   "end": 3.76
+  },
+  {
+   "w": "no",
+   "start": 3.84,
+   "end": 3.92
+  },
+  {
+   "w": "distingue",
+   "start": 4.0,
+   "end": 4.48
+  },
+  {
+   "w": "entre",
+   "start": 4.6,
+   "end": 4.72
+  },
+  {
+   "w": "la",
+   "start": 4.8,
+   "end": 4.88
+  },
+  {
+   "w": "luz",
+   "start": 4.96,
+   "end": 5.28
+  },
+  {
+   "w": "y",
+   "start": 5.36,
+   "end": 5.44
+  },
+  {
+   "w": "un",
+   "start": 5.52,
+   "end": 5.6
+  },
+  {
+   "w": "empujón.",
+   "start": 5.68,
+   "end": 6.64
+  },
+  {
+   "w": "Al",
+   "start": 6.72,
+   "end": 6.8
+  },
+  {
+   "w": "fondo",
+   "start": 6.84,
+   "end": 7.04
+  },
+  {
+   "w": "del",
+   "start": 7.12,
+   "end": 7.2
+  },
+  {
+   "w": "ojo",
+   "start": 7.28,
+   "end": 7.6
+  },
+  {
+   "w": "está",
+   "start": 7.72,
+   "end": 7.92
+  },
+  {
+   "w": "la",
+   "start": 7.96,
+   "end": 8.0
+  },
+  {
+   "w": "retina:",
+   "start": 8.08,
+   "end": 8.96
+  },
+  {
+   "w": "una",
+   "start": 9.04,
+   "end": 9.12
+  },
+  {
+   "w": "pantalla",
+   "start": 9.2,
+   "end": 9.68
+  },
+  {
+   "w": "llena",
+   "start": 9.84,
+   "end": 10.08
+  },
+  {
+   "w": "de",
+   "start": 10.16,
+   "end": 10.24
+  },
+  {
+   "w": "células",
+   "start": 10.32,
+   "end": 10.72
+  },
+  {
+   "w": "que",
+   "start": 10.76,
+   "end": 10.8
+  },
+  {
+   "w": "detectan",
+   "start": 10.88,
+   "end": 11.36
+  },
+  {
+   "w": "luz",
+   "start": 11.4,
+   "end": 11.68
+  },
+  {
+   "w": "y",
+   "start": 11.76,
+   "end": 11.813
+  },
+  {
+   "w": "le",
+   "start": 11.867,
+   "end": 11.92
+  },
+  {
+   "w": "avisan",
+   "start": 11.96,
+   "end": 12.24
+  },
+  {
+   "w": "al",
+   "start": 12.32,
+   "end": 12.4
+  },
+  {
+   "w": "cerebro.",
+   "start": 12.44,
+   "end": 13.28
+  },
+  {
+   "w": "Cuando",
+   "start": 13.36,
+   "end": 13.52
+  },
+  {
+   "w": "te",
+   "start": 13.6,
+   "end": 13.68
+  },
+  {
+   "w": "tallas,",
+   "start": 13.76,
+   "end": 14.4
+  },
+  {
+   "w": "aplastas",
+   "start": 14.52,
+   "end": 15.04
+  },
+  {
+   "w": "el",
+   "start": 15.08,
+   "end": 15.12
+  },
+  {
+   "w": "ojo",
+   "start": 15.2,
+   "end": 15.36
+  },
+  {
+   "w": "como",
+   "start": 15.44,
+   "end": 15.6
+  },
+  {
+   "w": "pelota",
+   "start": 15.68,
+   "end": 16.08
+  },
+  {
+   "w": "de",
+   "start": 16.12,
+   "end": 16.16
+  },
+  {
+   "w": "gel.",
+   "start": 16.24,
+   "end": 16.88
+  },
+  {
+   "w": "Esas",
+   "start": 16.96,
+   "end": 17.2
+  },
+  {
+   "w": "células",
+   "start": 17.24,
+   "end": 17.6
+  },
+  {
+   "w": "se",
+   "start": 17.64,
+   "end": 17.68
+  },
+  {
+   "w": "activan,",
+   "start": 17.84,
+   "end": 18.24
+  },
+  {
+   "w": "aunque",
+   "start": 18.28,
+   "end": 18.56
+  },
+  {
+   "w": "todo",
+   "start": 18.72,
+   "end": 18.96
+  },
+  {
+   "w": "esté",
+   "start": 19.04,
+   "end": 19.2
+  },
+  {
+   "w": "oscuro.",
+   "start": 19.32,
+   "end": 20.0
+  },
+  {
+   "w": "Y",
+   "start": 20.04,
+   "end": 20.08
+  },
+  {
+   "w": "tu",
+   "start": 20.16,
+   "end": 20.24
+  },
+  {
+   "w": "cerebro",
+   "start": 20.28,
+   "end": 20.64
+  },
+  {
+   "w": "no",
+   "start": 20.8,
+   "end": 20.88
+  },
+  {
+   "w": "pregunta.",
+   "start": 20.96,
+   "end": 21.76
+  },
+  {
+   "w": "Si",
+   "start": 21.84,
+   "end": 21.92
+  },
+  {
+   "w": "llega",
+   "start": 21.96,
+   "end": 22.16
+  },
+  {
+   "w": "la",
+   "start": 22.2,
+   "end": 22.24
+  },
+  {
+   "w": "señal,",
+   "start": 22.32,
+   "end": 22.68
+  },
+  {
+   "w": "dice:",
+   "start": 22.72,
+   "end": 23.12
+  },
+  {
+   "w": "¡es",
+   "start": 23.36,
+   "end": 23.52
+  },
+  {
+   "w": "luz!",
+   "start": 23.6,
+   "end": 24.08
+  },
+  {
+   "w": "Y",
+   "start": 24.12,
+   "end": 24.16
+  },
+  {
+   "w": "te",
+   "start": 24.24,
+   "end": 24.32
+  },
+  {
+   "w": "monta",
+   "start": 24.4,
+   "end": 24.64
+  },
+  {
+   "w": "un",
+   "start": 24.72,
+   "end": 24.8
+  },
+  {
+   "w": "show",
+   "start": 24.88,
+   "end": 25.04
+  },
+  {
+   "w": "navideño",
+   "start": 25.12,
+   "end": 25.6
+  },
+  {
+   "w": "gratis.",
+   "start": 25.76,
+   "end": 26.56
+  },
+  {
+   "w": "Se",
+   "start": 26.64,
+   "end": 26.72
+  },
+  {
+   "w": "llaman",
+   "start": 26.76,
+   "end": 27.04
+  },
+  {
+   "w": "fosfenos.",
+   "start": 27.2,
+   "end": 28.24
+  },
+  {
+   "w": "Pero",
+   "start": 28.293,
+   "end": 28.4
+  },
+  {
+   "w": "no",
+   "start": 28.48,
+   "end": 28.56
+  },
+  {
+   "w": "abuses.",
+   "start": 28.64,
+   "end": 29.44
+  },
+  {
+   "w": "Tallarte",
+   "start": 29.52,
+   "end": 29.92
+  },
+  {
+   "w": "fuerte",
+   "start": 30.08,
+   "end": 30.4
+  },
+  {
+   "w": "y",
+   "start": 30.44,
+   "end": 30.48
+  },
+  {
+   "w": "seguido",
+   "start": 30.56,
+   "end": 30.96
+  },
+  {
+   "w": "puede",
+   "start": 31.04,
+   "end": 31.28
+  },
+  {
+   "w": "adelgazar",
+   "start": 31.4,
+   "end": 31.84
+  },
+  {
+   "w": "tu",
+   "start": 31.92,
+   "end": 32.0
+  },
+  {
+   "w": "córnea",
+   "start": 32.08,
+   "end": 32.4
+  },
+  {
+   "w": "y",
+   "start": 32.48,
+   "end": 32.52
+  },
+  {
+   "w": "deformarla.",
+   "start": 32.56,
+   "end": 33.48
+  },
+  {
+   "w": "¿Te",
+   "start": 33.68,
+   "end": 33.76
+  },
+  {
+   "w": "pican?",
+   "start": 33.84,
+   "end": 34.56
+  },
+  {
+   "w": "Mejor",
+   "start": 34.64,
+   "end": 34.88
+  },
+  {
+   "w": "un",
+   "start": 34.92,
+   "end": 34.96
+  },
+  {
+   "w": "trapo",
+   "start": 35.04,
+   "end": 35.28
+  },
+  {
+   "w": "frío.",
+   "start": 35.36,
+   "end": 36.08
+  },
+  {
+   "w": "Y",
+   "start": 36.16,
+   "end": 36.2
+  },
+  {
+   "w": "si",
+   "start": 36.24,
+   "end": 36.32
+  },
+  {
+   "w": "ves",
+   "start": 36.4,
+   "end": 36.48
+  },
+  {
+   "w": "destellos",
+   "start": 36.56,
+   "end": 37.12
+  },
+  {
+   "w": "sin",
+   "start": 37.2,
+   "end": 37.36
+  },
+  {
+   "w": "tallarte,",
+   "start": 37.44,
+   "end": 38.16
+  },
+  {
+   "w": "muchas",
+   "start": 38.24,
+   "end": 38.48
+  },
+  {
+   "w": "manchas",
+   "start": 38.56,
+   "end": 38.88
+  },
+  {
+   "w": "nuevas",
+   "start": 38.96,
+   "end": 39.36
+  },
+  {
+   "w": "o",
+   "start": 39.44,
+   "end": 39.52
+  },
+  {
+   "w": "una",
+   "start": 39.6,
+   "end": 39.68
+  },
+  {
+   "w": "cortina",
+   "start": 39.76,
+   "end": 40.08
+  },
+  {
+   "w": "oscura,",
+   "start": 40.16,
+   "end": 40.88
+  },
+  {
+   "w": "ve",
+   "start": 40.96,
+   "end": 41.12
+  },
+  {
+   "w": "al",
+   "start": 41.2,
+   "end": 41.28
+  },
+  {
+   "w": "oculista",
+   "start": 41.32,
+   "end": 41.84
+  },
+  {
+   "w": "hoy",
+   "start": 42.0,
+   "end": 42.16
+  },
+  {
+   "w": "mismo.",
+   "start": 42.24,
+   "end": 43.04
+  },
+  {
+   "w": "Tus",
+   "start": 43.12,
+   "end": 43.28
+  },
+  {
+   "w": "ojos",
+   "start": 43.36,
+   "end": 43.6
+  },
+  {
+   "w": "ya",
+   "start": 43.68,
+   "end": 43.76
+  },
+  {
+   "w": "traen",
+   "start": 43.84,
+   "end": 44.08
+  },
+  {
+   "w": "luces",
+   "start": 44.16,
+   "end": 44.4
+  },
+  {
+   "w": "de",
+   "start": 44.44,
+   "end": 44.48
+  },
+  {
+   "w": "Navidad…",
+   "start": 44.56,
+   "end": 45.36
+  },
+  {
+   "w": "pero",
+   "start": 45.44,
+   "end": 45.6
+  },
+  {
+   "w": "no",
+   "start": 45.68,
+   "end": 45.76
+  },
+  {
+   "w": "las",
+   "start": 45.84,
+   "end": 45.92
+  },
+  {
+   "w": "prendas",
+   "start": 46.0,
+   "end": 46.32
+  },
+  {
+   "w": "a",
+   "start": 46.36,
+   "end": 46.4
+  },
+  {
+   "w": "golpes.",
+   "start": 46.48,
+   "end": 47.2
+  }
+ ]
+}
