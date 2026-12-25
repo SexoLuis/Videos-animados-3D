@@ -30,6 +30,8 @@ Balanza, Grasita, Musculito, Columna, CorteTomografia, RayoDolor, Lupa e Icono (
 `Ojo.tsx`: OjoReal (ojo en corte, con `aplasta` y `chispas`), Lucecitas, Fosfenos, Foco, Puno, Celulita/Retinita (conos y bastones) y CorneaLado.
 `Cafe.tsx`: Taza (personaje; `alarma`, `descaf`, `patas`), Timbre, PuertaColon, BarrigaReal (esófago, estómago y colon), CelulaG, Gastrina, Cafeina, GraficaColon, Bascula y Casco.
 `Voz.tsx`: PlieguesArriba (cuerdas vocales vistas desde arriba, horizontales y con anillo azul: no ponerlas verticales ni rosas, se malinterpretan), TopesCorte (pliegues con cara que chocan), GargantaLado, Micro, NotaM, PantallaKaraoke, PuertaVieja y Ratonera.
+`Pelo.tsx`: Pelin (pelito con casco, maleta, lentes o mazo), Arbusto (maceta = metáfora del vello íntimo; `corte`, `trenzas`, `espuma`, `pelon`), Folic (folículo como fábrica, con `reloj`, `apaga`, `suelta`), MatrizCel, Regla (cm), RastrilloG, PieCorte (roce) y Melena (pelo largo detrás de una Persona).
+`Saliva.tsx`: Baba (hilo que se estira), Charco, Almohada, Tumbado (cabeza dormida de lado con baba; con `rot` negativo el cuerpo va a la DERECHA), CabezaCorteS (perfil en corte que gira: 90 = boca arriba, -90 = boca abajo; `glandulas`, `moco`, `cierra`), Botella, Grifo y Planeta (la gravedad).
 **Estilo v6 (13-dic-2026, pedido del usuario para los guiones que él manda):** envolver el `Componente` en `<Realce>` (de `lib/Reparto.tsx`:
 más brillo, sombra y contorno en el reparto) y `<Caricatura>` (de `lib/Histologia.tsx`), y contar las explicaciones de «dentro del cuerpo»
 como láminas caricaturescas con las piezas de `lib/Histologia.tsx` (CortePiel, MacrofagoR, TintaR, VasoLinfatico, GanglioR, Callout,
