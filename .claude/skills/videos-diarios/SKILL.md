@@ -28,6 +28,8 @@ Balanza, Grasita, Musculito, Columna, CorteTomografia, RayoDolor, Lupa e Icono (
 `Reflujo.tsx`: EstEso (esófago, esfínter y estómago que gira y el ácido se queda abajo), Acidito, ParedMoco, Pavo, Tamal, Crono, CamaLado (se inclina), Refri y Ambulancia.
 `Espuma.tsx`: Espumita (montón de burbujas), Chorro, Tarro, Proteina (corona VIP), RinonReal (riñón en corte), Filtro (barrera del riñón), Tazon, Frasco, Limpiador, Coladera y Cafetera.
 `Ojo.tsx`: OjoReal (ojo en corte, con `aplasta` y `chispas`), Lucecitas, Fosfenos, Foco, Puno, Celulita/Retinita (conos y bastones) y CorneaLado.
+`Cafe.tsx`: Taza (personaje; `alarma`, `descaf`, `patas`), Timbre, PuertaColon, BarrigaReal (esófago, estómago y colon), CelulaG, Gastrina, Cafeina, GraficaColon, Bascula y Casco.
+`Voz.tsx`: PlieguesArriba (cuerdas vocales vistas desde arriba, horizontales y con anillo azul: no ponerlas verticales ni rosas, se malinterpretan), TopesCorte (pliegues con cara que chocan), GargantaLado, Micro, NotaM, PantallaKaraoke, PuertaVieja y Ratonera.
 **Estilo v6 (13-dic-2026, pedido del usuario para los guiones que él manda):** envolver el `Componente` en `<Realce>` (de `lib/Reparto.tsx`:
 más brillo, sombra y contorno en el reparto) y `<Caricatura>` (de `lib/Histologia.tsx`), y contar las explicaciones de «dentro del cuerpo»
 como láminas caricaturescas con las piezas de `lib/Histologia.tsx` (CortePiel, MacrofagoR, TintaR, VasoLinfatico, GanglioR, Callout,

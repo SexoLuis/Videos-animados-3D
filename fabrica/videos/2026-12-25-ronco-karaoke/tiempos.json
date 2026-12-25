@@ -1,0 +1,620 @@
+{
+ "duracion": 44.042449,
+ "palabras": [
+  {
+   "w": "¿Por",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "w": "qué",
+   "start": 0.2,
+   "end": 0.24
+  },
+  {
+   "w": "te",
+   "start": 0.32,
+   "end": 0.4
+  },
+  {
+   "w": "quedas",
+   "start": 0.48,
+   "end": 0.72
+  },
+  {
+   "w": "ronco",
+   "start": 0.8,
+   "end": 1.2
+  },
+  {
+   "w": "después",
+   "start": 1.32,
+   "end": 1.52
+  },
+  {
+   "w": "del",
+   "start": 1.6,
+   "end": 1.68
+  },
+  {
+   "w": "karaoke",
+   "start": 1.76,
+   "end": 2.16
+  },
+  {
+   "w": "navideño?",
+   "start": 2.24,
+   "end": 3.04
+  },
+  {
+   "w": "Porque",
+   "start": 3.28,
+   "end": 3.48
+  },
+  {
+   "w": "tus",
+   "start": 3.52,
+   "end": 3.68
+  },
+  {
+   "w": "cuerdas",
+   "start": 3.76,
+   "end": 4
+  },
+  {
+   "w": "vocales",
+   "start": 4.08,
+   "end": 4.48
+  },
+  {
+   "w": "se",
+   "start": 4.56,
+   "end": 4.64
+  },
+  {
+   "w": "dieron",
+   "start": 4.72,
+   "end": 4.88
+  },
+  {
+   "w": "de",
+   "start": 4.92,
+   "end": 4.96
+  },
+  {
+   "w": "topes",
+   "start": 5.12,
+   "end": 5.6
+  },
+  {
+   "w": "toda",
+   "start": 5.64,
+   "end": 5.92
+  },
+  {
+   "w": "la",
+   "start": 6,
+   "end": 6.04
+  },
+  {
+   "w": "noche.",
+   "start": 6.08,
+   "end": 6.72
+  },
+  {
+   "w": "En",
+   "start": 6.96,
+   "end": 7.04
+  },
+  {
+   "w": "tu",
+   "start": 7.12,
+   "end": 7.2
+  },
+  {
+   "w": "garganta",
+   "start": 7.28,
+   "end": 7.76
+  },
+  {
+   "w": "hay",
+   "start": 7.88,
+   "end": 8
+  },
+  {
+   "w": "dos",
+   "start": 8.08,
+   "end": 8.24
+  },
+  {
+   "w": "pliegues",
+   "start": 8.4,
+   "end": 8.72
+  },
+  {
+   "w": "pequeñitos.",
+   "start": 8.8,
+   "end": 9.84
+  },
+  {
+   "w": "Cuando",
+   "start": 9.88,
+   "end": 10.08
+  },
+  {
+   "w": "hablas,",
+   "start": 10.16,
+   "end": 10.64
+  },
+  {
+   "w": "el",
+   "start": 10.68,
+   "end": 10.72
+  },
+  {
+   "w": "aire",
+   "start": 10.8,
+   "end": 11.04
+  },
+  {
+   "w": "los",
+   "start": 11.12,
+   "end": 11.2
+  },
+  {
+   "w": "hace",
+   "start": 11.253,
+   "end": 11.36
+  },
+  {
+   "w": "chocar:",
+   "start": 11.44,
+   "end": 12.16
+  },
+  {
+   "w": "unas",
+   "start": 12.32,
+   "end": 12.48
+  },
+  {
+   "w": "cien",
+   "start": 12.52,
+   "end": 12.72
+  },
+  {
+   "w": "veces",
+   "start": 12.8,
+   "end": 13.04
+  },
+  {
+   "w": "por",
+   "start": 13.12,
+   "end": 13.2
+  },
+  {
+   "w": "segundo",
+   "start": 13.28,
+   "end": 13.6
+  },
+  {
+   "w": "en",
+   "start": 13.64,
+   "end": 13.68
+  },
+  {
+   "w": "los",
+   "start": 13.72,
+   "end": 13.76
+  },
+  {
+   "w": "hombres,",
+   "start": 13.84,
+   "end": 14.32
+  },
+  {
+   "w": "y",
+   "start": 14.4,
+   "end": 14.44
+  },
+  {
+   "w": "unas",
+   "start": 14.48,
+   "end": 14.64
+  },
+  {
+   "w": "doscientas",
+   "start": 14.72,
+   "end": 15.28
+  },
+  {
+   "w": "en",
+   "start": 15.36,
+   "end": 15.44
+  },
+  {
+   "w": "las",
+   "start": 15.48,
+   "end": 15.52
+  },
+  {
+   "w": "mujeres.",
+   "start": 15.6,
+   "end": 16.4
+  },
+  {
+   "w": "Pero",
+   "start": 16.453,
+   "end": 16.56
+  },
+  {
+   "w": "si",
+   "start": 16.64,
+   "end": 16.72
+  },
+  {
+   "w": "cantas",
+   "start": 16.84,
+   "end": 17.04
+  },
+  {
+   "w": "a",
+   "start": 17.08,
+   "end": 17.12
+  },
+  {
+   "w": "gritos,",
+   "start": 17.2,
+   "end": 17.76
+  },
+  {
+   "w": "chocan",
+   "start": 17.8,
+   "end": 18.16
+  },
+  {
+   "w": "más",
+   "start": 18.24,
+   "end": 18.4
+  },
+  {
+   "w": "fuerte.",
+   "start": 18.48,
+   "end": 19.2
+  },
+  {
+   "w": "Se",
+   "start": 19.28,
+   "end": 19.36
+  },
+  {
+   "w": "irritan",
+   "start": 19.44,
+   "end": 19.92
+  },
+  {
+   "w": "y",
+   "start": 20.08,
+   "end": 20.12
+  },
+  {
+   "w": "se",
+   "start": 20.16,
+   "end": 20.32
+  },
+  {
+   "w": "hinchan.",
+   "start": 20.4,
+   "end": 21.12
+  },
+  {
+   "w": "Y",
+   "start": 21.147,
+   "end": 21.173
+  },
+  {
+   "w": "un",
+   "start": 21.2,
+   "end": 21.28
+  },
+  {
+   "w": "pliegue",
+   "start": 21.36,
+   "end": 21.56
+  },
+  {
+   "w": "hinchado",
+   "start": 21.6,
+   "end": 22
+  },
+  {
+   "w": "ya",
+   "start": 22.08,
+   "end": 22.16
+  },
+  {
+   "w": "no",
+   "start": 22.24,
+   "end": 22.28
+  },
+  {
+   "w": "cierra",
+   "start": 22.32,
+   "end": 22.56
+  },
+  {
+   "w": "parejo:",
+   "start": 22.64,
+   "end": 23.28
+  },
+  {
+   "w": "se",
+   "start": 23.32,
+   "end": 23.36
+  },
+  {
+   "w": "escapa",
+   "start": 23.44,
+   "end": 23.76
+  },
+  {
+   "w": "el",
+   "start": 23.8,
+   "end": 23.84
+  },
+  {
+   "w": "aire,",
+   "start": 23.92,
+   "end": 24.32
+  },
+  {
+   "w": "y",
+   "start": 24.373,
+   "end": 24.427
+  },
+  {
+   "w": "suenas",
+   "start": 24.48,
+   "end": 24.8
+  },
+  {
+   "w": "como",
+   "start": 24.88,
+   "end": 25.04
+  },
+  {
+   "w": "puerta",
+   "start": 25.12,
+   "end": 25.44
+  },
+  {
+   "w": "vieja.",
+   "start": 25.52,
+   "end": 25.92
+  },
+  {
+   "w": "¿Y",
+   "start": 26.48,
+   "end": 26.56
+  },
+  {
+   "w": "hablar",
+   "start": 26.64,
+   "end": 26.8
+  },
+  {
+   "w": "bajito?",
+   "start": 26.88,
+   "end": 27.56
+  },
+  {
+   "w": "¡Trampa!",
+   "start": 27.76,
+   "end": 28.52
+  },
+  {
+   "w": "Según",
+   "start": 28.72,
+   "end": 28.96
+  },
+  {
+   "w": "Mayo",
+   "start": 29.08,
+   "end": 29.24
+  },
+  {
+   "w": "Clinic,",
+   "start": 29.28,
+   "end": 29.84
+  },
+  {
+   "w": "susurrar",
+   "start": 29.96,
+   "end": 30.4
+  },
+  {
+   "w": "los",
+   "start": 30.52,
+   "end": 30.64
+  },
+  {
+   "w": "cansa",
+   "start": 30.747,
+   "end": 30.96
+  },
+  {
+   "w": "todavía",
+   "start": 31.04,
+   "end": 31.52
+  },
+  {
+   "w": "más.",
+   "start": 31.6,
+   "end": 32.08
+  },
+  {
+   "w": "Mejor",
+   "start": 32.24,
+   "end": 32.4
+  },
+  {
+   "w": "toma",
+   "start": 32.48,
+   "end": 32.72
+  },
+  {
+   "w": "agua",
+   "start": 32.8,
+   "end": 33.12
+  },
+  {
+   "w": "y",
+   "start": 33.28,
+   "end": 33.36
+  },
+  {
+   "w": "guarda",
+   "start": 33.44,
+   "end": 33.76
+  },
+  {
+   "w": "silencio.",
+   "start": 33.84,
+   "end": 34.72
+  },
+  {
+   "w": "Si",
+   "start": 34.76,
+   "end": 34.8
+  },
+  {
+   "w": "perdiste",
+   "start": 34.88,
+   "end": 35.28
+  },
+  {
+   "w": "la",
+   "start": 35.32,
+   "end": 35.36
+  },
+  {
+   "w": "voz",
+   "start": 35.44,
+   "end": 35.56
+  },
+  {
+   "w": "de",
+   "start": 35.6,
+   "end": 35.68
+  },
+  {
+   "w": "golpe",
+   "start": 35.76,
+   "end": 36
+  },
+  {
+   "w": "al",
+   "start": 36.04,
+   "end": 36.08
+  },
+  {
+   "w": "gritar,",
+   "start": 36.16,
+   "end": 36.72
+  },
+  {
+   "w": "o",
+   "start": 36.76,
+   "end": 36.8
+  },
+  {
+   "w": "sigues",
+   "start": 36.88,
+   "end": 37.12
+  },
+  {
+   "w": "ronco",
+   "start": 37.2,
+   "end": 37.52
+  },
+  {
+   "w": "más",
+   "start": 37.6,
+   "end": 37.76
+  },
+  {
+   "w": "de",
+   "start": 37.8,
+   "end": 37.84
+  },
+  {
+   "w": "tres",
+   "start": 38,
+   "end": 38.08
+  },
+  {
+   "w": "semanas,",
+   "start": 38.16,
+   "end": 38.88
+  },
+  {
+   "w": "ve",
+   "start": 38.96,
+   "end": 39.04
+  },
+  {
+   "w": "al",
+   "start": 39.12,
+   "end": 39.2
+  },
+  {
+   "w": "médico.",
+   "start": 39.28,
+   "end": 40
+  },
+  {
+   "w": "Tu",
+   "start": 40.04,
+   "end": 40.08
+  },
+  {
+   "w": "garganta",
+   "start": 40.12,
+   "end": 40.56
+  },
+  {
+   "w": "perdona",
+   "start": 40.64,
+   "end": 40.96
+  },
+  {
+   "w": "un",
+   "start": 41,
+   "end": 41.04
+  },
+  {
+   "w": "karaoke…",
+   "start": 41.12,
+   "end": 42
+  },
+  {
+   "w": "tus",
+   "start": 42.08,
+   "end": 42.16
+  },
+  {
+   "w": "vecinos,",
+   "start": 42.24,
+   "end": 43.12
+  },
+  {
+   "w": "quién",
+   "start": 43.16,
+   "end": 43.44
+  },
+  {
+   "w": "sabe.",
+   "start": 43.48,
+   "end": 44.08
+  }
+ ]
+}
