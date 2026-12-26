@@ -34,6 +34,8 @@ Balanza, Grasita, Musculito, Columna, CorteTomografia, RayoDolor, Lupa e Icono (
 `Saliva.tsx`: Baba (hilo que se estira), Charco, Almohada, Tumbado (cabeza dormida de lado con baba; con `rot` negativo el cuerpo va a la DERECHA), CabezaCorteS (perfil en corte que gira: 90 = boca arriba, -90 = boca abajo; `glandulas`, `moco`, `cierra`), Botella, Grifo y Planeta (la gravedad).
 `Calambre.tsx`: PiernaReal (pierna de lado en corte: hueso, gemelo, tendón y nervio; `pie`, `t`, `corte`, `hincha`, `rojo`, `pulso`; `r={-90}` = acostada), Nudo, Pastilla (`falsa`, `guantes`), Fantasma, Ficha (rueda de sospechosos) y CamaFrente.
 `Trono.tsx`: SentadoTaza (alguien sentado en el excusado; `oro`), CelMano, Cojincito (almohadilla de venas, `hincha`), CanalCorte, Asiento (taza desde arriba), Manometro, CoronaR, Telarana y PuertaB. En CanalCorte usar los cojines cuadrados con borlas: con óvalos lisos se malinterpreta.
+`Pigmento.tsx`: Globito (glóbulo rojo; `viejo` = jubilado, `casco`, `caja`, `gasta`, `brazo`), Moleculin (pigmento de cuatro anillos; `artista`), HigadoReal, Macro (macrófago mecánico), OllaC, GorroChef, Betabel, Espinaca, Cubeta, Barra, Caballete y Campana.
+`Caracol.tsx`: CaracolReal (cóclea), CelPelo (célula ciliada; `dobla`, `aplasta`, `muerta`), Membrana, Bocina, Bota, TaponP, Perilla, Onditas, OrejaG, Barras, Sonometro y Regadera.
 **Estilo v6 (13-dic-2026, pedido del usuario para los guiones que él manda):** envolver el `Componente` en `<Realce>` (de `lib/Reparto.tsx`:
 más brillo, sombra y contorno en el reparto) y `<Caricatura>` (de `lib/Histologia.tsx`), y contar las explicaciones de «dentro del cuerpo»
 como láminas caricaturescas con las piezas de `lib/Histologia.tsx` (CortePiel, MacrofagoR, TintaR, VasoLinfatico, GanglioR, Callout,
