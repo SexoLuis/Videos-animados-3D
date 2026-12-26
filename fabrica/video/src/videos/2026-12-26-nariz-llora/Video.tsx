@@ -33,7 +33,7 @@ const Pelicula: React.FC = () => { const f = useCurrentFrame(); return <g><rect 
 
 const P1: React.FC = () => { // ¿Por qué te moquea la nariz cuando lloras?
   const f = useCurrentFrame();
-  return <Stage bokeh={false}><Cam {...camViaje(f, [[0, 540, 800, 1.7], [9, 540, 960, 1.12], [32, 540, 940, 1.18], [52, 540, 810, 2.7], [70, 540, 815, 2.9]])}><Sala piso={1560}><Sillon x={540} y={1060} w={980} c="#8a4a6a" /><Persona r={TO} x={540} y={1060} s={1.25} mov={rebote(f, 1.1, 0.35)} cabeza={{ boca: 'triste', cejas: 'preocupado', mira: [0, -0.3], parpadea: false }} brazoI={{ e: [-250, 220], m: [-90, 300], mano: 'puño' }} brazoD={{ e: [250, 220], m: [90, 300], mano: 'puño' }} /><Chorritos x={540} y={1060} s={1.25} k={ip(f, [0, 14], [0.5, 1])} /><Mocos x={540} y={1060} s={1.25} k={ip(f, [0, 30], [0.4, 1.15])} /><Palomitas x={540} y={1420} s={1.05} /></Sala></Cam></Stage>;
+  return <Stage bokeh={false}><Cam {...camViaje(f, [[0, 540, 800, 1.7], [9, 540, 960, 1.12], [32, 540, 940, 1.18], [52, 540, 810, 2.7], [70, 540, 815, 2.9]])}><Sala piso={1560}><Sillon x={540} y={1060} w={980} c="#8a4a6a" /><Persona r={TO} x={540} y={1060} s={1.25} respira={false} cabeza={{ boca: 'triste', cejas: 'preocupado', mira: [0, -0.3], parpadea: false }} brazoI={{ e: [-250, 220], m: [-90, 300], mano: 'puño' }} brazoD={{ e: [250, 220], m: [90, 300], mano: 'puño' }} /><Chorritos x={540} y={1060} s={1.25} k={ip(f, [0, 14], [0.5, 1])} /><Mocos x={540} y={1060} s={1.25} k={ip(f, [0, 30], [0.4, 1.15])} /><Palomitas x={540} y={1420} s={1.05} /></Sala></Cam></Stage>;
 };
 const P2: React.FC = () => { // Porque tu nariz también está llorando.
   const f = useCurrentFrame();
