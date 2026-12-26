@@ -22,5 +22,5 @@ for s in "$@"; do
   for ((i=0;i<N;i++)); do echo "file '$PWD/$T/$s-$i.mp4'"; done > "$T/$s.txt"
   ffmpeg -v error -y -f concat -safe 0 -i "$T/$s.txt" -i "videos/$s/mezcla.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 320k -movflags +faststart -shortest "videos/$s/$s.mp4"
   rm -f videos/$s/render-[0-9].log
-  python3 scripts/verificar.py "videos/$s/$s.mp4" 2>&1 | tee -a "videos/$s/render.log" | tail -1 | sed "s/^/== $s: /"
+  python3 scripts/verificar.py "videos/$s/$s.mp4" 2>&1 | tee -a "videos/$s/render.log" | tail -1 | sed "s/^/== $s: /" || true  # un aviso en un video no debe frenar a los demás
 done

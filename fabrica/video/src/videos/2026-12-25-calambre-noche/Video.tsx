@@ -37,8 +37,8 @@ const EnCama: React.FC<{ pie?: number; t?: number; corte?: number; cab?: object;
   <PiernaReal x={600} y={1370} s={0.72} r={-90} pie={pie} t={t} corte={corte} rojo={rojo} pantalon="#6a40c0" {...pierna} />{children}</g>;
 
 const P1: React.FC = () => { // ¿Por qué te dan calambres en la pantorrilla
-  const f = useCurrentFrame(), [dx, dy] = shake(f, f > 4 ? 7 : 0);
-  return <Stage bokeh={false}><DefsP /><Cam {...camViaje(f, [[0, 330 + dx, 1000 + dy, 1.35], [10, 340 + dx, 1010 + dy, 1.3], [32, 590 + dx, 1380 + dy, 1.75], [56, 590 + dx, 1390 + dy, 1.95]])}><Noche><EnCama pie={ip(f, [2, 12], [0, 42])} t={ip(f, [2, 14], [0, 1])} corte={ip(f, [20, 32], [0, 1])} cab={{ ...grito, sudor: 1, mira: [0.8, 0.8] }} mov={susto(f, 1)} bI={{ e: [-250, 60], m: [-230, -160], mano: 'abierta' }} bD={{ e: [250, 60], m: [230, -150], mano: 'abierta' }} rojo={0.3} pierna={{ ojos: 'susto', boca: 'grande' }} /></Noche></Cam></Stage>;
+  const f = useCurrentFrame(), [dx, dy] = shake(f, f > 4 ? 2.5 : 0);
+  return <Stage bokeh={false}><DefsP /><Cam {...camViaje(f, [[0, 330 + dx, 1000 + dy, 1.35], [10, 340 + dx, 1010 + dy, 1.3], [32, 510 + dx, 1380 + dy, 1.7], [56, 505 + dx, 1390 + dy, 1.85]])}><Noche><EnCama pie={ip(f, [2, 12], [0, 42])} t={ip(f, [2, 14], [0, 1])} corte={ip(f, [20, 32], [0, 1])} cab={{ ...grito, sudor: 1, mira: [0.8, 0.8] }} mov={susto(f, 1)} bI={{ e: [-250, 60], m: [-230, -160], mano: 'abierta' }} bD={{ e: [250, 60], m: [230, -150], mano: 'abierta' }} rojo={0.3} pierna={{ ojos: 'susto', boca: 'grande' }} /></Noche></Cam></Stage>;
 };
 const P2: React.FC = () => { // justo de noche?
   const f = useCurrentFrame(), on = f > 12;
@@ -91,7 +91,7 @@ const P13: React.FC = () => { // Llega un chispazo del nervio…
   return <LaminaDoc tono="noche"><DefsP /><Cam {...camViaje(f, [[0, 600, 720, 1.7], [12, 600, 760, 1.6], [46, 500, 1080, 1.45], [54, 470, 1080, 1.6]])}><PiernaReal x={600} y={1240} s={1.05} pie={40} t={0.2} pulso={q} ojos={q > 0.3 ? 'susto' : 'normal'} boca="o" /></Cam></LaminaDoc>;
 };
 const P14: React.FC = () => { // ¡y se hace nudo!
-  const f = useCurrentFrame(), [dx, dy] = shake(f, f < 16 ? 16 : 6);
+  const f = useCurrentFrame(), [dx, dy] = shake(f, f < 16 ? 12 : 3);
   return <Stage colores={['#c83a4a', '#30081a']} bokeh={false}><DefsP /><Cam cx={540 + dx} cy={1080 + dy} s={ip(f, [0, 8, 38], [0.7, 1.05, 1.12])}>{Array.from({ length: 16 }).map((_, i) => <path key={i} d="M-36,-460 L0,-1300 L36,-460 Z" fill="#ffd23f" opacity={0.35} transform={`translate(540,1080) rotate(${i * 22.5 + f * 0.8})`} />)}<Nudo x={540} y={1080} s={1.04} k={ip(f, [0, 10], [0, 1])} /></Cam><Impacto x={540} y={1080} t={f - 3} r={330} /></Stage>;
 };
 const P15: React.FC = () => { // ¿Qué hago?
@@ -145,7 +145,7 @@ const P26: React.FC = () => { // ve al médico.
   return <Stage bokeh={false}><DefsP /><Cam cx={540} cy={1060} s={ip(f, [0, 33], [1.02, 1.1])}><Consultorio><Persona r={VAL} x={800} y={1060} s={0.86} cabeza={{ boca: 'ondulada', cejas: 'preocupado', mira: [-0.6, 0.7] }} /><Persona r={LUP} x={270} y={1130} s={0.94} cabeza={{ boca: 'sonrisa', cejas: 'arriba', mira: [0.8, 0.5] }} brazoI={{ e: [-230, 200], m: [-180, 370] }} brazoD={{ e: [250, 190], m: [330, 110], mano: 'puño' }} /><rect x={330} y={1440} width={900} height={90} rx={36} fill="#5ac8c0" {...P} strokeWidth={11} /><rect x={380} y={1530} width={800} height={700} fill="#e8ecf4" {...P} strokeWidth={11} /><PiernaReal x={600} y={1400} s={0.44} r={-90} corte={0} rojo={0.6} hincha={0.4} pantalon="#6a40c0" /><g transform={`translate(${600 + Math.sin(f / 7) * 50},1240)`}><path d="M-6,0 L60,90" stroke={INK} strokeWidth={34} strokeLinecap="round" /><circle r={86} fill="#c8f0ff" fillOpacity={0.6} stroke={INK} strokeWidth={34} /><circle r={86} fill="none" stroke="#ffd23f" strokeWidth={17} /></g></Consultorio></Cam></Stage>;
 };
 const P27: React.FC = () => { // Y si gritas a las tres de la mañana…
-  const f = useCurrentFrame(), [dx, dy] = shake(f, 9);
+  const f = useCurrentFrame(), [dx, dy] = shake(f, 3);
   return <Stage bokeh={false}><DefsP /><Cam cx={540 + dx} cy={1060 + dy} s={ip(f, [0, 10, 61], [1.45, 1.05, 1.14])}><Noche v={2000} c="#2a2a60"><Reloj x={830} y={690} r={150} hora={3} /><Persona r={VAL} x={470} y={1240} s={1.12} mov={susto(f, 1)} cabeza={{ ...grito, sudor: 1 }} brazoI={{ e: [-280, 40], m: [-290, -190], mano: 'abierta' }} brazoD={{ e: [280, 60], m: [270, -160], mano: 'abierta' }} /><CamaFrente y={1500} c={PIJ} />{[-1, 1].map((g) => [0, 1, 2].map((i) => <path key={g + '' + i} d={`M${470 + g * (190 + i * 62)},${1010 - i * 24} q${g * 40},60 0,${120 + i * 48}`} fill="none" stroke="#ffd23f" strokeWidth={20} strokeLinecap="round" opacity={0.4 + 0.6 * Math.abs(Math.sin(f / 3 - i))} />))}</Noche></Cam></Stage>;
 };
 const P28: React.FC = () => { // avisa que no es un fantasma:
