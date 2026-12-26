@@ -1,0 +1,6 @@
+# Fuentes (extractos del buscador; las páginas no se pudieron abrir desde la sesión)
+- Casi siempre sin causa identificable; se atribuye a músculos cansados y problemas de nervios; estirar llevando el pie hacia la cara, masaje y caminar (Mayo Clinic): https://www.mayoclinic.org/symptoms/night-leg-cramps/basics/causes/sym-20050813
+- Fatiga muscular y disfunción nerviosa como explicación más probable (AAFP 2012): https://www.aafp.org/pubs/afp/issues/2012/0815/p350.html
+- Teoría del pie en punta con la pantorrilla acortada al estar acostado: aparece como hipótesis de algunos autores en la búsqueda (por eso el guion dice «una teoría»); el buscador no dejó clara la página exacta. Conjunto consultado: https://medlink.com/articles/sleep-related-leg-cramps y https://pmc.ncbi.nlm.nih.gov/articles/PMC5460850
+- Magnesio: no mejor que placebo en frecuencia de calambres (Cochrane 2020); probablemente ineficaz a corto plazo, con un solo ensayo a favor después de 60 días (AAFP 2023): https://www.aafp.org/pubs/afp/issues/2023/1200/fpin-ci-magnesium-nocturnal-leg-cramps.html
+- Hinchazón, calor o enrojecimiento → atención pronta, puede ser trombosis (WebMD): https://www.webmd.com/sleep-disorders/leg-cramps?page=3

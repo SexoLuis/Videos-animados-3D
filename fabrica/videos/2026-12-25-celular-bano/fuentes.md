@@ -1,0 +1,6 @@
+# Fuentes (extractos del buscador; las páginas no se pudieron abrir desde la sesión)
+- Estudio PLOS One, sept. 2025, Beth Israel Deaconess: 125 adultos en colonoscopia; 46 % más riesgo ajustado (p = 0,044); más de 5 min: 37,3 % con celular vs. 7,1 % sin; el esfuerzo al pujar no lo explicó: https://pmc.ncbi.nlm.nih.gov/articles/PMC12407481 y https://www.eurekalert.org/news-releases/1096101
+- Es transversal y por autorreporte: asociación, no causa: https://www.goodmorningamerica.com/news/story/phone-toilet-raises-risk-hemorrhoids-study-suggests-125253586
+- La taza abierta no da apoyo al suelo pélvico y sube la presión en las almohadillas (Pasricha): https://news.harvard.edu/gazette/story/2025/09/does-this-cellphone-habit-raise-risk-of-hemorrhoids
+- Las almohadillas son anatomía normal y ayudan a la continencia; fibra, líquidos, no pujar, no sentarse mucho rato (Mayo Clinic, Cleveland Clinic): https://www.mayoclinic.org/diseases-conditions/hemorrhoids/symptoms-causes/syc-20360268 y https://my.clevelandclinic.org/health/diseases/15120-hemorrhoids
+- Sangrado, o molestia tras una semana de cuidados → médico (NIDDK): https://www.niddk.nih.gov/health-information/digestive-diseases/hemorrhoids/symptoms-causes
