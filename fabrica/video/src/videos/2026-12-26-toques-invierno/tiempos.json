@@ -1,0 +1,670 @@
+{
+ "duracion": 46.367347,
+ "palabras": [
+  {
+   "w": "¿Por",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "qué",
+   "start": 0.2,
+   "end": 0.24
+  },
+  {
+   "w": "das",
+   "start": 0.32,
+   "end": 0.48
+  },
+  {
+   "w": "toques",
+   "start": 0.56,
+   "end": 0.88
+  },
+  {
+   "w": "cuando",
+   "start": 0.92,
+   "end": 1.12
+  },
+  {
+   "w": "saludas",
+   "start": 1.24,
+   "end": 1.6
+  },
+  {
+   "w": "a",
+   "start": 1.64,
+   "end": 1.68
+  },
+  {
+   "w": "alguien",
+   "start": 1.76,
+   "end": 2.0
+  },
+  {
+   "w": "en",
+   "start": 2.04,
+   "end": 2.08
+  },
+  {
+   "w": "invierno?",
+   "start": 2.16,
+   "end": 2.88
+  },
+  {
+   "w": "Porque",
+   "start": 3.12,
+   "end": 3.36
+  },
+  {
+   "w": "vas",
+   "start": 3.48,
+   "end": 3.6
+  },
+  {
+   "w": "por",
+   "start": 3.64,
+   "end": 3.68
+  },
+  {
+   "w": "la",
+   "start": 3.76,
+   "end": 3.84
+  },
+  {
+   "w": "vida",
+   "start": 3.96,
+   "end": 4.08
+  },
+  {
+   "w": "robando",
+   "start": 4.16,
+   "end": 4.56
+  },
+  {
+   "w": "electrones.",
+   "start": 4.72,
+   "end": 5.52
+  },
+  {
+   "w": "Tus",
+   "start": 5.68,
+   "end": 5.76
+  },
+  {
+   "w": "zapatos",
+   "start": 5.88,
+   "end": 6.32
+  },
+  {
+   "w": "rozan",
+   "start": 6.4,
+   "end": 6.64
+  },
+  {
+   "w": "la",
+   "start": 6.72,
+   "end": 6.8
+  },
+  {
+   "w": "alfombra,",
+   "start": 6.88,
+   "end": 7.52
+  },
+  {
+   "w": "el",
+   "start": 7.6,
+   "end": 7.68
+  },
+  {
+   "w": "suéter",
+   "start": 7.76,
+   "end": 8.16
+  },
+  {
+   "w": "roza",
+   "start": 8.24,
+   "end": 8.48
+  },
+  {
+   "w": "tu",
+   "start": 8.56,
+   "end": 8.64
+  },
+  {
+   "w": "ropa…",
+   "start": 8.72,
+   "end": 9.44
+  },
+  {
+   "w": "y",
+   "start": 9.48,
+   "end": 9.52
+  },
+  {
+   "w": "la",
+   "start": 9.56,
+   "end": 9.6
+  },
+  {
+   "w": "carga",
+   "start": 9.76,
+   "end": 10.08
+  },
+  {
+   "w": "se",
+   "start": 10.16,
+   "end": 10.32
+  },
+  {
+   "w": "queda",
+   "start": 10.44,
+   "end": 10.56
+  },
+  {
+   "w": "en",
+   "start": 10.6,
+   "end": 10.64
+  },
+  {
+   "w": "tu",
+   "start": 10.72,
+   "end": 10.8
+  },
+  {
+   "w": "cuerpo.",
+   "start": 10.88,
+   "end": 11.6
+  },
+  {
+   "w": "Cuando",
+   "start": 11.64,
+   "end": 11.84
+  },
+  {
+   "w": "hay",
+   "start": 11.92,
+   "end": 12.0
+  },
+  {
+   "w": "humedad,",
+   "start": 12.04,
+   "end": 12.56
+  },
+  {
+   "w": "se",
+   "start": 12.6,
+   "end": 12.64
+  },
+  {
+   "w": "escapa",
+   "start": 12.72,
+   "end": 13.12
+  },
+  {
+   "w": "sin",
+   "start": 13.2,
+   "end": 13.36
+  },
+  {
+   "w": "que",
+   "start": 13.44,
+   "end": 13.52
+  },
+  {
+   "w": "lo",
+   "start": 13.56,
+   "end": 13.6
+  },
+  {
+   "w": "notes.",
+   "start": 13.68,
+   "end": 14.4
+  },
+  {
+   "w": "Pero",
+   "start": 14.453,
+   "end": 14.56
+  },
+  {
+   "w": "el",
+   "start": 14.6,
+   "end": 14.64
+  },
+  {
+   "w": "aire",
+   "start": 14.72,
+   "end": 14.88
+  },
+  {
+   "w": "de",
+   "start": 14.92,
+   "end": 14.96
+  },
+  {
+   "w": "invierno",
+   "start": 15.04,
+   "end": 15.44
+  },
+  {
+   "w": "es",
+   "start": 15.52,
+   "end": 15.6
+  },
+  {
+   "w": "seco:",
+   "start": 15.68,
+   "end": 16.32
+  },
+  {
+   "w": "no",
+   "start": 16.4,
+   "end": 16.48
+  },
+  {
+   "w": "hay",
+   "start": 16.56,
+   "end": 16.64
+  },
+  {
+   "w": "salida,",
+   "start": 16.72,
+   "end": 17.28
+  },
+  {
+   "w": "y",
+   "start": 17.32,
+   "end": 17.36
+  },
+  {
+   "w": "se",
+   "start": 17.4,
+   "end": 17.44
+  },
+  {
+   "w": "amontona.",
+   "start": 17.52,
+   "end": 18.56
+  },
+  {
+   "w": "Miles",
+   "start": 18.6,
+   "end": 18.96
+  },
+  {
+   "w": "de",
+   "start": 19.04,
+   "end": 19.12
+  },
+  {
+   "w": "voltios…",
+   "start": 19.28,
+   "end": 20.08
+  },
+  {
+   "w": "en",
+   "start": 20.2,
+   "end": 20.32
+  },
+  {
+   "w": "ti.",
+   "start": 20.4,
+   "end": 21.04
+  },
+  {
+   "w": "Entonces",
+   "start": 21.16,
+   "end": 21.52
+  },
+  {
+   "w": "estiras",
+   "start": 21.64,
+   "end": 22.0
+  },
+  {
+   "w": "la",
+   "start": 22.04,
+   "end": 22.08
+  },
+  {
+   "w": "mano,",
+   "start": 22.16,
+   "end": 22.56
+  },
+  {
+   "w": "y",
+   "start": 22.6,
+   "end": 22.64
+  },
+  {
+   "w": "¡zas!",
+   "start": 22.8,
+   "end": 23.52
+  },
+  {
+   "w": "Brincan",
+   "start": 23.56,
+   "end": 24.08
+  },
+  {
+   "w": "todos",
+   "start": 24.24,
+   "end": 24.4
+  },
+  {
+   "w": "juntos.",
+   "start": 24.48,
+   "end": 25.28
+  },
+  {
+   "w": "Esa",
+   "start": 25.32,
+   "end": 25.52
+  },
+  {
+   "w": "chispa",
+   "start": 25.6,
+   "end": 25.92
+  },
+  {
+   "w": "despierta",
+   "start": 26.04,
+   "end": 26.4
+  },
+  {
+   "w": "los",
+   "start": 26.48,
+   "end": 26.56
+  },
+  {
+   "w": "nervios",
+   "start": 26.64,
+   "end": 26.96
+  },
+  {
+   "w": "de",
+   "start": 27.0,
+   "end": 27.04
+  },
+  {
+   "w": "tu",
+   "start": 27.12,
+   "end": 27.2
+  },
+  {
+   "w": "dedo.",
+   "start": 27.28,
+   "end": 27.92
+  },
+  {
+   "w": "¿Es",
+   "start": 27.973,
+   "end": 28.08
+  },
+  {
+   "w": "peligroso?",
+   "start": 28.12,
+   "end": 28.96
+  },
+  {
+   "w": "Casi",
+   "start": 29.0,
+   "end": 29.28
+  },
+  {
+   "w": "nunca:",
+   "start": 29.36,
+   "end": 29.92
+  },
+  {
+   "w": "dura",
+   "start": 30.0,
+   "end": 30.16
+  },
+  {
+   "w": "menos",
+   "start": 30.24,
+   "end": 30.4
+  },
+  {
+   "w": "que",
+   "start": 30.48,
+   "end": 30.52
+  },
+  {
+   "w": "un",
+   "start": 30.56,
+   "end": 30.6
+  },
+  {
+   "w": "parpadeo.",
+   "start": 30.64,
+   "end": 31.52
+  },
+  {
+   "w": "¿Cómo",
+   "start": 31.573,
+   "end": 31.68
+  },
+  {
+   "w": "evitarlo?",
+   "start": 31.76,
+   "end": 32.64
+  },
+  {
+   "w": "Ponte",
+   "start": 32.747,
+   "end": 32.96
+  },
+  {
+   "w": "crema",
+   "start": 33.04,
+   "end": 33.2
+  },
+  {
+   "w": "en",
+   "start": 33.24,
+   "end": 33.28
+  },
+  {
+   "w": "las",
+   "start": 33.36,
+   "end": 33.44
+  },
+  {
+   "w": "manos,",
+   "start": 33.52,
+   "end": 33.92
+  },
+  {
+   "w": "y",
+   "start": 34.0,
+   "end": 34.08
+  },
+  {
+   "w": "toca",
+   "start": 34.133,
+   "end": 34.24
+  },
+  {
+   "w": "el",
+   "start": 34.28,
+   "end": 34.32
+  },
+  {
+   "w": "metal",
+   "start": 34.4,
+   "end": 34.64
+  },
+  {
+   "w": "primero",
+   "start": 34.72,
+   "end": 35.12
+  },
+  {
+   "w": "con",
+   "start": 35.2,
+   "end": 35.28
+  },
+  {
+   "w": "una",
+   "start": 35.36,
+   "end": 35.44
+  },
+  {
+   "w": "llave:",
+   "start": 35.52,
+   "end": 36.08
+  },
+  {
+   "w": "que",
+   "start": 36.12,
+   "end": 36.16
+  },
+  {
+   "w": "el",
+   "start": 36.2,
+   "end": 36.24
+  },
+  {
+   "w": "toque",
+   "start": 36.32,
+   "end": 36.56
+  },
+  {
+   "w": "se",
+   "start": 36.6,
+   "end": 36.64
+  },
+  {
+   "w": "lo",
+   "start": 36.72,
+   "end": 36.8
+  },
+  {
+   "w": "lleve",
+   "start": 36.88,
+   "end": 37.04
+  },
+  {
+   "w": "ella.",
+   "start": 37.16,
+   "end": 37.68
+  },
+  {
+   "w": "Eso",
+   "start": 37.72,
+   "end": 37.92
+  },
+  {
+   "w": "sí:",
+   "start": 38.0,
+   "end": 38.48
+  },
+  {
+   "w": "al",
+   "start": 38.56,
+   "end": 38.64
+  },
+  {
+   "w": "cargar",
+   "start": 38.72,
+   "end": 38.96
+  },
+  {
+   "w": "gasolina,",
+   "start": 39.08,
+   "end": 39.76
+  },
+  {
+   "w": "una",
+   "start": 39.88,
+   "end": 40.0
+  },
+  {
+   "w": "chispa",
+   "start": 40.08,
+   "end": 40.48
+  },
+  {
+   "w": "es",
+   "start": 40.56,
+   "end": 40.72
+  },
+  {
+   "w": "cosa",
+   "start": 40.8,
+   "end": 41.04
+  },
+  {
+   "w": "seria.",
+   "start": 41.12,
+   "end": 41.76
+  },
+  {
+   "w": "Y",
+   "start": 41.8,
+   "end": 41.84
+  },
+  {
+   "w": "si",
+   "start": 41.92,
+   "end": 42.0
+  },
+  {
+   "w": "alguien",
+   "start": 42.04,
+   "end": 42.24
+  },
+  {
+   "w": "te",
+   "start": 42.32,
+   "end": 42.4
+  },
+  {
+   "w": "dice",
+   "start": 42.48,
+   "end": 42.64
+  },
+  {
+   "w": "que",
+   "start": 42.72,
+   "end": 42.8
+  },
+  {
+   "w": "entre",
+   "start": 42.92,
+   "end": 43.04
+  },
+  {
+   "w": "ustedes",
+   "start": 43.2,
+   "end": 43.44
+  },
+  {
+   "w": "hay",
+   "start": 43.52,
+   "end": 43.68
+  },
+  {
+   "w": "química…",
+   "start": 43.72,
+   "end": 44.72
+  },
+  {
+   "w": "no.",
+   "start": 44.84,
+   "end": 45.16
+  },
+  {
+   "w": "Es",
+   "start": 45.36,
+   "end": 45.52
+  },
+  {
+   "w": "física.",
+   "start": 45.68,
+   "end": 46.4
+  }
+ ]
+}
