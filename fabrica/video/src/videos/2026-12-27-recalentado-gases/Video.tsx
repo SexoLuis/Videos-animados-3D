@@ -129,7 +129,7 @@ const P23: React.FC = () => { // y cómelo en menos de cuatro días.
   return <Stage bokeh={false}><D /><Cam cx={540} cy={1080} s={ip(f, [0, 70], [1, 1.06])}><Frio ys={[1610]}>{[1, 2, 3, 4].map((n, i) => <HojaCal key={n} x={300 + (i % 2) * 480} y={740 + Math.floor(i / 2) * 420} s={1.42 * pop(f, i * 9)} r={i % 2 ? 3 : -3} c={['#7ed957', '#7ed957', '#ffd23f', '#e8453a'][i]}><text y={52} textAnchor="middle" fontFamily="Poppins, sans-serif" fontWeight={800} fontSize={150} fill={INK}>{n}</text></HojaCal>)}<Topper x={540} y={1512} s={0.62} ojos={f > 36 ? 'susto' : 'feliz'} boca={f > 36 ? 'o' : 'grande'} c="#ff8a4a" /></Frio></Cam></Stage>;
 };
 const P24: React.FC = () => { // Y si tienes dolor fuerte,
-  const f = useCurrentFrame(), [dx] = shake(f, 7);
+  const f = useCurrentFrame(), [dx] = shake(f, 2.5);
   return <Stage bokeh={false}><Cam cx={540 + dx} cy={1070} s={ip(f, [0, 43], [1, 1.13])}><Recamara hora={2} camaY={1500}><Persona r={CHB} x={540} y={1250} s={1.42} inclina={7} cabeza={{ boca: 'dientes', cejas: 'preocupado', sudor: 1, mira: [0, 0.8], parpadea: false }} brazoI={{ e: [-250, 220], m: [-40, 290], mano: 'puño' }} brazoD={{ e: [250, 220], m: [50, 310], mano: 'puño' }} /></Recamara></Cam>{[0, 1, 2, 3].map((i) => <path key={i} d="M20,-90 L-50,10 L0,10 L-20,90 L50,-15 L4,-15 Z" fill="#ffd23f" {...P} strokeWidth={9} transform={`translate(${[130, 950, 150, 930][i]},${[1100, 1080, 1480, 1500][i]}) scale(${1.2 + 0.3 * Math.sin(f / 2 + i)}) rotate(${i * 20 - 30})`} />)}</Stage>;
 };
 const P25: React.FC = () => { // fiebre o sangre,

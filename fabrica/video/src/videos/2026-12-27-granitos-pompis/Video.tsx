@@ -62,7 +62,7 @@ const P7: React.FC = () => { // Ahora súmale un pantalón apretado,
 };
 const P8: React.FC = () => { // sudor…
   const f = useCurrentFrame();
-  return <Stage bokeh={false}><Cam cx={540} cy={1040} s={ip(f, [0, 27], [1.05, 1.16])}><Gimnasio><Persona r={GOD} x={540} y={1310} s={1.5} mov={rebote(f, 2, 1)} cabeza={{ boca: 'abierta', cejas: 'cansado', sudor: 1, mira: [0, 0] }} brazoI={{ e: [-250, 150], m: [-150, 10], mano: 'puño' }} brazoD={{ e: [250, 150], m: [150, 10], mano: 'puño' }} />{[0, 1, 2, 3, 4, 5].map((i) => { const p = ((f * 0.04 + i / 6) % 1), g = i % 2 ? 1 : -1; return <Gotita key={i} x={540 + g * (190 + p * 260)} y={900 + i * 60 - Math.sin(p * 3.1) * 150 + p * 260} s={0.75} c="#6ec8ff" ojos="feliz" />; })}</Gimnasio></Cam></Stage>;
+  return <Stage bokeh={false}><Cam cx={540} cy={1040} s={ip(f, [0, 27], [1.05, 1.16])}><Gimnasio><Persona r={GOD} x={540} y={1310} s={1.5} mov={rebote(f, 0.9, 0.7)} cabeza={{ boca: 'abierta', cejas: 'cansado', sudor: 1, mira: [0, 0] }} brazoI={{ e: [-250, 150], m: [-150, 10], mano: 'puño' }} brazoD={{ e: [250, 150], m: [150, 10], mano: 'puño' }} />{[0, 1, 2, 3, 4, 5].map((i) => { const p = ((f * 0.04 + i / 6) % 1), g = i % 2 ? 1 : -1; return <Gotita key={i} x={540 + g * (190 + p * 260)} y={900 + i * 60 - Math.sin(p * 3.1) * 150 + p * 260} s={0.75} c="#6ec8ff" ojos="feliz" />; })}</Gimnasio></Cam></Stage>;
 };
 const P9: React.FC = () => { // y ocho horas sentado encima.
   const f = useCurrentFrame(), h = ip(f, [2, 56], [9, 17], (t) => t);
