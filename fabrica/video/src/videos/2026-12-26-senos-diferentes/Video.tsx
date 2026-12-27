@@ -1,5 +1,5 @@
 /**
- * ¿Es normal tener un seno más grande que el otro? (2026-12-26, segunda tanda; rutina lanzada a mano). Protagonista: Ximena. Con El Godín, Mariana, Ana y la Dra. Lupe.
+ * ¿Es normal tener un s*no más grande que el otro? (2026-12-26, segunda tanda; rutina lanzada a mano). Protagonista: Ximena. Con El Godín, Mariana, Ana y la Dra. Lupe.
  * Nada explícito: los senos se cuentan con dos toronjas hermanas. Cleveland Clinic, Breastcancer.org, Mayo Clinic. Ver fuentes.md.
  */
 import React from 'react';
@@ -31,7 +31,7 @@ const LUP = REPARTO.doctora, GOD = REPARTO.oficinista;
 const Rayos: React.FC<{ c?: string; o?: number }> = ({ c = '#ffd23f', o = 0.28 }) => { const f = useCurrentFrame(); return <g opacity={o}>{Array.from({ length: 16 }).map((_, i) => <path key={i} d="M-40,-300 L0,-1500 L40,-300 Z" fill={c} transform={`translate(540,1080) rotate(${i * 22.5 + f * 0.7})`} />)}</g>; };
 const Alerta: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => <g transform={`translate(${x},${y}) scale(${s})`}><path d="M0,-110 L120,96 L-120,96 Z" fill="#ffd23f" {...P} strokeWidth={14} /><path d="M0,-40 L0,24" stroke={INK} strokeWidth={26} strokeLinecap="round" /><circle cy={62} r={15} fill={INK} /></g>;
 
-const P1: React.FC = () => { // ¿Es normal tener un seno más grande que el otro?
+const P1: React.FC = () => { // ¿Es normal tener un s*no más grande que el otro?
   const f = useCurrentFrame();
   return <Stage bokeh={false}><DefsT /><Cam {...camViaje(f, [[0, 540, 830, 1.5], [10, 540, 1010, 1.1], [30, 540, 1040, 1.1], [44, 250, 1010, 1.75], [62, 830, 1040, 1.75], [82, 540, 1050, 1.05]])}><Bano lavaboY={1560}><Persona r={XI} x={540} y={1050} s={1.02} mov={susto(f, 2)} cabeza={{ boca: 'o', cejas: 'arriba', mira: [f < 34 ? -0.9 : 0.9, 0.4], parpadea: false }} brazoI={{ e: [-250, 200], m: [-285, 130], mano: 'abierta', rot: -80 }} brazoD={{ e: [250, 200], m: [285, 130], mano: 'abierta', rot: 80 }} /><Toronja x={222} y={1010} s={1.05} c={TC2} ojos="normal" mira={[0.8, 0]} sombra={false} /><Toronja x={850} y={1056} s={0.72} ojos="susto" boca="o" mira={[-0.8, 0]} sombra={false} seed={2} /></Bano></Cam></Stage>;
 };
