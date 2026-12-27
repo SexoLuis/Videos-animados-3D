@@ -1,0 +1,570 @@
+{
+ "duracion": 42.840816,
+ "palabras": [
+  {
+   "w": "¿Por",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "qué",
+   "start": 0.2,
+   "end": 0.24
+  },
+  {
+   "w": "te",
+   "start": 0.28,
+   "end": 0.32
+  },
+  {
+   "w": "salen",
+   "start": 0.4,
+   "end": 0.64
+  },
+  {
+   "w": "granitos",
+   "start": 0.72,
+   "end": 1.12
+  },
+  {
+   "w": "en",
+   "start": 1.16,
+   "end": 1.2
+  },
+  {
+   "w": "las",
+   "start": 1.28,
+   "end": 1.36
+  },
+  {
+   "w": "pompis?",
+   "start": 1.52,
+   "end": 2.08
+  },
+  {
+   "w": "Porque",
+   "start": 2.48,
+   "end": 2.64
+  },
+  {
+   "w": "te",
+   "start": 2.72,
+   "end": 2.8
+  },
+  {
+   "w": "sientas",
+   "start": 2.88,
+   "end": 3.2
+  },
+  {
+   "w": "encima",
+   "start": 3.28,
+   "end": 3.68
+  },
+  {
+   "w": "de",
+   "start": 3.76,
+   "end": 3.84
+  },
+  {
+   "w": "miles",
+   "start": 4.0,
+   "end": 4.4
+  },
+  {
+   "w": "de",
+   "start": 4.44,
+   "end": 4.48
+  },
+  {
+   "w": "pelitos.",
+   "start": 4.56,
+   "end": 5.32
+  },
+  {
+   "w": "Muchas",
+   "start": 5.52,
+   "end": 5.76
+  },
+  {
+   "w": "veces",
+   "start": 5.84,
+   "end": 6.16
+  },
+  {
+   "w": "no",
+   "start": 6.32,
+   "end": 6.48
+  },
+  {
+   "w": "es",
+   "start": 6.56,
+   "end": 6.64
+  },
+  {
+   "w": "acné.",
+   "start": 6.72,
+   "end": 7.24
+  },
+  {
+   "w": "Cada",
+   "start": 7.44,
+   "end": 7.6
+  },
+  {
+   "w": "pelito",
+   "start": 7.68,
+   "end": 8.08
+  },
+  {
+   "w": "crece",
+   "start": 8.16,
+   "end": 8.4
+  },
+  {
+   "w": "en",
+   "start": 8.44,
+   "end": 8.48
+  },
+  {
+   "w": "un",
+   "start": 8.56,
+   "end": 8.64
+  },
+  {
+   "w": "agujerito",
+   "start": 8.68,
+   "end": 9.2
+  },
+  {
+   "w": "de",
+   "start": 9.28,
+   "end": 9.32
+  },
+  {
+   "w": "tu",
+   "start": 9.36,
+   "end": 9.44
+  },
+  {
+   "w": "piel:",
+   "start": 9.52,
+   "end": 10.08
+  },
+  {
+   "w": "el",
+   "start": 10.16,
+   "end": 10.24
+  },
+  {
+   "w": "folículo.",
+   "start": 10.32,
+   "end": 11.08
+  },
+  {
+   "w": "Ahora",
+   "start": 11.28,
+   "end": 11.52
+  },
+  {
+   "w": "súmale",
+   "start": 11.6,
+   "end": 11.92
+  },
+  {
+   "w": "un",
+   "start": 12.0,
+   "end": 12.08
+  },
+  {
+   "w": "pantalón",
+   "start": 12.187,
+   "end": 12.48
+  },
+  {
+   "w": "apretado,",
+   "start": 12.56,
+   "end": 13.44
+  },
+  {
+   "w": "sudor…",
+   "start": 13.48,
+   "end": 14.32
+  },
+  {
+   "w": "y",
+   "start": 14.36,
+   "end": 14.4
+  },
+  {
+   "w": "ocho",
+   "start": 14.64,
+   "end": 14.96
+  },
+  {
+   "w": "horas",
+   "start": 15.12,
+   "end": 15.36
+  },
+  {
+   "w": "sentado",
+   "start": 15.52,
+   "end": 15.84
+  },
+  {
+   "w": "encima.",
+   "start": 15.96,
+   "end": 16.52
+  },
+  {
+   "w": "El",
+   "start": 16.72,
+   "end": 16.8
+  },
+  {
+   "w": "roce",
+   "start": 16.88,
+   "end": 17.28
+  },
+  {
+   "w": "irrita",
+   "start": 17.36,
+   "end": 17.84
+  },
+  {
+   "w": "el",
+   "start": 17.88,
+   "end": 17.92
+  },
+  {
+   "w": "agujerito.",
+   "start": 18.0,
+   "end": 18.72
+  },
+  {
+   "w": "Las",
+   "start": 18.88,
+   "end": 19.04
+  },
+  {
+   "w": "bacterias",
+   "start": 19.147,
+   "end": 19.52
+  },
+  {
+   "w": "que",
+   "start": 19.6,
+   "end": 19.68
+  },
+  {
+   "w": "ya",
+   "start": 19.76,
+   "end": 19.92
+  },
+  {
+   "w": "vivían",
+   "start": 20.0,
+   "end": 20.32
+  },
+  {
+   "w": "en",
+   "start": 20.4,
+   "end": 20.48
+  },
+  {
+   "w": "tu",
+   "start": 20.56,
+   "end": 20.64
+  },
+  {
+   "w": "piel",
+   "start": 20.76,
+   "end": 20.88
+  },
+  {
+   "w": "encuentran",
+   "start": 20.96,
+   "end": 21.52
+  },
+  {
+   "w": "la",
+   "start": 21.56,
+   "end": 21.6
+  },
+  {
+   "w": "puerta",
+   "start": 21.68,
+   "end": 21.92
+  },
+  {
+   "w": "abierta,",
+   "start": 22.0,
+   "end": 22.56
+  },
+  {
+   "w": "y",
+   "start": 22.6,
+   "end": 22.64
+  },
+  {
+   "w": "se",
+   "start": 22.72,
+   "end": 22.8
+  },
+  {
+   "w": "meten.",
+   "start": 22.88,
+   "end": 23.28
+  },
+  {
+   "w": "Tus",
+   "start": 23.52,
+   "end": 23.6
+  },
+  {
+   "w": "defensas",
+   "start": 23.68,
+   "end": 24.16
+  },
+  {
+   "w": "llegan",
+   "start": 24.2,
+   "end": 24.48
+  },
+  {
+   "w": "a",
+   "start": 24.507,
+   "end": 24.533
+  },
+  {
+   "w": "pelear,",
+   "start": 24.56,
+   "end": 25.12
+  },
+  {
+   "w": "y",
+   "start": 25.16,
+   "end": 25.2
+  },
+  {
+   "w": "queda",
+   "start": 25.28,
+   "end": 25.52
+  },
+  {
+   "w": "un",
+   "start": 25.68,
+   "end": 25.84
+  },
+  {
+   "w": "granito",
+   "start": 25.92,
+   "end": 26.4
+  },
+  {
+   "w": "rojo.",
+   "start": 26.48,
+   "end": 26.96
+  },
+  {
+   "w": "Se",
+   "start": 27.12,
+   "end": 27.2
+  },
+  {
+   "w": "llama",
+   "start": 27.28,
+   "end": 27.52
+  },
+  {
+   "w": "foliculitis.",
+   "start": 27.76,
+   "end": 28.84
+  },
+  {
+   "w": "¿Qué",
+   "start": 29.04,
+   "end": 29.12
+  },
+  {
+   "w": "ayuda?",
+   "start": 29.2,
+   "end": 29.72
+  },
+  {
+   "w": "Ropa",
+   "start": 29.92,
+   "end": 30.16
+  },
+  {
+   "w": "floja,",
+   "start": 30.24,
+   "end": 30.88
+  },
+  {
+   "w": "cambiarte",
+   "start": 30.96,
+   "end": 31.36
+  },
+  {
+   "w": "pronto",
+   "start": 31.44,
+   "end": 31.76
+  },
+  {
+   "w": "si",
+   "start": 31.84,
+   "end": 31.92
+  },
+  {
+   "w": "sudaste,",
+   "start": 31.96,
+   "end": 32.64
+  },
+  {
+   "w": "y",
+   "start": 32.68,
+   "end": 32.72
+  },
+  {
+   "w": "no",
+   "start": 32.96,
+   "end": 33.12
+  },
+  {
+   "w": "exprimirlos.",
+   "start": 33.2,
+   "end": 34.32
+  },
+  {
+   "w": "Si",
+   "start": 34.36,
+   "end": 34.4
+  },
+  {
+   "w": "duelen",
+   "start": 34.48,
+   "end": 34.72
+  },
+  {
+   "w": "mucho,",
+   "start": 34.8,
+   "end": 35.28
+  },
+  {
+   "w": "crecen,",
+   "start": 35.36,
+   "end": 36.0
+  },
+  {
+   "w": "no",
+   "start": 36.04,
+   "end": 36.08
+  },
+  {
+   "w": "se",
+   "start": 36.16,
+   "end": 36.32
+  },
+  {
+   "w": "quitan",
+   "start": 36.36,
+   "end": 36.64
+  },
+  {
+   "w": "o",
+   "start": 36.72,
+   "end": 36.8
+  },
+  {
+   "w": "te",
+   "start": 36.88,
+   "end": 36.96
+  },
+  {
+   "w": "da",
+   "start": 37.04,
+   "end": 37.12
+  },
+  {
+   "w": "fiebre,",
+   "start": 37.16,
+   "end": 37.76
+  },
+  {
+   "w": "ve",
+   "start": 37.84,
+   "end": 37.92
+  },
+  {
+   "w": "al",
+   "start": 38.0,
+   "end": 38.08
+  },
+  {
+   "w": "médico.",
+   "start": 38.16,
+   "end": 38.8
+  },
+  {
+   "w": "Y",
+   "start": 38.92,
+   "end": 39.04
+  },
+  {
+   "w": "levántate",
+   "start": 39.12,
+   "end": 39.6
+  },
+  {
+   "w": "de",
+   "start": 39.68,
+   "end": 39.76
+  },
+  {
+   "w": "vez",
+   "start": 39.84,
+   "end": 39.92
+  },
+  {
+   "w": "en",
+   "start": 40.0,
+   "end": 40.08
+  },
+  {
+   "w": "cuando…",
+   "start": 40.12,
+   "end": 40.64
+  },
+  {
+   "w": "que",
+   "start": 40.68,
+   "end": 40.72
+  },
+  {
+   "w": "tus",
+   "start": 40.8,
+   "end": 40.96
+  },
+  {
+   "w": "pompis",
+   "start": 41.04,
+   "end": 41.44
+  },
+  {
+   "w": "también",
+   "start": 41.48,
+   "end": 41.92
+  },
+  {
+   "w": "quieren",
+   "start": 42.0,
+   "end": 42.16
+  },
+  {
+   "w": "recreo.",
+   "start": 42.24,
+   "end": 42.88
+  }
+ ]
+}
