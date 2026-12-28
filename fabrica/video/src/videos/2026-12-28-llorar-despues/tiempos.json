@@ -1,0 +1,615 @@
+{
+ "duracion": 44.669388,
+ "palabras": [
+  {
+   "w": "¿Por",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "w": "qué",
+   "start": 0.28,
+   "end": 0.32
+  },
+  {
+   "w": "a",
+   "start": 0.4,
+   "end": 0.44
+  },
+  {
+   "w": "veces",
+   "start": 0.48,
+   "end": 0.8
+  },
+  {
+   "w": "lloras",
+   "start": 0.84,
+   "end": 1.12
+  },
+  {
+   "w": "después",
+   "start": 1.24,
+   "end": 1.52
+  },
+  {
+   "w": "de",
+   "start": 1.56,
+   "end": 1.6
+  },
+  {
+   "w": "la",
+   "start": 1.64,
+   "end": 1.68
+  },
+  {
+   "w": "intimidad?",
+   "start": 1.76,
+   "end": 2.8
+  },
+  {
+   "w": "Quizá",
+   "start": 2.92,
+   "end": 3.12
+  },
+  {
+   "w": "porque",
+   "start": 3.2,
+   "end": 3.44
+  },
+  {
+   "w": "tu",
+   "start": 3.52,
+   "end": 3.6
+  },
+  {
+   "w": "cerebro",
+   "start": 3.68,
+   "end": 4.0
+  },
+  {
+   "w": "se",
+   "start": 4.12,
+   "end": 4.24
+  },
+  {
+   "w": "baja",
+   "start": 4.347,
+   "end": 4.56
+  },
+  {
+   "w": "de",
+   "start": 4.6,
+   "end": 4.64
+  },
+  {
+   "w": "golpe",
+   "start": 4.8,
+   "end": 5.2
+  },
+  {
+   "w": "de",
+   "start": 5.24,
+   "end": 5.28
+  },
+  {
+   "w": "la",
+   "start": 5.32,
+   "end": 5.36
+  },
+  {
+   "w": "montaña",
+   "start": 5.44,
+   "end": 5.76
+  },
+  {
+   "w": "rusa.",
+   "start": 5.84,
+   "end": 6.64
+  },
+  {
+   "w": "Y",
+   "start": 6.68,
+   "end": 6.72
+  },
+  {
+   "w": "no",
+   "start": 6.8,
+   "end": 6.88
+  },
+  {
+   "w": "eres",
+   "start": 7.0,
+   "end": 7.12
+  },
+  {
+   "w": "raro.",
+   "start": 7.16,
+   "end": 7.92
+  },
+  {
+   "w": "En",
+   "start": 8.0,
+   "end": 8.08
+  },
+  {
+   "w": "una",
+   "start": 8.12,
+   "end": 8.16
+  },
+  {
+   "w": "encuesta,",
+   "start": 8.24,
+   "end": 8.88
+  },
+  {
+   "w": "cuatro",
+   "start": 8.96,
+   "end": 9.28
+  },
+  {
+   "w": "de",
+   "start": 9.36,
+   "end": 9.44
+  },
+  {
+   "w": "cada",
+   "start": 9.52,
+   "end": 9.76
+  },
+  {
+   "w": "diez",
+   "start": 9.84,
+   "end": 10.16
+  },
+  {
+   "w": "hombres",
+   "start": 10.2,
+   "end": 10.56
+  },
+  {
+   "w": "lo",
+   "start": 10.6,
+   "end": 10.64
+  },
+  {
+   "w": "habían",
+   "start": 10.68,
+   "end": 10.96
+  },
+  {
+   "w": "sentido",
+   "start": 11.08,
+   "end": 11.36
+  },
+  {
+   "w": "alguna",
+   "start": 11.44,
+   "end": 11.6
+  },
+  {
+   "w": "vez.",
+   "start": 11.68,
+   "end": 12.32
+  },
+  {
+   "w": "En",
+   "start": 12.4,
+   "end": 12.48
+  },
+  {
+   "w": "otra,",
+   "start": 12.56,
+   "end": 13.04
+  },
+  {
+   "w": "casi",
+   "start": 13.08,
+   "end": 13.28
+  },
+  {
+   "w": "la",
+   "start": 13.36,
+   "end": 13.44
+  },
+  {
+   "w": "mitad",
+   "start": 13.52,
+   "end": 13.92
+  },
+  {
+   "w": "de",
+   "start": 13.96,
+   "end": 14.0
+  },
+  {
+   "w": "las",
+   "start": 14.08,
+   "end": 14.16
+  },
+  {
+   "w": "mujeres.",
+   "start": 14.24,
+   "end": 14.96
+  },
+  {
+   "w": "Tristeza,",
+   "start": 15.2,
+   "end": 16.08
+  },
+  {
+   "w": "enojo",
+   "start": 16.28,
+   "end": 16.64
+  },
+  {
+   "w": "o",
+   "start": 16.8,
+   "end": 16.88
+  },
+  {
+   "w": "llanto,",
+   "start": 16.96,
+   "end": 17.6
+  },
+  {
+   "w": "aunque",
+   "start": 17.68,
+   "end": 17.92
+  },
+  {
+   "w": "todo",
+   "start": 18.08,
+   "end": 18.32
+  },
+  {
+   "w": "haya",
+   "start": 18.36,
+   "end": 18.56
+  },
+  {
+   "w": "salido",
+   "start": 18.64,
+   "end": 18.88
+  },
+  {
+   "w": "bien.",
+   "start": 18.96,
+   "end": 19.28
+  },
+  {
+   "w": "¿La",
+   "start": 19.76,
+   "end": 19.84
+  },
+  {
+   "w": "causa?",
+   "start": 19.92,
+   "end": 20.32
+  },
+  {
+   "w": "Todavía",
+   "start": 20.72,
+   "end": 21.12
+  },
+  {
+   "w": "no",
+   "start": 21.2,
+   "end": 21.24
+  },
+  {
+   "w": "está",
+   "start": 21.28,
+   "end": 21.44
+  },
+  {
+   "w": "clara.",
+   "start": 21.52,
+   "end": 21.84
+  },
+  {
+   "w": "Se",
+   "start": 22.24,
+   "end": 22.32
+  },
+  {
+   "w": "sospecha",
+   "start": 22.4,
+   "end": 22.88
+  },
+  {
+   "w": "del",
+   "start": 22.96,
+   "end": 23.04
+  },
+  {
+   "w": "bajón",
+   "start": 23.12,
+   "end": 23.44
+  },
+  {
+   "w": "de",
+   "start": 23.48,
+   "end": 23.52
+  },
+  {
+   "w": "hormonas",
+   "start": 23.6,
+   "end": 24.08
+  },
+  {
+   "w": "y",
+   "start": 24.12,
+   "end": 24.16
+  },
+  {
+   "w": "del",
+   "start": 24.24,
+   "end": 24.32
+  },
+  {
+   "w": "estrés",
+   "start": 24.48,
+   "end": 24.8
+  },
+  {
+   "w": "que",
+   "start": 24.88,
+   "end": 24.96
+  },
+  {
+   "w": "ya",
+   "start": 25.04,
+   "end": 25.2
+  },
+  {
+   "w": "traías",
+   "start": 25.28,
+   "end": 25.68
+  },
+  {
+   "w": "cargando.",
+   "start": 25.733,
+   "end": 26.56
+  },
+  {
+   "w": "Y",
+   "start": 26.6,
+   "end": 26.64
+  },
+  {
+   "w": "a",
+   "start": 26.68,
+   "end": 26.72
+  },
+  {
+   "w": "veces",
+   "start": 26.76,
+   "end": 27.04
+  },
+  {
+   "w": "ni",
+   "start": 27.12,
+   "end": 27.2
+  },
+  {
+   "w": "siquiera",
+   "start": 27.28,
+   "end": 27.6
+  },
+  {
+   "w": "es",
+   "start": 27.64,
+   "end": 27.68
+  },
+  {
+   "w": "tristeza:",
+   "start": 27.72,
+   "end": 28.56
+  },
+  {
+   "w": "es",
+   "start": 28.64,
+   "end": 28.72
+  },
+  {
+   "w": "puro",
+   "start": 28.88,
+   "end": 29.12
+  },
+  {
+   "w": "alivio.",
+   "start": 29.28,
+   "end": 30.2
+  },
+  {
+   "w": "No",
+   "start": 30.48,
+   "end": 30.56
+  },
+  {
+   "w": "significa",
+   "start": 30.68,
+   "end": 31.12
+  },
+  {
+   "w": "que",
+   "start": 31.2,
+   "end": 31.28
+  },
+  {
+   "w": "no",
+   "start": 31.36,
+   "end": 31.44
+  },
+  {
+   "w": "quieras",
+   "start": 31.6,
+   "end": 31.84
+  },
+  {
+   "w": "a",
+   "start": 31.88,
+   "end": 31.92
+  },
+  {
+   "w": "tu",
+   "start": 32.0,
+   "end": 32.08
+  },
+  {
+   "w": "pareja.",
+   "start": 32.2,
+   "end": 32.56
+  },
+  {
+   "w": "Puede",
+   "start": 32.88,
+   "end": 33.12
+  },
+  {
+   "w": "ayudar",
+   "start": 33.16,
+   "end": 33.44
+  },
+  {
+   "w": "hablarlo,",
+   "start": 33.52,
+   "end": 34.16
+  },
+  {
+   "w": "o",
+   "start": 34.24,
+   "end": 34.32
+  },
+  {
+   "w": "pedir",
+   "start": 34.4,
+   "end": 34.64
+  },
+  {
+   "w": "un",
+   "start": 34.68,
+   "end": 34.72
+  },
+  {
+   "w": "abrazo.",
+   "start": 34.8,
+   "end": 35.28
+  },
+  {
+   "w": "Pero",
+   "start": 35.68,
+   "end": 35.76
+  },
+  {
+   "w": "si",
+   "start": 35.84,
+   "end": 35.92
+  },
+  {
+   "w": "te",
+   "start": 36.0,
+   "end": 36.08
+  },
+  {
+   "w": "pasa",
+   "start": 36.16,
+   "end": 36.32
+  },
+  {
+   "w": "seguido,",
+   "start": 36.4,
+   "end": 37.04
+  },
+  {
+   "w": "te",
+   "start": 37.08,
+   "end": 37.12
+  },
+  {
+   "w": "angustia,",
+   "start": 37.24,
+   "end": 37.92
+  },
+  {
+   "w": "o",
+   "start": 37.96,
+   "end": 38.0
+  },
+  {
+   "w": "hay",
+   "start": 38.08,
+   "end": 38.16
+  },
+  {
+   "w": "dolor,",
+   "start": 38.2,
+   "end": 38.88
+  },
+  {
+   "w": "busca",
+   "start": 38.96,
+   "end": 39.36
+  },
+  {
+   "w": "ayuda",
+   "start": 39.44,
+   "end": 39.76
+  },
+  {
+   "w": "profesional.",
+   "start": 39.84,
+   "end": 40.56
+  },
+  {
+   "w": "Y",
+   "start": 40.96,
+   "end": 41.04
+  },
+  {
+   "w": "si",
+   "start": 41.08,
+   "end": 41.12
+  },
+  {
+   "w": "tu",
+   "start": 41.2,
+   "end": 41.28
+  },
+  {
+   "w": "pareja",
+   "start": 41.36,
+   "end": 41.6
+  },
+  {
+   "w": "llora,",
+   "start": 41.68,
+   "end": 42.16
+  },
+  {
+   "w": "tranquilo:",
+   "start": 42.24,
+   "end": 43.12
+  },
+  {
+   "w": "no",
+   "start": 43.2,
+   "end": 43.28
+  },
+  {
+   "w": "fue",
+   "start": 43.44,
+   "end": 43.6
+  },
+  {
+   "w": "tu",
+   "start": 43.68,
+   "end": 43.76
+  },
+  {
+   "w": "playlist.",
+   "start": 43.84,
+   "end": 44.72
+  }
+ ]
+}

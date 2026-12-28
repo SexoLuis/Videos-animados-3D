@@ -19,3 +19,4 @@ Ideas aún sin usar: doble chorro, tripas que rugen.
 22-dic tarea diaria: dormir-sin-ropa-interior (468) y oidos-avion (512); tiempos con scribe (0). Total: 980; quedan 3 292 (se renuevan el 10-ene-2027). Ideas aún sin usar: aguantarse las ganas de orinar, tronarse el cuello, celular junto a la cama, la siesta, estornudo con el sol, helado y cerebro congelado.
 22-dic segunda tanda (rutina lanzada a mano): gotitas-risa (534) y siesta-zombi (534); tiempos con scribe (0). Total: 1 068. Ideas aún sin usar: aguantarse las ganas de orinar, tronarse el cuello, celular junto a la cama, estornudo con el sol, helado y cerebro congelado.
 22-dic pedido del usuario: manchas-unas (561; scribe 0).
+28-dic tarea diaria: llorar-despues (332) y chuparse-labios (341); el conector devolvió los tiempos por palabra. Total: 672; quedan ≈24 264 (se renuevan el 23-ene-2027).
