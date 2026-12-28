@@ -11,7 +11,7 @@ export type Ojos = 'normal' | 'feliz' | 'sueño' | 'cerrados' | 'susto' | 'enojo
 /** Par de ojitos reutilizable */
 export const Ojitos: React.FC<{ x?: number; y?: number; sep?: number; r?: number; tipo?: Ojos; mira?: [number, number]; iris?: string; piel?: string }> = ({ x = 0, y = 0, sep = 40, r = 26, tipo = 'normal', mira = [0, 0], iris = INK, piel = '#f59ac0' }) => {
   const f = useCurrentFrame();
-  const ph = (f + Math.round(x * 3 + y)) % 97;
+  const ph = (((f + Math.round(x * 3 + y)) % 97) + 97) % 97; // siempre positivo: con y negativa los ojos quedaban cerrados
   const bl = tipo === 'normal' && ph < 5 ? 0.1 : 1;
   return (
     <g transform={`translate(${x},${y})`}>

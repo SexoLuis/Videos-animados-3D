@@ -1,0 +1,16 @@
+  0.00-  3.44  ¿Por qué te salen moretones si no recuerdas haberte pegado?
+  3.52-  6.48  Porque tu piel recuerda golpes que tú ya olvidaste.
+  6.88-  9.76  La esquina de la cama, la puerta, la mesita.
+ 10.32- 12.96  Un golpe pequeño puede romper capilares:
+ 13.08- 14.88  vasos más delgados que un cabello.
+ 15.28- 18.12  La sangre se escapa y queda atrapada bajo la piel.
+ 18.32- 19.52  Eso es el moretón.
+ 20.08- 22.24  Luego llega la cuadrilla de limpieza:
+ 22.28- 25.76  tus defensas desarman esa sangre, y por eso cambia de color.
+ 26.16- 30.32  Morado, verde, amarillo… y adiós, en unas dos semanas.
+ 30.80- 35.52  Con la edad salen más fácil, porque la piel se adelgaza y pierde la grasa que amortigua.
+ 35.68- 38.00  Y también si tomas aspirina o ibuprofeno.
+ 38.48- 43.76  Pero si aparecen de repente, son muy grandes, o además sangras fácil, ve al médico.
+ 44.40- 45.28  ¿Y la mesita?
+ 45.52- 47.28  Ella sí se acuerda de ti.
+(tiempos exactos de ElevenLabs)
