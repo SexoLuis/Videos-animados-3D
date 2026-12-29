@@ -6,7 +6,7 @@ description: Produce los videos diarios de @CortoYCurioso (curiosidades del cuer
 # Videos diarios de @CortoYCurioso
 
 Tú haces TODO: temas, guion, escenas, animación y montaje. ElevenLabs solo pone la voz.
-Por defecto: **2 videos** (bajado de 3 el 1-dic-2026 para ahorrar créditos de ElevenLabs; el usuario dirá si vuelve a 3), tema **cuerpo humano**, estilo **barbudo cartoon** (skill `estilo-barbudo-cartoon`,
+Por defecto: **3 videos SIEMPRE** (regla del usuario, 29-dic-2026: «deben ser 3 videos siempre»; manda sobre cualquier texto anterior que diga 2, incluido el punto 3 del encargo de la rutina), tema **cuerpo humano**, estilo **barbudo cartoon** (skill `estilo-barbudo-cartoon`,
 más la skill `marca-de-agua-cortoycurioso`). Lee las dos skills antes de empezar si están disponibles.
 
 El video de referencia (plantilla a imitar) es `fabrica/video/src/videos/2026-11-28-sueno-despues-de-comer/Video.tsx`.
@@ -60,8 +60,8 @@ más brillo, sombra y contorno en el reparto) y `<Caricatura>` (de `lib/Histolog
 como láminas caricaturescas con las piezas de `lib/Histologia.tsx` (CortePiel, MacrofagoR, TintaR, VasoLinfatico, GanglioR, Callout,
 Impacto…): fondo gris con cuadrícula, contorno de tinta grueso, sombras de corte, brillos y etiquetas con línea guía, **sin «FIG.»**.
 Referencia: `videos/2026-12-12-tatuaje-defensas/Video.tsx`.
-## LOS DOS VIDEOS DIARIOS VAN CON EXPLICACIÓN DETALLADA (regla del usuario, 17-dic-2026; obligatoria)
-Los **2** videos de cada día (no solo uno) llevan la explicación con nivel «superrealista pero cartoon» desde la primera
+## LOS TRES VIDEOS DIARIOS VAN CON EXPLICACIÓN DETALLADA (regla del usuario, 17-dic-2026; obligatoria)
+Los **3** videos de cada día (no solo uno) llevan la explicación con nivel «superrealista pero cartoon» desde la primera
 versión, sin esperar a que el usuario la pida. Referencias: `videos/2026-12-17-moscas-volantes` (v2: `OjoReal`,
 `MallaColageno`, `RetinaCapas`) y `videos/2026-12-17-nervios-bano` (v2: `CuerpoX`, `NervioCable`, `CerebroLado`,
 `ParedColon`, `Colon` con haustras, `Velocimetro`). Cada plano de la explicación debe tener:
@@ -187,10 +187,10 @@ fuegos artificiales, lámpara que se apaga) y nunca con nada explícito.
 
 ## 0 · Preparación
 - `cd fabrica/video && npm install` si falta `node_modules`.
-- Revisa los créditos de ElevenLabs con `account_get_usage`: cada video gasta ≈750 créditos. Si no alcanzan para
-  los 2, haz los que alcancen y dilo en el resumen final.
+- Revisa los créditos de ElevenLabs con `account_get_usage`: cada video gasta ≈350 créditos. Si no alcanzan para
+  los 3, haz los que alcancen y dilo en el resumen final.
   **El usuario no quiere preocuparse por los créditos (22-dic-2026: «no te preocupes por los créditos, tú sigue haciendo tu tarea»):**
-  haz los 2 videos de siempre, da el gasto y el saldo en una línea y no propongas pausar la rutina. Avisa solo si ya no alcanzan para la voz.
+  haz los 3 videos de siempre, da el gasto y el saldo en una línea y no propongas pausar la rutina. Avisa solo si ya no alcanzan para la voz.
 - Lee `fabrica/registro.md` para **no repetir temas**.
 
 ## 1 · Elegir los temas: cosas NUEVAS, no lo típico
@@ -227,7 +227,7 @@ Si el gancho que pide choca con la evidencia, cambia el ángulo (mito vs. realid
 El reel que mejor ha funcionado es «¿Por qué a veces huele a pescado?» (una chica en toalla en el baño):
 196 mil visualizaciones, 1,9 mil likes, 509 compartidos, 486 guardados y 528 seguidores nuevos. El público guarda y
 comparte lo que **le da pena preguntar**. Por eso:
-- **Al menos 1 de los 2 videos diarios** (idealmente los 2) es de salud sexual, íntima o "vergonzosa": olores, flujo, sudor y vello
+- **Al menos 1 de los 3 videos diarios** (idealmente 2) es de salud sexual, íntima o "vergonzosa": olores, flujo, sudor y vello
   íntimo, libido y hormonas, ciclo menstrual, erecciones y testosterona, orgasmo y cerebro, fertilidad, ITS y
   mitos, anticonceptivos, menopausia y andropausia, pene/vulva/próstata/suelo pélvico explicados con ciencia,
   gases, ano, sudor de axila, etc. El tercero puede ser de cualquier tema del cuerpo (o también de este).
@@ -269,7 +269,7 @@ Proceso:
   estornudar con los ojos abiertos, no poder hacerse cosquillas, dedos arrugados en el agua, "el corazón se
   detiene al estornudar", mariposas en el estómago, el ombligo, bostezos en general, y cualquier tema de
   `fabrica/registro.md`.
-- Elige las 2 mejores con novedad ≥ 4 y suma ≥ 15. Que no se parezcan entre sí (distintos órganos o sistemas).
+- Elige las 3 mejores con novedad ≥ 4 y suma ≥ 15. Que no se parezcan entre sí (distintos órganos o sistemas).
 - Verifica cada dato con al menos una fuente confiable (el estudio original o su nota de prensa, OMS, NIH,
   Mayo Clinic, Cleveland Clinic, MedlinePlus, universidades). Si es un estudio pequeño o preliminar, dilo en el
   guion con cautela ("un estudio reciente sugiere…"). Nada de consejos médicos peligrosos.
@@ -363,12 +363,12 @@ Hay dos vías; usa la que esté disponible en la sesión:
   corrige caras tapadas, arte bajo los subtítulos, personajes cortados, marca de agua ilegible y planos vacíos.
 - **No hagas el render final de cada video por separado.** Cuando los videos del día tengan su hoja de contacto aprobada,
   renderízalos juntos en segundo plano:
-  `fabrica/scripts/render_varios.sh <slug1> <slug2>` (≈10-15 min en total; cada uno deja `videos/<slug>/render.log`).
+  `fabrica/scripts/render_varios.sh <slug1> <slug2> <slug3>` (≈10-15 min en total; cada uno deja `videos/<slug>/render.log`).
   Cada línea final debe decir `sospechosos: ninguno`; si un video falla, vuelve a lanzar solo ese con
   `fabrica/scripts/render.sh <slug>`. Mira cada `<slug>_hoja.png` antes de entregar.
 
 - Atajos del 22-dic-2026: `scripts/hoja_todos.sh <slug> [0.7]` saca una hoja con un fotograma de cada plano (≈20 s) y
-  `scripts/render_trozos.sh 2 <slug1> <slug2>` hace el render final por trozos en paralelo, con la misma verificación.
+  `scripts/render_trozos.sh 2 <slug1> <slug2>` hace el render final por trozos en paralelo, con la misma verificación (4 procesos = 4 núcleos; el tercer video va después, con `render_trozos.sh 4 <slug3>`).
 
 ## 6 · Entrega
 - Añade cada tema a `fabrica/registro.md` (fecha, slug, título, gancho, protagonista).
