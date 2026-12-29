@@ -237,6 +237,13 @@ comparte lo que **le da pena preguntar**. Por eso:
   sin morbo, nada explícito ni sexual en las imágenes; **nunca dibujar genitales ni desnudos**: usa metáforas
   (bacterias y hormonas con ojitos, el personaje en toalla o en bata, órganos internos simplificados, siluetas),
   y cuida las palabras clave que el algoritmo castiga en los subtítulos (p. ej. preferir "relaciones" o "intimidad").
+- **Sin palabras sensibles (regla del usuario, 29-dic-2026; obligatoria y por encima de «lenguaje médico correcto»):** nada de «pene»,
+  «vagina», «testículos», «senos» ni parecidas («vulva», «pezones», «erección», «eyacular», «semen», «orgasmo», «ano», «sexo»…) en la voz,
+  los subtítulos, las etiquetas, el título ni el pie de entrega. Cámbialas por palabras suaves o referencias que se entiendan y combinen con
+  la metáfora del video («los gemelos», «ahí abajo», «las toronjas», «el durazno», «la última puerta», «zona íntima», «la intimidad»).
+  Se resuelve al escribir el guion, sin pitidos ni asteriscos salvo que él los pida. Si el usuario manda su propio guion, se narra tal cual
+  y se le avisa qué palabras chocan. En `fuentes.md` y `registro.md` sí se usa el término médico. Antes de generar la voz, esto no debe devolver nada:
+  `grep -niwE "penes?|vaginas?|vaginal|vulva|test[ií]culos?|senos?|pechos|pez[oó]n(es)?|erecci[oó]n(es)?|eyacul\w*|semen|esperma\w*|orgasmos?|ano|anal|sexo|sexual(es)?" guion.txt`
 - Fuentes médicas sólidas (ACOG, NHS, Mayo Clinic, Cleveland Clinic, OMS, MedlinePlus) además del estudio.
   Cuando algo pueda ser síntoma de infección o enfermedad, el remate puede ser gracioso pero el guion debe decir
   "si viene con dolor, picazón o fiebre, ve al médico". Nada de remedios caseros dudosos.
