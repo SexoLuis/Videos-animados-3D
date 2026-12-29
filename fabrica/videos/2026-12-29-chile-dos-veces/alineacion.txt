@@ -1,0 +1,20 @@
+  0.00-  2.08  ¿Por qué el chile te arde dos veces?
+  2.56-  5.68  Porque tu cuerpo tiene sensores de picante en la entrada...
+  5.80-  6.72  y en la salida.
+  7.12-  9.52  El culpable se llama capsaicina.
+  9.76- 14.72  En tu boca, abraza un sensor que normalmente detecta calor, y tu cerebro grita:
+ 14.80- 15.60  ¡incendio!
+ 16.08- 19.44  Luego te la tragas, pero tu intestino no la absorbe toda.
+ 19.84- 23.20  Una parte sigue de polizón, y hasta puede acelerar el viaje.
+ 23.44- 27.44  Al final llega a la última puerta, que tiene los mismos sensores.
+ 27.48- 28.24  Y ahí...
+ 28.36- 29.36  segundo incendio.
+ 29.84- 30.72  Tranquilo:
+ 30.76- 33.12  no te estás quemando, es una falsa alarma.
+ 33.52- 37.20  Y si comes picante seguido, esos sensores podrían acostumbrarse.
+ 37.60- 39.20  Normalmente se pasa en un día.
+ 39.44- 43.60  Pero si dura varios días, hay sangre o fiebre, ve al médico.
+ 43.84- 45.04  Así que ya sabes:
+ 45.12- 47.04  el pozole pica al llegar...
+ 47.08- 48.64  y se despide al salir.
+(tiempos exactos de ElevenLabs)
