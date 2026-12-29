@@ -242,8 +242,8 @@ comparte lo que **le da pena preguntar**. Por eso:
   los subtítulos, las etiquetas, el título ni el pie de entrega. Cámbialas por palabras suaves o referencias que se entiendan y combinen con
   la metáfora del video («los gemelos», «ahí abajo», «las toronjas», «el durazno», «la última puerta», «zona íntima», «la intimidad»).
   Se resuelve al escribir el guion, sin pitidos ni asteriscos salvo que él los pida. Si el usuario manda su propio guion, se narra tal cual
-  y se le avisa qué palabras chocan. En `fuentes.md` y `registro.md` sí se usa el término médico. Antes de generar la voz, esto no debe devolver nada:
-  `grep -niwE "penes?|vaginas?|vaginal|vulva|test[ií]culos?|senos?|pechos|pez[oó]n(es)?|erecci[oó]n(es)?|eyacul\w*|semen|esperma\w*|orgasmos?|ano|anal|sexo|sexual(es)?" guion.txt`
+  y se le avisa qué palabras chocan. En `fuentes.md` y `registro.md` sí se usa el término médico. Antes de generar la voz, corre
+  `python3 fabrica/scripts/palabras_sensibles.py fabrica/videos/<slug>/guion.txt` (debe decir «sin palabras sensibles»).
 - Fuentes médicas sólidas (ACOG, NHS, Mayo Clinic, Cleveland Clinic, OMS, MedlinePlus) además del estudio.
   Cuando algo pueda ser síntoma de infección o enfermedad, el remate puede ser gracioso pero el guion debe decir
   "si viene con dolor, picazón o fiebre, ve al médico". Nada de remedios caseros dudosos.
