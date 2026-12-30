@@ -1,0 +1,5 @@
+# Fuentes · ¿Por qué tus gases casi no te molestan? (datos tomados de resúmenes de búsqueda)
+- Pañales: Case, Repacholi y Stevenson 2006, «My baby doesn't smell as bad as yours», Evolution and Human Behavior: https://depts.washington.edu/babylab/wordpress/wp-content/uploads/2017/03/CaseRepacholiStevenson2006.pdf · https://researchers.mq.edu.au/en/publications/my-baby-doesnt-smell-as-bad-as-yours-intimate-social-bond-or-elic/ — muestra pequeña (13 mamás olieron pañales, según https://www.livescience.com/4141-moms-prefer-smell-baby-poop.html); el efecto siguió con etiquetas cambiadas.
+- Costumbre, bacterias propias, el olor esperado y evitar enfermedades: https://www.psypost.org/the-science-behind-why-we-prefer-the-smell-of-our-own-farts/ · https://gizmodo.com/why-do-other-people-s-farts-smell-worse-1710574541 — el mecanismo no está del todo aclarado; en el guion: «la ciencia apunta a».
+- Olor por azufre: NIDDK https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes?dkrd=hispt0213
+- Señales de alarma (dolor, sangre, bajar de peso): https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/gas

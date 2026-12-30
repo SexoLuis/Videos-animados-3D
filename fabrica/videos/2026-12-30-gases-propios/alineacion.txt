@@ -1,0 +1,20 @@
+  0.00-  3.72  ¿Por qué tus gases casi no te molestan, pero los de otros sí?
+  4.00-  6.08  Porque tu nariz tiene favoritos.
+  6.32-  8.68  La ciencia apunta a tres razones.
+  8.88-  9.60  Primera:
+  9.68- 10.48  la costumbre.
+ 10.88- 14.48  Ese olor lo fabrican tus bacterias, y tu cerebro ya lo conoce.
+ 15.04- 15.92  Segunda:
+ 15.96- 17.44  tú sabías que venía.
+ 17.76- 19.68  El ajeno te llega por sorpresa.
+ 19.92- 20.88  Y tercera:
+ 20.96- 23.28  el asco es tu guardia de seguridad.
+ 23.68- 27.92  Un olor extraño podría traer microbios extraños, y prende la alarma.
+ 28.16- 29.92  Hasta se estudió con pañales:
+ 30.00- 34.48  a las mamás les dio menos asco el de su propio bebé, aunque les cambiaran las etiquetas.
+ 34.88- 35.68  Eso sí:
+ 35.72- 40.56  si tienes dolor fuerte, sangre, o bajas de peso sin razón, ve al médico.
+ 40.80- 43.68  Así que no, no huelen a rosas:
+ 43.72- 44.64  tu nariz...
+ 44.68- 46.00  te está haciendo trampa.
+(tiempos exactos de ElevenLabs)
