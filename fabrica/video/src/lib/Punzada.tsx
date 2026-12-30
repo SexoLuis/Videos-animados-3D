@@ -20,7 +20,7 @@ export const DefsPz: React.FC = () => (
     <radialGradient id="pz-ve" cx="38%" cy="28%" r="85%"><stop offset="0" stopColor="#fff2a8" /><stop offset="0.6" stopColor="#ffcf4a" /><stop offset="1" stopColor="#d8922a" /></radialGradient>
     <linearGradient id="pz-mu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ff7a78" /><stop offset="0.5" stopColor="#e2404a" /><stop offset="1" stopColor="#9a1a30" /></linearGradient>
     <linearGradient id="pz-ra" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fffbd0" /><stop offset="0.5" stopColor="#ffe03a" /><stop offset="1" stopColor="#ff9a1a" /></linearGradient>
-    <filter id="pz-bl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="28" /></filter>
+    <filter id="pz-bl" x="-120%" y="-120%" width="340%" height="340%"><feGaussianBlur stdDeviation="28" /></filter>
   </defs>
 );
 

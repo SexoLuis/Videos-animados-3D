@@ -95,11 +95,11 @@ const P13: F = () => { // Pero esas mensajeras no respetan paredes.
 };
 const P14: F = () => { // Justo detrás del útero vive el final del intestino,
   const f = useCurrentFrame(), k = f > 44;
-  return <Stage bokeh={false} colores={['#2a9aa8', '#06303a']}><D /><Cam cx={ip(f, [38, 58], [540, 620])} cy={1050} s={ip(f, [0, 14, 38, 58], [1.4, 1, 1.02, 1.16])}><PelvisLado resalta={k ? 'recto' : 'utero'} ojosR={k ? 'feliz' : 'normal'} ojosU="normal" /></Cam>{!k && <Callout x={480} y={1010} tx={350} ty={700} t="Útero" s={1.5} o={o(f, 10)} />}<Callout x={820} y={1130} tx={600} ty={1650} t="Final del intestino" s={1.3} o={o(f, 50)} /></Stage>;
+  return <Stage bokeh={false} colores={['#2a9aa8', '#06303a']}><D /><Cam cx={ip(f, [38, 58], [540, 620])} cy={ip(f, [38, 58], [1050, 1090])} s={ip(f, [0, 14, 38, 58], [1.4, 1, 1.02, 1.08])}><PelvisLado resalta={k ? 'recto' : 'utero'} ojosR={k ? 'feliz' : 'normal'} ojosU="normal" /></Cam>{!k && <Callout x={480} y={1010} tx={350} ty={700} t="Útero" s={1.5} o={o(f, 10)} />}<Callout x={786} y={1100} tx={620} ty={1645} t="Final del intestino" s={1.25} o={o(f, 50)} /></Stage>;
 };
 const P15: F = () => { // y debajo, el suelo pélvico:
   const f = useCurrentFrame();
-  return <Stage bokeh={false} colores={['#2a9aa8', '#06303a']}><D /><Cam cx={ip(f, [0, 24], [620, 545])} cy={ip(f, [0, 24], [1050, 1240])} s={ip(f, [0, 24, 66], [1.16, 1.24, 1.3])}><PelvisLado resalta="suelo" ojosS="feliz" bocaS="grande" /></Cam><Callout x={400} y={1235} tx={440} ty={1590} t="Suelo pélvico" s={1.5} o={o(f, 20)} /></Stage>;
+  return <Stage bokeh={false} colores={['#2a9aa8', '#06303a']}><D /><Cam cx={ip(f, [0, 24], [620, 545])} cy={ip(f, [0, 24], [1090, 1240])} s={ip(f, [0, 24, 66], [1.08, 1.24, 1.3])}><PelvisLado resalta="suelo" ojosS="feliz" bocaS="grande" /></Cam><Callout x={400} y={1235} tx={440} ty={1590} t="Suelo pélvico" s={1.5} o={o(f, 20)} /></Stage>;
 };
 const P16: F = () => <L tono="vino" d={84} s0={1.04} s1={1.12} cy={1130}><HamacaS floja={0.12 + 0.1 * Math.sin(useCurrentFrame() / 9)} ojos="feliz" boca="grande" /></L>; // una hamaca de músculos que lo sostiene todo.
 const P17: F = () => { // Se cree que a ellos también les llega la orden:
