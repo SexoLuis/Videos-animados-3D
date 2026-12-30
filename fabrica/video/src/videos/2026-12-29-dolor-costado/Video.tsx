@@ -91,9 +91,11 @@ const P14: F = () => { // Y si acabas de comer,
 };
 const P15: F = () => <S d={62} s0={0.98} s1={1.07} c={['#3aa8e0', '#062448']}><Rayos c="#b8ecff" /><JugoP x={540} y={1170} s={1.14} cubos={8} /></S>; // o tomaste jugo muy dulce,
 const P16: F = () => <Stage bokeh={false}><D /><Cam cx={540} cy={1080} s={ip(useCurrentFrame(), [0, 30], [1.02, 1.14])}><AbdomenR rebota={1.2} lleno={1} irrita={1} ojos="susto" boca="triste" /></Cam></Stage>; // peor.
+/** Trote sin golpe seco abajo (sen²): el rebote normal hace saltar al verificador de fotogramas */
+const suave = (f: number, i: number) => { const k = Math.pow(Math.sin(f * 0.3 + i * 0.7), 2); return { dy: -k * 26, estira: (k - 0.5) * 0.18, pelo: Math.sin(f * 0.6 + i) * 4 }; };
 const P17: F = () => { // No eres el único:
   const f = useCurrentFrame();
-  return <S d={34} s0={1} s1={1.08}><Playa horizonte={1160}>{([[R.leo, 190, 1000, '#3fae7a'], [R.beto, 890, 1000, '#8a5a3a'], [R.ximena, 540, 1090, '#c84a8a']] as [Rasgos, number, number, string][]).map(([r, x, y, c], i) => <g key={i}><PiernasC x={x} y={y + 340 + rebote(f, 1, 1).dy * 0.4} s={0.95} c={c} piel={r.piel} vel={1 + i * 0.07} /><Persona r={r} x={x} y={y} s={0.82} cabeza={{ boca: 'dientes', cejas: 'preocupado', mira: [0.3, 0.9], sudor: 1 }} brazoI={{ e: [-250, 170], m: [-160, 90], mano: 'puño' }} brazoD={{ e: [270, 200], m: [130, 300], mano: 'abierta' }} mov={rebote(f, 1.2, 1)} /></g>)}</Playa></S>;
+  return <S d={34} s0={1} s1={1.08}><Playa horizonte={1160}>{([[R.leo, 190, 1000, '#3fae7a'], [R.beto, 890, 1000, '#8a5a3a'], [R.ximena, 540, 1090, '#c84a8a']] as [Rasgos, number, number, string][]).map(([r, x, y, c], i) => <g key={i}><PiernasC x={x} y={y + 340 + suave(f, i).dy * 0.4} s={0.95} c={c} piel={r.piel} vel={1 + i * 0.07} /><Persona r={r} x={x} y={y} s={0.82} cabeza={{ boca: 'dientes', cejas: 'preocupado', mira: [0.3, 0.9], sudor: 1 }} brazoI={{ e: [-250, 170], m: [-160, 90], mano: 'puño' }} brazoD={{ e: [270, 200], m: [130, 300], mano: 'abierta' }} mov={suave(f, i)} /></g>)}</Playa></S>;
 };
 const P18: F = () => { // a siete de cada diez corredores
   const f = useCurrentFrame(), G: Rasgos[] = [R.leo, R.mariana, R.beto, R.ximena, R.tono, R.kevin, R.ana, R.deportista, R.memo, R.diego];
