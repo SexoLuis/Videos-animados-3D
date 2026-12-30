@@ -1,0 +1,30 @@
+  0.00-  4.24  ¿Cómo le cambian a alguien casi toda la panza en una sola cirugía?
+  4.32-  7.04  Se llama trasplante multivisceral:
+  7.12- 11.52  varios órganos del abdomen, de un mismo donante, y todos en bloque.
+ 11.68- 13.04  Normalmente son cuatro:
+ 13.16- 16.24  estómago, páncreas, intestino delgado e hígado.
+ 16.56- 18.64  Si tu hígado funciona, te lo dejan.
+ 18.68- 20.32  Y a veces se suma un riñón.
+ 20.56- 21.28  ¿Para quién es?
+ 21.68- 27.92  Para quien tiene un intestino que ya no lo alimenta, recibe su comida por la vena, y eso ya le causa problemas.
+ 28.08- 31.68  También por ciertos tumores, o coágulos en las venas del abdomen.
+ 31.92- 32.88  ¿Y cómo se hace?
+ 33.36- 33.92  Uno:
+ 33.96- 36.48  llegan los órganos, y el reloj corre.
+ 36.64- 37.12  Dos:
+ 37.24- 38.64  retiran los dañados.
+ 38.75- 39.20  Tres:
+ 39.28- 42.40  colocan los nuevos juntos, como un racimo de uvas.
+ 42.44- 43.04  Cuatro:
+ 43.12- 46.08  conectan arterias, venas y tubo digestivo.
+ 46.13- 48.40  Puede durar doce horas o más.
+ 48.52- 51.84  Después dejan una salida temporal del intestino en el abdomen:
+ 51.92- 54.96  por ahí entra una camarita, para vigilar el rechazo.
+ 55.04- 60.40  Porque el intestino está lleno de defensas, y es de los órganos más difíciles de trasplantar.
+ 60.48- 63.84  Por eso hay que tomar medicinas antirrechazo de por vida.
+ 63.92- 65.44  Los riesgos son serios:
+ 65.52- 67.44  rechazo e infecciones.
+ 67.49- 70.96  Pero cuando ya no quedan opciones, puede salvar una vida.
+ 71.04- 73.12  Y todo empieza con alguien que dijo:
+ 73.36- 74.96  sí, quiero donar.
+(tiempos exactos de ElevenLabs)
