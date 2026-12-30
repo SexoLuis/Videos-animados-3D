@@ -1,0 +1,101 @@
+/**
+ * Piezas de «dolor-costado» (29-dic-2026, cuarta tanda): AbdomenR (torso en corte con costillas, diafragma, hígado, estómago, intestinos y el forro = peritoneo; `rebota`, `irrita`, `forro` 0-1, `lleno`), TelitaP (forro personaje; `tira` 0-1 lo estiran dos manos, `irrita`, `placa` = sospechosa),
+ * CorteForro (capas piel → grasa → músculo → peritoneo con nervio y un órgano que se desliza; `frota`, `irrita`), PiernasC (piernas que corren de frente), AbrigoF (chamarra abierta que enseña su forro; `abre`), JugoP (jugo con cubos de azúcar), Alfiler, Rueda (fila de identificación con marcas de altura),
+ * InclinaF (corredor de lado inclinado hacia adelante; `k` 0-1), Manaza y PistaC. Poner <DefsFr /> una vez por plano.
+ */
+import React from 'react';
+import { useCurrentFrame } from 'remotion';
+import { INK, SW, rnd, mix } from './base';
+import { Ojitos, Boquita, Ojos, Estomago, Intestino } from './Cuerpo';
+import { HigadoReal } from './Pigmento';
+import { RayoDolor } from './Escenas2';
+import { Cabeza } from './Barbudo';
+import type { CabezaProps } from './Barbudo';
+import type { BocaP } from './Piezas';
+const P = { stroke: INK, strokeWidth: SW, strokeLinejoin: 'round' as const };
+type Base = { x: number; y: number; s?: number; r?: number };
+const T = ({ x, y, s = 1, r = 0 }: Base) => `translate(${x},${y}) rotate(${r}) scale(${s})`;
+const Ln: React.FC<{ d: string; w: number; c: string }> = ({ d, w, c }) => <g fill="none" strokeLinecap="round" strokeLinejoin="round"><path d={d} stroke={INK} strokeWidth={w + 16} /><path d={d} stroke={c} strokeWidth={w} /><path d={d} stroke="#fff" strokeOpacity={0.28} strokeWidth={w * 0.18} transform={`translate(${-w * 0.14},${-w * 0.18})`} /></g>;
+const FO = '#4ae0d0';
+
+export const DefsFr: React.FC = () => (
+  <defs>
+    <linearGradient id="fr-to" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#f8c8a0" /><stop offset="0.5" stopColor="#e89a78" /><stop offset="1" stopColor="#b06a50" /></linearGradient>
+    <radialGradient id="fr-ca" cx="50%" cy="40%" r="70%"><stop offset="0" stopColor="#a83a58" /><stop offset="1" stopColor="#4a0e28" /></radialGradient>
+    <linearGradient id="fr-te" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#c8fff4" /><stop offset="0.5" stopColor="#4ae0d0" /><stop offset="1" stopColor="#1a8a9a" /></linearGradient>
+    <linearGradient id="fr-gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ffe48a" /><stop offset="1" stopColor="#f0b040" /></linearGradient>
+    <linearGradient id="fr-mu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#f0606a" /><stop offset="1" stopColor="#a8203a" /></linearGradient>
+    <radialGradient id="fr-hi" cx="40%" cy="20%" r="85%"><stop offset="0" stopColor="#e87a6a" /><stop offset="1" stopColor="#7a1e28" /></radialGradient>
+    <filter id="fr-bl" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="24" /></filter>
+  </defs>
+);
+
+/** Torso en corte (mundo fijo). rebota = amplitud del brinco de los órganos; irrita 0-1 = punto rojo en el costado */
+export const AbdomenR: React.FC<{ rebota?: number; irrita?: number; forro?: number; lleno?: number; ojos?: Ojos; boca?: BocaP; brilla?: number }> = ({ rebota = 0, irrita = 0, forro = 1, lleno = 0, ojos = 'feliz', boca = 'sonrisa', brilla = 0 }) => {
+  const f = useCurrentFrame(), b = (k: number) => -Math.abs(Math.sin(f / 4 + k * 0.5)) * 70 * rebota + 24 * rebota, v = 0.5 + 0.5 * Math.sin(f / 2.5);
+  const cav = 'M186,860 Q330,640 540,650 Q750,640 894,860 Q930,1110 850,1390 Q720,1570 540,1570 Q360,1570 230,1390 Q150,1110 186,860 Z', col = mix(FO, '#ffc02a', irrita);
+  return <g><path d="M60,-600 Q40,560 96,860 Q140,1080 84,1320 Q40,1520 60,2600 L1020,2600 Q1040,1520 996,1320 Q940,1080 984,860 Q1040,560 1020,-600 Z" fill="url(#fr-to)" {...P} strokeWidth={18} />
+    <path d="M100,-600 Q90,560 140,860 Q176,1080 126,1320 Q90,1520 110,2600" stroke="#fff" strokeOpacity={0.35} strokeWidth={20} fill="none" />
+    <path d="M168,-600 L168,800 Q330,600 540,610 Q750,600 912,800 L912,-600 Z" fill="#f59aaa" {...P} strokeWidth={13} />{[-1, 1].map((g) => [440, 530, 620, 710].map((y) => <path key={g + '' + y} d={`M${540 + g * 34},${y - 50} Q${540 + g * 230},${y - 74} ${540 + g * 372},${y + 46}`} stroke={INK} strokeWidth={48} fill="none" strokeLinecap="round" />))}{[-1, 1].map((g) => [440, 530, 620, 710].map((y) => <path key={g + 'b' + y} d={`M${540 + g * 34},${y - 50} Q${540 + g * 230},${y - 74} ${540 + g * 372},${y + 46}`} stroke="#fff4dc" strokeWidth={32} fill="none" strokeLinecap="round" />))}<rect x={506} y={-300} width={68} height={960} rx={30} fill="#fff4dc" {...P} strokeWidth={11} />
+    <path d={cav} fill="url(#fr-ca)" {...P} strokeWidth={14} />
+    <g transform={`translate(540,${1290 + b(2)})`}><g transform="scale(1.02,0.92)"><Intestino ojos={ojos} mueve={1 + rebota * 3} /></g></g>
+    <g transform={`translate(${700 - lleno * 16},${930 + b(1)}) scale(${0.96 + lleno * 0.12})`}><Estomago lleno={lleno} amasa={rebota} ojos={ojos} boca={boca} /></g>
+    <HigadoReal x={400} y={880 + b(0)} s={0.6} ojos={ojos} boca={boca} />
+    <path d="M170,850 Q330,620 540,630 Q750,620 910,850" fill="none" stroke={INK} strokeWidth={50} strokeLinecap="round" /><path d="M170,850 Q330,620 540,630 Q750,620 910,850" fill="none" stroke="#e85a5a" strokeWidth={34} strokeLinecap="round" /><path d="M200,830 Q340,640 540,644" fill="none" stroke="#ffb0a0" strokeWidth={9} strokeLinecap="round" />
+    {forro > 0 && <g fill="none" strokeLinecap="round">{brilla > 0 && <path d={cav} stroke="#8affee" strokeWidth={80} opacity={brilla * (0.35 + v * 0.3)} filter="url(#fr-bl)" />}<path d={cav} pathLength={1} strokeDasharray={`${forro} 2`} stroke={INK} strokeWidth={44} /><path d={cav} pathLength={1} strokeDasharray={`${forro} 2`} stroke={col} strokeWidth={28} /><path d={cav} pathLength={100} strokeDasharray={forro >= 1 ? '1.6 2.4' : '0 100'} stroke="#fff" strokeWidth={9} opacity={0.65} /></g>}
+    {irrita > 0 && <g><circle cx={200} cy={1060} r={170 + v * 40} fill="#ff2a2a" opacity={0.6 * irrita} filter="url(#fr-bl)" /><RayoDolor x={196} y={1050} s={2 * irrita} r={-14} /></g>}
+  </g>;
+};
+
+/** Mano sencilla que agarra (dedos hacia la derecha) */
+export const Manaza: React.FC<Base & { c?: string; manga?: string }> = ({ c = '#f1b38a', manga = '#ed5446', ...b }) => <g transform={T(b)}><Ln d="M-420,0 L-90,0" w={104} c={manga} /><path d="M-110,-70 Q-30,-96 30,-70 L30,70 Q-40,96 -110,70 Z" fill={c} {...P} strokeWidth={13} />{[-52, -18, 18, 52].map((y) => <rect key={y} x={0} y={y - 19} width={92} height={38} rx={19} fill={c} {...P} strokeWidth={10} />)}<path d="M-40,-74 Q10,-130 60,-100" stroke={INK} strokeWidth={48} fill="none" strokeLinecap="round" /><path d="M-40,-74 Q10,-130 60,-100" stroke={c} strokeWidth={30} fill="none" strokeLinecap="round" /></g>;
+
+/** Forro personaje: tela húmeda y brillante con nervios. tira 0-1 = estirado hacia los lados */
+export const TelitaP: React.FC<Base & { tira?: number; irrita?: number; ojos?: Ojos; boca?: BocaP; placa?: boolean; manos?: boolean }> = ({ tira = 0, irrita = 0, ojos = 'normal', boca = 'sonrisa', placa = false, manos = false, ...b }) => { const f = useCurrentFrame(), w = 300 + tira * 110, h = 300 - tira * 60, o = Math.sin(f / 6) * 16 * (1 - tira), c = irrita > 0.05 ? mix('#ffb0a0', '#ff4a4a', irrita) : FO, q = 50 + tira * 60; return <g transform={T(b)}><ellipse cy={h + 70} rx={w * 0.9} ry={34} fill="#000" opacity={0.25} />
+  <path d={`M${-w},${-h} Q${-w / 2},${-h + q + o} 0,${-h + q * 0.5} T${w},${-h} Q${w - q + o},0 ${w},${h} Q${w * 0.66},${h - q + 60 + o} ${w * 0.33},${h + 10} T${-w * 0.33},${h + 10} T${-w},${h} Q${-w + q + o},0 ${-w},${-h} Z`} fill={irrita > 0.05 ? c : 'url(#fr-te)'} {...P} strokeWidth={15} />
+  {[-1, 1].map((g) => <path key={g} d={`M${g * w * 0.86},${-h * 0.7} Q${g * w * 0.5},${-h * 0.3} ${g * w * 0.62},${h * 0.2} T${g * w * 0.4},${h * 0.8} M${g * w * 0.6},${-h * 0.1} l${g * 60},50 M${g * w * 0.58},${h * 0.3} l${g * -70},50`} stroke={irrita > 0.3 ? '#fff27a' : '#ffd45a'} strokeWidth={13} fill="none" strokeLinecap="round" />)}
+  <path d={`M${-w * 0.8},${-h * 0.78} Q${-w * 0.4},${-h * 0.62} ${-w * 0.1},${-h * 0.72}`} stroke="#fff" strokeWidth={22} fill="none" strokeLinecap="round" opacity={0.85} />
+  {tira > 0.2 && [-1, 1].map((g) => [-0.5, 0, 0.5].map((k) => <path key={g + '' + k} d={`M${g * w * 0.9},${h * k} L${g * w * 0.5},${h * k * 0.6}`} stroke={INK} strokeOpacity={0.4} strokeWidth={10} strokeLinecap="round" />))}
+  <Ojitos y={-40} sep={84} r={58} tipo={ojos} piel={c} /><Boquita y={66} tipo={boca} w={50} />
+  {placa && <g transform={`translate(0,${h * 0.62})`}><rect x={-190} y={-62} width={380} height={124} rx={16} fill="#1c1c28" {...P} strokeWidth={12} /><text y={38} textAnchor="middle" fontFamily="Poppins, sans-serif" fontWeight={800} fontSize={100} fill="#fff">001</text></g>}
+  {manos && <><Manaza x={-w - 50} y={0} s={1} /><g transform="scale(-1,1)"><Manaza x={-w - 50} y={0} s={1} /></g></>}</g>; };
+
+/** Corte de la pared del abdomen, de afuera (arriba) hacia adentro (abajo). frota = el órgano se mece contra el forro */
+export const CorteForro: React.FC<{ frota?: number; irrita?: number; brilla?: number; ojos?: Ojos; boca?: BocaP }> = ({ frota = 0, irrita = 0, brilla = 0, ojos = 'feliz', boca = 'sonrisa' }) => { const f = useCurrentFrame(), dx = Math.sin(f / 3.4) * 90 * frota, up = Math.abs(Math.cos(f / 3.4)) * 26 * frota, v = 0.5 + 0.5 * Math.sin(f / 2), c = mix(FO, '#ffc02a', irrita); return <g>
+  <rect x={-500} y={-400} width={2100} height={1000} fill="#8ad0f0" /><rect x={-500} y={560} width={2100} height={130} fill="#f1b38a" {...P} strokeWidth={13} />{Array.from({ length: 26 }).map((_, i) => <ellipse key={i} cx={-80 + i * 52} cy={620 + (i % 2) * 30} rx={20} ry={12} fill="#d88a64" stroke={INK} strokeWidth={5} opacity={0.8} />)}
+  <rect x={-500} y={690} width={2100} height={210} fill="#f0b040" {...P} strokeWidth={13} />{Array.from({ length: 30 }).map((_, i) => <circle key={i} cx={-60 + (i % 15) * 88 + (i > 14 ? 44 : 0)} cy={i > 14 ? 842 : 752} r={50} fill="url(#fr-gr)" {...P} strokeWidth={8} />)}
+  <rect x={-500} y={900} width={2100} height={210} fill="url(#fr-mu)" {...P} strokeWidth={13} />{[935, 975, 1015, 1055, 1090].map((y, i) => <path key={y} d={`M-500,${y} Q0,${y + 16} 500,${y} T1600,${y}`} stroke={i % 2 ? '#ffb0a8' : '#7a1428'} strokeOpacity={0.6} strokeWidth={10} fill="none" />)}
+  {(brilla > 0 || irrita > 0) && <rect x={-500} y={1080} width={2100} height={130} fill={irrita > 0 ? '#ff3a2a' : '#8affee'} opacity={Math.max(brilla, irrita) * (0.5 + v * 0.4)} filter="url(#fr-bl)" />}
+  <path d={`M-500,1124 Q200,1114 540,${1124 - up * 0.6} T1600,1124`} stroke={INK} strokeWidth={62} fill="none" /><path d={`M-500,1124 Q200,1114 540,${1124 - up * 0.6} T1600,1124`} stroke={c} strokeWidth={44} fill="none" /><path d={`M-500,1114 Q200,1104 540,${1114 - up * 0.6} T1600,1114`} stroke="#fff" strokeOpacity={0.75} strokeWidth={9} strokeDasharray="60 40" fill="none" />
+  {[170, 540, 910].map((x, i) => <g key={x}><path d={`M${x},1110 Q${x + 40},1030 ${x - 20},960 T${x + 10},800`} stroke={INK} strokeWidth={30} fill="none" strokeLinecap="round" /><path d={`M${x},1110 Q${x + 40},1030 ${x - 20},960 T${x + 10},800`} stroke="#ffe45a" strokeWidth={16} fill="none" strokeLinecap="round" />{irrita > 0 && <circle cx={x} cy={1100 - ((f * 12 + i * 60) % 300)} r={24} fill="#fff" {...P} strokeWidth={8} opacity={irrita} />}</g>)}
+  <rect x={-500} y={1156} width={2100} height={1500} fill="#4a0e28" />
+  <g transform={`translate(${dx},${-up})`}><path d="M-300,2300 L-260,1330 Q-140,1186 240,1186 Q700,1176 1080,1200 Q1330,1240 1380,1500 L1400,2300 Z" fill="url(#fr-hi)" {...P} strokeWidth={16} /><path d="M-60,1290 Q260,1228 640,1232" stroke="#fff" strokeOpacity={0.6} strokeWidth={26} fill="none" strokeLinecap="round" />{Array.from({ length: 20 }).map((_, i) => <circle key={i} cx={-60 + rnd(i) * 1200} cy={1500 + rnd(i + 9) * 340} r={10 + rnd(i + 2) * 10} fill="#5a121e" opacity={0.45} />)}<Ojitos x={540} y={1400} sep={104} r={72} tipo={ojos} piel="#c84a4a" mira={[0, -0.8]} /><Boquita x={540} y={1520} tipo={boca} w={56} /></g>
+</g>; };
+
+/** Piernas que corren de frente (cadera en x,y) */
+export const PiernasC: React.FC<{ x: number; y: number; s?: number; c?: string; piel?: string; vel?: number; zapato?: string }> = ({ x, y, s = 1, c = '#2a4ab8', piel = '#f1b38a', vel = 1, zapato = '#ffd23f' }) => { const f = useCurrentFrame(), w = Math.sin(f / 3.2 * vel); return <g transform={`translate(${x},${y}) scale(${s})`}><ellipse cy={440} rx={250} ry={32} fill="#000" opacity={0.28} />{[-1, 1].map((g) => { const u = Math.max(0, g * w), k: [number, number] = [g * (92 + u * 30), 190 - u * 90], p: [number, number] = [g * (84 - u * 20), 400 - u * 170]; return <g key={g}><Ln d={`M${k[0]},${k[1]} L${p[0]},${p[1]}`} w={64} c={piel} /><rect x={p[0] - 40} y={p[1] - 56} width={80} height={36} rx={10} fill="#fff" {...P} strokeWidth={9} /><path d={`M${p[0] - 56},${p[1] + 34} Q${p[0] - 60},${p[1] - 34} ${p[0]},${p[1] - 34} Q${p[0] + 60},${p[1] - 34} ${p[0] + 56},${p[1] + 34} Z`} fill={zapato} {...P} strokeWidth={12} /><Ln d={`M${g * 66},0 L${k[0]},${k[1]}`} w={104} c={c} /></g>; })}<path d="M-134,-50 L134,-50 L140,40 Q0,84 -140,40 Z" fill={c} {...P} strokeWidth={12} /><path d="M-126,-40 L126,-40" stroke="#fff" strokeWidth={14} /></g>; };
+
+/** Chamarra colgada; abre 0-1 enseña su forro turquesa */
+export const AbrigoF: React.FC<Base & { abre?: number }> = ({ abre: a = 1, ...b }) => { const f = useCurrentFrame(), m = Math.sin(f / 9) * 3; return <g transform={T(b)}><g transform={`rotate(${m},0,-420)`}><path d="M0,-400 Q-6,-470 40,-470 Q74,-466 60,-430" stroke={INK} strokeWidth={26} fill="none" strokeLinecap="round" /><path d="M-190,-330 Q0,-430 190,-330" stroke={INK} strokeWidth={40} fill="none" strokeLinecap="round" /><path d="M-190,-330 Q0,-430 190,-330" stroke="#c87a3a" strokeWidth={22} fill="none" strokeLinecap="round" />
+  <path d="M-250,-300 L-430,240 L-300,290 L-210,40 Z M250,-300 L430,240 L300,290 L210,40 Z" fill="#c83a34" {...P} strokeWidth={15} /><path d="M-260,-320 Q0,-230 260,-320 L270,400 L-270,400 Z" fill="url(#fr-te)" {...P} strokeWidth={14} />{Array.from({ length: 24 }).map((_, i) => <path key={i} transform={`translate(${-200 + (i % 6) * 80},${-200 + Math.floor(i / 6) * 150}) rotate(45)`} d="M-15,-15 h30 v30 h-30 Z" fill="#fff" opacity={0.6} />)}
+  {[-1, 1].map((g) => <path key={g} d={`M${g * 260},-320 L${g * (8 + a * 150)},-290 L${g * (4 + a * 190)},410 L${g * 284},410 Z`} fill="#ed5446" {...P} strokeWidth={15} />)}{[-1, 1].map((g) => <path key={'s' + g} d={`M${g * 230},-326 L${g * (20 + a * 130)},-300 L${g * (60 + a * 130)},-130 Z`} fill="#ff8a7a" {...P} strokeWidth={12} />)}</g></g>; };
+
+export const JugoP: React.FC<Base & { ojos?: Ojos; boca?: BocaP; cubos?: number }> = ({ ojos = 'feliz', boca = 'grande', cubos = 0, ...b }) => { const f = useCurrentFrame(); return <g transform={T(b)}><ellipse cy={330} rx={260} ry={34} fill="#000" opacity={0.3} /><path d="M50,-300 L90,-480 L190,-500" stroke={INK} strokeWidth={48} fill="none" strokeLinejoin="round" /><path d="M50,-300 L90,-480 L190,-500" stroke="#fff" strokeWidth={30} fill="none" strokeLinejoin="round" /><path d="M56,-330 L90,-480 L190,-500" stroke="#ff5a5a" strokeWidth={30} strokeDasharray="26 26" fill="none" />
+  <path d="M-200,-280 L200,-280 L220,310 L-220,310 Z" fill="#ff9a2a" {...P} strokeWidth={16} /><path d="M-200,-280 L-150,-340 L150,-340 L200,-280 Z" fill="#ffc86a" {...P} strokeWidth={14} /><circle cx={0} cy={186} r={80} fill="#ffd23f" {...P} strokeWidth={11} />{[0, 60, 120].map((a) => <path key={a} transform={`translate(0,186) rotate(${a})`} d="M-66,0 L66,0" stroke="#fff" strokeWidth={10} />)}<path d="M-164,-220 L-172,120" stroke="#fff" strokeOpacity={0.6} strokeWidth={24} strokeLinecap="round" /><Ojitos y={-100} sep={74} r={54} tipo={ojos} piel="#ff9a2a" /><Boquita y={4} tipo={boca} w={48} />
+  {Array.from({ length: cubos }).map((_, i) => { const p = Math.min(1, Math.max(0, (f - i * 3) / 10)), g = i % 2 ? 1 : -1; return <g key={i} transform={`translate(${g * (330 - (i >> 2) * 34)},${-700 + p * (970 - (i >> 1) * 108)}) rotate(${(1 - p) * 200 + i * 7})`}><rect x={-52} y={-52} width={104} height={104} rx={14} fill="#fff" {...P} strokeWidth={11} /><path d="M-30,-26 l14,0 M10,8 l14,0 M-20,24 l10,0" stroke="#a8c0e0" strokeWidth={9} strokeLinecap="round" /></g>; })}</g>; };
+
+export const Alfiler: React.FC<Base> = (b) => <g transform={T(b)}><path d="M0,0 L-14,-330 L14,-330 Z" fill="#e8ecf6" {...P} strokeWidth={10} /><circle cy={-390} r={78} fill="#ff3a4a" {...P} strokeWidth={14} /><ellipse cx={-26} cy={-416} rx={20} ry={13} fill="#fff" opacity={0.85} /><Ojitos y={-388} sep={28} r={20} tipo="enojo" piel="#ff3a4a" /></g>;
+
+/** Pared de identificación con marcas de altura y reflector */
+export const Rueda: React.FC<{ children?: React.ReactNode; luzX?: number }> = ({ children, luzX = 540 }) => <g><rect x={-500} y={-400} width={2100} height={2900} fill="#c8d0dc" />{Array.from({ length: 22 }).map((_, i) => <g key={i}><path d={`M-500,${440 + i * 60} L1600,${440 + i * 60}`} stroke="#4a5468" strokeWidth={i % 3 ? 5 : 12} opacity={i % 3 ? 0.4 : 0.8} /></g>)}<rect x={-500} y={1530} width={2100} height={1000} fill="#4a4a62" {...P} strokeWidth={15} /><rect x={-500} y={-400} width={2100} height={2900} fill="#0a0a2a" opacity={0.42} /><path d={`M${luzX - 90},-400 L${luzX + 90},-400 L${luzX + 330},1620 L${luzX - 330},1620 Z`} fill="#fff6c0" opacity={0.55} /><ellipse cx={luzX} cy={1620} rx={330} ry={60} fill="#fff6c0" opacity={0.7} />{children}</g>;
+
+/** El barbudo de lado inclinado: k 0 = de pie, 1 = doblado hacia adelante. (x,y) = pies */
+export const InclinaF: React.FC<Base & { k?: number; cab?: CabezaProps }> = ({ k = 1, cab, ...b }) => { const a = (k * 62 * Math.PI) / 180, hx = 0, hy = -400, L = 330, sx = hx + Math.sin(a) * L, sy = hy - Math.cos(a) * L; return <g transform={T(b)}><ellipse cx={30} cy={34} rx={250} ry={34} fill="#000" opacity={0.3} />
+  <Ln d={`M-10,${hy} L-70,-190 L-60,-20`} w={86} c="#f1b38a" /><Ln d={`M-10,${hy} L-46,${hy + 150}`} w={124} c="#1a3a98" /><path d="M-116,30 L-116,-14 Q-60,-50 -10,-14 Q66,-10 66,30 Z" fill="#ffd23f" {...P} strokeWidth={12} />
+  <Ln d={`M${sx - 10},${sy + 10} L${sx + 40},${sy + 190} L${sx - 30},${sy + 300}`} w={60} c="#dc9670" />
+  <Ln d={`M10,${hy} L70,-200 L60,-20`} w={90} c="#f1b38a" /><Ln d={`M${hx},${hy + 6} L50,${hy + 160}`} w={132} c="#2a4ab8" /><path d="M4,30 L4,-14 Q60,-50 110,-14 Q186,-10 186,30 Z" fill="#ffd23f" {...P} strokeWidth={12} />
+  <Ln d={`M${hx},${hy} Q${sx * 0.35 - 30 * k},${(hy + sy) / 2 - 40 * k} ${sx},${sy}`} w={214} c="#ed5446" /><g transform={`translate(${sx + Math.sin(a) * 170 + 30},${sy - Math.cos(a) * 190}) rotate(${k * 24}) scale(0.92)`}><Cabeza {...cab} /></g>
+  <Ln d={`M${sx - 14},${sy + 20} L${sx * 0.5 + 150},${sy + 190} L${hx + 30 + sx * 0.2},${hy - 90}`} w={64} c="#f1b38a" /><Ln d={`M${sx - 14},${sy + 20} L${sx * 0.5 + 76},${sy + 112}`} w={92} c="#ed5446" /><circle cx={hx + 30 + sx * 0.2} cy={hy - 90} r={54} fill="#f1b38a" {...P} strokeWidth={12} /></g>; };
+
+/** Pista de atletismo con gradas */
+export const PistaC: React.FC<{ children?: React.ReactNode; piso?: number }> = ({ children, piso = 1300 }) => { const f = useCurrentFrame(); return <g><rect x={-500} y={-400} width={2100} height={2900} fill="#6ac8f4" /><circle cx={860} cy={560} r={84} fill="#ffe27a" {...P} strokeWidth={11} />{[0, 1, 2, 3].map((r) => <g key={r}><rect x={-500} y={820 + r * 110} width={2100} height={120} fill={r % 2 ? '#5a6ac0' : '#4a58a8'} {...P} strokeWidth={9} />{Array.from({ length: 13 }).map((_, i) => <circle key={i} cx={-60 + i * 98 + (r % 2) * 40} cy={818 + r * 110 - Math.abs(Math.sin(f / 5 + i * 1.7 + r)) * 16} r={34} fill={['#f1b38a', '#7a4a2e', '#ffd23f', '#ff7ab0', '#c8885a'][(i + r * 2) % 5]} {...P} strokeWidth={8} />)}</g>)}<rect x={-500} y={piso - 60} width={2100} height={70} fill="#4acf6a" {...P} strokeWidth={11} /><rect x={-500} y={piso} width={2100} height={1300} fill="#e0603a" {...P} strokeWidth={13} />{[-2, -1, 0, 1, 2, 3].map((i) => <path key={i} d={`M${540 + (i - 0.5) * 170},${piso} L${540 + (i - 0.5) * 460},2400`} stroke="#fff" strokeWidth={14} />)}{children}</g>; };
