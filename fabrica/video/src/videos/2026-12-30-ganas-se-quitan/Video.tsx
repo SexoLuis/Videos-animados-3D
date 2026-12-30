@@ -39,7 +39,7 @@ const Apretado: React.FC<{ x?: number; y?: number; s?: number; v?: number }> = (
 
 const P1: F = () => { // ¿Por qué, si te aguantas las ganas de hacer popó,
   const f = useCurrentFrame(), z = f >= 32;
-  if (!z) return <Stage bokeh={false}><D /><Cam cx={540} cy={ip(f, [12, 32], [1070, 1240])} s={ip(f, [0, 16, 32], [1.1, 1.18, 3.4])}><CalleNavidad suelo={1580}><Apretado /></CalleNavidad></Cam></Stage>;
+  if (!z) return <Stage bokeh={false}><D /><Cam cx={540} cy={ip(f, [12, 32], [1070, 1240])} s={ip(f, [0, 16, 32], [1.1, 1.18, 3.4])}><CalleNavidad suelo={1580}><Apretado v={0.25} /></CalleNavidad></Cam></Stage>;
   return <L tono="vino" s0={1.18} s1={1} d={90} ><BolsaR llena={1} alarma={1} cierra={1}><PopoP x={540} y={1190} s={1.15} ojos="susto" boca="grande" /></BolsaR><Impacto x={540} y={1100} t={(f - 32) / 16} r={600} c="#fff27a" /></L>;
 };
 const P2: F = () => { // de pronto se te quitan?
@@ -116,7 +116,7 @@ const P20: F = () => { // Llegó suave...
   return <S d={44} c={['#ff9ac8', '#6a2a6a']}><Rayos /><Almohada x={540} y={1430} s={1.7} ojos="feliz" boca="sonrisa" /><PopoP x={540} y={1070 + Math.sin(f / 5) * 16} s={1.55} aplasta={0.08 + 0.08 * Math.sin(f / 5)} ojos="feliz" boca="grande" /></S>;
 };
 const P21: F = () => { // y sale como piedra.
-  const f = useCurrentFrame(), k = ip(f, [6, 28], [0, 1]), y = 300 + k * k * 850, [dx, dy] = shake(f, f > 27 && f < 46 ? 20 : 0);
+  const f = useCurrentFrame(), k = ip(f, [6, 28], [0, 1]), y = 300 + k * k * 850, [dx, dy] = shake(f, f > 27 && f < 46 ? 8 : 0);
   return <S d={64} s0={1} s1={1.1}><g transform={`translate(${dx},${dy})`}><Bano lavaboY={2500} vapor={false}><path d="M-300,1560 L1400,1560 L1400,2400 L-300,2400 Z" fill="#3a5a74" {...P} strokeWidth={14} />{f > 27 && <path d="M200,1600 l110,60 l-60,70 M880,1600 l-90,70 l70,60 M540,1600 l-20,90 l50,60" stroke={INK} strokeWidth={16} fill="none" strokeLinejoin="round" strokeLinecap="round" />}<PiedraP x={540} y={y + 90} s={1.75} ojos="enojo" boca="plana" /><Impacto x={540} y={1500} t={(f - 27) / 18} r={620} c="#fff27a" /></Bano></g></S>;
 };
 const P22: F = () => { // Una vez no pasa nada.

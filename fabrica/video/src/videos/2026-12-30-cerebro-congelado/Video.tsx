@@ -60,7 +60,7 @@ const P6: F = () => { // Comes rápido,
   return <S d={32} s0={1.05} s1={1.2} cy={1000}><Parque camino={1600}><Come r={XC} v={1.6} boca="mastica" s={1.4} y={1230} />{Array.from({ length: 8 }).map((_, i) => { const p = ((f * 4 + i * 9) % 48) / 48; return <circle key={i} cx={620 + Math.sin(i * 2) * p * 420} cy={1010 - p * 240 + p * p * 520} r={18} fill={i % 2 ? '#ff8ac0' : '#8af0c8'} {...P} strokeWidth={6} />; })}</Parque></S>;
 };
 const P7: F = () => { // el frío le pega de golpe,
-  const f = useCurrentFrame(), g = f % 12 < 6, [dx, dy] = shake(f, 9);
+  const f = useCurrentFrame(), g = f % 12 < 6, [dx, dy] = shake(f, 3);
   return <S d={52} s0={1} s1={1.08}><g transform={`translate(${dx},${dy})`}><BovedaP frio={ip(f, [6, 40], [0, 1])} ojos="susto" boca="grande"><HeladoP x={540} y={1430} s={1.02} ojos="enojo" boca="grande" guantes={1} />{g && <Impacto x={540 + (f % 24 < 12 ? -170 : 170)} y={1010} t={0.35} r={230} c="#fff27a" />}</BovedaP></g></S>;
 };
 const P8: F = () => { // y sus vasitos de sangre se encogen.
@@ -146,7 +146,7 @@ const P29: F = () => { // Así que no se te congeló el cerebro:
   return <S d={74} s0={1} s1={1.08} c={k > 0 ? ['#ffb03a', '#7a2a1a'] : ['#3aa0e8', '#0a1a4a']}><Rayos o={0.32} /><CerebroHielo x={540} y={1070} s={1.15} rompe={k} ojos={k > 0 ? 'feliz' : 'normal'} boca={k > 0 ? 'grande' : 'plana'} /><Impacto x={540} y={1070} t={(f - 26) / 16} r={620} c="#fff" /></S>;
 };
 const P30: F = () => { // se te quejó... el techo.
-  const f = useCurrentFrame(), k = ip(f, [30, 38], [0, 1]), [dx, dy] = shake(f, f > 34 && f < 60 ? 12 : 0);
+  const f = useCurrentFrame(), k = ip(f, [30, 38], [0, 1]), [dx, dy] = shake(f, f > 34 && f < 60 ? 4 : 0);
   return <S d={112} s0={1} s1={1.07}><NocheNevada suelo={1560}><g transform={`translate(${dx},${dy})`}><CasaT x={540} y={1120} s={0.98} queja={k}><g transform="translate(-10,330)"><HeladoP x={0} y={-10} s={0.62} ojos={k > 0.5 ? 'susto' : 'feliz'} boca={k > 0.5 ? 'o' : 'grande'} mira={[0, -0.9]} /></g></CasaT></g><Impacto x={540} y={900} t={(f - 34) / 18} r={620} c="#fff27a" /></NocheNevada></S>;
 };
 
