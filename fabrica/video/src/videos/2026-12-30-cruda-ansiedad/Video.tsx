@@ -41,7 +41,7 @@ const CARA: { brazoI: Br; brazoD: Br } = { brazoI: { e: [-280, 60], m: [-160, -1
 const cerebro = (x: number, y: number, s: number, p: React.ComponentProps<typeof Cerebro>) => <g transform={`translate(${x},${y}) scale(${s})`}><Cerebro {...p} /></g>;
 
 const P1: F = () => { // ¿Por qué la cruda te da ansiedad?
-  const f = useCurrentFrame(), [dx] = shake(f, 5 + lin(f, [20, 50], [0, 6]));
+  const f = useCurrentFrame(), [dx] = shake(f, lin(f, [0, 20, 40, 56], [5, 7, 5, 0]));
   return <Stage bokeh={false}><D /><Cam cx={540} cy={ip(f, [0, 40, 63], [1010, 960, 790])} s={ip(f, [0, 12, 40, 63], [1.35, 1.14, 1.2, 2.7])}><Recamara hora={7} camaY={1500}><Copa x={930} y={1240} s={0.55} r={22} gas={false} nivel={0.2} /><g transform={`translate(${dx},0)`}><Persona r={AP} x={540} y={1090} s={1.2} cabeza={{ boca: f > 20 ? 'dientes' : 'ondulada', cejas: 'preocupado', mira: [Math.sin(f / 4) * 0.9, 0], ojeras: 1, sudor: 1, parpadea: false }} {...CARA} mov={susto(f, 14)} /><Gorro x={630} y={690} r={28} s={0.9} /></g></Recamara></Cam></Stage>;
 };
 const P2: F = () => { // Porque tu cerebro se quedó
@@ -70,7 +70,7 @@ const P6: F = () => { // y baja el glutamato,
 };
 const P7: F = () => { // que te activa.
   const f = useCurrentFrame(), o = (a: number) => lin(f, [a, a + 5], [0, 1]);
-  return <L tono="noche" d={36} s0={1.25} s1={1} cy={1090} fuera={<><Callout x={560} y={1070} tx={680} ty={1080} t="Glutamato" s={1.3} o={o(5)} /><Callout x={225} y={1215} tx={250} ty={1030} t="Receptor" s={1.4} o={o(10)} /></>}><SinapsisA on={1} tipo="gluta" /></L>;
+  return <L tono="noche" d={36} s0={1.25} s1={1} cy={1090} fuera={<><Callout x={640} y={790} tx={690} ty={980} t="Glutamato" s={1.3} o={o(5)} /><Callout x={225} y={1215} tx={250} ty={1030} t="Receptor" s={1.4} o={o(10)} /></>}><SinapsisA on={1} tipo="gluta" /></L>;
 };
 const P8: F = () => { // Por eso en la fiesta te sientes en paz.
   const f = useCurrentFrame();
@@ -127,7 +127,7 @@ const P22: F = () => { // Casi siempre se pasa en un día.
   return <L tono="petroleo" d={54} s0={1} s1={1.04}><CurvaAns t={t}>{(x, y) => <g transform={`translate(${x},${y - 100}) scale(0.42)`}><Cerebro ojos={t > 0.92 ? 'feliz' : t > 0.4 ? 'susto' : 'feliz'} boca={t > 0.92 ? 'grande' : t > 0.4 ? 'o' : 'sonrisa'} /></g>}</CurvaAns></L>;
 };
 const P23: F = () => { // Pero si tiemblas mucho,
-  const f = useCurrentFrame(), v = Math.sin(f * 2.3) * 16;
+  const f = useCurrentFrame(), v = Math.sin(f * 1.25) * 7;
   return <S d={40} s0={1.02} s1={1.14}><Bano vapor={false} lavaboY={2500}>{[-1, 1].map((g) => <g key={g} opacity={0.35} transform={`translate(${g * 34},0)`}><Persona r={AP} x={540 + v} y={1100} s={1.12} cabeza={{ boca: 'dientes', cejas: 'preocupado', parpadea: false }} {...pose('encoge', f)} /></g>)}<Persona r={AP} x={540 + v} y={1100} s={1.12} cabeza={{ boca: 'dientes', cejas: 'preocupado', mira: [0, 0.8], ojeras: 1, sudor: 1, parpadea: false }} {...pose('encoge', f)} /></Bano></S>;
 };
 const P24: F = () => { // te confundes,
