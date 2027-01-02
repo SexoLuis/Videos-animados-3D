@@ -1,0 +1,620 @@
+{
+ "duracion": 44.826122,
+ "palabras": [
+  {
+   "w": "¿Por",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "w": "qué",
+   "start": 0.2,
+   "end": 0.24
+  },
+  {
+   "w": "el",
+   "start": 0.28,
+   "end": 0.32
+  },
+  {
+   "w": "estrés",
+   "start": 0.4,
+   "end": 0.72
+  },
+  {
+   "w": "te",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "w": "quita",
+   "start": 0.92,
+   "end": 1.12
+  },
+  {
+   "w": "las",
+   "start": 1.2,
+   "end": 1.28
+  },
+  {
+   "w": "ganas?",
+   "start": 1.36,
+   "end": 1.96
+  },
+  {
+   "w": "Porque",
+   "start": 2.16,
+   "end": 2.4
+  },
+  {
+   "w": "tu",
+   "start": 2.48,
+   "end": 2.56
+  },
+  {
+   "w": "cerebro",
+   "start": 2.64,
+   "end": 2.96
+  },
+  {
+   "w": "cree",
+   "start": 3.04,
+   "end": 3.2
+  },
+  {
+   "w": "que",
+   "start": 3.28,
+   "end": 3.32
+  },
+  {
+   "w": "te",
+   "start": 3.36,
+   "end": 3.44
+  },
+  {
+   "w": "persigue",
+   "start": 3.52,
+   "end": 3.84
+  },
+  {
+   "w": "un",
+   "start": 3.92,
+   "end": 4
+  },
+  {
+   "w": "tigre.",
+   "start": 4.04,
+   "end": 4.8
+  },
+  {
+   "w": "Y",
+   "start": 4.84,
+   "end": 4.88
+  },
+  {
+   "w": "con",
+   "start": 4.96,
+   "end": 5.04
+  },
+  {
+   "w": "un",
+   "start": 5.08,
+   "end": 5.12
+  },
+  {
+   "w": "tigre",
+   "start": 5.2,
+   "end": 5.44
+  },
+  {
+   "w": "atrás,",
+   "start": 5.52,
+   "end": 6.16
+  },
+  {
+   "w": "nadie",
+   "start": 6.24,
+   "end": 6.56
+  },
+  {
+   "w": "se",
+   "start": 6.64,
+   "end": 6.8
+  },
+  {
+   "w": "pone",
+   "start": 6.92,
+   "end": 7.04
+  },
+  {
+   "w": "romántico.",
+   "start": 7.16,
+   "end": 8.16
+  },
+  {
+   "w": "Para",
+   "start": 8.24,
+   "end": 8.32
+  },
+  {
+   "w": "tu",
+   "start": 8.4,
+   "end": 8.48
+  },
+  {
+   "w": "cuerpo,",
+   "start": 8.52,
+   "end": 9.12
+  },
+  {
+   "w": "las",
+   "start": 9.2,
+   "end": 9.28
+  },
+  {
+   "w": "deudas,",
+   "start": 9.36,
+   "end": 9.973
+  },
+  {
+   "w": "el",
+   "start": 10.027,
+   "end": 10.08
+  },
+  {
+   "w": "jefe",
+   "start": 10.16,
+   "end": 10.48
+  },
+  {
+   "w": "y",
+   "start": 10.52,
+   "end": 10.56
+  },
+  {
+   "w": "el",
+   "start": 10.64,
+   "end": 10.68
+  },
+  {
+   "w": "tráfico",
+   "start": 10.72,
+   "end": 11.2
+  },
+  {
+   "w": "son",
+   "start": 11.36,
+   "end": 11.52
+  },
+  {
+   "w": "eso:",
+   "start": 11.64,
+   "end": 12.16
+  },
+  {
+   "w": "peligro.",
+   "start": 12.2,
+   "end": 13.2
+  },
+  {
+   "w": "Entonces",
+   "start": 13.32,
+   "end": 13.68
+  },
+  {
+   "w": "suelta",
+   "start": 13.84,
+   "end": 14.16
+  },
+  {
+   "w": "cortisol,",
+   "start": 14.24,
+   "end": 15.04
+  },
+  {
+   "w": "la",
+   "start": 15.08,
+   "end": 15.12
+  },
+  {
+   "w": "hormona",
+   "start": 15.2,
+   "end": 15.6
+  },
+  {
+   "w": "de",
+   "start": 15.64,
+   "end": 15.68
+  },
+  {
+   "w": "la",
+   "start": 15.76,
+   "end": 15.8
+  },
+  {
+   "w": "alarma.",
+   "start": 15.84,
+   "end": 16.72
+  },
+  {
+   "w": "Si",
+   "start": 16.76,
+   "end": 16.8
+  },
+  {
+   "w": "suena",
+   "start": 16.88,
+   "end": 17.12
+  },
+  {
+   "w": "un",
+   "start": 17.16,
+   "end": 17.2
+  },
+  {
+   "w": "ratito,",
+   "start": 17.32,
+   "end": 17.92
+  },
+  {
+   "w": "no",
+   "start": 17.96,
+   "end": 18
+  },
+  {
+   "w": "pasa",
+   "start": 18.08,
+   "end": 18.32
+  },
+  {
+   "w": "nada.",
+   "start": 18.36,
+   "end": 18.96
+  },
+  {
+   "w": "Pero",
+   "start": 19.013,
+   "end": 19.12
+  },
+  {
+   "w": "si",
+   "start": 19.16,
+   "end": 19.2
+  },
+  {
+   "w": "suena",
+   "start": 19.28,
+   "end": 19.52
+  },
+  {
+   "w": "por",
+   "start": 19.6,
+   "end": 19.76
+  },
+  {
+   "w": "semanas,",
+   "start": 19.88,
+   "end": 20.64
+  },
+  {
+   "w": "el",
+   "start": 20.72,
+   "end": 20.8
+  },
+  {
+   "w": "cortisol",
+   "start": 20.84,
+   "end": 21.36
+  },
+  {
+   "w": "puede",
+   "start": 21.4,
+   "end": 21.68
+  },
+  {
+   "w": "frenar",
+   "start": 21.72,
+   "end": 22.16
+  },
+  {
+   "w": "las",
+   "start": 22.24,
+   "end": 22.32
+  },
+  {
+   "w": "hormonas",
+   "start": 22.36,
+   "end": 22.72
+  },
+  {
+   "w": "del",
+   "start": 22.8,
+   "end": 22.88
+  },
+  {
+   "w": "deseo.",
+   "start": 22.96,
+   "end": 23.84
+  },
+  {
+   "w": "Además,",
+   "start": 23.92,
+   "end": 24.48
+  },
+  {
+   "w": "tu",
+   "start": 24.56,
+   "end": 24.64
+  },
+  {
+   "w": "mente",
+   "start": 24.8,
+   "end": 24.96
+  },
+  {
+   "w": "está",
+   "start": 25.04,
+   "end": 25.2
+  },
+  {
+   "w": "haciendo",
+   "start": 25.253,
+   "end": 25.6
+  },
+  {
+   "w": "cuentas,",
+   "start": 25.68,
+   "end": 26.32
+  },
+  {
+   "w": "no",
+   "start": 26.4,
+   "end": 26.48
+  },
+  {
+   "w": "pensando",
+   "start": 26.56,
+   "end": 26.96
+  },
+  {
+   "w": "en",
+   "start": 27,
+   "end": 27.04
+  },
+  {
+   "w": "tu",
+   "start": 27.12,
+   "end": 27.2
+  },
+  {
+   "w": "pareja.",
+   "start": 27.32,
+   "end": 28
+  },
+  {
+   "w": "Muchas",
+   "start": 28.08,
+   "end": 28.24
+  },
+  {
+   "w": "veces",
+   "start": 28.32,
+   "end": 28.64
+  },
+  {
+   "w": "no",
+   "start": 28.72,
+   "end": 28.88
+  },
+  {
+   "w": "es",
+   "start": 28.96,
+   "end": 29.04
+  },
+  {
+   "w": "falta",
+   "start": 29.12,
+   "end": 29.36
+  },
+  {
+   "w": "de",
+   "start": 29.44,
+   "end": 29.48
+  },
+  {
+   "w": "amor:",
+   "start": 29.52,
+   "end": 30.16
+  },
+  {
+   "w": "es",
+   "start": 30.24,
+   "end": 30.32
+  },
+  {
+   "w": "modo",
+   "start": 30.48,
+   "end": 30.72
+  },
+  {
+   "w": "supervivencia.",
+   "start": 30.8,
+   "end": 32.08
+  },
+  {
+   "w": "Dormir",
+   "start": 32.12,
+   "end": 32.4
+  },
+  {
+   "w": "bien,",
+   "start": 32.48,
+   "end": 33.04
+  },
+  {
+   "w": "moverte",
+   "start": 33.173,
+   "end": 33.6
+  },
+  {
+   "w": "y",
+   "start": 33.76,
+   "end": 33.84
+  },
+  {
+   "w": "hablarlo",
+   "start": 33.92,
+   "end": 34.32
+  },
+  {
+   "w": "en",
+   "start": 34.36,
+   "end": 34.4
+  },
+  {
+   "w": "pareja",
+   "start": 34.48,
+   "end": 34.88
+  },
+  {
+   "w": "puede",
+   "start": 34.92,
+   "end": 35.12
+  },
+  {
+   "w": "ayudar.",
+   "start": 35.2,
+   "end": 36
+  },
+  {
+   "w": "Si",
+   "start": 36.04,
+   "end": 36.08
+  },
+  {
+   "w": "dura",
+   "start": 36.16,
+   "end": 36.4
+  },
+  {
+   "w": "meses,",
+   "start": 36.48,
+   "end": 37.12
+  },
+  {
+   "w": "o",
+   "start": 37.16,
+   "end": 37.2
+  },
+  {
+   "w": "empezó",
+   "start": 37.28,
+   "end": 37.6
+  },
+  {
+   "w": "con",
+   "start": 37.64,
+   "end": 37.68
+  },
+  {
+   "w": "una",
+   "start": 37.76,
+   "end": 37.84
+  },
+  {
+   "w": "medicina",
+   "start": 37.92,
+   "end": 38.32
+  },
+  {
+   "w": "nueva,",
+   "start": 38.4,
+   "end": 38.96
+  },
+  {
+   "w": "coméntalo",
+   "start": 39.08,
+   "end": 39.52
+  },
+  {
+   "w": "con",
+   "start": 39.6,
+   "end": 39.68
+  },
+  {
+   "w": "tu",
+   "start": 39.76,
+   "end": 39.84
+  },
+  {
+   "w": "médico.",
+   "start": 39.92,
+   "end": 40.56
+  },
+  {
+   "w": "Porque",
+   "start": 40.64,
+   "end": 40.8
+  },
+  {
+   "w": "para",
+   "start": 40.88,
+   "end": 40.96
+  },
+  {
+   "w": "encender",
+   "start": 41.04,
+   "end": 41.44
+  },
+  {
+   "w": "la",
+   "start": 41.52,
+   "end": 41.6
+  },
+  {
+   "w": "chispa...",
+   "start": 41.68,
+   "end": 42.48
+  },
+  {
+   "w": "primero",
+   "start": 42.6,
+   "end": 42.88
+  },
+  {
+   "w": "hay",
+   "start": 42.96,
+   "end": 43.04
+  },
+  {
+   "w": "que",
+   "start": 43.08,
+   "end": 43.12
+  },
+  {
+   "w": "sacar",
+   "start": 43.2,
+   "end": 43.44
+  },
+  {
+   "w": "al",
+   "start": 43.52,
+   "end": 43.6
+  },
+  {
+   "w": "tigre",
+   "start": 43.68,
+   "end": 44
+  },
+  {
+   "w": "del",
+   "start": 44.08,
+   "end": 44.16
+  },
+  {
+   "w": "cuarto.",
+   "start": 44.24,
+   "end": 44.88
+  }
+ ]
+}

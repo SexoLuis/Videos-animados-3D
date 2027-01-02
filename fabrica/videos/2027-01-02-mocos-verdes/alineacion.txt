@@ -1,0 +1,15 @@
+  0.00-  2.04  ¿Por qué tus mocos se ponen verdes?
+  2.24-  4.80  Porque están llenos de soldados caídos.
+  5.04-  8.48  Cuando un virus entra a tu nariz, ella abre la llave:
+  8.56- 11.52  moco transparente, para sacarlo a empujones.
+ 11.76- 14.40  Dos o tres días después llega el ejército:
+ 14.48- 17.12  los neutrófilos, un tipo de glóbulo blanco.
+ 17.28- 22.64  Cada uno trae una enzima con hierro para atacar al invasor, y esa enzima es verde.
+ 22.72- 27.44  Así que, cuando miles caen en batalla, tiñen el moco de amarillo, o de verde.
+ 27.68- 30.08  ¿Y verde significa antibiótico?
+ 30.32- 31.52  No necesariamente.
+ 31.68- 35.52  En un resfriado es normal, y el antibiótico no mata virus.
+ 35.57- 41.52  Pero si pasan más de diez días, tienes fiebre, o mejoras y luego empeoras, ve al médico.
+ 41.55- 44.08  Y la próxima vez que te suenes la nariz...
+ 44.16- 46.24  un minuto de silencio por los caídos.
+(tiempos exactos de ElevenLabs)

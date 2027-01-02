@@ -122,8 +122,8 @@ export const Caverna: React.FC<{ nivel?: number; agua?: number; children?: React
 };
 
 /** Moco con cara; agua 0-1 lo derrite y lo vuelve azulado */
-export const MocoP: React.FC<{ x: number; y: number; s?: number; agua?: number; ojos?: Ojos; boca?: BocaP; mira?: [number, number]; seed?: number }> = ({ x, y, s = 1, agua = 0, ojos = 'normal', boca = 'sonrisa', mira = [0, 0], seed = 0 }) => {
-  const f = useCurrentFrame(), w = Math.sin(f / 5 + seed) * 8, c = mix('#a8e04a', '#8adcf8', agua * 0.8), id = 'mc' + React.useId().replace(/[^a-zA-Z0-9]/g, ''), an = 1 + agua * 0.35;
+export const MocoP: React.FC<{ x: number; y: number; s?: number; agua?: number; ojos?: Ojos; boca?: BocaP; mira?: [number, number]; seed?: number; c0?: string }> = ({ x, y, s = 1, agua = 0, ojos = 'normal', boca = 'sonrisa', mira = [0, 0], seed = 0, c0 = '#a8e04a' }) => {
+  const f = useCurrentFrame(), w = Math.sin(f / 5 + seed) * 8, c = mix(c0, '#8adcf8', agua * 0.8), id = 'mc' + React.useId().replace(/[^a-zA-Z0-9]/g, ''), an = 1 + agua * 0.35;
   return (
     <g transform={`translate(${x},${y}) scale(${s})`}>
       <defs><radialGradient id={id} cx="36%" cy="26%" r="85%"><stop offset="0" stopColor={mix(c, '#fff', 0.65)} /><stop offset="0.55" stopColor={c} /><stop offset="1" stopColor={mix(c, '#1a5a3a', 0.45)} /></radialGradient></defs>
