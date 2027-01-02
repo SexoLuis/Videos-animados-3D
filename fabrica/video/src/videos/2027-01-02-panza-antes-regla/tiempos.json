@@ -1,0 +1,600 @@
+{
+ "duracion": 40.672653,
+ "palabras": [
+  {
+   "w": "¿Por",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "qué",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "w": "se",
+   "start": 0.4,
+   "end": 0.48
+  },
+  {
+   "w": "te",
+   "start": 0.52,
+   "end": 0.56
+  },
+  {
+   "w": "infla",
+   "start": 0.64,
+   "end": 0.88
+  },
+  {
+   "w": "la",
+   "start": 0.96,
+   "end": 1.04
+  },
+  {
+   "w": "panza",
+   "start": 1.12,
+   "end": 1.44
+  },
+  {
+   "w": "antes",
+   "start": 1.56,
+   "end": 1.68
+  },
+  {
+   "w": "de",
+   "start": 1.72,
+   "end": 1.76
+  },
+  {
+   "w": "la",
+   "start": 1.8,
+   "end": 1.84
+  },
+  {
+   "w": "regla?",
+   "start": 1.92,
+   "end": 2.8
+  },
+  {
+   "w": "Porque",
+   "start": 2.88,
+   "end": 3.04
+  },
+  {
+   "w": "tu",
+   "start": 3.12,
+   "end": 3.2
+  },
+  {
+   "w": "cuerpo",
+   "start": 3.28,
+   "end": 3.6
+  },
+  {
+   "w": "está",
+   "start": 3.68,
+   "end": 3.84
+  },
+  {
+   "w": "guardando",
+   "start": 3.96,
+   "end": 4.32
+  },
+  {
+   "w": "agua.",
+   "start": 4.48,
+   "end": 5.04
+  },
+  {
+   "w": "Después",
+   "start": 5.16,
+   "end": 5.44
+  },
+  {
+   "w": "de",
+   "start": 5.48,
+   "end": 5.52
+  },
+  {
+   "w": "ovular,",
+   "start": 5.6,
+   "end": 6.16
+  },
+  {
+   "w": "sube",
+   "start": 6.24,
+   "end": 6.48
+  },
+  {
+   "w": "la",
+   "start": 6.52,
+   "end": 6.56
+  },
+  {
+   "w": "progesterona.",
+   "start": 6.64,
+   "end": 7.68
+  },
+  {
+   "w": "Ella",
+   "start": 7.72,
+   "end": 8.0
+  },
+  {
+   "w": "y",
+   "start": 8.04,
+   "end": 8.08
+  },
+  {
+   "w": "el",
+   "start": 8.12,
+   "end": 8.16
+  },
+  {
+   "w": "estrógeno",
+   "start": 8.28,
+   "end": 8.8
+  },
+  {
+   "w": "hacen",
+   "start": 8.84,
+   "end": 9.04
+  },
+  {
+   "w": "que",
+   "start": 9.12,
+   "end": 9.2
+  },
+  {
+   "w": "retengas",
+   "start": 9.32,
+   "end": 9.76
+  },
+  {
+   "w": "agua",
+   "start": 9.92,
+   "end": 10.08
+  },
+  {
+   "w": "y",
+   "start": 10.16,
+   "end": 10.24
+  },
+  {
+   "w": "sal,",
+   "start": 10.36,
+   "end": 10.64
+  },
+  {
+   "w": "como",
+   "start": 10.72,
+   "end": 10.88
+  },
+  {
+   "w": "si",
+   "start": 10.96,
+   "end": 11.0
+  },
+  {
+   "w": "viniera",
+   "start": 11.04,
+   "end": 11.36
+  },
+  {
+   "w": "una",
+   "start": 11.44,
+   "end": 11.52
+  },
+  {
+   "w": "sequía.",
+   "start": 11.68,
+   "end": 12.4
+  },
+  {
+   "w": "Además,",
+   "start": 12.48,
+   "end": 13.04
+  },
+  {
+   "w": "pueden",
+   "start": 13.08,
+   "end": 13.36
+  },
+  {
+   "w": "frenar",
+   "start": 13.44,
+   "end": 13.84
+  },
+  {
+   "w": "tu",
+   "start": 13.92,
+   "end": 14.0
+  },
+  {
+   "w": "intestino:",
+   "start": 14.08,
+   "end": 14.88
+  },
+  {
+   "w": "la",
+   "start": 14.92,
+   "end": 14.96
+  },
+  {
+   "w": "comida",
+   "start": 15.04,
+   "end": 15.36
+  },
+  {
+   "w": "avanza",
+   "start": 15.44,
+   "end": 15.84
+  },
+  {
+   "w": "despacito,",
+   "start": 15.96,
+   "end": 16.88
+  },
+  {
+   "w": "se",
+   "start": 16.96,
+   "end": 17.04
+  },
+  {
+   "w": "junta",
+   "start": 17.12,
+   "end": 17.36
+  },
+  {
+   "w": "el",
+   "start": 17.4,
+   "end": 17.44
+  },
+  {
+   "w": "gas,",
+   "start": 17.52,
+   "end": 18.16
+  },
+  {
+   "w": "y",
+   "start": 18.2,
+   "end": 18.24
+  },
+  {
+   "w": "tu",
+   "start": 18.32,
+   "end": 18.48
+  },
+  {
+   "w": "panza",
+   "start": 18.6,
+   "end": 18.88
+  },
+  {
+   "w": "se",
+   "start": 18.96,
+   "end": 19.04
+  },
+  {
+   "w": "vuelve",
+   "start": 19.08,
+   "end": 19.36
+  },
+  {
+   "w": "un",
+   "start": 19.44,
+   "end": 19.52
+  },
+  {
+   "w": "globo.",
+   "start": 19.6,
+   "end": 20.32
+  },
+  {
+   "w": "Por",
+   "start": 20.4,
+   "end": 20.48
+  },
+  {
+   "w": "eso,",
+   "start": 20.6,
+   "end": 20.88
+  },
+  {
+   "w": "el",
+   "start": 20.96,
+   "end": 21.04
+  },
+  {
+   "w": "pantalón",
+   "start": 21.147,
+   "end": 21.44
+  },
+  {
+   "w": "que",
+   "start": 21.48,
+   "end": 21.52
+  },
+  {
+   "w": "ayer",
+   "start": 21.68,
+   "end": 21.84
+  },
+  {
+   "w": "cerraba,",
+   "start": 21.96,
+   "end": 22.56
+  },
+  {
+   "w": "hoy",
+   "start": 22.6,
+   "end": 22.88
+  },
+  {
+   "w": "pide",
+   "start": 22.933,
+   "end": 23.04
+  },
+  {
+   "w": "auxilio.",
+   "start": 23.12,
+   "end": 24.0
+  },
+  {
+   "w": "Pero",
+   "start": 24.053,
+   "end": 24.16
+  },
+  {
+   "w": "no",
+   "start": 24.2,
+   "end": 24.24
+  },
+  {
+   "w": "engordaste",
+   "start": 24.32,
+   "end": 24.8
+  },
+  {
+   "w": "de",
+   "start": 24.84,
+   "end": 24.88
+  },
+  {
+   "w": "un",
+   "start": 24.96,
+   "end": 25.04
+  },
+  {
+   "w": "día",
+   "start": 25.12,
+   "end": 25.2
+  },
+  {
+   "w": "para",
+   "start": 25.28,
+   "end": 25.44
+  },
+  {
+   "w": "otro:",
+   "start": 25.52,
+   "end": 26.08
+  },
+  {
+   "w": "suele",
+   "start": 26.12,
+   "end": 26.32
+  },
+  {
+   "w": "quitarse",
+   "start": 26.4,
+   "end": 26.72
+  },
+  {
+   "w": "en",
+   "start": 26.8,
+   "end": 26.88
+  },
+  {
+   "w": "los",
+   "start": 26.96,
+   "end": 27.04
+  },
+  {
+   "w": "primeros",
+   "start": 27.2,
+   "end": 27.44
+  },
+  {
+   "w": "días",
+   "start": 27.52,
+   "end": 27.68
+  },
+  {
+   "w": "de",
+   "start": 27.76,
+   "end": 27.8
+  },
+  {
+   "w": "la",
+   "start": 27.84,
+   "end": 27.92
+  },
+  {
+   "w": "regla.",
+   "start": 28.0,
+   "end": 28.64
+  },
+  {
+   "w": "Menos",
+   "start": 28.72,
+   "end": 28.96
+  },
+  {
+   "w": "sal",
+   "start": 29.12,
+   "end": 29.28
+  },
+  {
+   "w": "y",
+   "start": 29.32,
+   "end": 29.36
+  },
+  {
+   "w": "caminar",
+   "start": 29.44,
+   "end": 29.76
+  },
+  {
+   "w": "un",
+   "start": 29.84,
+   "end": 29.92
+  },
+  {
+   "w": "poco",
+   "start": 29.96,
+   "end": 30.16
+  },
+  {
+   "w": "puede",
+   "start": 30.24,
+   "end": 30.48
+  },
+  {
+   "w": "ayudar.",
+   "start": 30.52,
+   "end": 31.28
+  },
+  {
+   "w": "Eso",
+   "start": 31.32,
+   "end": 31.52
+  },
+  {
+   "w": "sí:",
+   "start": 31.56,
+   "end": 32.0
+  },
+  {
+   "w": "si",
+   "start": 32.04,
+   "end": 32.08
+  },
+  {
+   "w": "estás",
+   "start": 32.16,
+   "end": 32.32
+  },
+  {
+   "w": "inflada",
+   "start": 32.4,
+   "end": 32.72
+  },
+  {
+   "w": "casi",
+   "start": 32.8,
+   "end": 33.12
+  },
+  {
+   "w": "todos",
+   "start": 33.2,
+   "end": 33.44
+  },
+  {
+   "w": "los",
+   "start": 33.52,
+   "end": 33.6
+  },
+  {
+   "w": "días,",
+   "start": 33.68,
+   "end": 34.08
+  },
+  {
+   "w": "por",
+   "start": 34.16,
+   "end": 34.24
+  },
+  {
+   "w": "tres",
+   "start": 34.4,
+   "end": 34.56
+  },
+  {
+   "w": "semanas,",
+   "start": 34.64,
+   "end": 35.36
+  },
+  {
+   "w": "ve",
+   "start": 35.44,
+   "end": 35.52
+  },
+  {
+   "w": "al",
+   "start": 35.6,
+   "end": 35.68
+  },
+  {
+   "w": "médico.",
+   "start": 35.76,
+   "end": 36.48
+  },
+  {
+   "w": "Y",
+   "start": 36.52,
+   "end": 36.56
+  },
+  {
+   "w": "mientras",
+   "start": 36.6,
+   "end": 36.88
+  },
+  {
+   "w": "tanto...",
+   "start": 36.96,
+   "end": 37.92
+  },
+  {
+   "w": "ponte",
+   "start": 38.0,
+   "end": 38.16
+  },
+  {
+   "w": "el",
+   "start": 38.2,
+   "end": 38.24
+  },
+  {
+   "w": "pantalón",
+   "start": 38.32,
+   "end": 38.56
+  },
+  {
+   "w": "de",
+   "start": 38.64,
+   "end": 38.68
+  },
+  {
+   "w": "resorte.",
+   "start": 38.72,
+   "end": 39.52
+  },
+  {
+   "w": "Para",
+   "start": 39.64,
+   "end": 39.76
+  },
+  {
+   "w": "eso",
+   "start": 39.88,
+   "end": 40.0
+  },
+  {
+   "w": "nació.",
+   "start": 40.04,
+   "end": 40.72
+  }
+ ]
+}
